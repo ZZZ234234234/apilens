@@ -4,11 +4,12 @@ An open, self-hostable directory of public APIs.
 
 Most API directories are link farms: the links rot, the auth column is wrong, and
 nobody notices because nothing is measured. APILens keeps the catalog in the
-repository as one JSON file per entry, and runs a probe worker that measures
-documentation availability so every uptime number on the site came from a real
-request.
+repository as one JSON file per entry, and runs probe workers that measure
+availability and CORS, so every number on the site came from a real request.
 
-- **2,500+ entries** across 51 categories
+- **2,541 entries** across 51 categories
+- **1,914 with measured availability** (5+ samples each)
+- **429 with a measured CORS value**, 205 of them on a route the vendor documents
 - **No database** — the catalog is files in git
 - **MIT licensed** code, **CC BY 4.0** data
 - **JSON and CSV export** built in
@@ -16,7 +17,7 @@ request.
 ## Quick start
 
 ```bash
-git clone https://github.com/apilens/apilens.git
+git clone <your-fork-url> apilens
 cd apilens
 pnpm install
 pnpm dev
@@ -32,6 +33,17 @@ pnpm build
 pnpm start
 ```
 
+To run it in Docker:
+
+```bash
+docker build -t apilens .
+docker run -p 3000:3000 -e NEXT_PUBLIC_SITE_URL=https://apis.example.com apilens
+```
+
+The Dockerfile uses Next.js standalone output, which is gated behind
+`NEXT_OUTPUT_STANDALONE=1` because producing it needs symlink support — Linux
+containers have it, a default Windows checkout does not.
+
 ## Project layout
 
 ```
@@ -39,7 +51,10 @@ data/
   apis/               one JSON file per entry (the catalog)
   categories.json     category slugs and display names
   probes.json         latest availability summary per entry (generated)
-  probe-history/      rolling daily samples per entry (generated)
+  probe-history/      raw probe samples per entry (committed, ~1 MB)
+  reachability.json   which hosts this vantage point can reach (generated)
+  cors-checks.json    raw evidence behind every measured CORS value
+  baseurl-discovery.json / baseurl-refine.json / endpoint-discovery.json
 scripts/
   import-public-apis.mjs   rebuild the catalog from upstream public-apis
   curate.mjs               hand-written overrides for well-known entries
@@ -79,6 +94,52 @@ Every file under `data/apis/` looks like this:
 
 `auth` is one of `none`, `apikey`, `oauth`. `cors` is `yes`, `no`, or `unknown`.
 When a field is not confirmed, it says `unknown` rather than guessing.
+
+Measured entries carry extra provenance alongside those fields:
+
+```json
+{
+  "cors": "yes",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T10:00:00.000Z",
+  "corsScope": "documented_endpoint",
+  "corsMeasuredPath": "/api/addresses",
+  "corsProbePath": "/api/addresses",
+  "baseUrl": "https://addressmock.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://addressmock.com/openapi.json"
+}
+```
+
+## Publishing
+
+The repository is the artifact. There is no build-server state, no database dump,
+no secrets in the tree.
+
+```bash
+git remote add origin <your-repo-url>
+git push -u origin main
+git push --tags
+```
+
+Then, on GitHub:
+
+1. Descriptions can advertise the dataset. Suggested topics: `api`, `api-catalog`,
+   `developer-tools`, `open-data`, `nextjs`.
+2. CI (`.github/workflows/ci.yml`) runs validate + typecheck + build on every push.
+3. The daily probe (`.github/workflows/probe.yml`) commits fresh samples back to
+   `main`. It needs `contents: write`, which the workflow declares. If pushes are
+   rejected, enable "Allow GitHub Actions to create and approve pull requests" or
+   check the branch protection rules.
+4. Set `NEXT_PUBLIC_SITE_URL` in your host's environment to the public origin, or
+   canonical URLs and the sitemap will point at localhost.
+
+For Vercel: import the repo, framework preset Next.js, no build settings to change.
+For any Node host: `pnpm install && pnpm build && pnpm start`. For Docker, see above.
+
+The one thing not in the repository is `_seed/`: the upstream public-apis README
+and its parsed JSON are ignored because they are large and regenerable with
+`pnpm data:import`. Everything the site reads at runtime is committed.
 
 ## Commands
 

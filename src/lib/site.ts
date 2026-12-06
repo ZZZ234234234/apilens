@@ -1,13 +1,22 @@
-/** Central site metadata. Change these when self-hosting under your own domain. */
+/**
+ * Central site metadata.
+ *
+ * Everything is overridable by environment variable so a fork can point at its own
+ * domain and repository without editing source. The defaults are placeholders —
+ * set at least NEXT_PUBLIC_SITE_URL and NEXT_PUBLIC_REPO before deploying, or
+ * canonical URLs, the sitemap and every "report an error" link will point at
+ * localhost and a repository that may not be yours.
+ */
 
 export const site = {
-  name: "APILens",
+  name: process.env.NEXT_PUBLIC_SITE_NAME ?? "APILens",
   tagline: "An open API directory, with availability data you can trust.",
   description:
-    "APILens is an open-source catalog of public APIs. Browse 2,500+ entries by category, compare options side by side, and see measured documentation availability rather than stale badges.",
+    "APILens is an open-source catalog of public APIs. Browse entries by category, compare options side by side, and see measured availability and CORS support rather than stale badges.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  repo: "https://github.com/apilens/apilens",
+  repo: process.env.NEXT_PUBLIC_REPO ?? "https://github.com/apilens/apilens",
   license: "MIT",
+  dataLicense: "CC BY 4.0",
   locale: "en_US",
 } as const;
 
