@@ -1,0 +1,32 @@
+{
+  "name": "AllRatesToday",
+  "slug": "allratestoday",
+  "category": "currency-exchange",
+  "description": "Official exchange rates published by 121 central banks and tax authorities, keyless latest table",
+  "docsUrl": "https://allratestoday.com/central-bank-rates-api/",
+  "host": "allratestoday.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://allratestoday.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://allratestoday.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:01.098Z",
+  "corsProbePath": "/api/v1/rates",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:36.845Z",
+  "corsMeasuredPath": "/api/v1/rates",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

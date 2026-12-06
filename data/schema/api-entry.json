@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://apilens.dev/schema/api-entry.json",
+  "title": "APILens catalog entry",
+  "description": "One public API in the catalog. Stored at data/apis/<slug>.json.",
+  "type": "object",
+  "required": ["name", "slug", "category", "description", "docsUrl", "auth", "https", "cors", "pricing"],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "description": "Display name, not the domain."
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "maxLength": 80,
+      "description": "Must equal the filename without .json."
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Must exist in data/categories.json."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "description": "One sentence. No marketing language."
+    },
+    "docsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "Official documentation, not a blog post or affiliate link."
+    },
+    "host": {
+      "type": ["string", "null"],
+      "description": "Docs hostname, precomputed for display."
+    },
+    "baseUrl": {
+      "type": ["string", "null"],
+      "format": "uri",
+      "description": "API base URL when it differs from the docs host."
+    },
+    "auth": {
+      "enum": ["none", "apikey", "oauth", "user-agent", "x-mashape-key"],
+      "description": "How a caller authenticates."
+    },
+    "https": {
+      "type": "boolean",
+      "description": "Whether the API is served over HTTPS."
+    },
+    "cors": {
+      "enum": ["yes", "no", "unknown"],
+      "description": "CORS support. Use unknown when unverified."
+    },
+    "pricing": {
+      "type": "object",
+      "required": ["model"],
+      "additionalProperties": false,
+      "properties": {
+        "model": { "enum": ["free", "freemium", "paid", "unknown"] },
+        "freeTier": { "type": ["boolean", "null"] },
+        "notes": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    },
+    "endpoints": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["method", "path", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "method": { "enum": ["GET", "POST", "PUT", "DELETE", "PATCH", "HEAD"] },
+          "path": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string", "minLength": 1, "maxLength": 160 },
+          "sampleUrl": { "type": ["string", "null"], "format": "uri" }
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 12,
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" }
+    },
+    "status": {
+      "enum": ["active", "degraded", "down", "unknown"]
+    },
+    "verifiedAt": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "featured": { "type": "boolean" },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "notes": { "type": ["string", "null"], "maxLength": 500 },
+    "descriptionSource": {
+      "enum": ["curated", "upstream"]
+    }
+  }
+}

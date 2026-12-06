@@ -1,0 +1,20 @@
+{
+  "name": "KONTESTS",
+  "slug": "kontests",
+  "category": "programming",
+  "description": "For upcoming and ongoing competitive coding contests",
+  "docsUrl": "https://kontests.net/api",
+  "host": "kontests.net",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

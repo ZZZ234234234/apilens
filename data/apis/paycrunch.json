@@ -1,0 +1,31 @@
+{
+  "name": "PayCrunch",
+  "slug": "paycrunch",
+  "category": "open-data",
+  "description": "US wages for 1,008 occupations and by state, from BLS OEWS May 2025, static JSON, CC BY 4.0",
+  "docsUrl": "https://paycrunch.co/api.html",
+  "host": "paycrunch.co",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://paycrunch.co",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://paycrunch.co/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:33.122Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:39.179Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

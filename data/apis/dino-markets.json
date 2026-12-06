@@ -1,0 +1,20 @@
+{
+  "name": "Dino.markets",
+  "slug": "dino-markets",
+  "category": "finance",
+  "description": "Matched Kalshi and Polymarket prediction-market data, cross-venue spreads",
+  "docsUrl": "https://dino.markets/docs",
+  "host": "dino.markets",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

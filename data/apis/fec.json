@@ -1,0 +1,26 @@
+{
+  "name": "FEC",
+  "slug": "fec",
+  "category": "government",
+  "description": "Information on campaign donations in federal elections",
+  "docsUrl": "https://api.open.fec.gov/developers/",
+  "host": "api.open.fec.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.open.fec.gov",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:31.795Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

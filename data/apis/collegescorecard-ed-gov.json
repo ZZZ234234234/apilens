@@ -1,0 +1,20 @@
+{
+  "name": "CollegeScoreCard.ed.gov",
+  "slug": "collegescorecard-ed-gov",
+  "category": "open-data",
+  "description": "Data on higher education institutions in the United States",
+  "docsUrl": "https://collegescorecard.ed.gov/data/",
+  "host": "collegescorecard.ed.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

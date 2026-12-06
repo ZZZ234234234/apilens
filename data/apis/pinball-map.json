@@ -1,0 +1,20 @@
+{
+  "name": "Pinball Map",
+  "slug": "pinball-map",
+  "category": "geocoding",
+  "description": "A crowdsourced map of public pinball machines",
+  "docsUrl": "https://pinballmap.com/api/v1/docs",
+  "host": "pinballmap.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

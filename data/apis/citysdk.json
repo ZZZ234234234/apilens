@@ -1,0 +1,20 @@
+{
+  "name": "CitySDK",
+  "slug": "citysdk",
+  "category": "geocoding",
+  "description": "Open APIs for select European cities",
+  "docsUrl": "http://www.citysdk.eu/citysdk-toolkit/",
+  "host": "citysdk.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

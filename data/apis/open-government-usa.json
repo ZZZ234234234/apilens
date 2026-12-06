@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, USA",
+  "slug": "open-government-usa",
+  "category": "government",
+  "description": "United States Government Open Data",
+  "docsUrl": "https://www.data.gov/",
+  "host": "data.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

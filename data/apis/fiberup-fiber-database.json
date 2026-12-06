@@ -1,0 +1,20 @@
+{
+  "name": "FiberUp Fiber Database",
+  "slug": "fiberup-fiber-database",
+  "category": "food-and-drink",
+  "description": "Dietary fiber per serving and per 100 g, split into soluble and insoluble, for ~200 common foods",
+  "docsUrl": "https://fiberup.app/data/",
+  "host": "fiberup.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

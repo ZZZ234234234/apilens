@@ -1,0 +1,20 @@
+{
+  "name": "Pumperly",
+  "slug": "pumperly",
+  "category": "transportation",
+  "description": "Fuel prices and EV chargers near a point, in a map area or along a route, as GeoJSON",
+  "docsUrl": "https://geiserx.github.io/Pumperly/reference/api/",
+  "host": "geiserx.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

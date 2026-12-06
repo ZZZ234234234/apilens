@@ -1,0 +1,20 @@
+{
+  "name": "Bandcamp",
+  "slug": "bandcamp",
+  "category": "music",
+  "description": "API of Music store Bandcamp",
+  "docsUrl": "https://bandcamp.com/developer",
+  "host": "bandcamp.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

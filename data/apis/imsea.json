@@ -1,0 +1,20 @@
+{
+  "name": "Imsea",
+  "slug": "imsea",
+  "category": "photography",
+  "description": "Free image search",
+  "docsUrl": "https://imsea.herokuapp.com/",
+  "host": "imsea.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

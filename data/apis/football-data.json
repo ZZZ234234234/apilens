@@ -1,0 +1,20 @@
+{
+  "name": "Football-Data",
+  "slug": "football-data",
+  "category": "sports-and-fitness",
+  "description": "Football data with matches info, players, teams, and competitions",
+  "docsUrl": "https://www.football-data.org",
+  "host": "football-data.org",
+  "auth": "x-mashape-key",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

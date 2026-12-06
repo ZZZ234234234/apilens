@@ -1,0 +1,20 @@
+{
+  "name": "Trifecta Oscillator",
+  "slug": "trifecta-oscillator",
+  "category": "finance",
+  "description": "Daily close-based market-breadth oscillator reading as free JSON, history back to 1999",
+  "docsUrl": "https://github.com/trifectasignals/oscillator-feed",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

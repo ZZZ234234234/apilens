@@ -1,0 +1,20 @@
+{
+  "name": "Tool Chest Co",
+  "slug": "tool-chest-co",
+  "category": "development",
+  "description": "Free JSON utilities: random numbers, dice, coin, passwords, unscramble, shuffle",
+  "docsUrl": "https://toolchestco.com/#api",
+  "host": "toolchestco.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

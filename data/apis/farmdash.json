@@ -1,0 +1,20 @@
+{
+  "name": "FarmDash",
+  "slug": "farmdash",
+  "category": "finance",
+  "description": "DeFi intelligence, protocol risk, yield simulation plus 84 MCP agent tools, free Scout tier",
+  "docsUrl": "https://www.farmdash.one/agents",
+  "host": "farmdash.one",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

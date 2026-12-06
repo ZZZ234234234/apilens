@@ -1,0 +1,20 @@
+{
+  "name": "Quotelinks SEC Fundamentals",
+  "slug": "quotelinks-sec-fundamentals",
+  "category": "finance",
+  "description": "Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR",
+  "docsUrl": "https://www.quotelinks.com/api/sec-fundamentals/",
+  "host": "quotelinks.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

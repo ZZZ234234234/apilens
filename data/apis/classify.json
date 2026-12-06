@@ -1,0 +1,20 @@
+{
+  "name": "Classify",
+  "slug": "classify",
+  "category": "security",
+  "description": "Encrypting & decrypting text messages",
+  "docsUrl": "https://classify-web.herokuapp.com/#/api",
+  "host": "classify-web.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

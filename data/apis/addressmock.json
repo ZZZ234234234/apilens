@@ -1,0 +1,31 @@
+{
+  "name": "AddressMock",
+  "slug": "addressmock",
+  "category": "test-data",
+  "description": "Random US, Hong Kong and Cape Verde addresses with matched city, state and ZIP",
+  "docsUrl": "https://addressmock.com/api",
+  "host": "addressmock.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://addressmock.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://addressmock.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:11.717Z",
+  "corsProbePath": "/api/addresses",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:10.929Z",
+  "corsMeasuredPath": "/api/addresses",
+  "corsScope": "documented_endpoint"
+}

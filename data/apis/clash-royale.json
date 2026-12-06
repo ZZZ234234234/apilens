@@ -1,0 +1,20 @@
+{
+  "name": "Clash Royale",
+  "slug": "clash-royale",
+  "category": "games-and-comics",
+  "description": "Clash Royale Game Information",
+  "docsUrl": "https://developer.clashroyale.com",
+  "host": "developer.clashroyale.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

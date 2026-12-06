@@ -1,0 +1,31 @@
+{
+  "name": "Shotkiln",
+  "slug": "shotkiln",
+  "category": "development",
+  "description": "Screenshots, PDFs and Open Graph images from a URL or HTML, with a free tier",
+  "docsUrl": "https://shotkiln.com/docs",
+  "host": "shotkiln.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://shotkiln.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://shotkiln.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:26.093Z",
+  "corsProbePath": "/v1/pdf",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:04.967Z",
+  "corsMeasuredPath": "/v1/pdf",
+  "corsScope": "documented_endpoint"
+}

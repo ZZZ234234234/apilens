@@ -1,0 +1,20 @@
+{
+  "name": "CO2 Offset",
+  "slug": "co2-offset",
+  "category": "environment",
+  "description": "API calculates and validates the carbon footprint",
+  "docsUrl": "https://co2offset.io/api.html",
+  "host": "co2offset.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

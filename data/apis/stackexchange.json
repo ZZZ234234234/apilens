@@ -1,0 +1,26 @@
+{
+  "name": "StackExchange",
+  "slug": "stackexchange",
+  "category": "development",
+  "description": "Q&A forum for developers",
+  "docsUrl": "https://api.stackexchange.com/",
+  "host": "api.stackexchange.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.stackexchange.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:26.233Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

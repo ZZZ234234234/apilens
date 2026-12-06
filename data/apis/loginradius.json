@@ -1,0 +1,20 @@
+{
+  "name": "LoginRadius",
+  "slug": "loginradius",
+  "category": "security",
+  "description": "Managed User Authentication Service",
+  "docsUrl": "https://www.loginradius.com/docs/",
+  "host": "loginradius.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "CryptoCompare",
+  "slug": "cryptocompare",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies Comparison",
+  "docsUrl": "https://www.cryptocompare.com/api#",
+  "host": "cryptocompare.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "The Networkery",
+  "slug": "the-networkery",
+  "category": "development",
+  "description": "DNS, email authentication, TLS, BGP/RPKI, WHOIS and subnet checks with plain-English findings",
+  "docsUrl": "https://thenetworkery.com/api",
+  "host": "thenetworkery.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

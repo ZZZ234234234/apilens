@@ -1,0 +1,31 @@
+{
+  "name": "DiscGolf",
+  "slug": "discgolf",
+  "category": "sports-and-fitness",
+  "description": "Structured disc golf course data",
+  "docsUrl": "https://discgolfapi.com/docs/",
+  "host": "discgolfapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://io.discgolfapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://discgolfapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:56.095Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:53:56.445Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/courses",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

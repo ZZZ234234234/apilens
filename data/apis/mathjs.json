@@ -1,0 +1,26 @@
+{
+  "name": "MathJS",
+  "slug": "mathjs",
+  "category": "science-and-math",
+  "description": "Evaluate math expressions via GET or POST as JSON",
+  "docsUrl": "https://api.mathjs.org/",
+  "host": "api.mathjs.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mathjs.org",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:12.145Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

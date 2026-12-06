@@ -1,0 +1,20 @@
+{
+  "name": "Judge0 CE",
+  "slug": "judge0-ce",
+  "category": "programming",
+  "description": "Online code execution system",
+  "docsUrl": "https://ce.judge0.com/",
+  "host": "ce.judge0.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

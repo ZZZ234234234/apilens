@@ -1,0 +1,20 @@
+{
+  "name": "NewsX",
+  "slug": "newsx",
+  "category": "news",
+  "description": "Get or Search Latest Breaking News with ML Powered Summaries 🤖",
+  "docsUrl": "https://rapidapi.com/machaao-inc-machaao-inc-default/api/newsx/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

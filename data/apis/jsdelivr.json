@@ -1,0 +1,20 @@
+{
+  "name": "jsDelivr",
+  "slug": "jsdelivr",
+  "category": "development",
+  "description": "Package info and download stats on jsDelivr CDN",
+  "docsUrl": "https://github.com/jsdelivr/data.jsdelivr.com",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

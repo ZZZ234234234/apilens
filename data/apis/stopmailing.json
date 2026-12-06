@@ -1,0 +1,20 @@
+{
+  "name": "StopMailing",
+  "slug": "stopmailing",
+  "category": "email",
+  "description": "Disposable email addresses with a free, no-signup REST API",
+  "docsUrl": "https://stopmailing.net/developer-guide",
+  "host": "stopmailing.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

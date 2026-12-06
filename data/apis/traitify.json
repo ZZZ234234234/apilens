@@ -1,0 +1,20 @@
+{
+  "name": "Traitify",
+  "slug": "traitify",
+  "category": "personality",
+  "description": "Assess, collect and analyze Personality",
+  "docsUrl": "https://app.traitify.com/developer",
+  "host": "app.traitify.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

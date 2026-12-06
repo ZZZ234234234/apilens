@@ -1,0 +1,20 @@
+{
+  "name": "CRXcavator",
+  "slug": "crxcavator",
+  "category": "security",
+  "description": "Chrome extension risk scoring",
+  "docsUrl": "https://crxcavator.io/apidocs",
+  "host": "crxcavator.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

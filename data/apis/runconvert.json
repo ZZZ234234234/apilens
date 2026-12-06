@@ -1,0 +1,20 @@
+{
+  "name": "RunConvert",
+  "slug": "runconvert",
+  "category": "documents-and-productivity",
+  "description": "Convert video, audio, image, and document files programmatically",
+  "docsUrl": "https://www.runconvert.com/docs",
+  "host": "runconvert.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

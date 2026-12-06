@@ -1,0 +1,20 @@
+{
+  "name": "Flipkart Marketplace",
+  "slug": "flipkart-marketplace",
+  "category": "shopping",
+  "description": "Product listing management, Order Fulfilment in the Flipkart Marketplace",
+  "docsUrl": "https://seller.flipkart.com/api-docs/FMSAPI.html",
+  "host": "seller.flipkart.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

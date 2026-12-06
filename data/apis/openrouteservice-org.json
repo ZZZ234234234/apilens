@@ -1,0 +1,20 @@
+{
+  "name": "openrouteservice.org",
+  "slug": "openrouteservice-org",
+  "category": "geocoding",
+  "description": "Directions, POIs, isochrones, geocoding (+reverse), elevation, and more",
+  "docsUrl": "https://openrouteservice.org/",
+  "host": "openrouteservice.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "lastscanned",
+  "slug": "lastscanned",
+  "category": "tracking",
+  "description": "Parcel and ocean-container tracking across 549 carriers with webhooks and a free tier",
+  "docsUrl": "https://docs.lastscanned.com",
+  "host": "docs.lastscanned.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

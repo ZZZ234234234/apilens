@@ -1,0 +1,20 @@
+{
+  "name": "Chuck Norris Database",
+  "slug": "chuck-norris-database",
+  "category": "games-and-comics",
+  "description": "Return random Chuck Norris jokes, optionally filtered by category.",
+  "docsUrl": "http://www.icndb.com/api/",
+  "host": "icndb.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

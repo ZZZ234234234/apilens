@@ -1,0 +1,20 @@
+{
+  "name": "GraphQL Pokemon",
+  "slug": "graphql-pokemon",
+  "category": "games-and-comics",
+  "description": "GraphQL powered Pokemon API. Supports generations 1 through 8",
+  "docsUrl": "https://github.com/favware/graphql-pokemon",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

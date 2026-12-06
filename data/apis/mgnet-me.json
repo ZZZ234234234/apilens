@@ -1,0 +1,20 @@
+{
+  "name": "Mgnet.me",
+  "slug": "mgnet-me",
+  "category": "url-shorteners",
+  "description": "Torrent URL shorten API",
+  "docsUrl": "http://mgnet.me/api.html",
+  "host": "mgnet.me",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "KrakenKeys",
+  "slug": "krakenkeys",
+  "category": "games-and-comics",
+  "description": "Steam game key price comparison across 20+ stores, deals, and price history",
+  "docsUrl": "https://krakenkeys.com/api-docs",
+  "host": "krakenkeys.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

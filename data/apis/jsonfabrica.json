@@ -1,0 +1,20 @@
+{
+  "name": "JsonFabrica",
+  "slug": "jsonfabrica",
+  "category": "test-data",
+  "description": "Generate realistic relational synthetic JSON test data from reusable templates",
+  "docsUrl": "https://jsonfabrica.com/docs/api-reference",
+  "host": "jsonfabrica.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

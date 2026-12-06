@@ -1,0 +1,20 @@
+{
+  "name": "Mercadolibre",
+  "slug": "mercadolibre",
+  "category": "shopping",
+  "description": "Manage sales, ads, products, services and Shops",
+  "docsUrl": "https://developers.mercadolibre.cl/es_ar/api-docs-es",
+  "host": "developers.mercadolibre.cl",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

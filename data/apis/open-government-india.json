@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, India",
+  "slug": "open-government-india",
+  "category": "government",
+  "description": "Indian Government Open Data",
+  "docsUrl": "https://data.gov.in/",
+  "host": "data.gov.in",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

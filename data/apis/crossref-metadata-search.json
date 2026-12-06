@@ -1,0 +1,20 @@
+{
+  "name": "Crossref Metadata Search",
+  "slug": "crossref-metadata-search",
+  "category": "books",
+  "description": "Books & Articles Metadata",
+  "docsUrl": "https://github.com/CrossRef/rest-api-doc",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Vornamencheck",
+  "slug": "vornamencheck",
+  "category": "development",
+  "description": "Gender probability for a first name, optionally per country; documentation in German",
+  "docsUrl": "https://vornamencheck.de/#api",
+  "host": "vornamencheck.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vornamencheck.de",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vornamencheck.de/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:16:27.905Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

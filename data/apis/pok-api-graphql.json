@@ -1,0 +1,20 @@
+{
+  "name": "PokéAPI (GraphQL)",
+  "slug": "pok-api-graphql",
+  "category": "games-and-comics",
+  "description": "The Unofficial GraphQL for PokeAPI",
+  "docsUrl": "https://github.com/mazipan/graphql-pokeapi",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

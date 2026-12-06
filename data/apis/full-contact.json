@@ -1,0 +1,20 @@
+{
+  "name": "Full Contact",
+  "slug": "full-contact",
+  "category": "social",
+  "description": "Get Social Media profiles and contact Information",
+  "docsUrl": "https://docs.fullcontact.com/",
+  "host": "docs.fullcontact.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

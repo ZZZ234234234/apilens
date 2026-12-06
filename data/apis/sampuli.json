@@ -1,0 +1,22 @@
+{
+  "name": "Sampuli",
+  "slug": "sampuli",
+  "category": "test-data",
+  "description": "Format-true synthetic test data for 90 countries: IDs, IBANs, cards, addresses",
+  "docsUrl": "https://sampuli.site/api",
+  "host": "sampuli.site",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T05:47:18.020Z"
+}

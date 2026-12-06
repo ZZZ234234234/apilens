@@ -1,0 +1,20 @@
+{
+  "name": "Bible-api",
+  "slug": "bible-api",
+  "category": "books",
+  "description": "Free Bible API with multiple languages",
+  "docsUrl": "https://bible-api.com/",
+  "host": "bible-api.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

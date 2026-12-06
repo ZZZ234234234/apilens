@@ -1,0 +1,20 @@
+{
+  "name": "TechRole Index",
+  "slug": "techrole-index",
+  "category": "jobs",
+  "description": "Russian IT profession, vacancy publication and salary aggregates",
+  "docsUrl": "https://techrole.ru/open-data-daily",
+  "host": "techrole.ru",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "KickoffAPI",
+  "slug": "kickoffapi",
+  "category": "sports-and-fitness",
+  "description": "Football data API for live scores, fixtures, odds, and predictive xG models",
+  "docsUrl": "https://kickoffapi.com",
+  "host": "kickoffapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

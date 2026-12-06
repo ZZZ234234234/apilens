@@ -1,0 +1,20 @@
+{
+  "name": "xMath",
+  "slug": "xmath",
+  "category": "science-and-math",
+  "description": "Random mathematical expressions",
+  "docsUrl": "https://x-math.herokuapp.com/",
+  "host": "x-math.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

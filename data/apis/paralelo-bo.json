@@ -1,0 +1,31 @@
+{
+  "name": "paralelo.bo",
+  "slug": "paralelo-bo",
+  "category": "currency-exchange",
+  "description": "Bolivia parallel-market USD/BOB exchange rate, aggregated from P2P sources every 60s",
+  "docsUrl": "https://paralelo.bo/api",
+  "host": "paralelo.bo",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://paralelo.bo",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://paralelo.bo/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:06:17.495Z",
+  "corsProbePath": "/rate",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:38:20.308Z",
+  "corsMeasuredPath": "/rate",
+  "corsScope": "documented_endpoint"
+}

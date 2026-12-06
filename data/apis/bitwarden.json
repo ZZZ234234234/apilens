@@ -1,0 +1,20 @@
+{
+  "name": "BitWarden",
+  "slug": "bitwarden",
+  "category": "security",
+  "description": "Best open-source password manager",
+  "docsUrl": "https://bitwarden.com/help/api/",
+  "host": "bitwarden.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

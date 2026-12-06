@@ -1,0 +1,31 @@
+{
+  "name": "Bike Reliability",
+  "slug": "bike-reliability",
+  "category": "vehicle",
+  "description": "UK motorcycle reliability ranked by first-time MOT pass rates",
+  "docsUrl": "https://bikereliability.co.uk/developers",
+  "host": "bikereliability.co.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://bikereliability.co.uk",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://bikereliability.co.uk/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:46:08.587Z",
+  "corsProbePath": "/makes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:26:50.299Z",
+  "corsMeasuredPath": "/makes",
+  "corsScope": "documented_endpoint"
+}

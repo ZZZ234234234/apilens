@@ -1,0 +1,20 @@
+{
+  "name": "InvoiceIn",
+  "slug": "invoicein",
+  "category": "business",
+  "description": "Parse and validate received e-invoices: XRechnung, ZUGFeRD, Peppol, FatturaPA, KSeF",
+  "docsUrl": "https://invoicein.peculiar.systems/",
+  "host": "invoicein.peculiar.systems",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

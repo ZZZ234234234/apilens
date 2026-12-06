@@ -1,0 +1,20 @@
+{
+  "name": "ClearTrace",
+  "slug": "cleartrace",
+  "category": "blockchain",
+  "description": "Cross-frontend DEX attribution and execution quality data across Ethereum and L2s",
+  "docsUrl": "https://cleartracedata.com/docs",
+  "host": "cleartracedata.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

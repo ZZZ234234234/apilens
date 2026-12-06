@@ -1,0 +1,20 @@
+{
+  "name": "Gutendex",
+  "slug": "gutendex",
+  "category": "books",
+  "description": "Web-API for fetching data from Project Gutenberg Books Library",
+  "docsUrl": "https://gutendex.com/",
+  "host": "gutendex.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

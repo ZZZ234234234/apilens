@@ -1,0 +1,27 @@
+{
+  "name": "Kiprio Email Validate",
+  "slug": "kiprio-email-validate",
+  "category": "email",
+  "description": "Free email validation: MX check, disposable detection, syntax",
+  "docsUrl": "https://kiprio.com/v1/email-validate",
+  "host": "kiprio.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://kiprio.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://kiprio.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:07.084Z",
+  "corsProbePath": "/ip",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

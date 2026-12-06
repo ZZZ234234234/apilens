@@ -1,0 +1,20 @@
+{
+  "name": "Thisispaper",
+  "slug": "thisispaper",
+  "category": "art-and-design",
+  "description": "Curated architecture, design, photography and art projects with visual-similarity and taste metadata",
+  "docsUrl": "https://www.thisispaper.com/intelligence/api-docs",
+  "host": "thisispaper.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

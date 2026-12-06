@@ -1,0 +1,20 @@
+{
+  "name": "Helipaddy sites",
+  "slug": "helipaddy-sites",
+  "category": "vehicle",
+  "description": "Helicopter and passenger drone landing site directory, Helipaddy data and much more",
+  "docsUrl": "https://helipaddy.com/api/",
+  "host": "helipaddy.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

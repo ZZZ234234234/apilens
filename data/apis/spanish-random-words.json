@@ -1,0 +1,20 @@
+{
+  "name": "Spanish random words",
+  "slug": "spanish-random-words",
+  "category": "test-data",
+  "description": "Generate spanish words randomly",
+  "docsUrl": "https://palabras-aleatorias-public-api.herokuapp.com",
+  "host": "palabras-aleatorias-public-api.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

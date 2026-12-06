@@ -1,0 +1,20 @@
+{
+  "name": "CurrencyScoop",
+  "slug": "currencyscoop",
+  "category": "currency-exchange",
+  "description": "Real-time and historical currency rates JSON API",
+  "docsUrl": "https://currencyscoop.com/api-documentation",
+  "host": "currencyscoop.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

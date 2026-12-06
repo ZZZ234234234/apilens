@@ -1,0 +1,20 @@
+{
+  "name": "Google Safe Browsing",
+  "slug": "google-safe-browsing",
+  "category": "anti-malware",
+  "description": "Google Link/Domain Flagging",
+  "docsUrl": "https://developers.google.com/safe-browsing/",
+  "host": "developers.google.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

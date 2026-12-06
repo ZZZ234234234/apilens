@@ -1,0 +1,20 @@
+{
+  "name": "Nansen",
+  "slug": "nansen",
+  "category": "cryptocurrency",
+  "description": "Labeled wallets, Smart Money flows, token holders and flows, wallet PnL, perps and Polymarket data",
+  "docsUrl": "https://docs.nansen.ai/api/overview",
+  "host": "docs.nansen.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Formfeed",
+  "slug": "formfeed",
+  "category": "documents-and-productivity",
+  "description": "Render PDFs and images from HTML (Jinja2, Liquid, Handlebars) or Word templates, with a free tier",
+  "docsUrl": "https://docs.formfeed.dev/api/overview",
+  "host": "docs.formfeed.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

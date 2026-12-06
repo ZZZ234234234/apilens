@@ -1,0 +1,31 @@
+{
+  "name": "Amazonscraperapi",
+  "slug": "amazonscraperapi",
+  "category": "development",
+  "description": "Amazon product, search & batch scraping API with residential proxies (1000 free)",
+  "docsUrl": "https://amazonscraperapi.com",
+  "host": "amazonscraperapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.amazonscraperapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://amazonscraperapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:01.779Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:58:46.109Z",
+  "corsMeasuredPath": "/api/v1/usage",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/api/v1/usage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

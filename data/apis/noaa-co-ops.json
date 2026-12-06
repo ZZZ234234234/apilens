@@ -1,0 +1,26 @@
+{
+  "name": "NOAA CO-OPS",
+  "slug": "noaa-co-ops",
+  "category": "weather",
+  "description": "US coastal tides, water levels, currents and meteorological observations",
+  "docsUrl": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "host": "api.tidesandcurrents.noaa.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.tidesandcurrents.noaa.gov",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:41.021Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

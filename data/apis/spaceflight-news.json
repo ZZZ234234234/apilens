@@ -1,0 +1,20 @@
+{
+  "name": "Spaceflight News",
+  "slug": "spaceflight-news",
+  "category": "news",
+  "description": "Spaceflight related news 🚀",
+  "docsUrl": "https://spaceflightnewsapi.net",
+  "host": "spaceflightnewsapi.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

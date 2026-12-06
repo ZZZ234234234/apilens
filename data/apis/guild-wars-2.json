@@ -1,0 +1,20 @@
+{
+  "name": "Guild Wars 2",
+  "slug": "guild-wars-2",
+  "category": "games-and-comics",
+  "description": "Guild Wars 2 Game Information",
+  "docsUrl": "https://wiki.guildwars2.com/wiki/API:Main",
+  "host": "wiki.guildwars2.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

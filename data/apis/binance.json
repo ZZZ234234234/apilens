@@ -1,0 +1,20 @@
+{
+  "name": "Binance",
+  "slug": "binance",
+  "category": "cryptocurrency",
+  "description": "Exchange for Trading Cryptocurrencies based in China",
+  "docsUrl": "https://github.com/binance/binance-spot-api-docs",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

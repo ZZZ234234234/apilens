@@ -1,0 +1,24 @@
+{
+  "name": "IPSnapshot",
+  "slug": "ipsnapshot",
+  "category": "geocoding",
+  "description": "IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6",
+  "docsUrl": "https://ipsnapshot.com/ip-lookup-api",
+  "host": "ipsnapshot.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://ipsnapshot.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ipsnapshot.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:39.393Z"
+}

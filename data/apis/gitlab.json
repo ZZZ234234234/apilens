@@ -1,0 +1,39 @@
+{
+  "name": "Gitlab",
+  "slug": "gitlab",
+  "category": "development",
+  "description": "Automate GitLab interaction programmatically",
+  "docsUrl": "https://docs.gitlab.com/ee/api/",
+  "host": "docs.gitlab.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "Free tier on gitlab.com; self-managed under MIT."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://gitlab.com/api/v4",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/projects",
+      "summary": "List projects"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/{id}/issues",
+      "summary": "List project issues"
+    }
+  ],
+  "tags": [
+    "git",
+    "ci",
+    "devops"
+  ],
+  "verifiedAt": "2026-12-02"
+}

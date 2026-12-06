@@ -1,0 +1,31 @@
+{
+  "name": "Fast Data Job Search",
+  "slug": "fast-data-job-search",
+  "category": "jobs",
+  "description": "Jobs from Arbeitsagentur, Arbeitnow, Remote OK and company ATS boards as one deduplicated JSON list",
+  "docsUrl": "https://apify.com/fast_data_asap/job-search-api",
+  "host": "apify.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.apify.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://apify.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:54.508Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:54:36.474Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v2/browser-info",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

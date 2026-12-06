@@ -1,0 +1,20 @@
+{
+  "name": "Octopart",
+  "slug": "octopart",
+  "category": "shopping",
+  "description": "Electronic part data for manufacturing, design, and sourcing",
+  "docsUrl": "https://octopart.com/api/v4/reference",
+  "host": "octopart.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

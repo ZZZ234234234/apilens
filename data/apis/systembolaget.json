@@ -1,0 +1,22 @@
+{
+  "name": "Systembolaget",
+  "slug": "systembolaget",
+  "category": "food-and-drink",
+  "description": "Government owned liquor store in Sweden",
+  "docsUrl": "https://api-portal.systembolaget.se",
+  "host": "api-portal.systembolaget.se",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api-portal.systembolaget.se",
+  "baseUrlSource": "derived"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Optiic",
+  "slug": "optiic",
+  "category": "documents-and-productivity",
+  "description": "OCR that extracts text from images and PDFs, with optional translation of the result",
+  "docsUrl": "https://optiic.dev",
+  "host": "optiic.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

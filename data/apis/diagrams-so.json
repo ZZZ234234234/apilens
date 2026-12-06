@@ -1,0 +1,20 @@
+{
+  "name": "Diagrams.so",
+  "slug": "diagrams-so",
+  "category": "development",
+  "description": "Generate editable draw.io architecture diagrams from text or infrastructure code",
+  "docsUrl": "https://diagrams.so/developers",
+  "host": "diagrams.so",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

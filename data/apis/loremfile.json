@@ -1,0 +1,20 @@
+{
+  "name": "loremfile",
+  "slug": "loremfile",
+  "category": "test-data",
+  "description": "Hotlinkable CC0 sample files in 78 formats, each with a SHA-256 in a JSON manifest",
+  "docsUrl": "https://loremfile.dev/docs/manifest",
+  "host": "loremfile.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

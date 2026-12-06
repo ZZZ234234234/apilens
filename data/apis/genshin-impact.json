@@ -1,0 +1,20 @@
+{
+  "name": "Genshin Impact",
+  "slug": "genshin-impact",
+  "category": "games-and-comics",
+  "description": "Genshin Impact game data",
+  "docsUrl": "https://genshin.dev",
+  "host": "genshin.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

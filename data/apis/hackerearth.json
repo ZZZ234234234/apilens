@@ -1,0 +1,20 @@
+{
+  "name": "Hackerearth",
+  "slug": "hackerearth",
+  "category": "programming",
+  "description": "For compiling and running code in several languages",
+  "docsUrl": "https://www.hackerearth.com/docs/wiki/developers/v4/",
+  "host": "hackerearth.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

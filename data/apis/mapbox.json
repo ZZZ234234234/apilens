@@ -1,0 +1,44 @@
+{
+  "name": "Mapbox",
+  "slug": "mapbox",
+  "category": "geocoding",
+  "description": "Create/customize beautiful digital maps",
+  "docsUrl": "https://docs.mapbox.com/",
+  "host": "docs.mapbox.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "50,000 map loads/month free, then usage-based."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mapbox.com",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/geocoding/v5/mapbox.places/{query}.json",
+      "summary": "Forward geocoding"
+    },
+    {
+      "method": "GET",
+      "path": "/directions/v5/mapbox/driving/{coords}",
+      "summary": "Driving directions"
+    }
+  ],
+  "tags": [
+    "maps",
+    "geocoding",
+    "routing"
+  ],
+  "featured": true,
+  "verifiedAt": "2026-12-02",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-02T14:28:33.589Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

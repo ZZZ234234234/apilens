@@ -1,0 +1,20 @@
+{
+  "name": "Bhagavad Gita",
+  "slug": "bhagavad-gita",
+  "category": "books",
+  "description": "Open Source Shrimad Bhagavad Gita API including 21+ authors translation in Sanskrit/English/Hindi",
+  "docsUrl": "https://docs.bhagavadgitaapi.in",
+  "host": "docs.bhagavadgitaapi.in",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

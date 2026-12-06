@@ -1,0 +1,20 @@
+{
+  "name": "DeepAI",
+  "slug": "deepai",
+  "category": "machine-learning",
+  "description": "Provides AI-powered APIs for text generation, image processing, and more",
+  "docsUrl": "https://deepai.org/",
+  "host": "deepai.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

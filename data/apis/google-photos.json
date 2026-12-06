@@ -1,0 +1,20 @@
+{
+  "name": "Google Photos",
+  "slug": "google-photos",
+  "category": "photography",
+  "description": "Integrate Google Photos with your apps or devices",
+  "docsUrl": "https://developers.google.com/photos",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

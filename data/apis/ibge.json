@@ -1,0 +1,20 @@
+{
+  "name": "IBGE",
+  "slug": "ibge",
+  "category": "geocoding",
+  "description": "Aggregate services of IBGE (Brazilian Institute of Geography and Statistics)",
+  "docsUrl": "https://servicodados.ibge.gov.br/api/docs/",
+  "host": "servicodados.ibge.gov.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Temsor",
+  "slug": "temsor",
+  "category": "data-validation",
+  "description": "Validates Turkish national ID, tax number, IBAN, phone, plate and parses addresses",
+  "docsUrl": "https://api.temsor.com/docs",
+  "host": "api.temsor.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.temsor.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:34.694Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

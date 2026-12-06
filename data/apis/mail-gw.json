@@ -1,0 +1,20 @@
+{
+  "name": "mail.gw",
+  "slug": "mail-gw",
+  "category": "email",
+  "description": "10 Minute Mail",
+  "docsUrl": "https://docs.mail.gw",
+  "host": "docs.mail.gw",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

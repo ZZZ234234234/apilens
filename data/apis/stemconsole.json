@@ -1,0 +1,31 @@
+{
+  "name": "StemConsole",
+  "slug": "stemconsole",
+  "category": "music",
+  "description": "Split songs into vocals, drums, bass and other stems with AI",
+  "docsUrl": "https://stemconsole.ai/developers/",
+  "host": "stemconsole.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://stemconsole.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://stemconsole.ai/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:11:36.148Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:42:20.312Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint"
+}

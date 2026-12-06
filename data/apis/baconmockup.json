@@ -1,0 +1,20 @@
+{
+  "name": "BaconMockup",
+  "slug": "baconmockup",
+  "category": "food-and-drink",
+  "description": "Resizable bacon placeholder images",
+  "docsUrl": "https://baconmockup.com/",
+  "host": "baconmockup.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

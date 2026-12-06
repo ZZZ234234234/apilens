@@ -1,0 +1,32 @@
+{
+  "name": "URLpipe",
+  "slug": "urlpipe",
+  "category": "development",
+  "description": "Turn a URL into Markdown, screenshots, metadata or Lighthouse audits, rendered in real Chrome",
+  "docsUrl": "https://urlpipe.dev/docs",
+  "host": "urlpipe.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://urlpipe.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://urlpipe.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:57.239Z",
+  "corsProbePath": "/auth_profiles",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:56:59.923Z",
+  "corsMeasuredPath": "/auth_profiles",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

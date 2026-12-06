@@ -1,0 +1,20 @@
+{
+  "name": "CSR.plus",
+  "slug": "csr-plus",
+  "category": "security",
+  "description": "Generate certificate signing requests and private keys without OpenSSL",
+  "docsUrl": "https://csr.plus/docs/api",
+  "host": "csr.plus",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

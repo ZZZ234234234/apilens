@@ -1,0 +1,31 @@
+{
+  "name": "Boxerbook",
+  "slug": "boxerbook",
+  "category": "sports-and-fitness",
+  "description": "Professional boxing: boxers, bouts, schedule, results, world titles and rankings",
+  "docsUrl": "https://boxerbook.com/developers",
+  "host": "boxerbook.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://boxerbook.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://boxerbook.com/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:46:44.957Z",
+  "corsProbePath": "/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:26:59.780Z",
+  "corsMeasuredPath": "/v1/status",
+  "corsScope": "documented_endpoint"
+}

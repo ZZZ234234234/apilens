@@ -1,0 +1,20 @@
+{
+  "name": "inspirehep.net",
+  "slug": "inspirehep-net",
+  "category": "science-and-math",
+  "description": "High Energy Physics info. system",
+  "docsUrl": "https://github.com/inspirehep/rest-api-doc",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

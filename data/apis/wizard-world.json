@@ -1,0 +1,20 @@
+{
+  "name": "Wizard World",
+  "slug": "wizard-world",
+  "category": "books",
+  "description": "Get information from the Harry Potter universe",
+  "docsUrl": "https://wizard-world-api.herokuapp.com/swagger/index.html",
+  "host": "wizard-world-api.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

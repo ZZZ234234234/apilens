@@ -1,0 +1,20 @@
+{
+  "name": "City, Lviv",
+  "slug": "city-lviv",
+  "category": "government",
+  "description": "Lviv(UA) City Open Data",
+  "docsUrl": "https://opendata.city-adm.lviv.ua/",
+  "host": "opendata.city-adm.lviv.ua",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

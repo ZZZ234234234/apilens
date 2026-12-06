@@ -1,0 +1,20 @@
+{
+  "name": "unfurlr",
+  "slug": "unfurlr",
+  "category": "development",
+  "description": "Link-preview metadata for any URL: title, Open Graph, Twitter tags, favicon, oEmbed",
+  "docsUrl": "https://unfurlr.onrender.com/docs",
+  "host": "unfurlr.onrender.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

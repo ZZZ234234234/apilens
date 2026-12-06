@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Sao Paulo, Brazil",
+  "slug": "transport-for-sao-paulo-brazil",
+  "category": "transportation",
+  "description": "SPTrans",
+  "docsUrl": "http://www.sptrans.com.br/desenvolvedores/api-do-olho-vivo-guia-de-referencia/documentacao-api/",
+  "host": "sptrans.com.br",
+  "auth": "oauth",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

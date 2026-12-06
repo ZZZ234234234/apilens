@@ -1,0 +1,20 @@
+{
+  "name": "Company Enrichment",
+  "slug": "company-enrichment",
+  "category": "business",
+  "description": "Domain, URL or email to company name, industry, size, HQ, tickers and socials, 125k companies",
+  "docsUrl": "https://dataandapis.com/apis/companies",
+  "host": "dataandapis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Colombia",
+  "slug": "open-government-colombia",
+  "category": "government",
+  "description": "Colombia Government Open Data",
+  "docsUrl": "https://www.dane.gov.co/",
+  "host": "dane.gov.co",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "India GST HSN & SAC",
+  "slug": "india-gst-hsn-and-sac",
+  "category": "finance",
+  "description": "Indian GST HSN and SAC classification code lookup and search",
+  "docsUrl": "https://gst-hsn-sac-api.vercel.app/docs",
+  "host": "gst-hsn-sac-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "FunTranslations",
+  "slug": "funtranslations",
+  "category": "games-and-comics",
+  "description": "Translate Text into funny languages",
+  "docsUrl": "https://api.funtranslations.com/",
+  "host": "api.funtranslations.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.funtranslations.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:41.985Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

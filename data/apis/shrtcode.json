@@ -1,0 +1,20 @@
+{
+  "name": "Shrtcode",
+  "slug": "shrtcode",
+  "category": "url-shorteners",
+  "description": "URl Shortener with multiple Domains",
+  "docsUrl": "https://shrtco.de/docs",
+  "host": "shrtco.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

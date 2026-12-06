@@ -1,0 +1,20 @@
+{
+  "name": "LeekCF Hinter",
+  "slug": "leekcf-hinter",
+  "category": "programming",
+  "description": "Graded hints for Codeforces problems, from a small nudge to the full solution",
+  "docsUrl": "https://leekcf-hinter-api.leekcf.workers.dev",
+  "host": "leekcf-hinter-api.leekcf.workers.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

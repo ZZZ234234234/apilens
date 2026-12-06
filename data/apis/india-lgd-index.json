@@ -1,0 +1,20 @@
+{
+  "name": "India LGD Index",
+  "slug": "india-lgd-index",
+  "category": "government",
+  "description": "Free, keyless Indian states, districts, sub-districts and development blocks with LGD codes",
+  "docsUrl": "https://india-lgd-index-api.vercel.app/docs",
+  "host": "india-lgd-index-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

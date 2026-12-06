@@ -1,0 +1,31 @@
+{
+  "name": "Sendfinery",
+  "slug": "sendfinery",
+  "category": "email",
+  "description": "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers",
+  "docsUrl": "https://sendfinery.com/docs",
+  "host": "sendfinery.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.sendfinery.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://sendfinery.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:14.034Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:02:25.145Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/me",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

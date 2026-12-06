@@ -1,0 +1,31 @@
+{
+  "name": "Softoteca",
+  "slug": "softoteca",
+  "category": "business",
+  "description": "Catalog of Brazilian software with the source of each data point and prices in BRL",
+  "docsUrl": "https://softoteca.com.br/v1",
+  "host": "softoteca.com.br",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://softoteca.com.br",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://softoteca.com.br/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:58.656Z",
+  "corsProbePath": "/v1/software",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:41:23.962Z",
+  "corsMeasuredPath": "/v1/software",
+  "corsScope": "documented_endpoint"
+}

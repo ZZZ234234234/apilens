@@ -1,0 +1,20 @@
+{
+  "name": "Namedays Calendar",
+  "slug": "namedays-calendar",
+  "category": "calendar",
+  "description": "Provides namedays for multiple countries",
+  "docsUrl": "https://nameday.abalin.net",
+  "host": "nameday.abalin.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

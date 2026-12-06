@@ -1,0 +1,31 @@
+{
+  "name": "Notion",
+  "slug": "notion",
+  "category": "documents-and-productivity",
+  "description": "Integrate with Notion",
+  "docsUrl": "https://developers.notion.com/docs/getting-started",
+  "host": "developers.notion.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.notion.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developers.notion.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:39:03.611Z",
+  "corsProbePath": "/v1/users",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:52:44.766Z",
+  "corsMeasuredPath": "/v1/users",
+  "corsScope": "documented_endpoint"
+}

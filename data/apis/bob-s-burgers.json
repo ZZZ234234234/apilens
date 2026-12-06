@@ -1,0 +1,20 @@
+{
+  "name": "Bob's Burgers",
+  "slug": "bob-s-burgers",
+  "category": "video",
+  "description": "Bob's Burgers API",
+  "docsUrl": "https://bobs-burgers-api-ui.herokuapp.com",
+  "host": "bobs-burgers-api-ui.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

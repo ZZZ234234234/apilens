@@ -1,0 +1,27 @@
+{
+  "name": "RealUptime",
+  "slug": "realuptime",
+  "category": "development",
+  "description": "Manage uptime monitors, heartbeat checks, incidents and status pages with an API key",
+  "docsUrl": "https://realuptime.io/docs/api",
+  "host": "realuptime.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://realuptime.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://realuptime.io/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:39.512Z",
+  "corsProbePath": "/status-pages",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

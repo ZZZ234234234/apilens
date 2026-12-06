@@ -1,0 +1,31 @@
+{
+  "name": "CPFHub",
+  "slug": "cpfhub",
+  "category": "government",
+  "description": "Brazilian CPF lookup — returns full name, birth date, and gender for any CPF",
+  "docsUrl": "https://cpfhub.io",
+  "host": "cpfhub.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.cpfhub.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cpfhub.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:17.660Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:52:24.695Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/quota",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

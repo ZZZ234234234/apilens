@@ -1,0 +1,20 @@
+{
+  "name": "CalorieNinjas",
+  "slug": "calorieninjas",
+  "category": "food-and-drink",
+  "description": "Nutrition and calorie data for foods and recipes",
+  "docsUrl": "https://calorieninjas.com/api",
+  "host": "calorieninjas.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

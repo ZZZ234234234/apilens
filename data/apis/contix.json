@@ -1,0 +1,20 @@
+{
+  "name": "contix",
+  "slug": "contix",
+  "category": "finance",
+  "description": "Spain: IBAN validation with bank and BIC, EU VAT number check (VIES), Modelo 303 VAT sums",
+  "docsUrl": "https://contix.es/api/#herramientas",
+  "host": "contix.es",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

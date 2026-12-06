@@ -1,0 +1,20 @@
+{
+  "name": "xeno-canto",
+  "slug": "xeno-canto",
+  "category": "animals",
+  "description": "Bird recordings",
+  "docsUrl": "https://xeno-canto.org/explore/api",
+  "host": "xeno-canto.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

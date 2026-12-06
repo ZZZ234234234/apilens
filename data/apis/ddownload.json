@@ -1,0 +1,20 @@
+{
+  "name": "ddownload",
+  "slug": "ddownload",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "File Sharing and Storage",
+  "docsUrl": "https://ddownload.com/api",
+  "host": "ddownload.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

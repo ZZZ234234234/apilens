@@ -1,0 +1,31 @@
+{
+  "name": "VantaSpec",
+  "slug": "vantaspec",
+  "category": "shopping",
+  "description": "UK PC hardware prices, price history and specs across UK retailers",
+  "docsUrl": "https://vantaspec.com/api-docs",
+  "host": "vantaspec.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vantaspec.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vantaspec.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:15:46.017Z",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:44:08.590Z",
+  "corsMeasuredPath": "/api/health",
+  "corsScope": "documented_endpoint"
+}

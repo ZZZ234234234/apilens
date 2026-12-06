@@ -1,0 +1,31 @@
+{
+  "name": "Bet Better",
+  "slug": "bet-better",
+  "category": "sports-and-fitness",
+  "description": "Sports model win probabilities and fair odds across 13 leagues",
+  "docsUrl": "https://betbetter.world/api/",
+  "host": "betbetter.world",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://betbetter.world",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://betbetter.world/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:45:53.193Z",
+  "corsProbePath": "/results",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:26:47.326Z",
+  "corsMeasuredPath": "/results",
+  "corsScope": "documented_endpoint"
+}

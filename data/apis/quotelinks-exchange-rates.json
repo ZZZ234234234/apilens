@@ -1,0 +1,20 @@
+{
+  "name": "Quotelinks Exchange Rates",
+  "slug": "quotelinks-exchange-rates",
+  "category": "currency-exchange",
+  "description": "ECB daily euro reference rates for 30 currencies since 1999, with conversion; Frankfurter v1 format",
+  "docsUrl": "https://www.quotelinks.com/api/exchange-rates/",
+  "host": "quotelinks.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

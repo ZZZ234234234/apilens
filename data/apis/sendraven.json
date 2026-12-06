@@ -1,0 +1,20 @@
+{
+  "name": "SendRaven",
+  "slug": "sendraven",
+  "category": "email",
+  "description": "Email for AI agents: send email, receive replies as threads, with per-key send limits and approvals",
+  "docsUrl": "https://sendraven.ai/docs/api",
+  "host": "sendraven.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

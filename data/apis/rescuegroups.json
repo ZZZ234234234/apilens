@@ -1,0 +1,20 @@
+{
+  "name": "RescueGroups",
+  "slug": "rescuegroups",
+  "category": "animals",
+  "description": "Adoptable pet listings from shelters and rescue groups across the US.",
+  "docsUrl": "https://userguide.rescuegroups.org/display/APIDG/API+Developers+Guide+Home",
+  "host": "userguide.rescuegroups.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

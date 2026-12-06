@@ -1,0 +1,20 @@
+{
+  "name": "Meme Maker",
+  "slug": "meme-maker",
+  "category": "entertainment",
+  "description": "REST API for create your own meme",
+  "docsUrl": "https://mememaker.github.io/API/",
+  "host": "mememaker.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "sthan.io IP Geolocation",
+  "slug": "sthan-io-ip-geolocation",
+  "category": "geocoding",
+  "description": "Look up the geographic location of any IPv4 or IPv6 address",
+  "docsUrl": "https://sthan.io/products/ip-geolocation",
+  "host": "sthan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

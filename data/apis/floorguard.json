@@ -1,0 +1,20 @@
+{
+  "name": "FloorGuard",
+  "slug": "floorguard",
+  "category": "finance",
+  "description": "Sourced prop firm daily-loss and max-drawdown rules, plus a drawdown-room check",
+  "docsUrl": "https://floorguard-kappa.vercel.app/api/",
+  "host": "floorguard-kappa.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

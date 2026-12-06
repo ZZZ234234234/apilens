@@ -1,0 +1,26 @@
+{
+  "name": "USTariffRates",
+  "slug": "ustariffrates",
+  "category": "finance",
+  "description": "US HTS lookup and origin-specific tariff breakdowns with source context",
+  "docsUrl": "https://api.ustariffrates.com/openapi.json",
+  "host": "api.ustariffrates.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ustariffrates.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:58.926Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

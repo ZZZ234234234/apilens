@@ -1,0 +1,20 @@
+{
+  "name": "Quip",
+  "slug": "quip",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "File Sharing and Storage for groups",
+  "docsUrl": "https://quip.com/dev/automation/documentation",
+  "host": "quip.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

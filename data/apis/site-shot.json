@@ -1,0 +1,33 @@
+{
+  "name": "Site-Shot",
+  "slug": "site-shot",
+  "category": "development",
+  "description": "Website screenshots in real Chromium: full-page, country proxies, ad and cookie removal; free plan",
+  "docsUrl": "https://www.site-shot.com/start/",
+  "host": "site-shot.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.site-shot.com",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://www.site-shot.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:28:51.258Z",
+  "baseUrlRefinedFrom": "https://www.site-shot.com",
+  "corsProbePath": "/api/v1/agent/plans/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:26.609Z",
+  "corsMeasuredPath": "/api/v1/agent/plans/",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

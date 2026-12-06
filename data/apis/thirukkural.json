@@ -1,0 +1,22 @@
+{
+  "name": "Thirukkural",
+  "slug": "thirukkural",
+  "category": "books",
+  "description": "1330 Thirukkural poems and explanation in Tamil and English",
+  "docsUrl": "https://api-thirukkural.web.app/",
+  "host": "api-thirukkural.web.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api-thirukkural.web.app",
+  "baseUrlSource": "derived"
+}

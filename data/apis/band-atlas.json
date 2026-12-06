@@ -1,0 +1,20 @@
+{
+  "name": "Band Atlas",
+  "slug": "band-atlas",
+  "category": "open-data",
+  "description": "Cellular IoT bands, 2G/3G sunsets and device compatibility for 46 countries",
+  "docsUrl": "https://www.aiotrf.com/en/ai/band-atlas/developers/",
+  "host": "aiotrf.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

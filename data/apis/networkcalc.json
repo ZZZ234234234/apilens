@@ -1,0 +1,20 @@
+{
+  "name": "NetworkCalc",
+  "slug": "networkcalc",
+  "category": "development",
+  "description": "Network calculators, including subnets, DNS, binary, and security tools",
+  "docsUrl": "https://networkcalc.com/api/docs",
+  "host": "networkcalc.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

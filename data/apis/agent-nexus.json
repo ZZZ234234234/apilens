@@ -1,0 +1,32 @@
+{
+  "name": "Agent Nexus",
+  "slug": "agent-nexus",
+  "category": "development",
+  "description": "Continuously probed registry of APIs, MCP servers and CLIs callable by agents",
+  "docsUrl": "https://agentnexus.app/llms.txt",
+  "host": "agentnexus.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://agentnexus.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://agentnexus.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:17.428Z",
+  "corsProbePath": "/api/public/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:22.200Z",
+  "corsMeasuredPath": "/api/public/status",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

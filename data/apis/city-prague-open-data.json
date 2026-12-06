@@ -1,0 +1,20 @@
+{
+  "name": "City, Prague Open Data",
+  "slug": "city-prague-open-data",
+  "category": "government",
+  "description": "Prague(CZ) City Open Data",
+  "docsUrl": "http://opendata.praha.eu/en",
+  "host": "opendata.praha.eu",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

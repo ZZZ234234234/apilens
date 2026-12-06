@@ -1,0 +1,20 @@
+{
+  "name": "UK Public Tenders by Trade",
+  "slug": "uk-public-tenders-by-trade",
+  "category": "government",
+  "description": "Live open UK public sector tenders by trade from Find a Tender and Contracts Finder (OGL v3.0)",
+  "docsUrl": "https://tools.gptshopltd.com/api/uk-tenders/",
+  "host": "tools.gptshopltd.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

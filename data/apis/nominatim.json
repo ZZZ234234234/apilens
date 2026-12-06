@@ -1,0 +1,20 @@
+{
+  "name": "Nominatim",
+  "slug": "nominatim",
+  "category": "geocoding",
+  "description": "Provides worldwide forward / reverse geocoding",
+  "docsUrl": "https://nominatim.org/release-docs/latest/api/Overview/",
+  "host": "nominatim.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

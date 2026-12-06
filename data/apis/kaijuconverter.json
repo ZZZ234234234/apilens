@@ -1,0 +1,32 @@
+{
+  "name": "KaijuConverter",
+  "slug": "kaijuconverter",
+  "category": "documents-and-productivity",
+  "description": "Convert 201+ file formats, OCR, PDF/A & exact KB compression",
+  "docsUrl": "https://kaijuconverter.com/api-docs",
+  "host": "kaijuconverter.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://kaijuconverter.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://kaijuconverter.com/.well-known/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:59:37.892Z",
+  "corsProbePath": "/api/mcp",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:33:34.550Z",
+  "corsMeasuredPath": "/api/mcp",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/html; charset=utf-8"
+}

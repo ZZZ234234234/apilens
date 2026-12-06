@@ -1,0 +1,20 @@
+{
+  "name": "Thunderbit",
+  "slug": "thunderbit",
+  "category": "development",
+  "description": "Extract web pages as Markdown or structured data for AI apps",
+  "docsUrl": "https://thunderbit.com/docs/introduction",
+  "host": "thunderbit.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "HERE Maps",
+  "slug": "here-maps",
+  "category": "geocoding",
+  "description": "Create/customize digital maps based on HERE Maps data",
+  "docsUrl": "https://developer.here.com",
+  "host": "developer.here.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

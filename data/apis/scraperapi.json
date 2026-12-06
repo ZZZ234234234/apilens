@@ -1,0 +1,20 @@
+{
+  "name": "ScraperApi",
+  "slug": "scraperapi",
+  "category": "development",
+  "description": "Easily build scalable web scrapers",
+  "docsUrl": "https://www.scraperapi.com",
+  "host": "scraperapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

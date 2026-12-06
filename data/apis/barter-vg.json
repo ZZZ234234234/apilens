@@ -1,0 +1,20 @@
+{
+  "name": "Barter.VG",
+  "slug": "barter-vg",
+  "category": "games-and-comics",
+  "description": "Provides information about Game, DLC, Bundles, Giveaways, Trading",
+  "docsUrl": "https://github.com/bartervg/barter.vg/wiki",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

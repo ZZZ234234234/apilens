@@ -1,0 +1,20 @@
+{
+  "name": "import.io",
+  "slug": "import-io",
+  "category": "development",
+  "description": "Retrieve structured data from a website or RSS feed",
+  "docsUrl": "http://api.docs.import.io/",
+  "host": "api.docs.import.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

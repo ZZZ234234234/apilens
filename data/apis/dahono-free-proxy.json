@@ -1,0 +1,20 @@
+{
+  "name": "Dahono Free Proxy",
+  "slug": "dahono-free-proxy",
+  "category": "development",
+  "description": "Live-tested HTTP/HTTPS/SOCKS4/SOCKS5 proxies with country, protocol, latency and uptime filters",
+  "docsUrl": "https://router.dahono.com/proxy/free",
+  "host": "router.dahono.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

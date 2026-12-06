@@ -1,0 +1,22 @@
+{
+  "name": "Virushee",
+  "slug": "virushee",
+  "category": "security",
+  "description": "Virushee file/data scanning",
+  "docsUrl": "https://api.virushee.com/",
+  "host": "api.virushee.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.virushee.com",
+  "baseUrlSource": "derived"
+}

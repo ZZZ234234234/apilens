@@ -1,0 +1,27 @@
+{
+  "name": "TubeToTranscript",
+  "slug": "tubetotranscript",
+  "category": "video",
+  "description": "Extract clean YouTube video transcripts via REST API",
+  "docsUrl": "https://www.tubetotranscript.com/youtube-transcript-api",
+  "host": "tubetotranscript.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.tubetotranscript.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.tubetotranscript.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:21.302Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

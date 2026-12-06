@@ -1,0 +1,20 @@
+{
+  "name": "EuroValidate",
+  "slug": "eurovalidate",
+  "category": "business",
+  "description": "EU VAT (VIES), IBAN and EORI validation with company name & address lookup",
+  "docsUrl": "https://eurovalidate.com",
+  "host": "eurovalidate.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

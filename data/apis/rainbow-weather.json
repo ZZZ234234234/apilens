@@ -1,0 +1,20 @@
+{
+  "name": "Rainbow Weather",
+  "slug": "rainbow-weather",
+  "category": "weather",
+  "description": "Global real-time nowcasting API powered by radar + satellite fusion",
+  "docsUrl": "https://developer.rainbow.ai/",
+  "host": "developer.rainbow.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

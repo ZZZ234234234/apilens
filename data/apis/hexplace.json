@@ -1,0 +1,20 @@
+{
+  "name": "hexplace",
+  "slug": "hexplace",
+  "category": "open-data",
+  "description": "Climate by month, rents, home prices, amenities and rankings for 800 towns in Portugal",
+  "docsUrl": "https://hexplace.org/developers/",
+  "host": "hexplace.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

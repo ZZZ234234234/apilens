@@ -1,0 +1,20 @@
+{
+  "name": "Billplz",
+  "slug": "billplz",
+  "category": "finance",
+  "description": "Payment platform",
+  "docsUrl": "https://www.billplz.com/api",
+  "host": "billplz.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

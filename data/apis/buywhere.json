@@ -1,0 +1,31 @@
+{
+  "name": "BuyWhere",
+  "slug": "buywhere",
+  "category": "shopping",
+  "description": "Real-time product catalog API for AI agents across merchants in 7 countries (SG, MY, TH, VN, PH, ID, US)",
+  "docsUrl": "https://buywhere.ai",
+  "host": "buywhere.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.buywhere.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://buywhere.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:04.536Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:50:06.087Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/featured",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Sovereign Logos",
+  "slug": "sovereign-logos",
+  "category": "books",
+  "description": "Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links",
+  "docsUrl": "https://sovereignlogos.com/developers",
+  "host": "sovereignlogos.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

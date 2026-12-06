@@ -1,0 +1,20 @@
+{
+  "name": "Quran-api",
+  "slug": "quran-api",
+  "category": "books",
+  "description": "Free Quran API Service with 90+ different languages and 400+ translations",
+  "docsUrl": "https://github.com/fawazahmed0/quran-api#readme",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

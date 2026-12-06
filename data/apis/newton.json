@@ -1,0 +1,20 @@
+{
+  "name": "Newton",
+  "slug": "newton",
+  "category": "science-and-math",
+  "description": "Symbolic and Arithmetic Math Calculator",
+  "docsUrl": "https://newton.vercel.app",
+  "host": "newton.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

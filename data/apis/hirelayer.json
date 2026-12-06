@@ -1,0 +1,31 @@
+{
+  "name": "HireLayer",
+  "slug": "hirelayer",
+  "category": "jobs",
+  "description": "Parse resumes and job descriptions, normalize skills, match and rank candidates",
+  "docsUrl": "https://hirelayer.co/api-docs",
+  "host": "hirelayer.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hirelayer.co",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hirelayer.co/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:50.526Z",
+  "corsProbePath": "/api/v4/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:17.576Z",
+  "corsMeasuredPath": "/api/v4/health",
+  "corsScope": "documented_endpoint"
+}

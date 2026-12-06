@@ -1,0 +1,20 @@
+{
+  "name": "GENESIS",
+  "slug": "genesis",
+  "category": "open-data",
+  "description": "Federal Statistical Office Germany",
+  "docsUrl": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html",
+  "host": "destatis.de",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

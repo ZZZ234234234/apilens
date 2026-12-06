@@ -1,0 +1,27 @@
+{
+  "name": "PrintSocket",
+  "slug": "printsocket",
+  "category": "documents-and-productivity",
+  "description": "Send PDFs, ZPL labels and ESC/POS receipts to your own printers from any language; free tier",
+  "docsUrl": "https://www.printsocket.com/docs",
+  "host": "printsocket.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.printsocket.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.printsocket.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:10.213Z",
+  "corsProbePath": "/ping",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

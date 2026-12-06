@@ -1,0 +1,33 @@
+{
+  "name": "Radar CNPJ",
+  "slug": "radar-cnpj",
+  "category": "government",
+  "description": "Brazilian companies (CNPJ) lookup and search, with a market check by area and monitoring",
+  "docsUrl": "https://radar-cnpj.com/api/",
+  "host": "radar-cnpj.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.radar-cnpj.com",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://radar-cnpj.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:41.784Z",
+  "baseUrlRefinedFrom": "https://radar-cnpj.com",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:54:35.047Z",
+  "corsMeasuredPath": "/api/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

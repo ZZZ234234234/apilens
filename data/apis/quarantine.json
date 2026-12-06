@@ -1,0 +1,20 @@
+{
+  "name": "Quarantine",
+  "slug": "quarantine",
+  "category": "health",
+  "description": "Coronavirus API with free COVID-19 live updates",
+  "docsUrl": "https://quarantine.country/coronavirus/api/",
+  "host": "quarantine.country",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

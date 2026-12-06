@@ -1,0 +1,32 @@
+{
+  "name": "Breed Health Score",
+  "slug": "breed-health-score",
+  "category": "animals",
+  "description": "Dog breed health scores, median lifespans and conditions",
+  "docsUrl": "https://breedhealthscore.com/developers/",
+  "host": "breedhealthscore.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://breedhealthscore.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://breedhealthscore.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:47:04.768Z",
+  "corsProbePath": "/api/breeds.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:04.239Z",
+  "corsMeasuredPath": "/api/breeds.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

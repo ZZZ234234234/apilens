@@ -1,0 +1,27 @@
+{
+  "name": "EGC Tracker",
+  "slug": "egc-tracker",
+  "category": "social",
+  "description": "Winning posts, hooks and team playbooks from tech company founders and employees on X",
+  "docsUrl": "https://egctracker.com/docs",
+  "host": "egctracker.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://egctracker.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://egctracker.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:29.842Z",
+  "corsProbePath": "/version",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

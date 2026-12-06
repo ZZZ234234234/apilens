@@ -1,0 +1,31 @@
+{
+  "name": "PickShade",
+  "slug": "pickshade",
+  "category": "art-and-design",
+  "description": "Convert colors, check WCAG and APCA contrast, build palettes, gradients and tokens",
+  "docsUrl": "https://pickshade.com/api",
+  "host": "pickshade.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://pickshade.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://pickshade.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:06:55.559Z",
+  "corsProbePath": "/api/v1/generate-palette",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:38:25.044Z",
+  "corsMeasuredPath": "/api/v1/generate-palette",
+  "corsScope": "documented_endpoint"
+}

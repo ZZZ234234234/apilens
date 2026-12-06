@@ -1,0 +1,22 @@
+{
+  "name": "49 Gallery Historical Data",
+  "slug": "49-gallery-historical-data",
+  "category": "open-data",
+  "description": "Normalized historical records and 25 daily-updated reference series",
+  "docsUrl": "https://api.181649.com/docs",
+  "host": "api.181649.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.181649.com",
+  "baseUrlSource": "derived"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Clearbit Logo",
+  "slug": "clearbit-logo",
+  "category": "business",
+  "description": "Search for company logos and embed them in your projects",
+  "docsUrl": "https://clearbit.com/docs#logo-api",
+  "host": "clearbit.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

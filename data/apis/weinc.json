@@ -1,0 +1,33 @@
+{
+  "name": "WeInc",
+  "slug": "weinc",
+  "category": "development",
+  "description": "AI website builder: manage clients, website projects, templates and webhooks",
+  "docsUrl": "https://my.we.inc/docs/api",
+  "host": "my.we.inc",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.we.inc",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://my.we.inc/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:39.335Z",
+  "baseUrlRefinedFrom": "https://my.we.inc",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/clients",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:57:28.607Z",
+  "corsMeasuredPath": "/clients",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, West Australia",
+  "slug": "open-government-west-australia",
+  "category": "government",
+  "description": "West Australia Open Data",
+  "docsUrl": "https://data.wa.gov.au/",
+  "host": "data.wa.gov.au",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Ampost",
+  "slug": "ampost",
+  "category": "social",
+  "description": "Publish and schedule posts on 11 social networks from one API, with a free tier",
+  "docsUrl": "https://ampost.io/docs",
+  "host": "ampost.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ampost.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ampost.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:02.684Z",
+  "corsProbePath": "/api/platforms",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:43:02.560Z",
+  "corsMeasuredPath": "/api/platforms",
+  "corsScope": "documented_endpoint"
+}

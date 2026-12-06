@@ -1,0 +1,20 @@
+{
+  "name": "Mempool",
+  "slug": "mempool",
+  "category": "cryptocurrency",
+  "description": "Bitcoin API Service focusing on the transaction fee",
+  "docsUrl": "https://mempool.space/api",
+  "host": "mempool.space",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

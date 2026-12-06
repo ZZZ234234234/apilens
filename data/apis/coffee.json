@@ -1,0 +1,20 @@
+{
+  "name": "Coffee",
+  "slug": "coffee",
+  "category": "food-and-drink",
+  "description": "Random pictures of coffee",
+  "docsUrl": "https://coffee.alexflipnote.dev/",
+  "host": "coffee.alexflipnote.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

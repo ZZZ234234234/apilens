@@ -1,0 +1,20 @@
+{
+  "name": "MailCheck.ai",
+  "slug": "mailcheck-ai",
+  "category": "email",
+  "description": "Prevent users to sign up with temporary email addresses",
+  "docsUrl": "https://www.mailcheck.ai/#documentation",
+  "host": "mailcheck.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

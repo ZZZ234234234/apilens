@@ -1,0 +1,20 @@
+{
+  "name": "XFINLAB",
+  "slug": "xfinlab",
+  "category": "finance",
+  "description": "Market events, sentiment, technical analysis and macro data for stocks",
+  "docsUrl": "https://www.xfinlab.com/intelligence-api.html",
+  "host": "xfinlab.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

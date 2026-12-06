@@ -1,0 +1,20 @@
+{
+  "name": "PVGIS",
+  "slug": "pvgis",
+  "category": "environment",
+  "description": "EU solar radiation and photovoltaic performance estimates",
+  "docsUrl": "https://joint-research-centre.ec.europa.eu/pvgis-photovoltaic-geographical-information-system/getting-started-pvgis/api-non-interactive-service",
+  "host": "joint-research-centre.ec.europa.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

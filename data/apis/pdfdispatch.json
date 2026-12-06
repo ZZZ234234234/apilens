@@ -1,0 +1,20 @@
+{
+  "name": "PDFDispatch",
+  "slug": "pdfdispatch",
+  "category": "documents-and-productivity",
+  "description": "HTML, URLs, Markdown and Office files to PDF, plus merge, split and PDF/A. EU-hosted, free tier",
+  "docsUrl": "https://docs.pdfdispatch.com/",
+  "host": "docs.pdfdispatch.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

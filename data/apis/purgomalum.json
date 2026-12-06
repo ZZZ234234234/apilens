@@ -1,0 +1,20 @@
+{
+  "name": "PurgoMalum",
+  "slug": "purgomalum",
+  "category": "data-validation",
+  "description": "Content validator against profanity & obscenity",
+  "docsUrl": "http://www.purgomalum.com",
+  "host": "purgomalum.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

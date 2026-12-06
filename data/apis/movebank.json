@@ -1,0 +1,20 @@
+{
+  "name": "Movebank",
+  "slug": "movebank",
+  "category": "animals",
+  "description": "Movement and Migration data of animals",
+  "docsUrl": "https://github.com/movebank/movebank-api-doc",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Sendinblue",
+  "slug": "sendinblue",
+  "category": "email",
+  "description": "A service that provides solutions relating to marketing and/or transactional email and/or SMS",
+  "docsUrl": "https://developers.brevo.com/",
+  "host": "developers.brevo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

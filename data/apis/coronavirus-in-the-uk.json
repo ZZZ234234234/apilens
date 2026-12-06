@@ -1,0 +1,20 @@
+{
+  "name": "Coronavirus in the UK",
+  "slug": "coronavirus-in-the-uk",
+  "category": "health",
+  "description": "UK Government coronavirus data, including deaths and cases by region",
+  "docsUrl": "https://coronavirus.data.gov.uk/details/developers-guide",
+  "host": "coronavirus.data.gov.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

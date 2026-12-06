@@ -1,0 +1,20 @@
+{
+  "name": "OpenAlex",
+  "slug": "openalex",
+  "category": "science-and-math",
+  "description": "Open catalog of scholarly works, authors, institutions, sources, and concepts",
+  "docsUrl": "https://docs.openalex.org/",
+  "host": "docs.openalex.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

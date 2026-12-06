@@ -1,0 +1,27 @@
+{
+  "name": "Veabird",
+  "slug": "veabird",
+  "category": "weather",
+  "description": "Beach (sargassum, waves, hurricanes) and ski snow forecasts for 1,900+ resorts, no key",
+  "docsUrl": "https://veabird.com/api/v1",
+  "host": "veabird.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://veabird.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://veabird.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:15:53.665Z",
+  "corsProbePath": "/ski/match",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

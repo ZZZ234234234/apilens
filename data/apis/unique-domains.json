@@ -1,0 +1,20 @@
+{
+  "name": "Unique.domains",
+  "slug": "unique-domains",
+  "category": "development",
+  "description": "Analyse any domain name in depth and search 34 million one-word names for the right one to buy",
+  "docsUrl": "https://unique.domains/api",
+  "host": "unique.domains",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

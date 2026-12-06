@@ -1,0 +1,20 @@
+{
+  "name": "Pusher Beams",
+  "slug": "pusher-beams",
+  "category": "development",
+  "description": "Push notifications for Android & iOS",
+  "docsUrl": "https://pusher.com/beams",
+  "host": "pusher.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Webdam",
+  "slug": "webdam",
+  "category": "photography",
+  "description": "Images",
+  "docsUrl": "https://www.damsuccess.com/hc/en-us/articles/202134055-REST-API",
+  "host": "damsuccess.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

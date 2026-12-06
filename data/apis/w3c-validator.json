@@ -1,0 +1,20 @@
+{
+  "name": "W3C Validator",
+  "slug": "w3c-validator",
+  "category": "development",
+  "description": "Validate HTML and check markup errors",
+  "docsUrl": "https://validator.w3.org/docs/api.html",
+  "host": "validator.w3.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

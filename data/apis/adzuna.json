@@ -1,0 +1,20 @@
+{
+  "name": "Adzuna",
+  "slug": "adzuna",
+  "category": "jobs",
+  "description": "Job board aggregator",
+  "docsUrl": "https://developer.adzuna.com/overview",
+  "host": "developer.adzuna.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

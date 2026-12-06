@@ -1,0 +1,20 @@
+{
+  "name": "ScreenshotAPI.net",
+  "slug": "screenshotapi-net",
+  "category": "development",
+  "description": "Create pixel-perfect website screenshots",
+  "docsUrl": "https://screenshotapi.net/",
+  "host": "screenshotapi.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

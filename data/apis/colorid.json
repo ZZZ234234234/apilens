@@ -1,0 +1,20 @@
+{
+  "name": "ColorID",
+  "slug": "colorid",
+  "category": "art-and-design",
+  "description": "Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code",
+  "docsUrl": "https://colorid.org/api/",
+  "host": "colorid.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

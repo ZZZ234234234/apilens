@@ -1,0 +1,20 @@
+{
+  "name": "RankFabrik Captions",
+  "slug": "rankfabrik-captions",
+  "category": "video",
+  "description": "Extract transcripts and captions from YouTube videos",
+  "docsUrl": "https://rankfabrik.com/produits/transcription",
+  "host": "rankfabrik.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

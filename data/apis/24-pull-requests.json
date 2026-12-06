@@ -1,0 +1,20 @@
+{
+  "name": "24 Pull Requests",
+  "slug": "24-pull-requests",
+  "category": "development",
+  "description": "Project to promote open source collaboration during December",
+  "docsUrl": "https://24pullrequests.com/api",
+  "host": "24pullrequests.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

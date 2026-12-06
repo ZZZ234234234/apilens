@@ -1,0 +1,20 @@
+{
+  "name": "Cutt.ly",
+  "slug": "cutt-ly",
+  "category": "url-shorteners",
+  "description": "URL shortener service",
+  "docsUrl": "https://cutt.ly/api-documentation/cuttly-links-api",
+  "host": "cutt.ly",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

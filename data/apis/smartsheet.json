@@ -1,0 +1,20 @@
+{
+  "name": "Smartsheet",
+  "slug": "smartsheet",
+  "category": "business",
+  "description": "Allows you to programmatically access and Smartsheet data and account information",
+  "docsUrl": "https://smartsheet.redoc.ly/",
+  "host": "smartsheet.redoc.ly",
+  "auth": "oauth",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "CheetahO",
+  "slug": "cheetaho",
+  "category": "photography",
+  "description": "Photo optimization and resize",
+  "docsUrl": "https://cheetaho.com/docs/getting-started/",
+  "host": "cheetaho.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

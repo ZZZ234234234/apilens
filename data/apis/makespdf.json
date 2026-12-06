@@ -1,0 +1,32 @@
+{
+  "name": "makesPDF",
+  "slug": "makespdf",
+  "category": "documents-and-productivity",
+  "description": "Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier",
+  "docsUrl": "https://makespdf.com/docs/api",
+  "host": "makespdf.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://makespdf.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://makespdf.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:02.985Z",
+  "corsProbePath": "/api/v1/templates",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:51:09.577Z",
+  "corsMeasuredPath": "/api/v1/templates",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

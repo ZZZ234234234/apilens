@@ -1,0 +1,20 @@
+{
+  "name": "NPR One",
+  "slug": "npr-one",
+  "category": "news",
+  "description": "Personalized news listening experience from NPR",
+  "docsUrl": "http://dev.npr.org/api/",
+  "host": "dev.npr.org",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Guerrilla Mail",
+  "slug": "guerrilla-mail",
+  "category": "email",
+  "description": "Disposable temporary Email addresses",
+  "docsUrl": "https://www.guerrillamail.com/GuerrillaMailAPI.html",
+  "host": "guerrillamail.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

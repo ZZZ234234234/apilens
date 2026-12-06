@@ -1,0 +1,20 @@
+{
+  "name": "Open Collective",
+  "slug": "open-collective",
+  "category": "social",
+  "description": "Get Open Collective data",
+  "docsUrl": "https://docs.opencollective.com/help/developers/api",
+  "host": "docs.opencollective.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

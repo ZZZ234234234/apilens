@@ -1,0 +1,32 @@
+{
+  "name": "Oliver's mTOR Atlas",
+  "slug": "oliver-s-mtor-atlas",
+  "category": "science-and-math",
+  "description": "Curated mTOR research: studies by evidence type, pathway claims, open questions",
+  "docsUrl": "https://mtor-atlas.org/api/",
+  "host": "mtor-atlas.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://mtor-atlas.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://mtor-atlas.org/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:04:01.782Z",
+  "corsProbePath": "/meta.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:37:02.019Z",
+  "corsMeasuredPath": "/meta.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/html; charset=utf-8"
+}

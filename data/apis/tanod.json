@@ -1,0 +1,32 @@
+{
+  "name": "Tanod",
+  "slug": "tanod",
+  "category": "security",
+  "description": "Pay-per-call scans of smart contracts, addresses and MCP/skill packages; small free daily tier",
+  "docsUrl": "https://tanod.dev/",
+  "host": "tanod.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tanod.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tanod.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:15.272Z",
+  "corsProbePath": "/healthz",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:56:17.711Z",
+  "corsMeasuredPath": "/healthz",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

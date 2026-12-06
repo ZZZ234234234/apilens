@@ -1,0 +1,20 @@
+{
+  "name": "sthan.io Address Verification",
+  "slug": "sthan-io-address-verification",
+  "category": "data-validation",
+  "description": "Validate and standardize US addresses, with ZIP+4 and deliverability status",
+  "docsUrl": "https://sthan.io/products/address-verification-usa",
+  "host": "sthan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

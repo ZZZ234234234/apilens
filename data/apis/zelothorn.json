@@ -1,0 +1,20 @@
+{
+  "name": "Zelothorn",
+  "slug": "zelothorn",
+  "category": "finance",
+  "description": "Plain-English explanations of US public companies with SEC filings and earnings data",
+  "docsUrl": "https://zelothorn.com/developers",
+  "host": "zelothorn.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

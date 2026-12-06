@@ -1,0 +1,31 @@
+{
+  "name": "Revdoku",
+  "slug": "revdoku",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Cloud file storage, version history, sharing and incoming email attachments",
+  "docsUrl": "https://revdoku.com/api.md",
+  "host": "revdoku.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.revdoku.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://revdoku.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:51.811Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:01:59.206Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

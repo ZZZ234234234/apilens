@@ -1,0 +1,33 @@
+{
+  "name": "Orizn Visa",
+  "slug": "orizn-visa",
+  "category": "transportation",
+  "description": "Visa requirements for 199 countries, 39K+ passport-destination pairs in 15 languages",
+  "docsUrl": "https://visa.orizn.app",
+  "host": "visa.orizn.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.orizn.app",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://visa.orizn.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:34.777Z",
+  "baseUrlRefinedFrom": "https://visa.orizn.app",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/api/v1/visa",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:53:48.824Z",
+  "corsMeasuredPath": "/api/v1/visa",
+  "corsScope": "documented_endpoint"
+}

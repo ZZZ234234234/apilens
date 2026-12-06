@@ -1,0 +1,20 @@
+{
+  "name": "TourneyRadar",
+  "slug": "tourneyradar",
+  "category": "sports-and-fitness",
+  "description": "Upcoming chess tournaments from 140+ national federations worldwide",
+  "docsUrl": "https://tourneyradar-api.vercel.app",
+  "host": "tourneyradar-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

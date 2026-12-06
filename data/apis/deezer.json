@@ -1,0 +1,21 @@
+{
+  "name": "Deezer",
+  "slug": "deezer",
+  "category": "music",
+  "description": "Music catalog search, album and artist metadata, and 30-second previews.",
+  "docsUrl": "https://developers.deezer.com/api",
+  "host": "developers.deezer.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

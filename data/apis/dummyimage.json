@@ -1,0 +1,20 @@
+{
+  "name": "DummyImage",
+  "slug": "dummyimage",
+  "category": "art-and-design",
+  "description": "Generate placeholder images with custom size, colors and text",
+  "docsUrl": "https://dummyimage.com/",
+  "host": "dummyimage.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "eidosSpeech",
+  "slug": "eidosspeech",
+  "category": "text-analysis",
+  "description": "Free text-to-speech API with 1,200+ neural voices in 75+ languages",
+  "docsUrl": "https://eidosspeech.xyz",
+  "host": "eidosspeech.xyz",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

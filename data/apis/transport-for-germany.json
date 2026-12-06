@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Germany",
+  "slug": "transport-for-germany",
+  "category": "transportation",
+  "description": "Deutsche Bahn (DB) API",
+  "docsUrl": "http://data.deutschebahn.com/dataset/api-fahrplan",
+  "host": "data.deutschebahn.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

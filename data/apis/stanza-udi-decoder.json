@@ -1,0 +1,34 @@
+{
+  "name": "Stanza UDI Decoder",
+  "slug": "stanza-udi-decoder",
+  "category": "health",
+  "description": "Decode and validate FDA GUDID and EU MDR medical device UDI barcodes",
+  "docsUrl": "https://stanzaapi.com/tools/udi-decoder",
+  "host": "stanzaapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.stanzaapi.com",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://stanzaapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:39.340Z",
+  "baseUrlRefinedFrom": "https://stanzaapi.com",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:56.931Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

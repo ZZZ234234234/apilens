@@ -1,0 +1,20 @@
+{
+  "name": "Excuser",
+  "slug": "excuser",
+  "category": "entertainment",
+  "description": "Get random excuses for various situations",
+  "docsUrl": "https://excuser.herokuapp.com/",
+  "host": "excuser.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

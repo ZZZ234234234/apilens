@@ -1,0 +1,20 @@
+{
+  "name": "Kroger",
+  "slug": "kroger",
+  "category": "food-and-drink",
+  "description": "Supermarket Data",
+  "docsUrl": "https://developer.kroger.com/reference",
+  "host": "developer.kroger.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

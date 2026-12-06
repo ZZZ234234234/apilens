@@ -1,0 +1,20 @@
+{
+  "name": "NPPES",
+  "slug": "nppes",
+  "category": "health",
+  "description": "National Plan & Provider Enumeration System, info on healthcare providers registered in US",
+  "docsUrl": "https://npiregistry.cms.hhs.gov/registry/help-api",
+  "host": "npiregistry.cms.hhs.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

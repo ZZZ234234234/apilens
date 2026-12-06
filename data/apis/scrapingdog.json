@@ -1,0 +1,20 @@
+{
+  "name": "ScrapingDog",
+  "slug": "scrapingdog",
+  "category": "development",
+  "description": "Proxy API for Web scraping",
+  "docsUrl": "https://www.scrapingdog.com/",
+  "host": "scrapingdog.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

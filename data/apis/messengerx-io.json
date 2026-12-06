@@ -1,0 +1,20 @@
+{
+  "name": "MessengerX.io",
+  "slug": "messengerx-io",
+  "category": "machine-learning",
+  "description": "A FREE API for developers to build and monetize personalized ML based chat apps",
+  "docsUrl": "https://messengerx.rtfd.io",
+  "host": "messengerx.rtfd.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

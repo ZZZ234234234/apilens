@@ -1,0 +1,20 @@
+{
+  "name": "Axolotl",
+  "slug": "axolotl",
+  "category": "animals",
+  "description": "Collection of axolotl pictures and facts",
+  "docsUrl": "https://theaxolotlapi.netlify.app/",
+  "host": "theaxolotlapi.netlify.app",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

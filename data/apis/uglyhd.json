@@ -1,0 +1,20 @@
+{
+  "name": "uglyHD",
+  "slug": "uglyhd",
+  "category": "shopping",
+  "description": "Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers",
+  "docsUrl": "https://uglyhd.com/api-docs",
+  "host": "uglyhd.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

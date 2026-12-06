@@ -1,0 +1,20 @@
+{
+  "name": "Chinese Character Web",
+  "slug": "chinese-character-web",
+  "category": "dictionaries",
+  "description": "Chinese character definitions and pronunciations",
+  "docsUrl": "http://ccdb.hemiola.com/",
+  "host": "ccdb.hemiola.com",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

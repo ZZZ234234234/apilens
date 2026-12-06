@@ -1,0 +1,20 @@
+{
+  "name": "MailSenpai DNS Check",
+  "slug": "mailsenpai-dns-check",
+  "category": "email",
+  "description": "Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish",
+  "docsUrl": "https://en.mailsenpai.com/dns-check-api/",
+  "host": "en.mailsenpai.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

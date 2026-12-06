@@ -1,0 +1,20 @@
+{
+  "name": "Sunor",
+  "slug": "sunor",
+  "category": "music",
+  "description": "AI music generation API via Suno, with pay-as-you-go credits",
+  "docsUrl": "https://docs.sunor.cc",
+  "host": "docs.sunor.cc",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

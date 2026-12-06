@@ -1,0 +1,31 @@
+{
+  "name": "Vibe Manufacturing",
+  "slug": "vibe-manufacturing",
+  "category": "business",
+  "description": "Manufacturer directory with supplier matching, cost estimates and prototype sourcing plans",
+  "docsUrl": "https://vibe-manufacturing.com/agents",
+  "host": "vibe-manufacturing.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vibe-manufacturing.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vibe-manufacturing.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:08.990Z",
+  "corsProbePath": "/api/cost",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:57:16.867Z",
+  "corsMeasuredPath": "/api/cost",
+  "corsScope": "documented_endpoint"
+}

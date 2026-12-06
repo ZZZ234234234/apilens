@@ -1,0 +1,20 @@
+{
+  "name": "Beeceptor",
+  "slug": "beeceptor",
+  "category": "development",
+  "description": "Build a mock Rest API endpoint in seconds",
+  "docsUrl": "https://beeceptor.com/",
+  "host": "beeceptor.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

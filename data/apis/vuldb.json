@@ -1,0 +1,20 @@
+{
+  "name": "VulDB",
+  "slug": "vuldb",
+  "category": "security",
+  "description": "VulDB API allows to initiate queries for one or more items along with transactional bots",
+  "docsUrl": "https://vuldb.com/?doc.api",
+  "host": "vuldb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

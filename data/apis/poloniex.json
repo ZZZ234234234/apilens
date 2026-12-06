@@ -1,0 +1,20 @@
+{
+  "name": "Poloniex",
+  "slug": "poloniex",
+  "category": "cryptocurrency",
+  "description": "US based digital asset exchange",
+  "docsUrl": "https://docs.poloniex.com",
+  "host": "docs.poloniex.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

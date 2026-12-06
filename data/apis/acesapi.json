@@ -1,0 +1,20 @@
+{
+  "name": "AcesAPI",
+  "slug": "acesapi",
+  "category": "sports-and-fitness",
+  "description": "ATP and WTA tennis since 2007: match results, draws, rankings, head to head, surface Elo and odds",
+  "docsUrl": "https://acesapi.com/docs",
+  "host": "acesapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "WakaTime",
+  "slug": "wakatime",
+  "category": "documents-and-productivity",
+  "description": "Automated time tracking leaderboards for programmers",
+  "docsUrl": "https://wakatime.com/developers",
+  "host": "wakatime.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

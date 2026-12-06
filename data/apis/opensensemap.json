@@ -1,0 +1,26 @@
+{
+  "name": "openSenseMap",
+  "slug": "opensensemap",
+  "category": "weather",
+  "description": "Data from Personal Weather Stations called senseBoxes",
+  "docsUrl": "https://api.opensensemap.org/",
+  "host": "api.opensensemap.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.opensensemap.org",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:47:25.648Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

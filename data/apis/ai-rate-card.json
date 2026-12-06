@@ -1,0 +1,31 @@
+{
+  "name": "AI Rate Card",
+  "slug": "ai-rate-card",
+  "category": "machine-learning",
+  "description": "Daily-checked AI model API prices from 120+ providers, price history and cost estimates",
+  "docsUrl": "https://airatecard.com/docs",
+  "host": "airatecard.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://airatecard.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://airatecard.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:57.416Z",
+  "corsProbePath": "/v1/meta",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:33.325Z",
+  "corsMeasuredPath": "/v1/meta",
+  "corsScope": "documented_endpoint"
+}

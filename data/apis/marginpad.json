@@ -1,0 +1,31 @@
+{
+  "name": "MarginPad",
+  "slug": "marginpad",
+  "category": "cryptocurrency",
+  "description": "Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges",
+  "docsUrl": "https://marginpad.io/free-crypto-api/",
+  "host": "marginpad.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://marginpad.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://marginpad.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:01:26.833Z",
+  "corsProbePath": "/api/v1/ping",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:34:47.596Z",
+  "corsMeasuredPath": "/api/v1/ping",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Libraries.io",
+  "slug": "libraries-io",
+  "category": "open-source-projects",
+  "description": "Metadata, dependencies and release history for open-source packages across 30+ managers",
+  "docsUrl": "https://libraries.io/api",
+  "host": "libraries.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

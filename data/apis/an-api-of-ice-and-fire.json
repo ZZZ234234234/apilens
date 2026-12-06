@@ -1,0 +1,20 @@
+{
+  "name": "An API of Ice And Fire",
+  "slug": "an-api-of-ice-and-fire",
+  "category": "video",
+  "description": "Game Of Thrones API",
+  "docsUrl": "https://anapioficeandfire.com/",
+  "host": "anapioficeandfire.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

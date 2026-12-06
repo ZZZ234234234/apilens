@@ -1,0 +1,20 @@
+{
+  "name": "OpenStates",
+  "slug": "openstates",
+  "category": "government",
+  "description": "US state legislature bills and lawmakers",
+  "docsUrl": "https://openstates.org/api/",
+  "host": "openstates.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

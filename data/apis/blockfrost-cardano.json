@@ -1,0 +1,20 @@
+{
+  "name": "blockfrost Cardano",
+  "slug": "blockfrost-cardano",
+  "category": "cryptocurrency",
+  "description": "Interaction with the Cardano mainnet and several testnets",
+  "docsUrl": "https://blockfrost.io/",
+  "host": "blockfrost.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

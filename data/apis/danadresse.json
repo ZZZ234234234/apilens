@@ -1,0 +1,26 @@
+{
+  "name": "Danadresse",
+  "slug": "danadresse",
+  "category": "geocoding",
+  "description": "Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible)",
+  "docsUrl": "https://api.danadresse.dk/docs",
+  "host": "api.danadresse.dk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.danadresse.dk",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:07.732Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

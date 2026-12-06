@@ -1,0 +1,31 @@
+{
+  "name": "Kite",
+  "slug": "kite",
+  "category": "open-data",
+  "description": "Saudi Arabia property listings for rent and sale, neighborhood prices, rental yield and projects",
+  "docsUrl": "https://platform.kite.sa/docs",
+  "host": "platform.kite.sa",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.kite.sa",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://platform.kite.sa/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:09.692Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:57:28.555Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/cities",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

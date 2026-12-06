@@ -1,0 +1,20 @@
+{
+  "name": "Financial Modeling Prep",
+  "slug": "financial-modeling-prep",
+  "category": "finance",
+  "description": "Realtime and historical stock data",
+  "docsUrl": "https://site.financialmodelingprep.com/developer/docs",
+  "host": "site.financialmodelingprep.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

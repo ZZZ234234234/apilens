@@ -1,0 +1,20 @@
+{
+  "name": "EU VAT Rates by Commodity Code",
+  "slug": "eu-vat-rates-by-commodity-code",
+  "category": "government",
+  "description": "EU VAT rates mapped to CN and CPA commodity codes, all 27 member states",
+  "docsUrl": "https://github.com/humora2504/eu-vat-by-commodity-code",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

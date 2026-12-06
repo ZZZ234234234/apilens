@@ -1,0 +1,26 @@
+{
+  "name": "Korea Real Estate",
+  "slug": "korea-real-estate",
+  "category": "open-data",
+  "description": "South Korean property sale and lease records from the government (MOLIT), in English",
+  "docsUrl": "https://api.koreapropertydata.com/docs",
+  "host": "api.koreapropertydata.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.koreapropertydata.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:50.474Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "US State Government Jobs",
+  "slug": "us-state-government-jobs",
+  "category": "jobs",
+  "description": "State civil service job postings for California, New York, Wisconsin and North Dakota in one schema",
+  "docsUrl": "https://apify.com/founder-experiment/us-state-government-jobs",
+  "host": "apify.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.apify.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://apify.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:57.957Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:33.938Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v2/browser-info",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

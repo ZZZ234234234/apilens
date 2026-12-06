@@ -1,0 +1,20 @@
+{
+  "name": "DreamThreads",
+  "slug": "dreamthreads",
+  "category": "machine-learning",
+  "description": "Parse dreams into structured entities, emotions, agency, threat, and outcomes",
+  "docsUrl": "https://mydreamthreads.xyz/dream-interpretation-api",
+  "host": "mydreamthreads.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Portfolio Optimizer",
+  "slug": "portfolio-optimizer",
+  "category": "finance",
+  "description": "Portfolio analysis and optimization",
+  "docsUrl": "https://portfoliooptimizer.io/",
+  "host": "portfoliooptimizer.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

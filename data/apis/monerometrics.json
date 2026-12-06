@@ -1,0 +1,20 @@
+{
+  "name": "monerometrics",
+  "slug": "monerometrics",
+  "category": "cryptocurrency",
+  "description": "Reorg-aware Monero (XMR) network metrics, mining-pool centralization and chain reorganizations",
+  "docsUrl": "https://monerometrics.net",
+  "host": "monerometrics.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

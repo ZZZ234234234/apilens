@@ -1,0 +1,20 @@
+{
+  "name": "REFUGE Restrooms",
+  "slug": "refuge-restrooms",
+  "category": "transportation",
+  "description": "Provides safe restroom access for transgender, intersex and gender nonconforming individuals",
+  "docsUrl": "https://www.refugerestrooms.org/api/docs/#!/restrooms",
+  "host": "refugerestrooms.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

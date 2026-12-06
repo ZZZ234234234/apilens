@@ -1,0 +1,20 @@
+{
+  "name": "vk",
+  "slug": "vk",
+  "category": "social",
+  "description": "Read and write vk data",
+  "docsUrl": "https://vk.com/dev/sites",
+  "host": "vk.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

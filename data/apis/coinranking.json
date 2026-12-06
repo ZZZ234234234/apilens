@@ -1,0 +1,20 @@
+{
+  "name": "CoinRanking",
+  "slug": "coinranking",
+  "category": "cryptocurrency",
+  "description": "Live Cryptocurrency data",
+  "docsUrl": "https://developers.coinranking.com/api/documentation",
+  "host": "developers.coinranking.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ClipCloud",
+  "slug": "clipcloud",
+  "category": "machine-learning",
+  "description": "Text-to-image generation in 35 styles, prompts in any language, 25 free images a day",
+  "docsUrl": "https://clipcloud.cliplabs.top/docs/",
+  "host": "clipcloud.cliplabs.top",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

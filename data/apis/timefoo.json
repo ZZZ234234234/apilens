@@ -1,0 +1,20 @@
+{
+  "name": "TimeFoo",
+  "slug": "timefoo",
+  "category": "development",
+  "description": "Current time, timestamp format conversion and IANA time zone conversion, no key needed",
+  "docsUrl": "https://time.foo/api/",
+  "host": "time.foo",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

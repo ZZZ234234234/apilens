@@ -1,0 +1,20 @@
+{
+  "name": "MercadoPago",
+  "slug": "mercadopago",
+  "category": "finance",
+  "description": "Mercado Pago API reference - all the information you need to develop your integrations",
+  "docsUrl": "https://www.mercadopago.com.br/developers/es/reference",
+  "host": "mercadopago.com.br",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

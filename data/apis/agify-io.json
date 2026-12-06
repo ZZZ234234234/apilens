@@ -1,0 +1,20 @@
+{
+  "name": "Agify.io",
+  "slug": "agify-io",
+  "category": "development",
+  "description": "Estimates the age from a first name",
+  "docsUrl": "https://agify.io",
+  "host": "agify.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

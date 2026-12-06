@@ -1,0 +1,28 @@
+{
+  "name": "WordSoHard",
+  "slug": "wordsohard",
+  "category": "dictionaries",
+  "description": "Word definitions with Scrabble validity and tile score in one call, built for word games",
+  "docsUrl": "https://wordsohard.com/api",
+  "host": "wordsohard.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://wordsohard.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://wordsohard.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:48.457Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:06:18.628Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

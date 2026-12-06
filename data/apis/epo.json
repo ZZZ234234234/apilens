@@ -1,0 +1,20 @@
+{
+  "name": "EPO",
+  "slug": "epo",
+  "category": "patent",
+  "description": "European patent search system api",
+  "docsUrl": "https://developers.epo.org/",
+  "host": "developers.epo.org",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "LLMTR",
+  "slug": "llmtr",
+  "category": "machine-learning",
+  "description": "OpenAI-compatible gateway to many LLM providers, including some free models",
+  "docsUrl": "https://llmtr.com/docs/en/quickstart/",
+  "host": "llmtr.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://llmtr.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://llmtr.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:39.487Z",
+  "corsProbePath": "/v1/models",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:50:44.789Z",
+  "corsMeasuredPath": "/v1/models",
+  "corsScope": "documented_endpoint"
+}

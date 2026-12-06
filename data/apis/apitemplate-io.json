@@ -1,0 +1,20 @@
+{
+  "name": "APITemplate.io",
+  "slug": "apitemplate-io",
+  "category": "photography",
+  "description": "Dynamically generate images and PDFs from templates with a simple API",
+  "docsUrl": "https://apitemplate.io",
+  "host": "apitemplate.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

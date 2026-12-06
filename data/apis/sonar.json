@@ -1,0 +1,20 @@
+{
+  "name": "Sonar",
+  "slug": "sonar",
+  "category": "development",
+  "description": "Project Sonar DNS Enumeration API",
+  "docsUrl": "https://github.com/Cgboal/SonarSearch",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

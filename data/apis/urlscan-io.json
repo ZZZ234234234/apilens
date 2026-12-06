@@ -1,0 +1,20 @@
+{
+  "name": "URLScan.io",
+  "slug": "urlscan-io",
+  "category": "anti-malware",
+  "description": "Scan and Analyse URLs",
+  "docsUrl": "https://urlscan.io/about-api/",
+  "host": "urlscan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

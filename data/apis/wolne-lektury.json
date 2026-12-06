@@ -1,0 +1,20 @@
+{
+  "name": "Wolne Lektury",
+  "slug": "wolne-lektury",
+  "category": "books",
+  "description": "API for obtaining information about e-books available on the WolneLektury.pl website",
+  "docsUrl": "https://wolnelektury.pl/api/",
+  "host": "wolnelektury.pl",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

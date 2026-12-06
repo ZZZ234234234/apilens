@@ -1,0 +1,27 @@
+{
+  "name": "Rate-API",
+  "slug": "rate-api",
+  "category": "currency-exchange",
+  "description": "Hourly exchange rates for 160+ currencies in JSON, XML or CSV with free plan 2,500 requests/month",
+  "docsUrl": "https://rate-api.com/docs/api",
+  "host": "rate-api.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://rate-api.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://rate-api.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:33.661Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "SustainMetrics",
+  "slug": "sustainmetrics",
+  "category": "environment",
+  "description": "18,000+ GHG emission factors from DEFRA, EPA, ADEME, Ember",
+  "docsUrl": "https://www.sustainmetrics.net/api",
+  "host": "sustainmetrics.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.sustainmetrics.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.sustainmetrics.net/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:07.424Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:18.985Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

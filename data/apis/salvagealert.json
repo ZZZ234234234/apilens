@@ -1,0 +1,27 @@
+{
+  "name": "SalvageAlert",
+  "slug": "salvagealert",
+  "category": "vehicle",
+  "description": "IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates",
+  "docsUrl": "https://salvagealert.com/developers/docs",
+  "host": "salvagealert.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://salvagealert.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://salvagealert.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:09:42.274Z",
+  "corsProbePath": "/boats",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "French Address Search",
+  "slug": "french-address-search",
+  "category": "open-data",
+  "description": "Address search via the French Government",
+  "docsUrl": "https://geo.api.gouv.fr/adresse",
+  "host": "geo.api.gouv.fr",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "MediaCraft AI",
+  "slug": "mediacraft-ai",
+  "category": "machine-learning",
+  "description": "Chinese content compliance review (17 platforms), EN↔CN translation, and SEO optimization. Pay-per-call via x402 (Solana USDC).",
+  "docsUrl": "https://mediacraft-x402-api.onrender.com",
+  "host": "mediacraft-x402-api.onrender.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

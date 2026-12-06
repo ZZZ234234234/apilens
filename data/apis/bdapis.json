@@ -1,0 +1,20 @@
+{
+  "name": "BdAPIs",
+  "slug": "bdapis",
+  "category": "geocoding",
+  "description": "Get divisions, districts, and upazzilas of Bangladesh",
+  "docsUrl": "https://bdapis.com/",
+  "host": "bdapis.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

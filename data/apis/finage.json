@@ -1,0 +1,20 @@
+{
+  "name": "Finage",
+  "slug": "finage",
+  "category": "finance",
+  "description": "Finage is a stock, currency, cryptocurrency, indices, and ETFs real-time & historical data provider",
+  "docsUrl": "https://finage.co.uk",
+  "host": "finage.co.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

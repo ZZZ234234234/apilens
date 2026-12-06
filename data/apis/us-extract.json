@@ -1,0 +1,20 @@
+{
+  "name": "US Extract",
+  "slug": "us-extract",
+  "category": "data-validation",
+  "description": "Extract postal addresses from any text including emails",
+  "docsUrl": "https://www.smarty.com/products/apis/us-extract-api",
+  "host": "smarty.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

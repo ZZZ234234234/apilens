@@ -1,0 +1,24 @@
+{
+  "name": "AreaCodeCheck",
+  "slug": "areacodecheck",
+  "category": "phone",
+  "description": "Country and dialling code for any phone number, plus area code and timezone for +1 numbers",
+  "docsUrl": "https://areacodecheck.com/phone-api",
+  "host": "areacodecheck.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://areacodecheck.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://areacodecheck.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:11.990Z"
+}

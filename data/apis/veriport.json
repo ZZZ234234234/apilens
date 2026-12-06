@@ -1,0 +1,31 @@
+{
+  "name": "Veriport",
+  "slug": "veriport",
+  "category": "data-validation",
+  "description": "EU VAT validation (VIES), VAT rates, IBAN validation, French company data",
+  "docsUrl": "https://veriport.io/docs",
+  "host": "veriport.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://veriport.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://veriport.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:07.926Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:48.311Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "i6eal Open AI Data",
+  "slug": "i6eal-open-ai-data",
+  "category": "open-data",
+  "description": "Open datasets on AI policy, regulation and public-sector adoption in Germany and the EU",
+  "docsUrl": "https://i6eal.de/en/tools/data/",
+  "host": "i6eal.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://i6eal.de",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://i6eal.de/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:01.695Z",
+  "corsProbePath": "/data/ki-auftragschronik/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:28.038Z",
+  "corsMeasuredPath": "/data/ki-auftragschronik/index.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

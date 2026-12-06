@@ -1,0 +1,26 @@
+{
+  "name": "Bay Area Rapid Transit",
+  "slug": "bay-area-rapid-transit",
+  "category": "transportation",
+  "description": "Stations and predicted arrivals for BART",
+  "docsUrl": "http://api.bart.gov",
+  "host": "api.bart.gov",
+  "auth": "apikey",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.bart.gov",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:30.044Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

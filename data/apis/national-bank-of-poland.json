@@ -1,0 +1,26 @@
+{
+  "name": "National Bank of Poland",
+  "slug": "national-bank-of-poland",
+  "category": "currency-exchange",
+  "description": "A collection of currency exchange rates (data in XML and JSON)",
+  "docsUrl": "http://api.nbp.pl/en.html",
+  "host": "api.nbp.pl",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.nbp.pl",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:38.931Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

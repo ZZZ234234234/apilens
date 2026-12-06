@@ -1,0 +1,20 @@
+{
+  "name": "JIRA",
+  "slug": "jira",
+  "category": "documents-and-productivity",
+  "description": "JIRA is a proprietary issue tracking product that allows bug tracking and agile project management",
+  "docsUrl": "https://developer.atlassian.com/server/jira/platform/rest-apis/",
+  "host": "developer.atlassian.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

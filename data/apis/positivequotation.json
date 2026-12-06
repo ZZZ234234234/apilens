@@ -1,0 +1,27 @@
+{
+  "name": "PositiveQuotation",
+  "slug": "positivequotation",
+  "category": "personality",
+  "description": "Source-verified public-domain English proverbs with provenance",
+  "docsUrl": "https://positivequotation.com/developers/public-domain-quotes-api",
+  "host": "positivequotation.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://positivequotation.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://positivequotation.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:07:26.971Z",
+  "corsProbePath": "/quotes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Psychonauts",
+  "slug": "psychonauts",
+  "category": "games-and-comics",
+  "description": "Psychonauts World Characters Information and PSI Powers",
+  "docsUrl": "https://psychonauts-api.netlify.app/",
+  "host": "psychonauts-api.netlify.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "FundBiz",
+  "slug": "fundbiz",
+  "category": "finance",
+  "description": "UK specialty business finance lender terms, typical rates and decision times",
+  "docsUrl": "https://fundbiz.co.uk/data/api/",
+  "host": "fundbiz.co.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

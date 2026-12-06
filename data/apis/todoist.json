@@ -1,0 +1,31 @@
+{
+  "name": "Todoist",
+  "slug": "todoist",
+  "category": "documents-and-productivity",
+  "description": "Manage Todoist tasks, projects and labels programmatically.",
+  "docsUrl": "https://developer.todoist.com",
+  "host": "developer.todoist.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.todoist.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.todoist.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:50.612Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:55.018Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/labels",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

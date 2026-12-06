@@ -1,0 +1,20 @@
+{
+  "name": "Geocodify.com",
+  "slug": "geocodify-com",
+  "category": "geocoding",
+  "description": "Worldwide geocoding, geoparsing and autocomplete for addresses",
+  "docsUrl": "https://geocodify.com/",
+  "host": "geocodify.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

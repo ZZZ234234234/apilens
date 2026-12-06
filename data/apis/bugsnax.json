@@ -1,0 +1,20 @@
+{
+  "name": "Bugsnax",
+  "slug": "bugsnax",
+  "category": "games-and-comics",
+  "description": "Get information about Bugsnax",
+  "docsUrl": "https://www.bugsnaxapi.com/",
+  "host": "bugsnaxapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

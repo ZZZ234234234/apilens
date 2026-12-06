@@ -1,0 +1,20 @@
+{
+  "name": "Meltema",
+  "slug": "meltema",
+  "category": "weather",
+  "description": "Multi-model weather: GFS, ECMWF AIFS/IFS and a 31-member GEFS ensemble, keyless point forecasts",
+  "docsUrl": "https://meltema.com/docs",
+  "host": "meltema.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

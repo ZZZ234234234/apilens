@@ -1,0 +1,20 @@
+{
+  "name": "Azure DevOps Health",
+  "slug": "azure-devops-health",
+  "category": "continuous-integration",
+  "description": "Resource health helps you diagnose and get support when an Azure issue impacts your resources",
+  "docsUrl": "https://docs.microsoft.com/en-us/rest/api/resourcehealth",
+  "host": "docs.microsoft.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

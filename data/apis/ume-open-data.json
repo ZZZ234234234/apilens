@@ -1,0 +1,20 @@
+{
+  "name": "Umeå Open Data",
+  "slug": "ume-open-data",
+  "category": "open-data",
+  "description": "Open data of the city Umeå in northen Sweden",
+  "docsUrl": "https://opendata.umea.se/api/",
+  "host": "opendata.umea.se",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

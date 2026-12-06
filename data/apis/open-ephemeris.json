@@ -1,0 +1,20 @@
+{
+  "name": "Open Ephemeris",
+  "slug": "open-ephemeris",
+  "category": "science-and-math",
+  "description": "Sub-arcsecond planetary positions, natal charts, transits, and Human Design from NASA JPL DE440",
+  "docsUrl": "https://openephemeris.com/docs",
+  "host": "openephemeris.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

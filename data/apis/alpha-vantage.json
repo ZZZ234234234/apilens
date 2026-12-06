@@ -1,0 +1,20 @@
+{
+  "name": "Alpha Vantage",
+  "slug": "alpha-vantage",
+  "category": "finance",
+  "description": "Realtime and historical stock data",
+  "docsUrl": "https://www.alphavantage.co/",
+  "host": "alphavantage.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

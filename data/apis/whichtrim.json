@@ -1,0 +1,20 @@
+{
+  "name": "WhichTrim",
+  "slug": "whichtrim",
+  "category": "vehicle",
+  "description": "US vehicle recalls, complaints, fuel economy, crash ratings, service bulletins and VIN decoding",
+  "docsUrl": "https://whichtrim.com/developers/",
+  "host": "whichtrim.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

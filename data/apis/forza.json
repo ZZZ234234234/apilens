@@ -1,0 +1,20 @@
+{
+  "name": "Forza",
+  "slug": "forza",
+  "category": "games-and-comics",
+  "description": "Show random image of car from Forza",
+  "docsUrl": "https://docs.forza-api.tk",
+  "host": "docs.forza-api.tk",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

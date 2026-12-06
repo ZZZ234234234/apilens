@@ -1,0 +1,27 @@
+{
+  "name": "Compresso",
+  "slug": "compresso",
+  "category": "photography",
+  "description": "Visually lossless image compression for PNG, JPEG and WebP",
+  "docsUrl": "https://compresso.space/developers",
+  "host": "compresso.space",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.compresso.space",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://compresso.space/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:49:09.879Z",
+  "corsProbePath": "/usage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "DeepDNA",
+  "slug": "deepdna",
+  "category": "health",
+  "description": "Cited gene, variant and CPIC drug-gene lookups for developers and AI agents",
+  "docsUrl": "https://deepdna.ai/docs/",
+  "host": "deepdna.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://deepdna.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://deepdna.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:45.403Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:53:48.046Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

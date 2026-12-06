@@ -1,0 +1,20 @@
+{
+  "name": "FileUp",
+  "slug": "fileup",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Temporary file hosting with upload API, expiration times, and view limits",
+  "docsUrl": "https://github.com/RealSinaSnp/FileUp",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Lottizen",
+  "slug": "lottizen",
+  "category": "open-data",
+  "description": "Lottery draw history and stats (Canada, US, Europe) and Canadian scratch-ticket remaining prizes",
+  "docsUrl": "https://lottizen.com/api",
+  "host": "lottizen.com",
+  "auth": "x-mashape-key",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

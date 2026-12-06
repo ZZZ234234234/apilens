@@ -1,0 +1,31 @@
+{
+  "name": "Deed",
+  "slug": "deed",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Publish an HTML file or folder to a permanent public URL with one PUT, no account",
+  "docsUrl": "https://deed.page/docs",
+  "host": "deed.page",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://deed.page",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://deed.page/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:43.311Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:47:07.739Z",
+  "corsMeasuredPath": "/api/v1/health",
+  "corsScope": "documented_endpoint"
+}

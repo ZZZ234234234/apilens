@@ -1,0 +1,20 @@
+{
+  "name": "UrlChart",
+  "slug": "urlchart",
+  "category": "development",
+  "description": "Chart images from a URL, compatible with Google Image Charts; free tier without a key",
+  "docsUrl": "https://urlchart.com",
+  "host": "urlchart.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

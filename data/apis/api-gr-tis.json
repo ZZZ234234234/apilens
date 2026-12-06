@@ -1,0 +1,20 @@
+{
+  "name": "API Grátis",
+  "slug": "api-gr-tis",
+  "category": "development",
+  "description": "Multiples services and public APIs",
+  "docsUrl": "https://apigratis.com.br/",
+  "host": "apigratis.com.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

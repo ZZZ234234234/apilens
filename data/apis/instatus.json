@@ -1,0 +1,20 @@
+{
+  "name": "Instatus",
+  "slug": "instatus",
+  "category": "business",
+  "description": "Post to and update maintenance and incidents on your status page through an HTTP REST API",
+  "docsUrl": "https://instatus.com/help/api",
+  "host": "instatus.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

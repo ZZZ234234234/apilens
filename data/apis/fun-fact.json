@@ -1,0 +1,26 @@
+{
+  "name": "Fun Fact",
+  "slug": "fun-fact",
+  "category": "entertainment",
+  "description": "A simple HTTPS api that can randomly select and return a fact from the FFA database",
+  "docsUrl": "https://api.aakhilv.me",
+  "host": "api.aakhilv.me",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.aakhilv.me",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:40.775Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

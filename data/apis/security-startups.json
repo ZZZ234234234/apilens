@@ -1,0 +1,31 @@
+{
+  "name": "Security Startups",
+  "slug": "security-startups",
+  "category": "open-data",
+  "description": "Curated directory of young security companies with proof-of-life signals",
+  "docsUrl": "https://securitystartups.com/for-agents",
+  "host": "securitystartups.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://securitystartups.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://securitystartups.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:13.046Z",
+  "corsProbePath": "/api/startups.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:01.349Z",
+  "corsMeasuredPath": "/api/startups.json",
+  "corsScope": "documented_endpoint"
+}

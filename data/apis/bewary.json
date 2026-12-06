@@ -1,0 +1,20 @@
+{
+  "name": "Bewary",
+  "slug": "bewary",
+  "category": "anti-malware",
+  "description": "Scam checks for links, domains, phone numbers, emails, crypto wallets and IBANs",
+  "docsUrl": "https://bewary.app/docs",
+  "host": "bewary.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

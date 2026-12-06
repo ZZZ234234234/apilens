@@ -1,0 +1,20 @@
+{
+  "name": "Twelve Data",
+  "slug": "twelve-data",
+  "category": "finance",
+  "description": "Stock market data (real-time & historical)",
+  "docsUrl": "https://twelvedata.com/",
+  "host": "twelvedata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "kanye.rest",
+  "slug": "kanye-rest",
+  "category": "personality",
+  "description": "REST API for random Kanye West quotes",
+  "docsUrl": "https://kanye.rest",
+  "host": "kanye.rest",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "sthan.io Address Parser",
+  "slug": "sthan-io-address-parser",
+  "category": "data-validation",
+  "description": "Parse freeform US addresses into structured fields (house number, street, unit, city, state, ZIP)",
+  "docsUrl": "https://sthan.io/products/address-parser-usa",
+  "host": "sthan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

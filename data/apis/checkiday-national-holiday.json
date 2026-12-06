@@ -1,0 +1,20 @@
+{
+  "name": "Checkiday - National Holiday",
+  "slug": "checkiday-national-holiday",
+  "category": "calendar",
+  "description": "Industry-leading holiday data with over 5,000 holidays and thousands of descriptions",
+  "docsUrl": "https://apilayer.com/marketplace/checkiday-api",
+  "host": "apilayer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

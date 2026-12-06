@@ -1,0 +1,20 @@
+{
+  "name": "Text-till-Kladdesign",
+  "slug": "text-till-kladdesign",
+  "category": "art-and-design",
+  "description": "AI fashion design generator — transform Swedish text into clothing concepts",
+  "docsUrl": "https://text-till-klad-design.gracestack.se/api/v1/openapi.json",
+  "host": "text-till-klad-design.gracestack.se",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

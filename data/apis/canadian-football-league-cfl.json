@@ -1,0 +1,22 @@
+{
+  "name": "Canadian Football League (CFL)",
+  "slug": "canadian-football-league-cfl",
+  "category": "sports-and-fitness",
+  "description": "Official JSON API providing real-time league, team and player statistics about the CFL",
+  "docsUrl": "http://api.cfl.ca/",
+  "host": "api.cfl.ca",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.cfl.ca",
+  "baseUrlSource": "derived"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tumblr",
+  "slug": "tumblr",
+  "category": "social",
+  "description": "Read and write Tumblr Data",
+  "docsUrl": "https://www.tumblr.com/docs/en/api/v2",
+  "host": "tumblr.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

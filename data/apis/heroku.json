@@ -1,0 +1,20 @@
+{
+  "name": "Heroku",
+  "slug": "heroku",
+  "category": "development",
+  "description": "REST API to programmatically create apps, provision add-ons and perform other task on Heroku",
+  "docsUrl": "https://devcenter.heroku.com/articles/platform-api-reference/",
+  "host": "devcenter.heroku.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

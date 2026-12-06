@@ -1,0 +1,22 @@
+{
+  "name": "Open Government, Lithuania",
+  "slug": "open-government-lithuania",
+  "category": "government",
+  "description": "Lithuania Government Open Data",
+  "docsUrl": "https://data.gov.lt/public/api/1",
+  "host": "data.gov.lt",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T03:03:24.936Z"
+}

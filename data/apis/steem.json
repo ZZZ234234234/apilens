@@ -1,0 +1,20 @@
+{
+  "name": "Steem",
+  "slug": "steem",
+  "category": "blockchain",
+  "description": "Blockchain-based blogging and social media website",
+  "docsUrl": "https://developers.steem.io/",
+  "host": "developers.steem.io",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

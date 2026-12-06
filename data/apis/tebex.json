@@ -1,0 +1,20 @@
+{
+  "name": "Tebex",
+  "slug": "tebex",
+  "category": "games-and-comics",
+  "description": "Tebex API for information about game purchases",
+  "docsUrl": "https://docs.tebex.io/plugin/",
+  "host": "docs.tebex.io",
+  "auth": "x-mashape-key",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Geocod.io",
+  "slug": "geocod-io",
+  "category": "geocoding",
+  "description": "Address geocoding / reverse geocoding in bulk",
+  "docsUrl": "https://www.geocod.io/",
+  "host": "geocod.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "positionstack",
+  "slug": "positionstack",
+  "category": "geocoding",
+  "description": "Forward & Reverse Batch Geocoding REST API",
+  "docsUrl": "https://positionstack.com/",
+  "host": "positionstack.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

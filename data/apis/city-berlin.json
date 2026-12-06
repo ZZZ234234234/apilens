@@ -1,0 +1,20 @@
+{
+  "name": "City, Berlin",
+  "slug": "city-berlin",
+  "category": "government",
+  "description": "Berlin(DE) City Open Data",
+  "docsUrl": "https://daten.berlin.de/",
+  "host": "daten.berlin.de",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

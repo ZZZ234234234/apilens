@@ -1,0 +1,20 @@
+{
+  "name": "FraudLabs Pro",
+  "slug": "fraudlabs-pro",
+  "category": "security",
+  "description": "Screen order information using AI to detect frauds",
+  "docsUrl": "https://www.fraudlabspro.com/developer/api/screen-order",
+  "host": "fraudlabspro.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

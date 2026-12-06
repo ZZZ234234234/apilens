@@ -1,0 +1,20 @@
+{
+  "name": "Socrata",
+  "slug": "socrata",
+  "category": "open-data",
+  "description": "Access to Open Data from Governments, Non-profits and NGOs around the world",
+  "docsUrl": "https://dev.socrata.com/",
+  "host": "dev.socrata.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

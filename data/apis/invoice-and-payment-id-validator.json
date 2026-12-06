@@ -1,0 +1,20 @@
+{
+  "name": "Invoice & Payment ID Validator",
+  "slug": "invoice-and-payment-id-validator",
+  "category": "finance",
+  "description": "Validate IBAN, BIC, EU VAT (live VIES), UK VAT and EIN, with a pay/review/hold payee check",
+  "docsUrl": "https://rapidapi.com/MohamedBahaa/api/invoice-payment-id-validator",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

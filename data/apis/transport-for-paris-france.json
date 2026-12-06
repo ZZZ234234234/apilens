@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Paris, France",
+  "slug": "transport-for-paris-france",
+  "category": "transportation",
+  "description": "RATP Open Data API",
+  "docsUrl": "http://data.ratp.fr/api/v1/console/datasets/1.0/search/",
+  "host": "data.ratp.fr",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

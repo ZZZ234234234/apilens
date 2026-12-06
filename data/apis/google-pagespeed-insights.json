@@ -1,0 +1,20 @@
+{
+  "name": "Google PageSpeed Insights",
+  "slug": "google-pagespeed-insights",
+  "category": "development",
+  "description": "Website performance and Lighthouse audit scores",
+  "docsUrl": "https://developers.google.com/speed/docs/insights/v5/get-started",
+  "host": "developers.google.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

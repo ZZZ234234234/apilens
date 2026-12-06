@@ -1,0 +1,20 @@
+{
+  "name": "Gasrent",
+  "slug": "gasrent",
+  "category": "cryptocurrency",
+  "description": "TRON energy and bandwidth rental aggregator with public price and health endpoints",
+  "docsUrl": "https://gasrent.click/api.html",
+  "host": "gasrent.click",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

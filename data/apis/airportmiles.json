@@ -1,0 +1,27 @@
+{
+  "name": "AirportMiles",
+  "slug": "airportmiles",
+  "category": "transportation",
+  "description": "Airport codes, distances, routes and passenger numbers as static JSON files",
+  "docsUrl": "https://airportmiles.com/api",
+  "host": "airportmiles.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://airportmiles.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://airportmiles.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:44:43.760Z",
+  "corsProbePath": "/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

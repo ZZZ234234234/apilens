@@ -1,0 +1,20 @@
+{
+  "name": "Ziptastic",
+  "slug": "ziptastic",
+  "category": "geocoding",
+  "description": "Get the country, state, and city of any US zip-code",
+  "docsUrl": "https://ziptasticapi.com/",
+  "host": "ziptasticapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

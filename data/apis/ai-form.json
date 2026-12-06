@@ -1,0 +1,31 @@
+{
+  "name": "AI Form",
+  "slug": "ai-form",
+  "category": "documents-and-productivity",
+  "description": "Create forms, share a link and read responses as JSON or CSV",
+  "docsUrl": "https://aiformapi.com/docs/quickstart",
+  "host": "aiformapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://aiformapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://aiformapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:57.102Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:48:04.079Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/forms",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

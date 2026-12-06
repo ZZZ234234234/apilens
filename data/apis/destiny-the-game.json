@@ -1,0 +1,20 @@
+{
+  "name": "Destiny The Game",
+  "slug": "destiny-the-game",
+  "category": "games-and-comics",
+  "description": "Bungie Platform API",
+  "docsUrl": "https://bungie-net.github.io/multi/index.html",
+  "host": "bungie-net.github.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Country",
+  "slug": "country",
+  "category": "geocoding",
+  "description": "Get your visitor's country from their IP",
+  "docsUrl": "http://country.is/",
+  "host": "country.is",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

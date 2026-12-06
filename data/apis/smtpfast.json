@@ -1,0 +1,27 @@
+{
+  "name": "SMTPfast",
+  "slug": "smtpfast",
+  "category": "email",
+  "description": "Send transactional email, manage contacts and broadcasts, free 3,000 emails/month",
+  "docsUrl": "https://smtpfa.st/docs",
+  "host": "smtpfa.st",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://smtpfa.st",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://smtpfa.st/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:52.824Z",
+  "corsProbePath": "/v1/logs",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Langbly",
+  "slug": "langbly",
+  "category": "text-analysis",
+  "description": "Context-aware text translation and language detection for 100+ languages",
+  "docsUrl": "https://langbly.com/docs",
+  "host": "langbly.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.langbly.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://langbly.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:28.087Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:57:30.113Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/language/translate/v2/languages",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

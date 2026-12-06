@@ -1,0 +1,20 @@
+{
+  "name": "Transport for The Netherlands",
+  "slug": "transport-for-the-netherlands",
+  "category": "transportation",
+  "description": "NS, only trains",
+  "docsUrl": "http://www.ns.nl/reisinformatie/ns-api",
+  "host": "ns.nl",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

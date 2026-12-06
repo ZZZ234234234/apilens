@@ -1,0 +1,24 @@
+{
+  "name": "MiConvert",
+  "slug": "miconvert",
+  "category": "documents-and-productivity",
+  "description": "File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier",
+  "docsUrl": "https://miconvert.com/en/api-docs#marketplace",
+  "host": "miconvert.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://miconvert.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://miconvert.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:26.401Z"
+}

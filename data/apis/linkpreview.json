@@ -1,0 +1,20 @@
+{
+  "name": "LinkPreview",
+  "slug": "linkpreview",
+  "category": "open-data",
+  "description": "Get JSON formatted summary with title, description and preview image for any requested URL",
+  "docsUrl": "https://www.linkpreview.net",
+  "host": "linkpreview.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Unsplash",
+  "slug": "unsplash",
+  "category": "photography",
+  "description": "Editorial photography and search, with attribution requirements.",
+  "docsUrl": "https://unsplash.com/developers",
+  "host": "unsplash.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "Demo app: 50 req/hour. Production requires approval."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.unsplash.com",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/photos",
+      "summary": "List editorial photos"
+    },
+    {
+      "method": "GET",
+      "path": "/search/photos",
+      "summary": "Search the photo library"
+    }
+  ],
+  "tags": [
+    "images",
+    "photography",
+    "search"
+  ],
+  "verifiedAt": "2026-12-02",
+  "descriptionSource": "curated",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-02T14:28:31.862Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

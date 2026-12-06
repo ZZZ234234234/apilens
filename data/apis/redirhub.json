@@ -1,0 +1,20 @@
+{
+  "name": "RedirHub",
+  "slug": "redirhub",
+  "category": "url-shorteners",
+  "description": "URL redirect management with custom domains, HTTPS, analytics, and REST API",
+  "docsUrl": "https://redirhub.com",
+  "host": "redirhub.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

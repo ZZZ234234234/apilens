@@ -1,0 +1,32 @@
+{
+  "name": "AlphaGrowth",
+  "slug": "alphagrowth",
+  "category": "cryptocurrency",
+  "description": "Crypto project metrics, community growth, funding rounds, investors, chains, fees and DAO treasuries",
+  "docsUrl": "https://alphagrowth.io/openapi.json",
+  "host": "alphagrowth.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://alphagrowth.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://alphagrowth.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:01.385Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:39.107Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

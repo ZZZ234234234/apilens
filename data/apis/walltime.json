@@ -1,0 +1,20 @@
+{
+  "name": "Walltime",
+  "slug": "walltime",
+  "category": "blockchain",
+  "description": "To retrieve Walltime's market info",
+  "docsUrl": "https://walltime.info/api.html",
+  "host": "walltime.info",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

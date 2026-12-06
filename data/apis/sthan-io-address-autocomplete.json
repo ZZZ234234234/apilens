@@ -1,0 +1,20 @@
+{
+  "name": "sthan.io Address Autocomplete",
+  "slug": "sthan-io-address-autocomplete",
+  "category": "data-validation",
+  "description": "Real-time US address suggestions as users type",
+  "docsUrl": "https://sthan.io/products/address-autocomplete-usa",
+  "host": "sthan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

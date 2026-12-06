@@ -1,0 +1,32 @@
+{
+  "name": "Songsterr",
+  "slug": "songsterr",
+  "category": "music",
+  "description": "Provides guitar, bass and drums tabs and chords",
+  "docsUrl": "https://www.songsterr.com/",
+  "host": "songsterr.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.songsterr.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.songsterr.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:44.191Z",
+  "corsProbePath": "/api/search",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:49.417Z",
+  "corsMeasuredPath": "/api/search",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "raFont",
+  "slug": "rafont",
+  "category": "art-and-design",
+  "description": "1,500+ free downloadable fonts with categories, tags and preview images",
+  "docsUrl": "https://rafont.com/api-docs",
+  "host": "rafont.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://rafont.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://rafont.com/.well-known/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:23.772Z",
+  "corsProbePath": "/llms.txt",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:39:42.290Z",
+  "corsMeasuredPath": "/llms.txt",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/markdown; charset=utf-8"
+}

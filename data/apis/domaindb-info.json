@@ -1,0 +1,26 @@
+{
+  "name": "DomainDb Info",
+  "slug": "domaindb-info",
+  "category": "development",
+  "description": "Domain name search to find all domains containing particular words/phrases/etc",
+  "docsUrl": "https://api.domainsdb.info/",
+  "host": "api.domainsdb.info",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.domainsdb.info",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:12.723Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

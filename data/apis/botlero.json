@@ -1,0 +1,20 @@
+{
+  "name": "Botlero",
+  "slug": "botlero",
+  "category": "science-and-math",
+  "description": "Sourced, quoted specs for humanoid robots",
+  "docsUrl": "https://botlero.com/api/robots",
+  "host": "botlero.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

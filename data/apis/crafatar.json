@@ -1,0 +1,20 @@
+{
+  "name": "Crafatar",
+  "slug": "crafatar",
+  "category": "games-and-comics",
+  "description": "API for Minecraft skins and faces",
+  "docsUrl": "https://crafatar.com",
+  "host": "crafatar.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

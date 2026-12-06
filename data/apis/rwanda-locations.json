@@ -1,0 +1,20 @@
+{
+  "name": "Rwanda Locations",
+  "slug": "rwanda-locations",
+  "category": "geocoding",
+  "description": "Rwanda Provences, Districts, Cities, Capital City, Sector, cells, villages and streets",
+  "docsUrl": "https://rapidapi.com/victorkarangwa4/api/rwanda",
+  "host": "rapidapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

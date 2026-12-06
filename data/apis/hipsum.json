@@ -1,0 +1,20 @@
+{
+  "name": "Hipsum",
+  "slug": "hipsum",
+  "category": "development",
+  "description": "Hipster-themed lorem ipsum generator for placeholder text",
+  "docsUrl": "https://hipsum.co",
+  "host": "hipsum.co",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

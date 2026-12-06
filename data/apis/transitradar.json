@@ -1,0 +1,20 @@
+{
+  "name": "TransitRadar",
+  "slug": "transitradar",
+  "category": "transportation",
+  "description": "Live GB train and bus departures, train positions, journey planning and a daily punctuality archive",
+  "docsUrl": "https://transitradar.co.uk/scalar/",
+  "host": "transitradar.co.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

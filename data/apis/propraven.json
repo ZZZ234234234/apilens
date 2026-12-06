@@ -1,0 +1,20 @@
+{
+  "name": "PropRaven",
+  "slug": "propraven",
+  "category": "open-data",
+  "description": "US parcel, owner and permit records for all 50 states, with an OpenAPI 3.1 spec",
+  "docsUrl": "https://propraven.com/developers",
+  "host": "propraven.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

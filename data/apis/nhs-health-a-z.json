@@ -1,0 +1,20 @@
+{
+  "name": "NHS Health A-Z",
+  "slug": "nhs-health-a-z",
+  "category": "health",
+  "description": "NHS conditions, medicines and guidance",
+  "docsUrl": "https://digital.nhs.uk/developer/api-catalogue/health-a-to-z",
+  "host": "digital.nhs.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

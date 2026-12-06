@@ -1,0 +1,20 @@
+{
+  "name": "Airtable",
+  "slug": "airtable",
+  "category": "documents-and-productivity",
+  "description": "Integrate with Airtable",
+  "docsUrl": "https://airtable.com/api",
+  "host": "airtable.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

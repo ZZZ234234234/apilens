@@ -1,0 +1,20 @@
+{
+  "name": "Allscreenshots",
+  "slug": "allscreenshots",
+  "category": "development",
+  "description": "Website screenshots and PDFs with full-page capture, dark mode and ad blocking",
+  "docsUrl": "https://allscreenshots.com",
+  "host": "allscreenshots.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

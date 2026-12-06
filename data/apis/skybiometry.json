@@ -1,0 +1,20 @@
+{
+  "name": "SkyBiometry",
+  "slug": "skybiometry",
+  "category": "machine-learning",
+  "description": "Face Detection, Face Recognition and Face Grouping",
+  "docsUrl": "https://skybiometry.com/documentation/",
+  "host": "skybiometry.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

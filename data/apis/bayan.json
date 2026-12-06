@@ -1,0 +1,31 @@
+{
+  "name": "Bayan",
+  "slug": "bayan",
+  "category": "books",
+  "description": "Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators",
+  "docsUrl": "https://bayan.alwa7i.com/api",
+  "host": "bayan.alwa7i.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://bayan.alwa7i.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://bayan.alwa7i.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:24.443Z",
+  "corsProbePath": "/api/articles",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:44:10.564Z",
+  "corsMeasuredPath": "/api/articles",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "PandaScore",
+  "slug": "pandascore",
+  "category": "games-and-comics",
+  "description": "E-sports games and results",
+  "docsUrl": "https://developers.pandascore.co/",
+  "host": "developers.pandascore.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Colorado Information Marketplace",
+  "slug": "colorado-information-marketplace",
+  "category": "government",
+  "description": "Colorado State Government Open Data",
+  "docsUrl": "https://data.colorado.gov/",
+  "host": "data.colorado.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

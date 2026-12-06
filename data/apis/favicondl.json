@@ -1,0 +1,20 @@
+{
+  "name": "Favicondl",
+  "slug": "favicondl",
+  "category": "art-and-design",
+  "description": "Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks",
+  "docsUrl": "https://favicondl.com/documentation.html",
+  "host": "favicondl.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

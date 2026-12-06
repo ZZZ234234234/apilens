@@ -1,0 +1,20 @@
+{
+  "name": "Localbitcoins",
+  "slug": "localbitcoins",
+  "category": "cryptocurrency",
+  "description": "P2P platform to buy and sell Bitcoins",
+  "docsUrl": "https://localbitcoins.com/api-docs/",
+  "host": "localbitcoins.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

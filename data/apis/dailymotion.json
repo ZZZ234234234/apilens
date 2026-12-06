@@ -1,0 +1,20 @@
+{
+  "name": "Dailymotion",
+  "slug": "dailymotion",
+  "category": "video",
+  "description": "Dailymotion Developer API",
+  "docsUrl": "https://developer.dailymotion.com/",
+  "host": "developer.dailymotion.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

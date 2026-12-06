@@ -1,0 +1,31 @@
+{
+  "name": "Cruise Itinerary",
+  "slug": "cruise-itinerary",
+  "category": "transportation",
+  "description": "Cruise sailings, day-by-day itineraries, weekly fare history, port traffic and a cruise price index",
+  "docsUrl": "https://cruise-itinerary.com/docs",
+  "host": "cruise-itinerary.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cruise-itinerary.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cruise-itinerary.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:49:42.860Z",
+  "corsProbePath": "/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:29:20.271Z",
+  "corsMeasuredPath": "/v1/status",
+  "corsScope": "documented_endpoint"
+}

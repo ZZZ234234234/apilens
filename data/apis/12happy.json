@@ -1,0 +1,20 @@
+{
+  "name": "12happy",
+  "slug": "12happy",
+  "category": "development",
+  "description": "Create uptime monitors and read incidents, uptime and response times; the free plan includes a key",
+  "docsUrl": "https://be.12hpy.com/docs/api",
+  "host": "be.12hpy.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

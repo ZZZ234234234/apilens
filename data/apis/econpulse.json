@@ -1,0 +1,20 @@
+{
+  "name": "EconPulse",
+  "slug": "econpulse",
+  "category": "finance",
+  "description": "Live economic data — CPI, PPI, energy, treasury rates, BTC premium",
+  "docsUrl": "https://econpulse.io",
+  "host": "econpulse.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

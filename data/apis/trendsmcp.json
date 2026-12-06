@@ -1,0 +1,28 @@
+{
+  "name": "TrendsMCP",
+  "slug": "trendsmcp",
+  "category": "social",
+  "description": "Live keyword trend data from Google, TikTok, YouTube, Amazon and Reddit",
+  "docsUrl": "https://www.trendsmcp.ai/docs",
+  "host": "trendsmcp.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.trendsmcp.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.trendsmcp.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:18.839Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:19.115Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

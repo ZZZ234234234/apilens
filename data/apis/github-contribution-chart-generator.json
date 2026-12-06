@@ -1,0 +1,20 @@
+{
+  "name": "GitHub Contribution Chart Generator",
+  "slug": "github-contribution-chart-generator",
+  "category": "open-source-projects",
+  "description": "Create an image of your GitHub contributions",
+  "docsUrl": "https://github-contributions.vercel.app",
+  "host": "github-contributions.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

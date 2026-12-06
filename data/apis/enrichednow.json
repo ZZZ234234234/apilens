@@ -1,0 +1,20 @@
+{
+  "name": "EnrichedNow",
+  "slug": "enrichednow",
+  "category": "development",
+  "description": "Structured JSON records from 450+ ready-made scrapers across 200+ sites",
+  "docsUrl": "https://docs.enrichednow.com",
+  "host": "docs.enrichednow.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

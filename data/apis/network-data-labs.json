@@ -1,0 +1,27 @@
+{
+  "name": "Network Data Labs",
+  "slug": "network-data-labs",
+  "category": "geocoding",
+  "description": "IP geolocation with accuracy radius, ASN, and flags for Tor exits, known VPN networks and hosting",
+  "docsUrl": "https://www.networkdatalabs.com/docs",
+  "host": "networkdatalabs.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.networkdatalabs.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.networkdatalabs.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:51.877Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

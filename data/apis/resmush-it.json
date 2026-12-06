@@ -1,0 +1,20 @@
+{
+  "name": "ReSmush.it",
+  "slug": "resmush-it",
+  "category": "photography",
+  "description": "Photo optimization",
+  "docsUrl": "https://resmush.it/api",
+  "host": "resmush.it",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

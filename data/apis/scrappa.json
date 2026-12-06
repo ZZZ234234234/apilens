@@ -1,0 +1,20 @@
+{
+  "name": "Scrappa",
+  "slug": "scrappa",
+  "category": "development",
+  "description": "Google Search, Maps, Jobs, YouTube and review site results as structured JSON",
+  "docsUrl": "https://scrappa.co/docs",
+  "host": "scrappa.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

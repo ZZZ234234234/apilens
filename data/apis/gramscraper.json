@@ -1,0 +1,20 @@
+{
+  "name": "GramScraper",
+  "slug": "gramscraper",
+  "category": "social",
+  "description": "Instagram and TikTok data API with 91 endpoints for profiles, posts, stories, reels, and comments",
+  "docsUrl": "https://gramscraper.com",
+  "host": "gramscraper.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

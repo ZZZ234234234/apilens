@@ -1,0 +1,20 @@
+{
+  "name": "The Jobs",
+  "slug": "the-jobs",
+  "category": "jobs",
+  "description": "US and Canada employer jobs, search and change feeds; 250 free records per month",
+  "docsUrl": "https://rapidapi.com/thejobsapi/api/the-jobs-api-us-canada-job-search",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

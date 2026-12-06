@@ -1,0 +1,20 @@
+{
+  "name": "OpenTiendas",
+  "slug": "opentiendas",
+  "category": "shopping",
+  "description": "Official e-commerce API and webhooks",
+  "docsUrl": "https://opentiendas.dev/redocusaurus/plugin-redoc-0.yaml",
+  "host": "opentiendas.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

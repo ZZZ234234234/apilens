@@ -1,0 +1,20 @@
+{
+  "name": "Fixer",
+  "slug": "fixer",
+  "category": "currency-exchange",
+  "description": "Exchange rates and currency conversion",
+  "docsUrl": "https://fixer.io?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+  "host": "fixer.io",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

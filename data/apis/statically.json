@@ -1,0 +1,20 @@
+{
+  "name": "Statically",
+  "slug": "statically",
+  "category": "development",
+  "description": "A free CDN for developers",
+  "docsUrl": "https://statically.io/",
+  "host": "statically.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Creative Commons Catalog",
+  "slug": "creative-commons-catalog",
+  "category": "open-source-projects",
+  "description": "Search among openly licensed and public domain works",
+  "docsUrl": "https://api.creativecommons.engineering/",
+  "host": "api.creativecommons.engineering",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.creativecommons.engineering",
+  "baseUrlSource": "derived"
+}

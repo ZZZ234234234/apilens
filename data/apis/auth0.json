@@ -1,0 +1,20 @@
+{
+  "name": "Auth0",
+  "slug": "auth0",
+  "category": "authentication-and-authorization",
+  "description": "Easy to implement, adaptable authentication and authorization platform",
+  "docsUrl": "https://auth0.com",
+  "host": "auth0.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

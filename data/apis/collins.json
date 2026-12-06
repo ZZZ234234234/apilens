@@ -1,0 +1,26 @@
+{
+  "name": "Collins",
+  "slug": "collins",
+  "category": "dictionaries",
+  "description": "Bilingual Dictionary and Thesaurus Data",
+  "docsUrl": "https://api.collinsdictionary.com/api/v1/documentation/html/",
+  "host": "api.collinsdictionary.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.collinsdictionary.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:43:32.082Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

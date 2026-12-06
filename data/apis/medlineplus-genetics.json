@@ -1,0 +1,20 @@
+{
+  "name": "MedlinePlus Genetics",
+  "slug": "medlineplus-genetics",
+  "category": "health",
+  "description": "Genetic conditions, genes, chromosomes and mtDNA data",
+  "docsUrl": "https://medlineplus.gov/about/developers/geneticsdatafilesapi/",
+  "host": "medlineplus.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

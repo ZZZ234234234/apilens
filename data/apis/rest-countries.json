@@ -1,0 +1,31 @@
+{
+  "name": "REST Countries",
+  "slug": "rest-countries",
+  "category": "geocoding",
+  "description": "Get information about countries via a RESTful API",
+  "docsUrl": "https://restcountries.com",
+  "host": "restcountries.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.restcountries.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://restcountries.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:48.932Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:01:57.470Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/countries/v5",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

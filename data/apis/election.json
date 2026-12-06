@@ -1,0 +1,20 @@
+{
+  "name": "Election",
+  "slug": "election",
+  "category": "government",
+  "description": "Source-linked U.S. election and civic records with coverage limits",
+  "docsUrl": "https://election.org/data/api",
+  "host": "election.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

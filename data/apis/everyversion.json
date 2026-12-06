@@ -1,0 +1,20 @@
+{
+  "name": "Everyversion",
+  "slug": "everyversion",
+  "category": "open-data",
+  "description": "Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256",
+  "docsUrl": "https://everyversion.net/api/",
+  "host": "everyversion.net",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

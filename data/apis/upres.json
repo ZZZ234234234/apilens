@@ -1,0 +1,20 @@
+{
+  "name": "UpRes",
+  "slug": "upres",
+  "category": "art-and-design",
+  "description": "AI image upscaling to 8K with 18 models (Real-ESRGAN, SeedVR2, AuraSR)",
+  "docsUrl": "https://upres.ai/docs/api",
+  "host": "upres.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

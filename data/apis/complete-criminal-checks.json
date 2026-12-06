@@ -1,0 +1,20 @@
+{
+  "name": "Complete Criminal Checks",
+  "slug": "complete-criminal-checks",
+  "category": "security",
+  "description": "Provides data of offenders from all U.S. States and Pureto Rico",
+  "docsUrl": "https://completecriminalchecks.com/Developers",
+  "host": "completecriminalchecks.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Pocket",
+  "slug": "pocket",
+  "category": "documents-and-productivity",
+  "description": "Bookmarking service",
+  "docsUrl": "https://getpocket.com/developer/",
+  "host": "getpocket.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:41:28.778Z"
+}

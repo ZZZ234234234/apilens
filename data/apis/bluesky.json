@@ -1,0 +1,20 @@
+{
+  "name": "Bluesky",
+  "slug": "bluesky",
+  "category": "social",
+  "description": "Decentralized social networking via the AT protocol",
+  "docsUrl": "https://docs.bsky.app/",
+  "host": "docs.bsky.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "scrapestack",
+  "slug": "scrapestack",
+  "category": "development",
+  "description": "Real-time, Scalable Proxy & Web Scraping REST API",
+  "docsUrl": "https://scrapestack.com/",
+  "host": "scrapestack.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

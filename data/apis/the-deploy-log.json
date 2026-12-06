@@ -1,0 +1,20 @@
+{
+  "name": "The Deploy Log",
+  "slug": "the-deploy-log",
+  "category": "open-data",
+  "description": "1,000+ AI deployments, each linked to the publisher's own page, JSON and CSV, CC BY 4.0",
+  "docsUrl": "https://github.com/dotcomjack/the-deploy-log",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

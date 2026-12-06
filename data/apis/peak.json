@@ -1,0 +1,20 @@
+{
+  "name": "Peak",
+  "slug": "peak",
+  "category": "development",
+  "description": "Cloudflare Turnstile and 5-second challenge solving, pay per successful solve, 1,000 free solves",
+  "docsUrl": "https://peak.fo/docs",
+  "host": "peak.fo",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

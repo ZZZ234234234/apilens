@@ -1,0 +1,20 @@
+{
+  "name": "ZipCodeAPI",
+  "slug": "zipcodeapi",
+  "category": "geocoding",
+  "description": "US zip code distance, radius and location API",
+  "docsUrl": "https://www.zipcodeapi.com",
+  "host": "zipcodeapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

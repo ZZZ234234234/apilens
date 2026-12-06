@@ -1,0 +1,31 @@
+{
+  "name": "Rendobar",
+  "slug": "rendobar",
+  "category": "video",
+  "description": "Hosted media processing over REST: transcode, caption, watermark video",
+  "docsUrl": "https://rendobar.com",
+  "host": "rendobar.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.rendobar.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://rendobar.com/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:59.813Z",
+  "corsProbePath": "/jobs",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:40:14.404Z",
+  "corsMeasuredPath": "/jobs",
+  "corsScope": "documented_endpoint"
+}

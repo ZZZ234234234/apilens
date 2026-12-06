@@ -1,0 +1,20 @@
+{
+  "name": "Code::Stats",
+  "slug": "code-stats",
+  "category": "documents-and-productivity",
+  "description": "Automatic time tracking for programmers",
+  "docsUrl": "https://codestats.net/api-docs",
+  "host": "codestats.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

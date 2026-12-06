@@ -1,0 +1,20 @@
+{
+  "name": "Product Page Extractor",
+  "slug": "product-page-extractor",
+  "category": "shopping",
+  "description": "Product name, price, currency, stock and offers from store pages via JSON-LD and OpenGraph",
+  "docsUrl": "https://rapidapi.com/MohamedBahaa/api/product-page-extractor",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

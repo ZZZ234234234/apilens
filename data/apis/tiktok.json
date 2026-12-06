@@ -1,0 +1,20 @@
+{
+  "name": "TikTok",
+  "slug": "tiktok",
+  "category": "social",
+  "description": "Fetches user info and user's video posts on TikTok platform",
+  "docsUrl": "https://developers.tiktok.com/doc/login-kit-web",
+  "host": "developers.tiktok.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

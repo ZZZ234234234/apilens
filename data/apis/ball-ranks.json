@@ -1,0 +1,28 @@
+{
+  "name": "Ball Ranks",
+  "slug": "ball-ranks",
+  "category": "sports-and-fitness",
+  "description": "NFL and NBA fantasy rankings and player projections",
+  "docsUrl": "https://ballranks.com/developers",
+  "host": "ballranks.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://ballranks.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ballranks.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:19.199Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:26.923Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

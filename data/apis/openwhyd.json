@@ -1,0 +1,20 @@
+{
+  "name": "Openwhyd",
+  "slug": "openwhyd",
+  "category": "music",
+  "description": "Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...)",
+  "docsUrl": "https://openwhyd.github.io/openwhyd/API",
+  "host": "openwhyd.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

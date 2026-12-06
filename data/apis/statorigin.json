@@ -1,0 +1,27 @@
+{
+  "name": "StatOrigin",
+  "slug": "statorigin",
+  "category": "open-data",
+  "description": "Industry statistics, each traced to its primary source with a verbatim quote, CC BY 4.0",
+  "docsUrl": "https://statorigin.org/docs/api",
+  "host": "statorigin.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://statorigin.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://statorigin.org/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:11:45.160Z",
+  "corsProbePath": "/statistics",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

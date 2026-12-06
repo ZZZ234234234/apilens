@@ -1,0 +1,20 @@
+{
+  "name": "Humble Bundle",
+  "slug": "humble-bundle",
+  "category": "games-and-comics",
+  "description": "Humble Bundle's current bundles",
+  "docsUrl": "https://rapidapi.com/Ziggoto/api/humble-bundle",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

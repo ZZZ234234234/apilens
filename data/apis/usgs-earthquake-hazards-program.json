@@ -1,0 +1,20 @@
+{
+  "name": "USGS Earthquake Hazards Program",
+  "slug": "usgs-earthquake-hazards-program",
+  "category": "science-and-math",
+  "description": "Earthquakes data real-time",
+  "docsUrl": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "host": "earthquake.usgs.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "USPTO",
+  "slug": "uspto",
+  "category": "patent",
+  "description": "USA patent api services",
+  "docsUrl": "https://www.uspto.gov/learning-and-resources/open-data-and-mobility",
+  "host": "uspto.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

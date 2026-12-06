@@ -1,0 +1,20 @@
+{
+  "name": "VocaFlare Clips",
+  "slug": "vocaflare-clips",
+  "category": "dictionaries",
+  "description": "YouTube clips where a word is spoken, with the exact second and transcript line",
+  "docsUrl": "https://clips.vocaflare.com/",
+  "host": "clips.vocaflare.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

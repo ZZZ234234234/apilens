@@ -1,0 +1,20 @@
+{
+  "name": "Freelancer",
+  "slug": "freelancer",
+  "category": "business",
+  "description": "Hire freelancers to get work done",
+  "docsUrl": "https://developers.freelancer.com",
+  "host": "developers.freelancer.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

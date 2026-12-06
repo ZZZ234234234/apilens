@@ -1,0 +1,20 @@
+{
+  "name": "1inch",
+  "slug": "1inch",
+  "category": "cryptocurrency",
+  "description": "API for querying decentralize exchange",
+  "docsUrl": "https://business.1inch.com/portal/documentation",
+  "host": "business.1inch.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Associated Press",
+  "slug": "associated-press",
+  "category": "news",
+  "description": "Search for news and metadata from Associated Press",
+  "docsUrl": "https://developer.ap.org/",
+  "host": "developer.ap.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

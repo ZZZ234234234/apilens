@@ -1,0 +1,20 @@
+{
+  "name": "PoetryDB",
+  "slug": "poetrydb",
+  "category": "books",
+  "description": "Enables you to get instant data from our vast poetry collection",
+  "docsUrl": "https://github.com/thundercomb/poetrydb#readme",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

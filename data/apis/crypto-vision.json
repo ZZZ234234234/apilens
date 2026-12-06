@@ -1,0 +1,20 @@
+{
+  "name": "Crypto Vision",
+  "slug": "crypto-vision",
+  "category": "cryptocurrency",
+  "description": "Free crypto news aggregator with market context, JSON REST and RSS",
+  "docsUrl": "https://cryptocurrency.cv/developers",
+  "host": "cryptocurrency.cv",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

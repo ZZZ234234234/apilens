@@ -1,0 +1,20 @@
+{
+  "name": "Free Dictionary",
+  "slug": "free-dictionary",
+  "category": "dictionaries",
+  "description": "Definitions, phonetics, pronunciations, parts of speech, examples, synonyms",
+  "docsUrl": "https://dictionaryapi.dev/",
+  "host": "dictionaryapi.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

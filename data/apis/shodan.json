@@ -1,0 +1,29 @@
+{
+  "name": "Shodan",
+  "slug": "shodan",
+  "category": "security",
+  "description": "Search engine for Internet connected devices",
+  "docsUrl": "https://developer.shodan.io/",
+  "host": "developer.shodan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.shodan.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.shodan.io/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:24.541Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:40:47.928Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsContentType": "text/html; charset=utf-8"
+}

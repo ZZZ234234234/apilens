@@ -1,0 +1,27 @@
+{
+  "name": "Drint",
+  "slug": "drint",
+  "category": "art-and-design",
+  "description": "3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size",
+  "docsUrl": "https://drint.io/developers",
+  "host": "drint.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://drint.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://drint.io/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:51:29.512Z",
+  "corsProbePath": "/mockups",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

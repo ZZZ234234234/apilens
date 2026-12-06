@@ -1,0 +1,20 @@
+{
+  "name": "Hyperserve",
+  "slug": "hyperserve",
+  "category": "video",
+  "description": "Video backend API: upload any format, transcode to MP4, deliver via CDN",
+  "docsUrl": "https://hyperserve.io/",
+  "host": "hyperserve.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

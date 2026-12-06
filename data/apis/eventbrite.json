@@ -1,0 +1,20 @@
+{
+  "name": "Eventbrite",
+  "slug": "eventbrite",
+  "category": "events",
+  "description": "Search public events and manage registrations on Eventbrite.",
+  "docsUrl": "https://www.eventbrite.com/platform/api/",
+  "host": "eventbrite.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

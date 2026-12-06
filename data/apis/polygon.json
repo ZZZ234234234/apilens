@@ -1,0 +1,20 @@
+{
+  "name": "Polygon",
+  "slug": "polygon",
+  "category": "finance",
+  "description": "Historical stock market data",
+  "docsUrl": "https://polygon.io/",
+  "host": "polygon.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

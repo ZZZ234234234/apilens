@@ -1,0 +1,20 @@
+{
+  "name": "SuprSend",
+  "slug": "suprsend",
+  "category": "development",
+  "description": "Multi-channel notifications: workflows, templates and preferences for email, SMS, push and in-app",
+  "docsUrl": "https://docs.suprsend.com/reference/overview",
+  "host": "docs.suprsend.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

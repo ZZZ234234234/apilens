@@ -1,0 +1,20 @@
+{
+  "name": "Cloverly",
+  "slug": "cloverly",
+  "category": "environment",
+  "description": "API calculates the impact of common carbon-intensive activities in real time",
+  "docsUrl": "https://www.cloverly.com/carbon-offset-documentation",
+  "host": "cloverly.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

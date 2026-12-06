@@ -1,0 +1,22 @@
+{
+  "name": "GraphQL Jobs",
+  "slug": "graphql-jobs",
+  "category": "jobs",
+  "description": "Jobs with GraphQL",
+  "docsUrl": "https://graphql.jobs/docs/api/",
+  "host": "graphql.jobs",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://graphql.jobs",
+  "baseUrlSource": "derived"
+}

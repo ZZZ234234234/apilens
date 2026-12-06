@@ -1,0 +1,31 @@
+{
+  "name": "Moradas",
+  "slug": "moradas",
+  "category": "geocoding",
+  "description": "Portuguese address autocomplete and 7-digit postal codes (CP7)",
+  "docsUrl": "https://moradas.dev/docs",
+  "host": "moradas.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://moradas.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://moradas.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:34.117Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:58:31.198Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

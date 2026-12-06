@@ -1,0 +1,20 @@
+{
+  "name": "Git.io",
+  "slug": "git-io",
+  "category": "url-shorteners",
+  "description": "Git.io URL shortener",
+  "docsUrl": "https://github.blog/2011-11-10-git-io-github-url-shortener/",
+  "host": "github.blog",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

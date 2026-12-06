@@ -1,0 +1,20 @@
+{
+  "name": "When is next MCU film",
+  "slug": "when-is-next-mcu-film",
+  "category": "games-and-comics",
+  "description": "Upcoming MCU film information",
+  "docsUrl": "https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

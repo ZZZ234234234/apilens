@@ -1,0 +1,20 @@
+{
+  "name": "Saidit",
+  "slug": "saidit",
+  "category": "social",
+  "description": "Open Source Reddit Clone",
+  "docsUrl": "https://www.saidit.net/dev/api",
+  "host": "saidit.net",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

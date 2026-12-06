@@ -1,0 +1,31 @@
+{
+  "name": "OpenGeocoding",
+  "slug": "opengeocoding",
+  "category": "geocoding",
+  "description": "Forward and reverse geocoding and address autocomplete on open data",
+  "docsUrl": "https://opengeocoding.com/docs",
+  "host": "opengeocoding.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.opengeocoding.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://opengeocoding.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:39.236Z",
+  "corsProbePath": "/v1/reverse",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:37:29.710Z",
+  "corsMeasuredPath": "/v1/reverse",
+  "corsScope": "documented_endpoint"
+}

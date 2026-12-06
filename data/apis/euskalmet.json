@@ -1,0 +1,20 @@
+{
+  "name": "Euskalmet",
+  "slug": "euskalmet",
+  "category": "weather",
+  "description": "Meteorological data of the Basque Country",
+  "docsUrl": "https://opendata.euskadi.eus/api-euskalmet/-/api-de-euskalmet/",
+  "host": "opendata.euskadi.eus",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

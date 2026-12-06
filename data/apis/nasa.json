@@ -1,0 +1,44 @@
+{
+  "name": "NASA",
+  "slug": "nasa",
+  "category": "science-and-math",
+  "description": "NASA data, including imagery",
+  "docsUrl": "https://api.nasa.gov",
+  "host": "api.nasa.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "Free with a key; DEMO_KEY works at 30 req/hour."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.nasa.gov",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/planetary/apod",
+      "summary": "Astronomy picture of the day"
+    },
+    {
+      "method": "GET",
+      "path": "/neo/rest/v1/feed",
+      "summary": "Near-Earth objects by date range"
+    }
+  ],
+  "tags": [
+    "space",
+    "science",
+    "imagery"
+  ],
+  "featured": true,
+  "verifiedAt": "2026-12-02",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-02T14:28:30.319Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

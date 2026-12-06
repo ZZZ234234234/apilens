@@ -1,0 +1,31 @@
+{
+  "name": "TradeDataHub",
+  "slug": "tradedatahub",
+  "category": "business",
+  "description": "U.S. contractor datasets with a free discovery API for coverage, pricing and masked previews",
+  "docsUrl": "https://www.tradedatahub.net",
+  "host": "tradedatahub.net",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.tradedatahub.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.tradedatahub.net/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:57.438Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:02.629Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/access/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

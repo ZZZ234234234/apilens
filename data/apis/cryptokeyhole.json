@@ -1,0 +1,27 @@
+{
+  "name": "CryptoKeyhole",
+  "slug": "cryptokeyhole",
+  "category": "cryptocurrency",
+  "description": "On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes",
+  "docsUrl": "https://cryptokeyhole.com/data-access/",
+  "host": "cryptokeyhole.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cryptokeyhole.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cryptokeyhole.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:50:02.049Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

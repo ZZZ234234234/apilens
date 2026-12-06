@@ -1,0 +1,20 @@
+{
+  "name": "Cohere",
+  "slug": "cohere",
+  "category": "machine-learning",
+  "description": "NLP API for text generation, embeddings, classification and summarization with a free trial tier",
+  "docsUrl": "https://docs.cohere.com/reference/about",
+  "host": "docs.cohere.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

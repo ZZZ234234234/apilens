@@ -1,0 +1,20 @@
+{
+  "name": "Gateio",
+  "slug": "gateio",
+  "category": "cryptocurrency",
+  "description": "API provides spot, margin and futures trading operations",
+  "docsUrl": "https://www.gate.io/api2",
+  "host": "gate.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

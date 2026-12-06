@@ -1,0 +1,20 @@
+{
+  "name": "Sequenzy",
+  "slug": "sequenzy",
+  "category": "email",
+  "description": "Email campaigns, subscribers and transactional email with 2,500 free emails/month",
+  "docsUrl": "https://docs.sequenzy.com",
+  "host": "docs.sequenzy.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

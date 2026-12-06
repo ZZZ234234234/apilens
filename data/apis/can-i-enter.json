@@ -1,0 +1,31 @@
+{
+  "name": "Can I enter",
+  "slug": "can-i-enter",
+  "category": "transportation",
+  "description": "Visa and entry requirements for 199 passports, cited to official sources, verified daily",
+  "docsUrl": "https://canienter.com",
+  "host": "canienter.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.canienter.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://canienter.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:06.340Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:50:14.689Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/healthz",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

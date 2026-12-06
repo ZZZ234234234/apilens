@@ -1,0 +1,20 @@
+{
+  "name": "Met Office DataHub",
+  "slug": "met-office-datahub",
+  "category": "weather",
+  "description": "UK weather forecasts and climate data",
+  "docsUrl": "https://datahub.metoffice.gov.uk/docs/",
+  "host": "datahub.metoffice.gov.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

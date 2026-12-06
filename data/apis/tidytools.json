@@ -1,0 +1,20 @@
+{
+  "name": "TidyTools",
+  "slug": "tidytools",
+  "category": "development",
+  "description": "Web page to clean Markdown and AI crawler robots.txt checks, free without a key (rate limited)",
+  "docsUrl": "https://tools.yukai.uk/llms.txt",
+  "host": "tools.yukai.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

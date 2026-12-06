@@ -1,0 +1,32 @@
+{
+  "name": "Noozra",
+  "slug": "noozra",
+  "category": "news",
+  "description": "Free news headlines from 200+ curated RSS sources",
+  "docsUrl": "https://noozra.com/api",
+  "host": "noozra.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://noozra.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://noozra.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:03:34.013Z",
+  "corsProbePath": "/api/articles",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:36:31.371Z",
+  "corsMeasuredPath": "/api/articles",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/plain; charset=utf-8"
+}

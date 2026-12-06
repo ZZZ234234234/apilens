@@ -1,0 +1,20 @@
+{
+  "name": "FIFA Ultimate Team",
+  "slug": "fifa-ultimate-team",
+  "category": "games-and-comics",
+  "description": "FIFA Ultimate Team items API",
+  "docsUrl": "https://www.easports.com/fifa/ultimate-team/api/fut/item",
+  "host": "easports.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

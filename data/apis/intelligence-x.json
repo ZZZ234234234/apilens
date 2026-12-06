@@ -1,0 +1,20 @@
+{
+  "name": "Intelligence X",
+  "slug": "intelligence-x",
+  "category": "security",
+  "description": "Perform OSINT via Intelligence X",
+  "docsUrl": "https://github.com/IntelligenceX/SDK/blob/master/Intelligence%20X%20API.pdf",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

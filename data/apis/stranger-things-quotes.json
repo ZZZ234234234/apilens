@@ -1,0 +1,20 @@
+{
+  "name": "Stranger Things Quotes",
+  "slug": "stranger-things-quotes",
+  "category": "video",
+  "description": "Returns Stranger Things quotes",
+  "docsUrl": "https://github.com/shadowoff09/strangerthings-quotes",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

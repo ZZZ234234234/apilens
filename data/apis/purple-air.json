@@ -1,0 +1,20 @@
+{
+  "name": "Purple Air",
+  "slug": "purple-air",
+  "category": "science-and-math",
+  "description": "Real Time Air Quality Monitoring",
+  "docsUrl": "https://www2.purpleair.com/",
+  "host": "www2.purpleair.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

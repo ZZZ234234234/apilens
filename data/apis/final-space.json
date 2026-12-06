@@ -1,0 +1,20 @@
+{
+  "name": "Final Space",
+  "slug": "final-space",
+  "category": "video",
+  "description": "Final Space API",
+  "docsUrl": "https://finalspaceapi.com/docs/",
+  "host": "finalspaceapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

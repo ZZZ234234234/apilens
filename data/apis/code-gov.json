@@ -1,0 +1,20 @@
+{
+  "name": "Code.gov",
+  "slug": "code-gov",
+  "category": "government",
+  "description": "The primary platform for Open Source and code sharing for the U.S. Federal Government",
+  "docsUrl": "https://code.gov",
+  "host": "code.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Sealed Rose",
+  "slug": "sealed-rose",
+  "category": "security",
+  "description": "AI media forensics and synthetic content verification for video, audio, image, and text",
+  "docsUrl": "https://sealedrose.com/verify-video",
+  "host": "sealedrose.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://sealedrose.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://sealedrose.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:10.895Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

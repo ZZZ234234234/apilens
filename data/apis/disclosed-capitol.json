@@ -1,0 +1,20 @@
+{
+  "name": "Disclosed Capitol",
+  "slug": "disclosed-capitol",
+  "category": "government",
+  "description": "US congressional & executive-branch stock trade disclosures (STOCK Act + OGE)",
+  "docsUrl": "https://www.disclosedcapitol.com/data-files/api",
+  "host": "disclosedcapitol.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

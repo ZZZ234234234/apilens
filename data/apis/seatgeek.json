@@ -1,0 +1,20 @@
+{
+  "name": "SeatGeek",
+  "slug": "seatgeek",
+  "category": "events",
+  "description": "Search events, venues and performers",
+  "docsUrl": "https://platform.seatgeek.com/",
+  "host": "platform.seatgeek.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

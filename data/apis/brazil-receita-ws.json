@@ -1,0 +1,20 @@
+{
+  "name": "Brazil Receita WS",
+  "slug": "brazil-receita-ws",
+  "category": "government",
+  "description": "Consult companies by CNPJ for Brazilian companies",
+  "docsUrl": "https://www.receitaws.com.br/",
+  "host": "receitaws.com.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

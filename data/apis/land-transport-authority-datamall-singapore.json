@@ -1,0 +1,20 @@
+{
+  "name": "Land Transport Authority DataMall, Singapore",
+  "slug": "land-transport-authority-datamall-singapore",
+  "category": "transportation",
+  "description": "Singapore transport information",
+  "docsUrl": "https://datamall.lta.gov.sg/content/dam/datamall/datasets/LTA_DataMall_API_User_Guide.pdf",
+  "host": "datamall.lta.gov.sg",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

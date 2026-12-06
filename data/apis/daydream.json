@@ -1,0 +1,24 @@
+{
+  "name": "Daydream",
+  "slug": "daydream",
+  "category": "music",
+  "description": "Make instrumental songs with five stems from a description",
+  "docsUrl": "https://gen.daydream.live/docs",
+  "host": "gen.daydream.live",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://gen.daydream.live",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://gen.daydream.live/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:43.665Z"
+}

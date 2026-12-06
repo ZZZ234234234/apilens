@@ -1,0 +1,20 @@
+{
+  "name": "Jservice",
+  "slug": "jservice",
+  "category": "games-and-comics",
+  "description": "Jeopardy Question Database",
+  "docsUrl": "http://jservice.io",
+  "host": "jservice.io",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

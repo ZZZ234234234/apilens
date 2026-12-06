@@ -1,0 +1,31 @@
+{
+  "name": "Parlay",
+  "slug": "parlay",
+  "category": "sports-and-fitness",
+  "description": "Real-time sports odds and player props from 45+ sportsbooks and sources across 90+ sports",
+  "docsUrl": "https://parlay-api.com/docs",
+  "host": "parlay-api.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://parlay-api.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://parlay-api.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:32.546Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:35.219Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/healthz",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

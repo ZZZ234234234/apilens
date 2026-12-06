@@ -1,0 +1,20 @@
+{
+  "name": "Bitly",
+  "slug": "bitly",
+  "category": "url-shorteners",
+  "description": "URL shortener and link management",
+  "docsUrl": "http://dev.bitly.com/get_started.html",
+  "host": "dev.bitly.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

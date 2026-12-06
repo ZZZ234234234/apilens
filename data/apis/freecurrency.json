@@ -1,0 +1,20 @@
+{
+  "name": "FreeCurrency",
+  "slug": "freecurrency",
+  "category": "currency-exchange",
+  "description": "Real-time and historical foreign exchange rates",
+  "docsUrl": "https://freecurrencyapi.com",
+  "host": "freecurrencyapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

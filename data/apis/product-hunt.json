@@ -1,0 +1,26 @@
+{
+  "name": "Product Hunt",
+  "slug": "product-hunt",
+  "category": "social",
+  "description": "The best new products in tech",
+  "docsUrl": "https://api.producthunt.com/v2/docs",
+  "host": "api.producthunt.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.producthunt.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:47:57.466Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

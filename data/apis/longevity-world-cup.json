@@ -1,0 +1,20 @@
+{
+  "name": "Longevity World Cup",
+  "slug": "longevity-world-cup",
+  "category": "health",
+  "description": "Public biological age competition data with biomarkers and rankings",
+  "docsUrl": "https://longevityworldcup.com/api/data/athletes",
+  "host": "longevityworldcup.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

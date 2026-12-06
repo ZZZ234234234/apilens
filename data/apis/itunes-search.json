@@ -1,0 +1,20 @@
+{
+  "name": "iTunes Search",
+  "slug": "itunes-search",
+  "category": "music",
+  "description": "Software products",
+  "docsUrl": "https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/",
+  "host": "affiliate.itunes.apple.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

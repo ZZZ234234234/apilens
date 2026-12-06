@@ -1,0 +1,27 @@
+{
+  "name": "Vergabeweiser",
+  "slug": "vergabeweiser",
+  "category": "government",
+  "description": "German public tenders and contract awards from open procurement data",
+  "docsUrl": "https://vergabeweiser.de/api",
+  "host": "vergabeweiser.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vergabeweiser.de",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vergabeweiser.de/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:15:56.375Z",
+  "corsProbePath": "/tenders",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

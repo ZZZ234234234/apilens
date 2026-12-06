@@ -1,0 +1,20 @@
+{
+  "name": "Sudoku100",
+  "slug": "sudoku100",
+  "category": "games-and-comics",
+  "description": "Free Sudoku puzzle generation and embedding with images, solver links and interactive games",
+  "docsUrl": "https://www.sudoku100.com/api",
+  "host": "sudoku100.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

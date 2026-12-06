@@ -1,0 +1,32 @@
+{
+  "name": "Social Casino Index",
+  "slug": "social-casino-index",
+  "category": "games-and-comics",
+  "description": "Daily-checked US social casino toplist: signup bonuses, payout times, minimums, sources",
+  "docsUrl": "https://socialcasinoindex.com/data/",
+  "host": "socialcasinoindex.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://socialcasinoindex.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://socialcasinoindex.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:49.792Z",
+  "corsProbePath": "/api/toplist.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:41:20.793Z",
+  "corsMeasuredPath": "/api/toplist.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

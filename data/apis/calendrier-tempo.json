@@ -1,0 +1,31 @@
+{
+  "name": "Calendrier Tempo",
+  "slug": "calendrier-tempo",
+  "category": "environment",
+  "description": "French EDF Tempo tariff: today's and tomorrow's colour, kWh prices and 15-day colour forecasts",
+  "docsUrl": "https://www.calendrier-tempo.fr/api-tempo",
+  "host": "calendrier-tempo.fr",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.calendrier-tempo.fr",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.calendrier-tempo.fr/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:04.970Z",
+  "corsProbePath": "/api/today",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:44:39.516Z",
+  "corsMeasuredPath": "/api/today",
+  "corsScope": "documented_endpoint"
+}

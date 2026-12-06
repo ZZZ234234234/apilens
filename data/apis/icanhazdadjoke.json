@@ -1,0 +1,20 @@
+{
+  "name": "icanhazdadjoke",
+  "slug": "icanhazdadjoke",
+  "category": "personality",
+  "description": "The largest selection of dad jokes on the internet",
+  "docsUrl": "https://icanhazdadjoke.com/api",
+  "host": "icanhazdadjoke.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "DistrictAPI",
+  "slug": "districtapi",
+  "category": "government",
+  "description": "US school districts and schools by address, with enrollment and boundaries",
+  "docsUrl": "https://districtapi.dev/docs",
+  "host": "districtapi.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

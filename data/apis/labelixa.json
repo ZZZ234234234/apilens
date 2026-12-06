@@ -1,0 +1,20 @@
+{
+  "name": "Labelixa",
+  "slug": "labelixa",
+  "category": "development",
+  "description": "Render, validate and generate Zebra ZPL label barcodes as PNG/PDF",
+  "docsUrl": "https://labelixa.com/docs/api",
+  "host": "labelixa.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tiny Plates",
+  "slug": "tiny-plates",
+  "category": "food-and-drink",
+  "description": "Structured recipes, semantic search, serving adjustments and shopping lists",
+  "docsUrl": "https://www.tinyplates.dev/docs",
+  "host": "tinyplates.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

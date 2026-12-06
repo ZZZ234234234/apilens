@@ -1,0 +1,31 @@
+{
+  "name": "Static Radio",
+  "slug": "static-radio",
+  "category": "music",
+  "description": "Live schedule and listener counts for nine radio stations of independent podcasts",
+  "docsUrl": "https://staticradio.app/developers",
+  "host": "staticradio.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://staticradio.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://staticradio.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:55.109Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:03.184Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/schedule-wear.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

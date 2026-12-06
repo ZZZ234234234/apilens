@@ -1,0 +1,20 @@
+{
+  "name": "Covid Tracking Project",
+  "slug": "covid-tracking-project",
+  "category": "health",
+  "description": "Covid-19 data for the US",
+  "docsUrl": "https://covidtracking.com/data/api/version-2",
+  "host": "covidtracking.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

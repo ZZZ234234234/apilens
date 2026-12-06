@@ -1,0 +1,26 @@
+{
+  "name": "CTS",
+  "slug": "cts",
+  "category": "transportation",
+  "description": "CTS Realtime API",
+  "docsUrl": "https://api.cts-strasbourg.eu/",
+  "host": "api.cts-strasbourg.eu",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.cts-strasbourg.eu",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:06.059Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

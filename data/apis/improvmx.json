@@ -1,0 +1,20 @@
+{
+  "name": "ImprovMX",
+  "slug": "improvmx",
+  "category": "email",
+  "description": "API for free email forwarding service",
+  "docsUrl": "https://improvmx.com/api",
+  "host": "improvmx.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

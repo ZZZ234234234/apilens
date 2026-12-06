@@ -1,0 +1,20 @@
+{
+  "name": "Revolt",
+  "slug": "revolt",
+  "category": "social",
+  "description": "Revolt open source Discord alternative",
+  "docsUrl": "https://developers.revolt.chat/",
+  "host": "developers.revolt.chat",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

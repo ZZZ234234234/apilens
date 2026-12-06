@@ -1,0 +1,32 @@
+{
+  "name": "Verifyum",
+  "slug": "verifyum",
+  "category": "blockchain",
+  "description": "File timestamp proofs anchored on Solana from a locally computed commitment, no file upload",
+  "docsUrl": "https://verifyum.com/agents",
+  "host": "verifyum.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.verifyum.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://verifyum.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:06.219Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:02:48.395Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsContentType": "application/json; charset=utf-8"
+}

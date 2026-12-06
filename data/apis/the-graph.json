@@ -1,0 +1,20 @@
+{
+  "name": "The Graph",
+  "slug": "the-graph",
+  "category": "blockchain",
+  "description": "Indexing protocol for querying networks like Ethereum with GraphQL",
+  "docsUrl": "https://thegraph.com",
+  "host": "thegraph.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

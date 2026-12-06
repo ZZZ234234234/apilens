@@ -1,0 +1,27 @@
+{
+  "name": "BookRank",
+  "slug": "bookrank",
+  "category": "books",
+  "description": "Book rankings from open reader ratings: books, series, reading orders and authors",
+  "docsUrl": "https://openbookrank.com/en/open-data",
+  "host": "openbookrank.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://openbookrank.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://openbookrank.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:46:38.688Z",
+  "corsProbePath": "/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

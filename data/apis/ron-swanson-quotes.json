@@ -1,0 +1,20 @@
+{
+  "name": "Ron Swanson Quotes",
+  "slug": "ron-swanson-quotes",
+  "category": "video",
+  "description": "Television",
+  "docsUrl": "https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

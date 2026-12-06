@@ -1,0 +1,20 @@
+{
+  "name": "Application Environment Verification",
+  "slug": "application-environment-verification",
+  "category": "security",
+  "description": "Android library and API to verify the safety of user devices, detect rooted devices and other risks",
+  "docsUrl": "https://github.com/fingerprintjs/aev",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

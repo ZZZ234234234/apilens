@@ -1,0 +1,24 @@
+{
+  "name": "Shareglint",
+  "slug": "shareglint",
+  "category": "development",
+  "description": "Open Graph and social images from HTML/CSS templates, page screenshots, GIF and MP4; free tier",
+  "docsUrl": "https://shareglint.com/en/docs",
+  "host": "shareglint.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://shareglint.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://shareglint.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:17.145Z"
+}

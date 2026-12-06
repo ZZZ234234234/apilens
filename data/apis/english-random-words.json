@@ -1,0 +1,20 @@
+{
+  "name": "English Random Words",
+  "slug": "english-random-words",
+  "category": "test-data",
+  "description": "Generate English Random Words with Pronunciation",
+  "docsUrl": "https://random-words-api.vercel.app/word",
+  "host": "random-words-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

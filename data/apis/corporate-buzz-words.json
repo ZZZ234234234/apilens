@@ -1,0 +1,20 @@
+{
+  "name": "Corporate Buzz Words",
+  "slug": "corporate-buzz-words",
+  "category": "entertainment",
+  "description": "REST API for Corporate Buzz Words",
+  "docsUrl": "https://github.com/sameerkumar18/corporate-bs-generator-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

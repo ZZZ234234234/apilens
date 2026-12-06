@@ -1,0 +1,31 @@
+{
+  "name": "Open VSX",
+  "slug": "open-vsx",
+  "category": "development",
+  "description": "Search and access VS Code extensions from the Open VSX registry",
+  "docsUrl": "https://open-vsx.org/",
+  "host": "open-vsx.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://open-vsx.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://open-vsx.org/v3/api-docs",
+  "baseUrlCheckedAt": "2026-12-06T04:40:08.865Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:05.427Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/version",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

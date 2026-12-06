@@ -1,0 +1,22 @@
+{
+  "name": "Funding Signals",
+  "slug": "funding-signals",
+  "category": "business",
+  "description": "Companies that just raised funding, scored as sales leads, from public SEC filings",
+  "docsUrl": "https://fundingsignals.net/docs",
+  "host": "fundingsignals.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:19:08.744Z"
+}

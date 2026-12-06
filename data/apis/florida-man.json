@@ -1,0 +1,20 @@
+{
+  "name": "Florida Man",
+  "slug": "florida-man",
+  "category": "news",
+  "description": "Static JSON dataset of 10,000+ Florida Man headlines by date",
+  "docsUrl": "https://github.com/juliayxhuang/florida-man-api#readme",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

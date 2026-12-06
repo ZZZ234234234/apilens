@@ -1,0 +1,20 @@
+{
+  "name": "daily.dev",
+  "slug": "daily-dev",
+  "category": "news",
+  "description": "Developer news feeds, posts, bookmarks, tags and search from daily.dev",
+  "docsUrl": "https://docs.daily.dev/public-api/",
+  "host": "docs.daily.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

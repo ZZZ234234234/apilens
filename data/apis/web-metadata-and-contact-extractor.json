@@ -1,0 +1,20 @@
+{
+  "name": "Web Metadata & Contact Extractor",
+  "slug": "web-metadata-and-contact-extractor",
+  "category": "development",
+  "description": "Extract SEO metadata, contact emails, social links, and tech stack (<200ms)",
+  "docsUrl": "https://rapidapi.com/josejuanjocoding/api/web-metadata-and-contact-extractor",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

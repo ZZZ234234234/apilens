@@ -1,0 +1,20 @@
+{
+  "name": "Lucyd",
+  "slug": "lucyd",
+  "category": "cryptocurrency",
+  "description": "Bitcoin Up/Down prediction markets on testnet: markets, trades, positions, order books",
+  "docsUrl": "https://lucyd.trade/api-docs",
+  "host": "lucyd.trade",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

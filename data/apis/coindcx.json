@@ -1,0 +1,20 @@
+{
+  "name": "CoinDCX",
+  "slug": "coindcx",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrency Trading Platform",
+  "docsUrl": "https://docs.coindcx.com/",
+  "host": "docs.coindcx.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

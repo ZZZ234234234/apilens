@@ -1,0 +1,31 @@
+{
+  "name": "Namedesk",
+  "slug": "namedesk",
+  "category": "open-data",
+  "description": "Domain name registration statistics by TLD, registry and registrar",
+  "docsUrl": "https://namedesk.app/docs/api/stats",
+  "host": "namedesk.app",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.namedesk.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://namedesk.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:38.317Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:59:14.537Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/wallet",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

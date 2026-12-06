@@ -1,0 +1,20 @@
+{
+  "name": "LeadMerlin",
+  "slug": "leadmerlin",
+  "category": "business",
+  "description": "Local business leads from Google Maps with owner names, checked emails and website tech stack",
+  "docsUrl": "https://leadmerlin.com/docs/",
+  "host": "leadmerlin.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

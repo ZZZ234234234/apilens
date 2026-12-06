@@ -1,0 +1,20 @@
+{
+  "name": "RandomDog",
+  "slug": "randomdog",
+  "category": "animals",
+  "description": "Random pictures of dogs",
+  "docsUrl": "https://random.dog/woof.json",
+  "host": "random.dog",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

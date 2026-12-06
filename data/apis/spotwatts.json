@@ -1,0 +1,27 @@
+{
+  "name": "Spotwatts",
+  "slug": "spotwatts",
+  "category": "environment",
+  "description": "Nordic and Baltic day-ahead electricity prices, 15-minute and hourly, with VAT, for 15 price areas",
+  "docsUrl": "https://spotwatts.com/en/api",
+  "host": "spotwatts.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://spotwatts.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://spotwatts.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:11:24.839Z",
+  "corsProbePath": "/zones.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

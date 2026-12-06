@@ -1,0 +1,20 @@
+{
+  "name": "Yandex.Weather",
+  "slug": "yandex-weather",
+  "category": "weather",
+  "description": "Assesses weather condition in specific locations",
+  "docsUrl": "https://yandex.com/dev/weather/",
+  "host": "yandex.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

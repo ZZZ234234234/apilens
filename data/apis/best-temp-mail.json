@@ -1,0 +1,20 @@
+{
+  "name": "Best Temp Mail",
+  "slug": "best-temp-mail",
+  "category": "email",
+  "description": "Disposable inboxes for automated email testing, with OTP extraction",
+  "docsUrl": "https://best-tempmail.com/api",
+  "host": "best-tempmail.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

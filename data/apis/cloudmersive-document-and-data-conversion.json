@@ -1,0 +1,20 @@
+{
+  "name": "Cloudmersive Document and Data Conversion",
+  "slug": "cloudmersive-document-and-data-conversion",
+  "category": "documents-and-productivity",
+  "description": "HTML/URL to PDF/PNG, Office documents to PDF, image conversion",
+  "docsUrl": "https://cloudmersive.com/convert-api",
+  "host": "cloudmersive.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "xfetch",
+  "slug": "xfetch",
+  "category": "social",
+  "description": "Read API for X/Twitter search, profiles, tweets, and social graph",
+  "docsUrl": "https://xfetch.io",
+  "host": "xfetch.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.xfetch.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://xfetch.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:54.119Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:06:24.022Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/trends",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

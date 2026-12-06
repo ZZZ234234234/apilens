@@ -1,0 +1,20 @@
+{
+  "name": "World Time & Weather",
+  "slug": "world-time-and-weather",
+  "category": "weather",
+  "description": "Current weather, local time, UTC offset and DST rules for 400 cities as static JSON",
+  "docsUrl": "https://worldtimeweather.com/api.html",
+  "host": "worldtimeweather.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

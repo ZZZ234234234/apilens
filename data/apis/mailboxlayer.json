@@ -1,0 +1,20 @@
+{
+  "name": "mailboxlayer",
+  "slug": "mailboxlayer",
+  "category": "email",
+  "description": "Email address validation",
+  "docsUrl": "https://mailboxlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+  "host": "mailboxlayer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

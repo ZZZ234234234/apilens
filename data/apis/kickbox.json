@@ -1,0 +1,20 @@
+{
+  "name": "Kickbox",
+  "slug": "kickbox",
+  "category": "email",
+  "description": "Email verification API",
+  "docsUrl": "https://open.kickbox.com/",
+  "host": "open.kickbox.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

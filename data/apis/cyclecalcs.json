@@ -1,0 +1,20 @@
+{
+  "name": "CycleCalcs",
+  "slug": "cyclecalcs",
+  "category": "science-and-math",
+  "description": "Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons",
+  "docsUrl": "https://www.cyclecalcs.com/api.html",
+  "host": "cyclecalcs.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

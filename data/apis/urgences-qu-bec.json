@@ -1,0 +1,20 @@
+{
+  "name": "Urgences Québec",
+  "slug": "urgences-qu-bec",
+  "category": "health",
+  "description": "Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada",
+  "docsUrl": "https://sante.handled.tools/api",
+  "host": "sante.handled.tools",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

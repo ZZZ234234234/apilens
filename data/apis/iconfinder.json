@@ -1,0 +1,20 @@
+{
+  "name": "Iconfinder",
+  "slug": "iconfinder",
+  "category": "art-and-design",
+  "description": "Search and download icons by keyword, style and license.",
+  "docsUrl": "https://developer.iconfinder.com",
+  "host": "developer.iconfinder.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

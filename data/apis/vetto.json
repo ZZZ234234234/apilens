@@ -1,0 +1,28 @@
+{
+  "name": "Vetto",
+  "slug": "vetto",
+  "category": "email",
+  "description": "Check email domains in bulk for disposable providers and dead domains, no key needed",
+  "docsUrl": "https://usevetto.com/docs#domain-lookup",
+  "host": "usevetto.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://usevetto.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://usevetto.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:07.588Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:55.513Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

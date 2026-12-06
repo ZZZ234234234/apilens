@@ -1,0 +1,20 @@
+{
+  "name": "Artificial Intelligence Jobs",
+  "slug": "artificial-intelligence-jobs",
+  "category": "jobs",
+  "description": "Live AI/ML job listings from 260+ companies' own career pages, with salary, location, remote and seniority filters",
+  "docsUrl": "https://artificialintelligencejobs.co/developers",
+  "host": "artificialintelligencejobs.co",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

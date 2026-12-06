@@ -1,0 +1,20 @@
+{
+  "name": "ContaCLT",
+  "slug": "contaclt",
+  "category": "government",
+  "description": "Brazilian payroll and labor calculations: net salary, INSS, IRRF, unemployment insurance",
+  "docsUrl": "https://contaclt.com/dados/api/",
+  "host": "contaclt.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

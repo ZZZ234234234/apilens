@@ -1,0 +1,31 @@
+{
+  "name": "Touchline Wire",
+  "slug": "touchline-wire",
+  "category": "sports-and-fitness",
+  "description": "Premier League predicted starting lineups, tactics, injuries, and standings",
+  "docsUrl": "https://touchlinewire.com/docs",
+  "host": "touchlinewire.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://touchlinewire.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://touchlinewire.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:52.949Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:01.387Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/table",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

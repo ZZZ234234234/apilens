@@ -1,0 +1,20 @@
+{
+  "name": "Talordata",
+  "slug": "talordata",
+  "category": "development",
+  "description": "SERP data from major search engines with a free trial",
+  "docsUrl": "https://docs.talordata.com/",
+  "host": "docs.talordata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "EU ETF Check",
+  "slug": "eu-etf-check",
+  "category": "finance",
+  "description": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+  "docsUrl": "https://api.ucitsfinder.com/",
+  "host": "api.ucitsfinder.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ucitsfinder.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:29.621Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

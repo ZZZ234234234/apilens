@@ -1,0 +1,20 @@
+{
+  "name": "DescriptorAPI",
+  "slug": "descriptorapi",
+  "category": "finance",
+  "description": "Turn raw card statement lines into clean merchant data, Arabic script included",
+  "docsUrl": "https://descriptorapi.com/docs",
+  "host": "descriptorapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "openAFRICA",
+  "slug": "openafrica",
+  "category": "open-data",
+  "description": "Large datasets repository of African open data",
+  "docsUrl": "https://africaopendata.org/",
+  "host": "africaopendata.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

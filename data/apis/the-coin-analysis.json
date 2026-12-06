@@ -1,0 +1,20 @@
+{
+  "name": "The Coin Analysis",
+  "slug": "the-coin-analysis",
+  "category": "cryptocurrency",
+  "description": "Live and historical cryptocurrency prices, market caps, volatility and drawdown",
+  "docsUrl": "https://www.thecoinanalysis.com/developers",
+  "host": "thecoinanalysis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

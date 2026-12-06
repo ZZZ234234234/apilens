@@ -1,0 +1,20 @@
+{
+  "name": "ConnectMeGuru",
+  "slug": "connectmeguru",
+  "category": "transportation",
+  "description": "Search and purchase prepaid travel eSIM data plans across 190+ countries",
+  "docsUrl": "https://www.connectmeguru.com/api/mcp",
+  "host": "connectmeguru.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

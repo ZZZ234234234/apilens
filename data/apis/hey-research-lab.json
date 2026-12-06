@@ -1,0 +1,31 @@
+{
+  "name": "HEY Research Lab",
+  "slug": "hey-research-lab",
+  "category": "blockchain",
+  "description": "Builder activity for Robinhood Chain tokens and projects: who is shipping, each ship with its source",
+  "docsUrl": "https://heyresearch.xyz/developers",
+  "host": "heyresearch.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://heyresearch.xyz",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://heyresearch.xyz/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:56:37.217Z",
+  "corsProbePath": "/api/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:32:29.885Z",
+  "corsMeasuredPath": "/api/status",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "FDA Import Alert Screening",
+  "slug": "fda-import-alert-screening",
+  "category": "government",
+  "description": "Screen firm names against FDA Import Alert Red, Yellow and Green Lists",
+  "docsUrl": "https://aerviklabs.com/apis/fda-import-alerts/",
+  "host": "aerviklabs.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

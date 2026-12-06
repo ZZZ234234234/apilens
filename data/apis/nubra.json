@@ -1,0 +1,20 @@
+{
+  "name": "Nubra",
+  "slug": "nubra",
+  "category": "finance",
+  "description": "Indian broker API: orders, quotes, historical data, option chains with Greeks and live feeds",
+  "docsUrl": "https://nubra.io/products/api/docs/",
+  "host": "nubra.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

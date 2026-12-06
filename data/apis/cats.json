@@ -1,0 +1,20 @@
+{
+  "name": "Cats",
+  "slug": "cats",
+  "category": "animals",
+  "description": "Pictures of cats from Tumblr",
+  "docsUrl": "https://docs.thecatapi.com/",
+  "host": "docs.thecatapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

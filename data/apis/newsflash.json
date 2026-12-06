@@ -1,0 +1,20 @@
+{
+  "name": "Newsflash",
+  "slug": "newsflash",
+  "category": "news",
+  "description": "Deduplicated news events from 260+ sources with corroboration/confidence scores for AI agents",
+  "docsUrl": "https://newsflash.sh/docs",
+  "host": "newsflash.sh",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

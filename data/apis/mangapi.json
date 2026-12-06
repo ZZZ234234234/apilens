@@ -1,0 +1,20 @@
+{
+  "name": "Mangapi",
+  "slug": "mangapi",
+  "category": "anime",
+  "description": "Translate manga pages from one language to another",
+  "docsUrl": "https://rapidapi.com/pierre.carcellermeunier/api/mangapi3/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

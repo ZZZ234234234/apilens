@@ -1,0 +1,20 @@
+{
+  "name": "Ironfang Render",
+  "slug": "ironfang-render",
+  "category": "development",
+  "description": "Screenshots, PDFs, dynamic images, QR codes and video from URLs or HTML",
+  "docsUrl": "https://ironfang.com/render/docs",
+  "host": "ironfang.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

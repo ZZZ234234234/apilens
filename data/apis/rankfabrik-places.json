@@ -1,0 +1,20 @@
+{
+  "name": "RankFabrik Places",
+  "slug": "rankfabrik-places",
+  "category": "business",
+  "description": "Search businesses and points of interest by city, deduplicated with a coverage report",
+  "docsUrl": "https://rankfabrik.com/produits/etablissements",
+  "host": "rankfabrik.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

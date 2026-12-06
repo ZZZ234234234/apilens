@@ -1,0 +1,20 @@
+{
+  "name": "UUID Generator",
+  "slug": "uuid-generator",
+  "category": "test-data",
+  "description": "Generate UUIDs",
+  "docsUrl": "https://www.uuidtools.com/docs",
+  "host": "uuidtools.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

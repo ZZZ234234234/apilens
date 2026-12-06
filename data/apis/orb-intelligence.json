@@ -1,0 +1,22 @@
+{
+  "name": "ORB Intelligence",
+  "slug": "orb-intelligence",
+  "category": "business",
+  "description": "Company lookup",
+  "docsUrl": "https://api.orb-intelligence.com/docs/",
+  "host": "api.orb-intelligence.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.orb-intelligence.com",
+  "baseUrlSource": "derived"
+}

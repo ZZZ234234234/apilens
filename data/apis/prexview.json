@@ -1,0 +1,20 @@
+{
+  "name": "PrexView",
+  "slug": "prexview",
+  "category": "documents-and-productivity",
+  "description": "Data from XML or JSON to PDF, HTML or Image",
+  "docsUrl": "https://prexview.com",
+  "host": "prexview.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

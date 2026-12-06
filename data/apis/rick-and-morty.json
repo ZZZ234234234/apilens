@@ -1,0 +1,20 @@
+{
+  "name": "Rick and Morty",
+  "slug": "rick-and-morty",
+  "category": "games-and-comics",
+  "description": "All the Rick and Morty information, including images",
+  "docsUrl": "https://rickandmortyapi.com",
+  "host": "rickandmortyapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

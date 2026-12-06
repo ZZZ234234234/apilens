@@ -1,0 +1,20 @@
+{
+  "name": "Tanvo",
+  "slug": "tanvo",
+  "category": "machine-learning",
+  "description": "Image, video and song generation on 30 AI models (Nano Banana, Kling, Veo, Suno), with a free tier",
+  "docsUrl": "https://tanvo.ai/developers/api",
+  "host": "tanvo.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

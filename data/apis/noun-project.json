@@ -1,0 +1,26 @@
+{
+  "name": "Noun Project",
+  "slug": "noun-project",
+  "category": "art-and-design",
+  "description": "Search a large library of community-made icons, with attribution rules per icon.",
+  "docsUrl": "http://api.thenounproject.com/index.html",
+  "host": "api.thenounproject.com",
+  "auth": "oauth",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.thenounproject.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:50.580Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

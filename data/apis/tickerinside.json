@@ -1,0 +1,27 @@
+{
+  "name": "TickerInside",
+  "slug": "tickerinside",
+  "category": "finance",
+  "description": "Holdings of every US ETF, which ETFs hold a stock, and overlap between funds, each dated",
+  "docsUrl": "https://tickerinside.com/api/",
+  "host": "tickerinside.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tickerinside.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tickerinside.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:13:20.786Z",
+  "corsProbePath": "/status.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NovaDax",
+  "slug": "novadax",
+  "category": "cryptocurrency",
+  "description": "NovaDAX API to access all market data, trading management endpoints",
+  "docsUrl": "https://doc.novadax.com/en-US/#introduction",
+  "host": "doc.novadax.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

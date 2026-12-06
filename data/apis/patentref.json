@@ -1,0 +1,31 @@
+{
+  "name": "PatentRef",
+  "slug": "patentref",
+  "category": "patent",
+  "description": "PatentsView-compatible API for US patent grants since 1976: claims, citations, CPC, fee status",
+  "docsUrl": "https://patentref.io/docs/?utm_source=publicapis",
+  "host": "patentref.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://patentref.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://patentref.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:36.237Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:36.305Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/meta/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

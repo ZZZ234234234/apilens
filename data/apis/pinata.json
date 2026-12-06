@@ -1,0 +1,20 @@
+{
+  "name": "Pinata",
+  "slug": "pinata",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "IPFS Pinning Services API",
+  "docsUrl": "https://docs.pinata.cloud/",
+  "host": "docs.pinata.cloud",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

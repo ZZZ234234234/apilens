@@ -1,0 +1,20 @@
+{
+  "name": "Football Charts",
+  "slug": "football-charts",
+  "category": "sports-and-fitness",
+  "description": "Tables, results, model probabilities and Monte Carlo season projections for 93 leagues",
+  "docsUrl": "https://www.football-charts.com/developers",
+  "host": "football-charts.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

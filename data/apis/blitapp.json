@@ -1,0 +1,20 @@
+{
+  "name": "Blitapp",
+  "slug": "blitapp",
+  "category": "development",
+  "description": "Schedule screenshots of web pages and sync them to your cloud",
+  "docsUrl": "https://blitapp.com/api/",
+  "host": "blitapp.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

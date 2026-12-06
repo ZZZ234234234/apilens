@@ -1,0 +1,20 @@
+{
+  "name": "Probative Legal Marketing Data",
+  "slug": "probative-legal-marketing-data",
+  "category": "government",
+  "description": "US lawyer advertising rules, court filings, fees and legal-market statistics, sourced, with DOIs",
+  "docsUrl": "https://probativegrowth.com/resources/rules-api/",
+  "host": "probativegrowth.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

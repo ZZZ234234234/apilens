@@ -1,0 +1,27 @@
+{
+  "name": "CoinXview",
+  "slug": "coinxview",
+  "category": "cryptocurrency",
+  "description": "Real-time crypto prices aggregated from 22 exchanges, OHLC, market stats, Fear & Greed",
+  "docsUrl": "https://coinxview.com/en/api-mien-phi",
+  "host": "coinxview.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://coinxview.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://coinxview.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:56.113Z",
+  "corsProbePath": "/coins",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

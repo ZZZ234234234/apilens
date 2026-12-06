@@ -1,0 +1,20 @@
+{
+  "name": "SeedFinder",
+  "slug": "seedfinder",
+  "category": "games-and-comics",
+  "description": "Minecraft Bedrock structures prediction",
+  "docsUrl": "https://mineseedfinder.vercel.app/seedfinder",
+  "host": "mineseedfinder.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

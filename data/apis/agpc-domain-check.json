@@ -1,0 +1,20 @@
+{
+  "name": "AGPC Domain Check",
+  "slug": "agpc-domain-check",
+  "category": "email",
+  "description": "Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report",
+  "docsUrl": "https://guild.tradeuniquecapital.com/api",
+  "host": "guild.tradeuniquecapital.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

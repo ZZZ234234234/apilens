@@ -1,0 +1,20 @@
+{
+  "name": "Cross Universe",
+  "slug": "cross-universe",
+  "category": "games-and-comics",
+  "description": "Cross Universe Card Data",
+  "docsUrl": "https://crossuniverse.psychpsyo.com/apiDocs.html",
+  "host": "crossuniverse.psychpsyo.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

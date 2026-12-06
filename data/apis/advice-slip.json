@@ -1,0 +1,26 @@
+{
+  "name": "Advice Slip",
+  "slug": "advice-slip",
+  "category": "personality",
+  "description": "Generate random advice slips",
+  "docsUrl": "http://api.adviceslip.com/",
+  "host": "api.adviceslip.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.adviceslip.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:41:22.385Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "PostLake",
+  "slug": "postlake",
+  "category": "social",
+  "description": "One API to publish, schedule, and read analytics across every major social network",
+  "docsUrl": "https://postlake.dev/docs/",
+  "host": "postlake.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.postlake.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://postlake.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:02.459Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:59.597Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/notifications",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

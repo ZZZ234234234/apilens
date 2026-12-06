@@ -1,0 +1,20 @@
+{
+  "name": "Wealthnow",
+  "slug": "wealthnow",
+  "category": "finance",
+  "description": "Real-time and historical stock and crypto prices, fundamentals, SEC filings, insider and 13F data",
+  "docsUrl": "https://app.wealthnow.io/docs/introduction",
+  "host": "app.wealthnow.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

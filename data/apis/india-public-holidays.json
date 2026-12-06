@@ -1,0 +1,20 @@
+{
+  "name": "India Public Holidays",
+  "slug": "india-public-holidays",
+  "category": "calendar",
+  "description": "Official Indian public holidays for the Central government and 36 states/UTs",
+  "docsUrl": "https://calendar-api-web.vercel.app/docs",
+  "host": "calendar-api-web.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

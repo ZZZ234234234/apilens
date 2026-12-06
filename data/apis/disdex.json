@@ -1,0 +1,20 @@
+{
+  "name": "disdex",
+  "slug": "disdex",
+  "category": "social",
+  "description": "Search public Discord servers by name, language, guild tag and size, with member history",
+  "docsUrl": "https://disdex.io/api",
+  "host": "disdex.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

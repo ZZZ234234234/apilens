@@ -1,0 +1,20 @@
+{
+  "name": "Userstack",
+  "slug": "userstack",
+  "category": "development",
+  "description": "Secure User-Agent String Lookup JSON API",
+  "docsUrl": "https://userstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+  "host": "userstack.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

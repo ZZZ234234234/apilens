@@ -1,0 +1,32 @@
+{
+  "name": "NORTH7 Agent",
+  "slug": "north7-agent",
+  "category": "finance",
+  "description": "Trading signals, market analysis and geopolitical intelligence",
+  "docsUrl": "https://north7.ai/v1/docs",
+  "host": "north7.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://north7.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://north7.ai/swagger.json",
+  "baseUrlCheckedAt": "2026-12-06T04:39:07.885Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:52:43.187Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/plain; charset=utf-8"
+}

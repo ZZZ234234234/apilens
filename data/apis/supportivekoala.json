@@ -1,0 +1,20 @@
+{
+  "name": "Supportivekoala",
+  "slug": "supportivekoala",
+  "category": "development",
+  "description": "Autogenerate images with template",
+  "docsUrl": "https://developers.supportivekoala.com/",
+  "host": "developers.supportivekoala.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

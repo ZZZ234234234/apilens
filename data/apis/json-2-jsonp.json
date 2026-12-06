@@ -1,0 +1,20 @@
+{
+  "name": "JSON 2 JSONP",
+  "slug": "json-2-jsonp",
+  "category": "development",
+  "description": "Convert JSON to JSONP (on-the-fly) for easy cross-domain data requests using client-side JavaScript",
+  "docsUrl": "https://json2jsonp.com/",
+  "host": "json2jsonp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

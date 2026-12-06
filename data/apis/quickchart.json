@@ -1,0 +1,32 @@
+{
+  "name": "QuickChart",
+  "slug": "quickchart",
+  "category": "development",
+  "description": "Generate chart and graph images",
+  "docsUrl": "https://quickchart.io/",
+  "host": "quickchart.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://quickchart.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://quickchart.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:19.788Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:17.221Z",
+  "corsMeasuredPath": "/chart",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/chart",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsContentType": "text/html; charset=utf-8"
+}

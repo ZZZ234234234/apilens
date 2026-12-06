@@ -1,0 +1,20 @@
+{
+  "name": "Google Fonts",
+  "slug": "google-fonts",
+  "category": "development",
+  "description": "Metadata for all families served by Google Fonts",
+  "docsUrl": "https://developers.google.com/fonts/docs/developer_api",
+  "host": "developers.google.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

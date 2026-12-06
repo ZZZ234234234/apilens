@@ -1,0 +1,20 @@
+{
+  "name": "Worth the Rip",
+  "slug": "worth-the-rip",
+  "category": "games-and-comics",
+  "description": "Sealed trading-card product prices and expected value across 10 TCGs, refreshed every 2 hours",
+  "docsUrl": "https://worththerip.com/api/",
+  "host": "worththerip.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

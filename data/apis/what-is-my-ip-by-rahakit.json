@@ -1,0 +1,20 @@
+{
+  "name": "What Is My IP by RahaKit",
+  "slug": "what-is-my-ip-by-rahakit",
+  "category": "development",
+  "description": "Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON",
+  "docsUrl": "https://rahakit.com/what-is-my-ip/",
+  "host": "rahakit.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

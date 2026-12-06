@@ -1,0 +1,20 @@
+{
+  "name": "Merriam-Webster",
+  "slug": "merriam-webster",
+  "category": "dictionaries",
+  "description": "Dictionary and Thesaurus Data",
+  "docsUrl": "https://dictionaryapi.com/",
+  "host": "dictionaryapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

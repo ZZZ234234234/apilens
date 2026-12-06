@@ -1,0 +1,27 @@
+{
+  "name": "Edgepedia",
+  "slug": "edgepedia",
+  "category": "open-data",
+  "description": "Search and read Edgepedia, a free and growing encyclopedia with citations",
+  "docsUrl": "https://www.edgechat.ai/developers",
+  "host": "edgechat.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.edgepedia.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.edgechat.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:51:49.870Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "DocSpring",
+  "slug": "docspring",
+  "category": "documents-and-productivity",
+  "description": "Fill PDF forms, generate PDFs and Word documents, and collect e-signatures. Free plan",
+  "docsUrl": "https://docspring.com/docs/api/",
+  "host": "docspring.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

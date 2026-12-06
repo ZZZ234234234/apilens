@@ -1,0 +1,20 @@
+{
+  "name": "DunkAPI",
+  "slug": "dunkapi",
+  "category": "sports-and-fitness",
+  "description": "NBA, WNBA and college basketball: play-by-play, shot locations, box scores and sportsbook odds",
+  "docsUrl": "https://dunkapi.com/docs",
+  "host": "dunkapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

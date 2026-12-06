@@ -1,0 +1,20 @@
+{
+  "name": "Online Sudoku - Sudokumax",
+  "slug": "online-sudoku-sudokumax",
+  "category": "games-and-comics",
+  "description": "Free Sudoku puzzles, printable Sudoku worksheets and online play: https://sudokumax.com",
+  "docsUrl": "https://sudokumax.com/developers",
+  "host": "sudokumax.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

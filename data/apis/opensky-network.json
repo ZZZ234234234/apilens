@@ -1,0 +1,20 @@
+{
+  "name": "OpenSky Network",
+  "slug": "opensky-network",
+  "category": "transportation",
+  "description": "Free real-time ADS-B aviation data",
+  "docsUrl": "https://openskynetwork.github.io/opensky-api/",
+  "host": "openskynetwork.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Pokéapi",
+  "slug": "pok-api",
+  "category": "games-and-comics",
+  "description": "Pokémon Information",
+  "docsUrl": "https://pokeapi.co",
+  "host": "pokeapi.co",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

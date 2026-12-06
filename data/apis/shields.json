@@ -1,0 +1,20 @@
+{
+  "name": "Shields",
+  "slug": "shields",
+  "category": "open-source-projects",
+  "description": "Concise, consistent, and legible badges in SVG and raster format",
+  "docsUrl": "https://shields.io/",
+  "host": "shields.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

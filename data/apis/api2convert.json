@@ -1,0 +1,20 @@
+{
+  "name": "Api2Convert",
+  "slug": "api2convert",
+  "category": "documents-and-productivity",
+  "description": "Online File Conversion API",
+  "docsUrl": "https://www.api2convert.com/",
+  "host": "api2convert.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

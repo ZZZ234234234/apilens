@@ -1,0 +1,20 @@
+{
+  "name": "Spyse",
+  "slug": "spyse",
+  "category": "security",
+  "description": "Access data on all Internet assets and build powerful attack surface management applications",
+  "docsUrl": "https://spyse-dev.readme.io/reference/quick-start",
+  "host": "spyse-dev.readme.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

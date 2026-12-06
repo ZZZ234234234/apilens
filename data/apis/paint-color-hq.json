@@ -1,0 +1,20 @@
+{
+  "name": "Paint Color HQ",
+  "slug": "paint-color-hq",
+  "category": "art-and-design",
+  "description": "Closest real paint colors across 13 brands for any hex value, scored with CIEDE2000",
+  "docsUrl": "https://www.paintcolorhq.com/api",
+  "host": "paintcolorhq.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

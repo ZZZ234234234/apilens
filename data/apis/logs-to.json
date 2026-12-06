@@ -1,0 +1,20 @@
+{
+  "name": "Logs.to",
+  "slug": "logs-to",
+  "category": "development",
+  "description": "Generate logs",
+  "docsUrl": "https://logs.to/",
+  "host": "logs.to",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

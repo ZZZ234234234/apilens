@@ -1,0 +1,20 @@
+{
+  "name": "Detect Language",
+  "slug": "detect-language",
+  "category": "text-analysis",
+  "description": "Detects text language",
+  "docsUrl": "https://detectlanguage.com/",
+  "host": "detectlanguage.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

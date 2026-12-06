@@ -1,0 +1,22 @@
+{
+  "name": "Mycelium",
+  "slug": "mycelium",
+  "category": "environment",
+  "description": "Corporate carbon emissions disclosures (scope 1, 2 and 3), company-reported and estimated",
+  "docsUrl": "https://api.mycelium.global/docs/v1",
+  "host": "api.mycelium.global",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mycelium.global",
+  "baseUrlSource": "derived"
+}

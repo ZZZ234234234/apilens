@@ -1,0 +1,20 @@
+{
+  "name": "Aemet",
+  "slug": "aemet",
+  "category": "weather",
+  "description": "Weather and forecast data from Spain",
+  "docsUrl": "https://opendata.aemet.es/centrodedescargas/inicio",
+  "host": "opendata.aemet.es",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

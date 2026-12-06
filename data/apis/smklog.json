@@ -1,0 +1,31 @@
+{
+  "name": "SMKlog",
+  "slug": "smklog",
+  "category": "transportation",
+  "description": "Live parcel shipping rates and labels from a plain-words item description",
+  "docsUrl": "https://smklog.com/openapi.json",
+  "host": "smklog.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://quote-api.smklog.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://smklog.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:39.906Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:03:00.942Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/shipping-restrictions",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

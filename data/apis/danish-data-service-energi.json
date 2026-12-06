@@ -1,0 +1,20 @@
+{
+  "name": "Danish data service Energi",
+  "slug": "danish-data-service-energi",
+  "category": "environment",
+  "description": "Open energy data from Energinet to society",
+  "docsUrl": "https://www.energidataservice.dk/",
+  "host": "energidataservice.dk",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

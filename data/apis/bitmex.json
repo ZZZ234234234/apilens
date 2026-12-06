@@ -1,0 +1,20 @@
+{
+  "name": "Bitmex",
+  "slug": "bitmex",
+  "category": "cryptocurrency",
+  "description": "Real-Time Cryptocurrency derivatives trading platform based in Hong Kong",
+  "docsUrl": "https://www.bitmex.com/app/apiOverview",
+  "host": "bitmex.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

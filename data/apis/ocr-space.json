@@ -1,0 +1,20 @@
+{
+  "name": "OCR.Space",
+  "slug": "ocr-space",
+  "category": "documents-and-productivity",
+  "description": "OCR text extraction from images and PDFs with a free tier",
+  "docsUrl": "https://ocr.space/ocrapi",
+  "host": "ocr.space",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

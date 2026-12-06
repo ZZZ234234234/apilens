@@ -1,0 +1,20 @@
+{
+  "name": "Seiche",
+  "slug": "seiche",
+  "category": "finance",
+  "description": "Free public funding, FX and capital-market evidence with source clocks",
+  "docsUrl": "https://seiche.info/developers",
+  "host": "seiche.info",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

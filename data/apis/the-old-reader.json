@@ -1,0 +1,20 @@
+{
+  "name": "The Old Reader",
+  "slug": "the-old-reader",
+  "category": "news",
+  "description": "RSS reader",
+  "docsUrl": "https://github.com/theoldreader/api",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

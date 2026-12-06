@@ -1,0 +1,20 @@
+{
+  "name": "BitPanda",
+  "slug": "bitpanda",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrency Information",
+  "docsUrl": "https://developers.bitpanda.com",
+  "host": "developers.bitpanda.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

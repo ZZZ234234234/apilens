@@ -1,0 +1,20 @@
+{
+  "name": "QuickMocker",
+  "slug": "quickmocker",
+  "category": "test-data",
+  "description": "API mocking tool to generate contextual, fake or random data",
+  "docsUrl": "https://quickmocker.com",
+  "host": "quickmocker.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

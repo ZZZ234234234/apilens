@@ -1,0 +1,20 @@
+{
+  "name": "Keen IO",
+  "slug": "keen-io",
+  "category": "machine-learning",
+  "description": "Data Analytics",
+  "docsUrl": "https://keen.io/",
+  "host": "keen.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

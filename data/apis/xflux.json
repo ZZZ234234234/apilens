@@ -1,0 +1,20 @@
+{
+  "name": "XFlux",
+  "slug": "xflux",
+  "category": "social",
+  "description": "Read X/Twitter profiles, search, timelines; account monitors with signed webhooks",
+  "docsUrl": "https://www.xfluxapi.com/docs/api",
+  "host": "xfluxapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

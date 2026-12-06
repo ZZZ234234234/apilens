@@ -1,0 +1,31 @@
+{
+  "name": "Logoapi Favicons",
+  "slug": "logoapi-favicons",
+  "category": "art-and-design",
+  "description": "Favicon for any website by domain: curated SVG, else the site's own favicon, else a name tile",
+  "docsUrl": "https://logoapi.sh/favicon",
+  "host": "logoapi.sh",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://logoapi.sh",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://logoapi.sh/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:44.862Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:57:48.722Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/search",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

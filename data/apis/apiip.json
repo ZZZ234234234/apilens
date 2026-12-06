@@ -1,0 +1,20 @@
+{
+  "name": "Apiip",
+  "slug": "apiip",
+  "category": "geocoding",
+  "description": "Get location information by IP address",
+  "docsUrl": "https://apiip.net/",
+  "host": "apiip.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "EXUDE-API",
+  "slug": "exude-api",
+  "category": "machine-learning",
+  "description": "Used for the primary ways for filtering the stopping, stemming words from the text data",
+  "docsUrl": "http://uttesh.com/exude-api/",
+  "host": "uttesh.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

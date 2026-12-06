@@ -1,0 +1,20 @@
+{
+  "name": "BtcTurk",
+  "slug": "btcturk",
+  "category": "cryptocurrency",
+  "description": "Real-time cryptocurrency data, graphs and API that allows buy&sell",
+  "docsUrl": "https://docs.btcturk.com/",
+  "host": "docs.btcturk.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "MojoAuth",
+  "slug": "mojoauth",
+  "category": "authentication-and-authorization",
+  "description": "Secure and modern passwordless authentication platform",
+  "docsUrl": "https://mojoauth.com",
+  "host": "mojoauth.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

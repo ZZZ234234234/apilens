@@ -1,0 +1,20 @@
+{
+  "name": "ClickUp",
+  "slug": "clickup",
+  "category": "documents-and-productivity",
+  "description": "ClickUp is a robust, cloud-based project management tool for boosting productivity",
+  "docsUrl": "https://clickup.com/api",
+  "host": "clickup.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

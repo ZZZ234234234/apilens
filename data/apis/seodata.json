@@ -1,0 +1,20 @@
+{
+  "name": "seodata",
+  "slug": "seodata",
+  "category": "development",
+  "description": "Keyword search volume, CPC and competition by country, no key needed",
+  "docsUrl": "https://www.seodata.dev/",
+  "host": "seodata.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "MostExpensiveWatches",
+  "slug": "mostexpensivewatches",
+  "category": "open-data",
+  "description": "Documented luxury watch auction records, live listings, valuations and price indices",
+  "docsUrl": "https://mostexpensivewatches.net/api",
+  "host": "mostexpensivewatches.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://mostexpensivewatches.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://mostexpensivewatches.net/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:34.869Z",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

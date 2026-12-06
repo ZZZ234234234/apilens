@@ -1,0 +1,20 @@
+{
+  "name": "Atomic Mail",
+  "slug": "atomic-mail",
+  "category": "email",
+  "description": "Email for AI agents: programmatic inbox creation and send/receive over JMAP",
+  "docsUrl": "https://atomic-mail.github.io/atomic-mail-agentic/",
+  "host": "atomic-mail.github.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

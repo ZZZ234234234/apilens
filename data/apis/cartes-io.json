@@ -1,0 +1,20 @@
+{
+  "name": "Cartes.io",
+  "slug": "cartes-io",
+  "category": "geocoding",
+  "description": "Create maps and markers for anything",
+  "docsUrl": "https://github.com/M-Media-Group/Cartes.io/wiki/API",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Unitpost",
+  "slug": "unitpost",
+  "category": "email",
+  "description": "Send transactional email, campaigns and SMS; free for 5,000 emails a month",
+  "docsUrl": "https://www.unitpost.com/docs/email",
+  "host": "unitpost.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.unitpost.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.unitpost.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:15:10.379Z",
+  "corsProbePath": "/email",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

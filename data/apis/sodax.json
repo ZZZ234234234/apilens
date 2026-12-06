@@ -1,0 +1,20 @@
+{
+  "name": "SODAX",
+  "slug": "sodax",
+  "category": "cryptocurrency",
+  "description": "Cross-network swap quotes and intents across 20+ networks, plus token, price and intent data",
+  "docsUrl": "https://docs.sodax.com/developers/http-api",
+  "host": "docs.sodax.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

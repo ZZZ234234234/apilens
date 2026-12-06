@@ -1,0 +1,20 @@
+{
+  "name": "DataCube AI",
+  "slug": "datacube-ai",
+  "category": "news",
+  "description": "Daily curated AI industry news, funding rounds and trends in 8 languages",
+  "docsUrl": "https://www.datacubeai.space/en/tools/ai-news-api",
+  "host": "datacubeai.space",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

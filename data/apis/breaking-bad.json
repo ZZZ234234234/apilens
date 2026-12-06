@@ -1,0 +1,20 @@
+{
+  "name": "Breaking Bad",
+  "slug": "breaking-bad",
+  "category": "video",
+  "description": "Breaking Bad API",
+  "docsUrl": "https://breakingbadapi.com/documentation",
+  "host": "breakingbadapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

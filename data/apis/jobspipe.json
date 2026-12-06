@@ -1,0 +1,20 @@
+{
+  "name": "JobsPipe",
+  "slug": "jobspipe",
+  "category": "jobs",
+  "description": "Live job postings from 30+ ATS feeds and job boards in one normalized JSON schema",
+  "docsUrl": "https://docs.jobspipe.dev",
+  "host": "docs.jobspipe.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

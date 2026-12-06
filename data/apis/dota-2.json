@@ -1,0 +1,20 @@
+{
+  "name": "Dota 2",
+  "slug": "dota-2",
+  "category": "games-and-comics",
+  "description": "Provides information about Player stats , Match stats, Rankings for Dota 2",
+  "docsUrl": "https://docs.opendota.com/",
+  "host": "docs.opendota.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

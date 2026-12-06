@@ -1,0 +1,20 @@
+{
+  "name": "Marketplace Fee Data",
+  "slug": "marketplace-fee-data",
+  "category": "shopping",
+  "description": "Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON",
+  "docsUrl": "https://www.sellerscalc.com/data",
+  "host": "sellerscalc.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

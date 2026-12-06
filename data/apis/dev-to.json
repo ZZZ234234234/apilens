@@ -1,0 +1,20 @@
+{
+  "name": "Dev.to",
+  "slug": "dev-to",
+  "category": "personality",
+  "description": "Access Forem articles, users and other resources via API",
+  "docsUrl": "https://developers.forem.com/api",
+  "host": "developers.forem.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

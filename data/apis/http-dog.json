@@ -1,0 +1,20 @@
+{
+  "name": "HTTP Dog",
+  "slug": "http-dog",
+  "category": "animals",
+  "description": "Dogs for every HTTP response status code",
+  "docsUrl": "https://http.dog/",
+  "host": "http.dog",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

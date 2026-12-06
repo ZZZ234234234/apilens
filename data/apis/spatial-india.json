@@ -1,0 +1,26 @@
+{
+  "name": "Spatial India",
+  "slug": "spatial-india",
+  "category": "government",
+  "description": "District-level data for India: Census, NFHS-5, NCRB, RBI and more, reconciled onto one map",
+  "docsUrl": "https://api.spatialindia.com",
+  "host": "api.spatialindia.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.spatialindia.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:22.577Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

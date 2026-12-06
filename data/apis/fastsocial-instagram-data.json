@@ -1,0 +1,31 @@
+{
+  "name": "FastSocial Instagram Data",
+  "slug": "fastsocial-instagram-data",
+  "category": "social",
+  "description": "Public Instagram data: profiles, posts, reels, stories, comments and a daily top-accounts ranking",
+  "docsUrl": "https://fastsocial.co/instagram-api/docs",
+  "host": "fastsocial.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://data.fastsocial.co",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://fastsocial.co/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:52:50.489Z",
+  "corsProbePath": "/v1/profile",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:31:21.540Z",
+  "corsMeasuredPath": "/v1/profile",
+  "corsScope": "documented_endpoint"
+}

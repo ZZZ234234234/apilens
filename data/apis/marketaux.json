@@ -1,0 +1,20 @@
+{
+  "name": "MarketAux",
+  "slug": "marketaux",
+  "category": "news",
+  "description": "Live stock market news with tagged tickers + sentiment and stats JSON API",
+  "docsUrl": "https://www.marketaux.com/",
+  "host": "marketaux.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

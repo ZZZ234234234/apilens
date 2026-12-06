@@ -1,0 +1,20 @@
+{
+  "name": "VaultX",
+  "slug": "vaultx",
+  "category": "cryptocurrency",
+  "description": "Token scam/rug risk checks, whale trades, exchange rates for 3,000+ coins, AI outlook",
+  "docsUrl": "https://vaultx.llc/api",
+  "host": "vaultx.llc",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

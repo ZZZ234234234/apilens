@@ -1,0 +1,20 @@
+{
+  "name": "Urban Observatory",
+  "slug": "urban-observatory",
+  "category": "open-data",
+  "description": "The largest set of publicly available real time urban data in the UK",
+  "docsUrl": "https://urbanobservatory.ac.uk",
+  "host": "urbanobservatory.ac.uk",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

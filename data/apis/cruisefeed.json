@@ -1,0 +1,20 @@
+{
+  "name": "CruiseFeed",
+  "slug": "cruisefeed",
+  "category": "transportation",
+  "description": "Normalized cruise line inventory: ships, sailings, itineraries, ports and lead-in fares",
+  "docsUrl": "https://cruisefeed.io",
+  "host": "cruisefeed.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

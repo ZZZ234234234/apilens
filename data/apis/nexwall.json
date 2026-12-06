@@ -1,0 +1,20 @@
+{
+  "name": "NexWall",
+  "slug": "nexwall",
+  "category": "photography",
+  "description": "Curated 4K portrait phone wallpapers across 50+ categories",
+  "docsUrl": "https://nexwall.kodnextech.com/wallpaper-api/docs",
+  "host": "nexwall.kodnextech.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

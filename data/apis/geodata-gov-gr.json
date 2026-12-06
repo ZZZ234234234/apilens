@@ -1,0 +1,20 @@
+{
+  "name": "Geodata.gov.gr",
+  "slug": "geodata-gov-gr",
+  "category": "geocoding",
+  "description": "Open geospatial data and API service for Greece",
+  "docsUrl": "https://geodata.gov.gr/en/",
+  "host": "geodata.gov.gr",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

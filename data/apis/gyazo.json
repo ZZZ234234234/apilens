@@ -1,0 +1,20 @@
+{
+  "name": "Gyazo",
+  "slug": "gyazo",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Save & Share screen captures instantly",
+  "docsUrl": "https://gyazo.com/api/docs",
+  "host": "gyazo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

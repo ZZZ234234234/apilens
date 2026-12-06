@@ -1,0 +1,31 @@
+{
+  "name": "Hail History",
+  "slug": "hail-history",
+  "category": "weather",
+  "description": "Radar-detected hail history for any US address from NOAA NEXRAD Level-III hail detections, by year",
+  "docsUrl": "https://hail-history-noaa.netlify.app/api-docs.html",
+  "host": "hail-history-noaa.netlify.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hail-history-noaa.netlify.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hail-history-noaa.netlify.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:56:22.480Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:32:11.754Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint"
+}

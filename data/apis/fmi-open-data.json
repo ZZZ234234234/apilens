@@ -1,0 +1,20 @@
+{
+  "name": "FMI Open Data",
+  "slug": "fmi-open-data",
+  "category": "weather",
+  "description": "Finnish weather, sea, climate and radar observations via open WFS",
+  "docsUrl": "https://en.ilmatieteenlaitos.fi/open-data",
+  "host": "en.ilmatieteenlaitos.fi",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

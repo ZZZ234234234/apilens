@@ -1,0 +1,20 @@
+{
+  "name": "DailyMed",
+  "slug": "dailymed",
+  "category": "health",
+  "description": "FDA drug labeling and package insert information",
+  "docsUrl": "https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm",
+  "host": "dailymed.nlm.nih.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

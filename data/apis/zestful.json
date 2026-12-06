@@ -1,0 +1,20 @@
+{
+  "name": "Zestful",
+  "slug": "zestful",
+  "category": "food-and-drink",
+  "description": "Parse recipe ingredients",
+  "docsUrl": "https://zestfuldata.com/",
+  "host": "zestfuldata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

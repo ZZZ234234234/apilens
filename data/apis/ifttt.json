@@ -1,0 +1,20 @@
+{
+  "name": "IFTTT",
+  "slug": "ifttt",
+  "category": "development",
+  "description": "IFTTT Connect API",
+  "docsUrl": "https://platform.ifttt.com/docs/connect_api",
+  "host": "platform.ifttt.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

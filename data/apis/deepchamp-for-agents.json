@@ -1,0 +1,24 @@
+{
+  "name": "DeepChamp for Agents",
+  "slug": "deepchamp-for-agents",
+  "category": "sports-and-fitness",
+  "description": "Free sports slate and matchup research context for AI agents, over REST and MCP; research only",
+  "docsUrl": "https://deepchampai.com/docs/agents",
+  "host": "deepchampai.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://deepchampai.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://deepchampai.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:43.244Z"
+}

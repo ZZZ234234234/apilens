@@ -1,0 +1,20 @@
+{
+  "name": "WARN Layoff Notices",
+  "slug": "warn-layoff-notices",
+  "category": "jobs",
+  "description": "US state WARN Act layoff and plant-closure notices: employer, location, date, workers affected",
+  "docsUrl": "https://pushbuild.com/apis/warn-layoff-notices.html",
+  "host": "pushbuild.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

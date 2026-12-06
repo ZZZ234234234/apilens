@@ -1,0 +1,20 @@
+{
+  "name": "Climatiq",
+  "slug": "climatiq",
+  "category": "environment",
+  "description": "Calculate the environmental footprint created by a broad range of emission-generating activities",
+  "docsUrl": "https://docs.climatiq.io",
+  "host": "docs.climatiq.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

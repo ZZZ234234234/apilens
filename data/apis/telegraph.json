@@ -1,0 +1,20 @@
+{
+  "name": "Telegraph",
+  "slug": "telegraph",
+  "category": "social",
+  "description": "Create attractive blogs easily, to share",
+  "docsUrl": "https://telegra.ph/api",
+  "host": "telegra.ph",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

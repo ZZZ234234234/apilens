@@ -1,0 +1,20 @@
+{
+  "name": "Bhagavad Gita telugu",
+  "slug": "bhagavad-gita-telugu",
+  "category": "books",
+  "description": "Bhagavad Gita API in telugu and odia languages",
+  "docsUrl": "https://gita-api.vercel.app",
+  "host": "gita-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

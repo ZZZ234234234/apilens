@@ -1,0 +1,20 @@
+{
+  "name": "Tranco",
+  "slug": "tranco",
+  "category": "open-data",
+  "description": "Research-oriented top sites ranking hardened against manipulation, with daily domain ranks",
+  "docsUrl": "https://tranco-list.eu/api_documentation",
+  "host": "tranco-list.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

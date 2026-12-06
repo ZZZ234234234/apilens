@@ -1,0 +1,27 @@
+{
+  "name": "localscreenshot",
+  "slug": "localscreenshot",
+  "category": "photography",
+  "description": "Screenshot or PDF rendering of any public page, from 227 countries",
+  "docsUrl": "https://localscreenshot.com",
+  "host": "localscreenshot.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://localscreenshot.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://localscreenshot.com/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:01:05.923Z",
+  "corsProbePath": "/screenshots",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

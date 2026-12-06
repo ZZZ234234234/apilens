@@ -1,0 +1,31 @@
+{
+  "name": "Things To Do",
+  "slug": "things-to-do",
+  "category": "events",
+  "description": "Local events in plain words: concerts, pop-ups, markets, classes, gallery nights",
+  "docsUrl": "https://thingstodoapi.com/docs/",
+  "host": "thingstodoapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.thingstodoapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://thingstodoapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:39.789Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:48.019Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/coverage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

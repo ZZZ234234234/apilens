@@ -1,0 +1,20 @@
+{
+  "name": "Chempirical",
+  "slug": "chempirical",
+  "category": "science-and-math",
+  "description": "Chemical compounds with physical data, reactions and substructure search",
+  "docsUrl": "https://chempirical.com/api/",
+  "host": "chempirical.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

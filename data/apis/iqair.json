@@ -1,0 +1,20 @@
+{
+  "name": "IQAir",
+  "slug": "iqair",
+  "category": "environment",
+  "description": "Air quality and weather data",
+  "docsUrl": "https://www.iqair.com/air-pollution-data-api",
+  "host": "iqair.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

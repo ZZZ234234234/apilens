@@ -1,0 +1,31 @@
+{
+  "name": "JustTranscribe",
+  "slug": "justtranscribe",
+  "category": "machine-learning",
+  "description": "Timestamped transcripts with speaker labels from YouTube, TikTok links or audio and video files",
+  "docsUrl": "https://justtranscribe.ai/developers",
+  "host": "justtranscribe.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://justtranscribe.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://justtranscribe.ai/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:59:21.852Z",
+  "corsProbePath": "/api/v1/me",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:33:33.406Z",
+  "corsMeasuredPath": "/api/v1/me",
+  "corsScope": "documented_endpoint"
+}

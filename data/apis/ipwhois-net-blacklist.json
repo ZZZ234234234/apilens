@@ -1,0 +1,32 @@
+{
+  "name": "IPWhois.net Blacklist",
+  "slug": "ipwhois-net-blacklist",
+  "category": "anti-malware",
+  "description": "Community IP blacklist to check and report abusive IP addresses",
+  "docsUrl": "https://ipwhois.net/blacklist/docs",
+  "host": "ipwhois.net",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://ipwhois.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ipwhois.net/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:40.646Z",
+  "corsProbePath": "/ip",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:55.455Z",
+  "corsMeasuredPath": "/ip",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/plain;charset=utf-8"
+}

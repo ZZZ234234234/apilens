@@ -1,0 +1,20 @@
+{
+  "name": "restful-api",
+  "slug": "restful-api",
+  "category": "test-data",
+  "description": "Fake REST API for testing and prototyping with CRUD endpoints",
+  "docsUrl": "https://restful-api.dev",
+  "host": "restful-api.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

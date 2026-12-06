@@ -1,0 +1,20 @@
+{
+  "name": "DotaSense Timings",
+  "slug": "dotasense-timings",
+  "category": "games-and-comics",
+  "description": "Reviewed Dota 2 objective timings in JSON and CSV",
+  "docsUrl": "https://dotasense.com/cheat-sheet#timing-api",
+  "host": "dotasense.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

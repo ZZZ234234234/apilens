@@ -1,0 +1,20 @@
+{
+  "name": "FreeToGame",
+  "slug": "freetogame",
+  "category": "games-and-comics",
+  "description": "Free-To-Play Games Database",
+  "docsUrl": "https://www.freetogame.com/api-doc",
+  "host": "freetogame.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

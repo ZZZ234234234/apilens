@@ -1,0 +1,31 @@
+{
+  "name": "ip2geo.dev",
+  "slug": "ip2geo-dev",
+  "category": "geocoding",
+  "description": "Programmatically convert IP addresses into geolocation data",
+  "docsUrl": "https://ip2geo.dev",
+  "host": "ip2geo.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ip2geo.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ip2geo.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:35.093Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:35.920Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/conversions/list",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

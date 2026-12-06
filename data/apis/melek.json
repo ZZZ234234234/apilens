@@ -1,0 +1,20 @@
+{
+  "name": "MELEK",
+  "slug": "melek",
+  "category": "blockchain",
+  "description": "Graphene social blockchain (Steem family) with a keyless condenser_api JSON-RPC",
+  "docsUrl": "https://witness.melek.salon/dev/melek",
+  "host": "witness.melek.salon",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

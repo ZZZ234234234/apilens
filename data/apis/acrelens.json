@@ -1,0 +1,20 @@
+{
+  "name": "AcreLens",
+  "slug": "acrelens",
+  "category": "open-data",
+  "description": "Land suitability scoring API for any US property: off-grid, rural, recreational, investment",
+  "docsUrl": "https://www.acrelens.com",
+  "host": "acrelens.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

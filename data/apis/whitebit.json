@@ -1,0 +1,20 @@
+{
+  "name": "WhiteBIT",
+  "slug": "whitebit",
+  "category": "cryptocurrency",
+  "description": "European cryptocurrency exchange",
+  "docsUrl": "https://docs.whitebit.com",
+  "host": "docs.whitebit.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

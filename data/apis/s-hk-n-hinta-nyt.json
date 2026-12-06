@@ -1,0 +1,31 @@
+{
+  "name": "Sähkön hinta nyt",
+  "slug": "s-hk-n-hinta-nyt",
+  "category": "environment",
+  "description": "Finnish and Nordic day-ahead electricity spot prices (15-minute), cheapest hours",
+  "docsUrl": "https://xn--shknhintanyt-gcb8w.org/integraatiot/",
+  "host": "xn--shknhintanyt-gcb8w.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.xn--shknhintanyt-gcb8w.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://xn--shknhintanyt-gcb8w.org/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:56.870Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:02:04.378Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/now",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

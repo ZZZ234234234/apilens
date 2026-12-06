@@ -1,0 +1,32 @@
+{
+  "name": "Kalenderblick",
+  "slug": "kalenderblick",
+  "category": "calendar",
+  "description": "Public holidays and school holidays for Germany, Austria and Switzerland as static JSON",
+  "docsUrl": "https://kalenderblick.de/api/",
+  "host": "kalenderblick.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://kalenderblick.de",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://kalenderblick.de/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:59:40.501Z",
+  "corsProbePath": "/api/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:33:47.883Z",
+  "corsMeasuredPath": "/api/index.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/html; charset=utf-8"
+}

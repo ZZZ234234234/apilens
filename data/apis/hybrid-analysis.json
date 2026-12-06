@@ -1,0 +1,20 @@
+{
+  "name": "Hybrid Analysis",
+  "slug": "hybrid-analysis",
+  "category": "security",
+  "description": "File and URL malware analysis powered by Falcon Sandbox",
+  "docsUrl": "https://www.hybrid-analysis.com/docs/api/v2",
+  "host": "hybrid-analysis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

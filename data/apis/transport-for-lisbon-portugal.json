@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Lisbon, Portugal",
+  "slug": "transport-for-lisbon-portugal",
+  "category": "transportation",
+  "description": "Data about buses routes, parking and traffic",
+  "docsUrl": "https://emel.city-platform.com/opendata/",
+  "host": "emel.city-platform.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "OpenCorporates",
+  "slug": "opencorporates",
+  "category": "open-data",
+  "description": "Data on corporate entities and directors in many countries",
+  "docsUrl": "http://api.opencorporates.com/documentation/API-Reference",
+  "host": "api.opencorporates.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.opencorporates.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:47:17.503Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

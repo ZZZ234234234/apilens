@@ -1,0 +1,31 @@
+{
+  "name": "ipv4 Network Tools",
+  "slug": "ipv4-network-tools",
+  "category": "development",
+  "description": "DNS, WHOIS, SSL, email validation, IP geolocation and blacklist lookups",
+  "docsUrl": "https://ipv4.fr/docs.html",
+  "host": "ipv4.fr",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://ipv4.fr",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ipv4.fr/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:41.699Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:43.742Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/my-ip",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

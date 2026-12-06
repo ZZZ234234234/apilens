@@ -1,0 +1,20 @@
+{
+  "name": "Comic Vine",
+  "slug": "comic-vine",
+  "category": "games-and-comics",
+  "description": "Marvel, DC and independent comic data: characters, issues and volumes.",
+  "docsUrl": "https://comicvine.gamespot.com/api/documentation",
+  "host": "comicvine.gamespot.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

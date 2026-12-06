@@ -1,0 +1,20 @@
+{
+  "name": "Gaana",
+  "slug": "gaana",
+  "category": "music",
+  "description": "API to retrieve song information from Gaana",
+  "docsUrl": "https://github.com/cyberboysumanjay/GaanaAPI",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

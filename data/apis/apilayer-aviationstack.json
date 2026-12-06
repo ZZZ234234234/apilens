@@ -1,0 +1,20 @@
+{
+  "name": "apilayer aviationstack",
+  "slug": "apilayer-aviationstack",
+  "category": "transportation",
+  "description": "Real-time Flight Status & Global Aviation Data API",
+  "docsUrl": "https://aviationstack.com/",
+  "host": "aviationstack.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

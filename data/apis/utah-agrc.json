@@ -1,0 +1,26 @@
+{
+  "name": "Utah AGRC",
+  "slug": "utah-agrc",
+  "category": "geocoding",
+  "description": "Utah Web API for geocoding Utah addresses",
+  "docsUrl": "https://api.mapserv.utah.gov",
+  "host": "api.mapserv.utah.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mapserv.utah.gov",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:00.790Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

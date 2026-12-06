@@ -1,0 +1,26 @@
+{
+  "name": "THC Open Mindfulness Resources",
+  "slug": "thc-open-mindfulness-resources",
+  "category": "health",
+  "description": "Free mindfulness resources and research metadata",
+  "docsUrl": "https://api.theholisticcare.com/docs",
+  "host": "api.theholisticcare.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.theholisticcare.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:35.902Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

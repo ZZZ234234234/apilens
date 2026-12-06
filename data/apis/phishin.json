@@ -1,0 +1,20 @@
+{
+  "name": "Phishin",
+  "slug": "phishin",
+  "category": "music",
+  "description": "A web-based archive of legal live audio recordings of the improvisational rock band Phish",
+  "docsUrl": "https://phish.in/api-docs",
+  "host": "phish.in",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

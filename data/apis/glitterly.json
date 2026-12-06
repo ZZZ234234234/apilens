@@ -1,0 +1,22 @@
+{
+  "name": "Glitterly",
+  "slug": "glitterly",
+  "category": "development",
+  "description": "Image generation API",
+  "docsUrl": "https://developers.glitterly.app",
+  "host": "developers.glitterly.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:20:27.011Z"
+}

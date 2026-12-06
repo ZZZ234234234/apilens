@@ -1,0 +1,20 @@
+{
+  "name": "Eve Online",
+  "slug": "eve-online",
+  "category": "games-and-comics",
+  "description": "Third-Party Developer Documentation",
+  "docsUrl": "https://esi.evetech.net/ui",
+  "host": "esi.evetech.net",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

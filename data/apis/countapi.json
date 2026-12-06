@@ -1,0 +1,20 @@
+{
+  "name": "CountAPI",
+  "slug": "countapi",
+  "category": "development",
+  "description": "Free and simple counting service. You can use it to track page hits and specific events",
+  "docsUrl": "https://countapi.xyz",
+  "host": "countapi.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

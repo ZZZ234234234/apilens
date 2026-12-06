@@ -1,0 +1,20 @@
+{
+  "name": "ToHuman",
+  "slug": "tohuman",
+  "category": "text-analysis",
+  "description": "Rewrite AI-assisted drafts into natural, human-sounding text that reads like you wrote it",
+  "docsUrl": "https://tohuman.io/ai-humanizer-api",
+  "host": "tohuman.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

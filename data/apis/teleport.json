@@ -1,0 +1,20 @@
+{
+  "name": "Teleport",
+  "slug": "teleport",
+  "category": "open-data",
+  "description": "Quality of Life Data",
+  "docsUrl": "https://developers.teleport.org/",
+  "host": "developers.teleport.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

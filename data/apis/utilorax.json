@@ -1,0 +1,32 @@
+{
+  "name": "Utilorax",
+  "slug": "utilorax",
+  "category": "development",
+  "description": "203 JSON endpoints: hashing, encoding, unit conversion, text, dates and file conversion",
+  "docsUrl": "https://utilorax.com/api",
+  "host": "utilorax.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://utilorax.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://utilorax.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:00.558Z",
+  "corsProbePath": "/api/v1/convert/categories",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:57:04.142Z",
+  "corsMeasuredPath": "/api/v1/convert/categories",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

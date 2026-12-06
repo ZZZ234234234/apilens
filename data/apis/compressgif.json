@@ -1,0 +1,32 @@
+{
+  "name": "CompressGIF",
+  "slug": "compressgif",
+  "category": "photography",
+  "description": "Compress GIF files or HTTPS URLs with asynchronous jobs and target-size controls",
+  "docsUrl": "https://compressgif.net/docs",
+  "host": "compressgif.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://compressgif.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://compressgif.net/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:00.625Z",
+  "corsProbePath": "/api/v1/usage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:46:12.595Z",
+  "corsMeasuredPath": "/api/v1/usage",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

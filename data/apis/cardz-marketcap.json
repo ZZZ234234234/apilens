@@ -1,0 +1,20 @@
+{
+  "name": "CardZ Marketcap",
+  "slug": "cardz-marketcap",
+  "category": "games-and-comics",
+  "description": "Daily PSA 10 market cap, prices and population for Pokémon and One Piece cards",
+  "docsUrl": "https://cardzmarketcap.com/data",
+  "host": "cardzmarketcap.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

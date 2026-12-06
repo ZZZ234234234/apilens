@@ -1,0 +1,20 @@
+{
+  "name": "Banking Access Index",
+  "slug": "banking-access-index",
+  "category": "finance",
+  "description": "Which US business banking providers accept founders by country of residence, with sources",
+  "docsUrl": "https://www.globalsolo.global/data/banking-access-index",
+  "host": "globalsolo.global",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

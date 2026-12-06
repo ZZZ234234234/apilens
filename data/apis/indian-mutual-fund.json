@@ -1,0 +1,31 @@
+{
+  "name": "Indian Mutual Fund",
+  "slug": "indian-mutual-fund",
+  "category": "finance",
+  "description": "Get complete history of India Mutual Funds Data",
+  "docsUrl": "https://www.mfapi.in/",
+  "host": "mfapi.in",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mfapi.in",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.mfapi.in/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:57:51.726Z",
+  "corsProbePath": "/mf",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:32:53.881Z",
+  "corsMeasuredPath": "/mf",
+  "corsScope": "documented_endpoint"
+}

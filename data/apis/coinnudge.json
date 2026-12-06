@@ -1,0 +1,20 @@
+{
+  "name": "CoinNudge",
+  "slug": "coinnudge",
+  "category": "cryptocurrency",
+  "description": "Current crypto market breadth, funding and open-interest research datasets",
+  "docsUrl": "https://coinnudge.site/data/api-docs",
+  "host": "coinnudge.site",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "RaceHooks",
+  "slug": "racehooks",
+  "category": "sports-and-fitness",
+  "description": "Motorsport analytics platform and ML analytics API: live F1 timing data and race intelligence",
+  "docsUrl": "https://racehooks.io/docs",
+  "host": "racehooks.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

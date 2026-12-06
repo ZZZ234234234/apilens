@@ -1,0 +1,20 @@
+{
+  "name": "DropMail",
+  "slug": "dropmail",
+  "category": "email",
+  "description": "GraphQL API for creating and managing ephemeral e-mail inboxes",
+  "docsUrl": "https://dropmail.me/api/#live-demo",
+  "host": "dropmail.me",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

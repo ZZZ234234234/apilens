@@ -1,0 +1,20 @@
+{
+  "name": "17NAS",
+  "slug": "17nas",
+  "category": "geocoding",
+  "description": "Free IP geolocation API with IPv4/IPv6 detection, ASN and country info, no auth required",
+  "docsUrl": "https://17nas.com",
+  "host": "17nas.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

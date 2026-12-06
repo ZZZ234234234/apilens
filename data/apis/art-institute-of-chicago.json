@@ -1,0 +1,26 @@
+{
+  "name": "Art Institute of Chicago",
+  "slug": "art-institute-of-chicago",
+  "category": "art-and-design",
+  "description": "Search the Art Institute of Chicago collection, including artwork images and metadata.",
+  "docsUrl": "https://api.artic.edu/docs/",
+  "host": "api.artic.edu",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.artic.edu",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:11.242Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

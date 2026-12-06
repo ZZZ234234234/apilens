@@ -1,0 +1,27 @@
+{
+  "name": "flaky",
+  "slug": "flaky",
+  "category": "test-data",
+  "description": "Fake REST API with chaos controls: force any status code, add latency, or a failure rate",
+  "docsUrl": "https://flakyapi.dev",
+  "host": "flakyapi.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://flakyapi.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://flakyapi.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:53:19.848Z",
+  "corsProbePath": "/meta",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

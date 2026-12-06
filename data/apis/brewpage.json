@@ -1,0 +1,31 @@
+{
+  "name": "BrewPage",
+  "slug": "brewpage",
+  "category": "development",
+  "description": "Free hosting for HTML, JSON, key-value, files, multi-file sites with short URLs and TTL retention",
+  "docsUrl": "https://brewpage.app",
+  "host": "brewpage.app",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://brewpage.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://brewpage.app/v3/api-docs",
+  "baseUrlCheckedAt": "2026-12-06T04:31:02.364Z",
+  "corsProbePath": "/galleries",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:44:32.239Z",
+  "corsMeasuredPath": "/galleries",
+  "corsScope": "documented_endpoint"
+}

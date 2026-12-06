@@ -1,0 +1,20 @@
+{
+  "name": "GraphHopper",
+  "slug": "graphhopper",
+  "category": "transportation",
+  "description": "A-to-B routing with turn-by-turn instructions",
+  "docsUrl": "https://docs.graphhopper.com/",
+  "host": "docs.graphhopper.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

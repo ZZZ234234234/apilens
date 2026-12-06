@@ -1,0 +1,26 @@
+{
+  "name": "Squiggle",
+  "slug": "squiggle",
+  "category": "sports-and-fitness",
+  "description": "Fixtures, results and predictions for Australian Football League matches",
+  "docsUrl": "https://api.squiggle.com.au",
+  "host": "api.squiggle.com.au",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.squiggle.com.au",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:25.249Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

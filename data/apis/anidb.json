@@ -1,0 +1,20 @@
+{
+  "name": "AniDB",
+  "slug": "anidb",
+  "category": "anime",
+  "description": "Anime Database",
+  "docsUrl": "https://wiki.anidb.net/HTTP_API_Definition",
+  "host": "wiki.anidb.net",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

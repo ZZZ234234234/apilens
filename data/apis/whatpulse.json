@@ -1,0 +1,20 @@
+{
+  "name": "WhatPulse",
+  "slug": "whatpulse",
+  "category": "tracking",
+  "description": "Small application that measures your keyboard/mouse usage",
+  "docsUrl": "https://developer.whatpulse.org/#web-api",
+  "host": "developer.whatpulse.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

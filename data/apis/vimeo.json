@@ -1,0 +1,20 @@
+{
+  "name": "Vimeo",
+  "slug": "vimeo",
+  "category": "video",
+  "description": "Vimeo Developer API",
+  "docsUrl": "https://developer.vimeo.com/",
+  "host": "developer.vimeo.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Microsoft Security Response Center (MSRC)",
+  "slug": "microsoft-security-response-center-msrc",
+  "category": "security",
+  "description": "Programmatic interfaces to engage with the Microsoft Security Response Center (MSRC)",
+  "docsUrl": "https://msrc.microsoft.com/report/developer",
+  "host": "msrc.microsoft.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

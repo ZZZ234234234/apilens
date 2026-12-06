@@ -1,0 +1,20 @@
+{
+  "name": "INFURA Ethereum",
+  "slug": "infura-ethereum",
+  "category": "cryptocurrency",
+  "description": "Interaction with the Ethereum mainnet and several testnets",
+  "docsUrl": "https://infura.io/product/ethereum",
+  "host": "infura.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

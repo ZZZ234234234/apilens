@@ -1,0 +1,31 @@
+{
+  "name": "PokéWallet",
+  "slug": "pok-wallet",
+  "category": "games-and-comics",
+  "description": "Pokémon TCG, One Piece and 10 more card games: cards, sets, TCGplayer and Cardmarket prices",
+  "docsUrl": "https://pokewallet.io/api-docs",
+  "host": "pokewallet.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.pokewallet.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://pokewallet.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:57.711Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:50.669Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

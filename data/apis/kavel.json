@@ -1,0 +1,20 @@
+{
+  "name": "Kavel",
+  "slug": "kavel",
+  "category": "photography",
+  "description": "Generate and edit images with AI, no key or account required",
+  "docsUrl": "https://kavel.readthedocs.io/",
+  "host": "kavel.readthedocs.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

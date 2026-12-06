@@ -1,0 +1,20 @@
+{
+  "name": "Currents",
+  "slug": "currents",
+  "category": "news",
+  "description": "Real-time and historical global news with multilingual support",
+  "docsUrl": "https://currentsapi.services/",
+  "host": "currentsapi.services",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

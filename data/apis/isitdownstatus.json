@@ -1,0 +1,20 @@
+{
+  "name": "isitdownstatus",
+  "slug": "isitdownstatus",
+  "category": "development",
+  "description": "Check if websites and online services are currently down",
+  "docsUrl": "https://isitdownstatus.com",
+  "host": "isitdownstatus.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

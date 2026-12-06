@@ -1,0 +1,32 @@
+{
+  "name": "WOK",
+  "slug": "wok",
+  "category": "games-and-comics",
+  "description": "Steam inventories, item prices and player profiles for CS2, Rust, TF2 and Dota 2",
+  "docsUrl": "https://woksteamapi.com/docs",
+  "host": "woksteamapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://woksteamapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://woksteamapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:47.156Z",
+  "corsProbePath": "/healthz",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:57:30.615Z",
+  "corsMeasuredPath": "/healthz",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

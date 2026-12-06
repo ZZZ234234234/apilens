@@ -1,0 +1,20 @@
+{
+  "name": "VotePredictor",
+  "slug": "votepredictor",
+  "category": "government",
+  "description": "US election forecasts, congressional voting records and forecaster accuracy ratings",
+  "docsUrl": "https://votepredictor.com/developers",
+  "host": "votepredictor.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Warnely",
+  "slug": "warnely",
+  "category": "open-data",
+  "description": "Composite travel-safety scores for 180 countries (FCDO + US State + GPI + WGI + live incident wire), OpenAPI 3.1 spec, CC BY 4.0",
+  "docsUrl": "https://warnely.com/developers",
+  "host": "warnely.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

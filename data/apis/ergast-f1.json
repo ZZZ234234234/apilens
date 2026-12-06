@@ -1,0 +1,20 @@
+{
+  "name": "Ergast F1",
+  "slug": "ergast-f1",
+  "category": "sports-and-fitness",
+  "description": "F1 data from the beginning of the world championships in 1950",
+  "docsUrl": "http://ergast.com/mrd/",
+  "host": "ergast.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

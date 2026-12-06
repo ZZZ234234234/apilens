@@ -1,0 +1,22 @@
+{
+  "name": "shutterstock",
+  "slug": "shutterstock",
+  "category": "photography",
+  "description": "Stock Photos and Videos",
+  "docsUrl": "https://api-reference.shutterstock.com/",
+  "host": "api-reference.shutterstock.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api-reference.shutterstock.com",
+  "baseUrlSource": "derived"
+}

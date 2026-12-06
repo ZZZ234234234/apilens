@@ -1,0 +1,20 @@
+{
+  "name": "Solematica",
+  "slug": "solematica",
+  "category": "environment",
+  "description": "Compare Italian solar (photovoltaic) installer offers, energy prices (PUN/ARERA) and satellite roof data",
+  "docsUrl": "https://www.solematica.it/sviluppatori",
+  "host": "solematica.it",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

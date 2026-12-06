@@ -1,0 +1,20 @@
+{
+  "name": "Bugcrowd",
+  "slug": "bugcrowd",
+  "category": "security",
+  "description": "Bugcrowd API for interacting and tracking the reported issues programmatically",
+  "docsUrl": "https://docs.bugcrowd.com/api/getting-started/",
+  "host": "docs.bugcrowd.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

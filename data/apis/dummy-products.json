@@ -1,0 +1,20 @@
+{
+  "name": "Dummy Products",
+  "slug": "dummy-products",
+  "category": "shopping",
+  "description": "An api to fetch dummy e-commerce products JSON data with placeholder images",
+  "docsUrl": "https://dummyproducts-api.herokuapp.com/",
+  "host": "dummyproducts-api.herokuapp.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

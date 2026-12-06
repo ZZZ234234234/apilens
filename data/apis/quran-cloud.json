@@ -1,0 +1,20 @@
+{
+  "name": "Quran Cloud",
+  "slug": "quran-cloud",
+  "category": "books",
+  "description": "A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran",
+  "docsUrl": "https://alquran.cloud/api",
+  "host": "alquran.cloud",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

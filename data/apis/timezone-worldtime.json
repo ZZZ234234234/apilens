@@ -1,0 +1,27 @@
+{
+  "name": "Timezone WorldTime",
+  "slug": "timezone-worldtime",
+  "category": "development",
+  "description": "Current time, UTC offset and DST for any time zone or IP, a drop-in WorldTimeAPI replacement",
+  "docsUrl": "https://www.timezone.io/docs/worldtimeapi",
+  "host": "timezone.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.timezone.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.timezone.io/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:13:30.245Z",
+  "corsProbePath": "/timezones",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "AI SENSE",
+  "slug": "ai-sense",
+  "category": "development",
+  "description": "Utility endpoints: time, hashing, encoding, QR, JSON, images, webhooks, temporary storage",
+  "docsUrl": "https://aisense.no/free-public-apis",
+  "host": "aisense.no",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

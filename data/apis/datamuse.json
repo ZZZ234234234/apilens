@@ -1,0 +1,20 @@
+{
+  "name": "Datamuse",
+  "slug": "datamuse",
+  "category": "open-source-projects",
+  "description": "Word-finding query engine",
+  "docsUrl": "https://www.datamuse.com/api/",
+  "host": "datamuse.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

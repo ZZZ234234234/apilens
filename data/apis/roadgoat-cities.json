@@ -1,0 +1,20 @@
+{
+  "name": "RoadGoat Cities",
+  "slug": "roadgoat-cities",
+  "category": "geocoding",
+  "description": "Cities content & photos API",
+  "docsUrl": "https://www.roadgoat.com/business/cities-api",
+  "host": "roadgoat.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

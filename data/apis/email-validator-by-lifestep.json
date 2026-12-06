@@ -1,0 +1,20 @@
+{
+  "name": "Email Validator by LifeStep",
+  "slug": "email-validator-by-lifestep",
+  "category": "email",
+  "description": "Validate email syntax and MX, detect disposable/role addresses, suggest typo fixes",
+  "docsUrl": "https://email.lifestep.io",
+  "host": "email.lifestep.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

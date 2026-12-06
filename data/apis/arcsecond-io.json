@@ -1,0 +1,26 @@
+{
+  "name": "arcsecond.io",
+  "slug": "arcsecond-io",
+  "category": "science-and-math",
+  "description": "Multiple astronomy data sources",
+  "docsUrl": "https://api.arcsecond.io/",
+  "host": "api.arcsecond.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.arcsecond.io",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:08.790Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

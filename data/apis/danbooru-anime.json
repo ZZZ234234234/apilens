@@ -1,0 +1,20 @@
+{
+  "name": "Danbooru Anime",
+  "slug": "danbooru-anime",
+  "category": "anime",
+  "description": "Thousands of anime artist database to find good anime art",
+  "docsUrl": "https://danbooru.donmai.us/wiki_pages/help:api",
+  "host": "danbooru.donmai.us",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

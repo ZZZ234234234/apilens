@@ -1,0 +1,20 @@
+{
+  "name": "Arcmira",
+  "slug": "arcmira",
+  "category": "video",
+  "description": "YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers",
+  "docsUrl": "https://arcmira.com/docs",
+  "host": "arcmira.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

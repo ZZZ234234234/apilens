@@ -1,0 +1,20 @@
+{
+  "name": "The Guardian",
+  "slug": "the-guardian",
+  "category": "news",
+  "description": "Access all the content the Guardian creates, categorised by tags and section",
+  "docsUrl": "http://open-platform.theguardian.com/",
+  "host": "open-platform.theguardian.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

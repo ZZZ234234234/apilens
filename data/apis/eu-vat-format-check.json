@@ -1,0 +1,20 @@
+{
+  "name": "EU VAT Format Check",
+  "slug": "eu-vat-format-check",
+  "category": "data-validation",
+  "description": "EU VAT format and check-digit checker for 11 countries (format only, not a registration check)",
+  "docsUrl": "https://rapidapi.com/sorobandataworks/eu-vat-number-format-checksum-checker",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

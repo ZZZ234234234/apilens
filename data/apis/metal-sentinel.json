@@ -1,0 +1,31 @@
+{
+  "name": "Metal Sentinel",
+  "slug": "metal-sentinel",
+  "category": "finance",
+  "description": "Live and historical precious and base metal prices in 180+ currencies",
+  "docsUrl": "https://metal-sentinel.com/endpoints",
+  "host": "metal-sentinel.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://metal-sentinel.p.rapidapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://metal-sentinel.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:16.759Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:58:24.182Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/metal-quote",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

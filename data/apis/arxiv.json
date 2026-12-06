@@ -1,0 +1,20 @@
+{
+  "name": "arXiv",
+  "slug": "arxiv",
+  "category": "science-and-math",
+  "description": "Curated research-sharing platform: physics, mathematics, quantitative finance, and economics",
+  "docsUrl": "https://info.arxiv.org/help/api/user-manual.html",
+  "host": "info.arxiv.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

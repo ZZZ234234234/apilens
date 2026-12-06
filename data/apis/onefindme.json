@@ -1,0 +1,28 @@
+{
+  "name": "OneFindMe",
+  "slug": "onefindme",
+  "category": "shopping",
+  "description": "Search AliExpress in any language: price, rating and orders for the delivery country",
+  "docsUrl": "https://onefindme.com/mcp",
+  "host": "onefindme.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://onefindme.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://onefindme.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:39:16.829Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:02.676Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

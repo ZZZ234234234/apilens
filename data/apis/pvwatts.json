@@ -1,0 +1,20 @@
+{
+  "name": "PVWatts",
+  "slug": "pvwatts",
+  "category": "environment",
+  "description": "Energy production photovoltaic (PV) energy systems",
+  "docsUrl": "https://developer.nrel.gov/docs/solar/pvwatts/v6/",
+  "host": "developer.nrel.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

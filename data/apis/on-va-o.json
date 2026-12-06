@@ -1,0 +1,20 @@
+{
+  "name": "On va où ?",
+  "slug": "on-va-o",
+  "category": "transportation",
+  "description": "Bike, scooter, motorcycle, wheelchair and walking routes across Europe, with safety indicators",
+  "docsUrl": "https://onvaou.app/developers/routing-api.html",
+  "host": "onvaou.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

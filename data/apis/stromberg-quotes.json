@@ -1,0 +1,20 @@
+{
+  "name": "Stromberg Quotes",
+  "slug": "stromberg-quotes",
+  "category": "video",
+  "description": "Returns Stromberg quotes and more",
+  "docsUrl": "https://www.stromberg-api.de/",
+  "host": "stromberg-api.de",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

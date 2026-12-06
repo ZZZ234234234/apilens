@@ -1,0 +1,31 @@
+{
+  "name": "Hearthis",
+  "slug": "hearthis",
+  "category": "music",
+  "description": "Music and DJ mixes: tracks, profiles, sets, groups, genres and search",
+  "docsUrl": "https://hearthis.at/api/",
+  "host": "hearthis.at",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api-v2.hearthis.at",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hearthis.at/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:56:36.185Z",
+  "corsProbePath": "/oauth/userinfo/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:32:23.493Z",
+  "corsMeasuredPath": "/oauth/userinfo/",
+  "corsScope": "documented_endpoint"
+}

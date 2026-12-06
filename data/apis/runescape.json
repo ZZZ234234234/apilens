@@ -1,0 +1,20 @@
+{
+  "name": "RuneScape",
+  "slug": "runescape",
+  "category": "games-and-comics",
+  "description": "RuneScape and OSRS RPGs information",
+  "docsUrl": "https://runescape.wiki/w/Application_programming_interface",
+  "host": "runescape.wiki",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

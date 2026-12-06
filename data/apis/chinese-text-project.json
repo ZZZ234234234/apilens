@@ -1,0 +1,20 @@
+{
+  "name": "Chinese Text Project",
+  "slug": "chinese-text-project",
+  "category": "dictionaries",
+  "description": "Online open-access digital library for pre-modern Chinese texts",
+  "docsUrl": "https://ctext.org/tools/api",
+  "host": "ctext.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

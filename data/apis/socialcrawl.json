@@ -1,0 +1,20 @@
+{
+  "name": "SocialCrawl",
+  "slug": "socialcrawl",
+  "category": "social",
+  "description": "Social and commerce data from 50+ platforms in one JSON schema",
+  "docsUrl": "https://www.socialcrawl.dev/docs",
+  "host": "socialcrawl.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

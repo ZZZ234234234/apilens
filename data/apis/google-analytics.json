@@ -1,0 +1,20 @@
+{
+  "name": "Google Analytics",
+  "slug": "google-analytics",
+  "category": "business",
+  "description": "Collect, configure and analyze your data to reach the right audience",
+  "docsUrl": "https://developers.google.com/analytics/",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

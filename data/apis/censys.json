@@ -1,0 +1,20 @@
+{
+  "name": "Censys",
+  "slug": "censys",
+  "category": "security",
+  "description": "Search engine for Internet connected host and devices",
+  "docsUrl": "https://search.censys.io/api",
+  "host": "search.censys.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

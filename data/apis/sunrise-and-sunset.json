@@ -1,0 +1,20 @@
+{
+  "name": "Sunrise and Sunset",
+  "slug": "sunrise-and-sunset",
+  "category": "science-and-math",
+  "description": "Sunset and sunrise times for a given latitude and longitude",
+  "docsUrl": "https://sunrise-sunset.org/api",
+  "host": "sunrise-sunset.org",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

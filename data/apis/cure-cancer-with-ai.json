@@ -1,0 +1,31 @@
+{
+  "name": "Cure Cancer With AI",
+  "slug": "cure-cancer-with-ai",
+  "category": "health",
+  "description": "Oncology research, clinical trials, FDA approvals, news, and MAMMAL predictions",
+  "docsUrl": "https://www.curecancerwithai.com/developers",
+  "host": "curecancerwithai.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.curecancerwithai.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.curecancerwithai.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:30.063Z",
+  "corsProbePath": "/api/v1/news",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:46:43.187Z",
+  "corsMeasuredPath": "/api/v1/news",
+  "corsScope": "documented_endpoint"
+}

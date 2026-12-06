@@ -1,0 +1,20 @@
+{
+  "name": "Finnhub",
+  "slug": "finnhub",
+  "category": "finance",
+  "description": "Real-Time RESTful APIs and Websocket for Stocks, Currencies, and Crypto",
+  "docsUrl": "https://finnhub.io/docs/api",
+  "host": "finnhub.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

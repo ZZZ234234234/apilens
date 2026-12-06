@@ -1,0 +1,20 @@
+{
+  "name": "CartScout",
+  "slug": "cartscout",
+  "category": "shopping",
+  "description": "Price, stock, variants and GTIN from Shopify, WooCommerce, Walmart and eBay product pages",
+  "docsUrl": "https://rapidapi.com/veselinveselinov06/api/cartscout-api",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "PDFFleet",
+  "slug": "pdffleet",
+  "category": "documents-and-productivity",
+  "description": "HTML and URL to PDF API with templates and a free tier",
+  "docsUrl": "https://pdffleet.com",
+  "host": "pdffleet.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T05:39:57.905Z"
+}

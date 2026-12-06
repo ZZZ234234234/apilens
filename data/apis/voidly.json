@@ -1,0 +1,20 @@
+{
+  "name": "Voidly",
+  "slug": "voidly",
+  "category": "open-data",
+  "description": "Internet censorship measurements, incidents, and ISP-level blocking data across 126 countries",
+  "docsUrl": "https://voidly.ai/api-docs",
+  "host": "voidly.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "AnimeFacts",
+  "slug": "animefacts",
+  "category": "anime",
+  "description": "Anime Facts (over 100+)",
+  "docsUrl": "https://chandan-02.github.io/anime-facts-rest-api/",
+  "host": "chandan-02.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

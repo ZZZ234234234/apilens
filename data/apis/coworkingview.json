@@ -1,0 +1,31 @@
+{
+  "name": "CoworkingView",
+  "slug": "coworkingview",
+  "category": "open-data",
+  "description": "Coworking spaces and offices in 63 European and Gulf cities with operator-published prices",
+  "docsUrl": "https://coworkingview.com/en/api",
+  "host": "coworkingview.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.coworkingview.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://coworkingview.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:17.003Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:46:24.717Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint"
+}

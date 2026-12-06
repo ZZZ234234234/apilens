@@ -1,0 +1,20 @@
+{
+  "name": "Spotify",
+  "slug": "spotify",
+  "category": "music",
+  "description": "View Spotify music catalog, manage users' libraries, get recommendations and more",
+  "docsUrl": "https://beta.developer.spotify.com/documentation/web-api/",
+  "host": "beta.developer.spotify.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

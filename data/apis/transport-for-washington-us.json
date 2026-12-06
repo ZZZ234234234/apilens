@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Washington, US",
+  "slug": "transport-for-washington-us",
+  "category": "transportation",
+  "description": "Washington Metro transport API",
+  "docsUrl": "https://developer.wmata.com/",
+  "host": "developer.wmata.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

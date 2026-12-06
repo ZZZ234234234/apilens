@@ -1,0 +1,31 @@
+{
+  "name": "MoviOdds",
+  "slug": "moviodds",
+  "category": "sports-and-fitness",
+  "description": "Real-time bet365 soccer odds, every market, pre-match and in-play, over REST and WebSocket",
+  "docsUrl": "https://moviodds.com/doc",
+  "host": "moviodds.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://moviodds.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://moviodds.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:34.854Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:58:50.826Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

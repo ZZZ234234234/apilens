@@ -1,0 +1,24 @@
+{
+  "name": "Starport",
+  "slug": "starport",
+  "category": "science-and-math",
+  "description": "Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming",
+  "docsUrl": "https://starport.im/data/api",
+  "host": "starport.im",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://starport.im",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://starport.im/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:54.894Z"
+}

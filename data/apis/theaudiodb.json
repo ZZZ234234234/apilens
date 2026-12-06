@@ -1,0 +1,21 @@
+{
+  "name": "TheAudioDB",
+  "slug": "theaudiodb",
+  "category": "music",
+  "description": "Music artwork, artist biographies and album metadata.",
+  "docsUrl": "https://www.theaudiodb.com/",
+  "host": "theaudiodb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

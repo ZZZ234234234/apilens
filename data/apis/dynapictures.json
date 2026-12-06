@@ -1,0 +1,32 @@
+{
+  "name": "DynaPictures",
+  "slug": "dynapictures",
+  "category": "photography",
+  "description": "Generate Hundreds of Personalized Images in Minutes",
+  "docsUrl": "https://dynapictures.com/docs/",
+  "host": "dynapictures.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.dynapictures.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://dynapictures.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:22.160Z",
+  "corsProbePath": "/generated-images",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:47:41.745Z",
+  "corsMeasuredPath": "/generated-images",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/plain charset=utf-8"
+}

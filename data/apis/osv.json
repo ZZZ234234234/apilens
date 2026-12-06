@@ -1,0 +1,20 @@
+{
+  "name": "OSV",
+  "slug": "osv",
+  "category": "security",
+  "description": "Open source vulnerability database and distributed triage infrastructure",
+  "docsUrl": "https://google.github.io/osv.dev/api/",
+  "host": "google.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

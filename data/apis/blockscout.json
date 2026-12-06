@@ -1,0 +1,20 @@
+{
+  "name": "Blockscout",
+  "slug": "blockscout",
+  "category": "blockchain",
+  "description": "Multichain block explorer REST API (with Etherscan-compatible JSON-RPC)",
+  "docsUrl": "https://dev.blockscout.com/",
+  "host": "dev.blockscout.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "EmojiHub",
+  "slug": "emojihub",
+  "category": "art-and-design",
+  "description": "Get emojis by categories and groups",
+  "docsUrl": "https://github.com/cheatsnake/emojihub",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

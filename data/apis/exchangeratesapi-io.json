@@ -1,0 +1,20 @@
+{
+  "name": "Exchangeratesapi.io",
+  "slug": "exchangeratesapi-io",
+  "category": "currency-exchange",
+  "description": "Exchange rates with currency conversion",
+  "docsUrl": "https://exchangeratesapi.io?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+  "host": "exchangeratesapi.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

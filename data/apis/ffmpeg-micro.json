@@ -1,0 +1,20 @@
+{
+  "name": "FFmpeg Micro",
+  "slug": "ffmpeg-micro",
+  "category": "video",
+  "description": "Hosted FFmpeg over REST: transcode, compress, trim and caption video, audio and images",
+  "docsUrl": "https://www.ffmpeg-micro.com/docs",
+  "host": "ffmpeg-micro.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

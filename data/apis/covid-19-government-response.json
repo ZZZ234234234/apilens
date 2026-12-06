@@ -1,0 +1,20 @@
+{
+  "name": "Covid-19 Government Response",
+  "slug": "covid-19-government-response",
+  "category": "health",
+  "description": "Government measures tracker to fight against the Covid-19 pandemic",
+  "docsUrl": "https://covidtracker.bsg.ox.ac.uk",
+  "host": "covidtracker.bsg.ox.ac.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

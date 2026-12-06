@@ -1,0 +1,20 @@
+{
+  "name": "Orion Health",
+  "slug": "orion-health",
+  "category": "health",
+  "description": "Medical platform which allows the development of applications for different healthcare scenarios",
+  "docsUrl": "https://developer.orionhealth.io/",
+  "host": "developer.orionhealth.io",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

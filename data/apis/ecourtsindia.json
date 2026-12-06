@@ -1,0 +1,20 @@
+{
+  "name": "eCourtsIndia",
+  "slug": "ecourtsindia",
+  "category": "government",
+  "description": "Indian court case status, judgments, and hearing schedule API",
+  "docsUrl": "https://ecourtsindia.com/api",
+  "host": "ecourtsindia.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

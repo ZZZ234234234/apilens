@@ -1,0 +1,27 @@
+{
+  "name": "ProductGuru",
+  "slug": "productguru",
+  "category": "open-data",
+  "description": "Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN)",
+  "docsUrl": "https://myproduct.guru/lookup/",
+  "host": "myproduct.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://myproduct.guru",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://myproduct.guru/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:07:45.544Z",
+  "corsProbePath": "/recalls",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

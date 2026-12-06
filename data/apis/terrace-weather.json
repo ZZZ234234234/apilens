@@ -1,0 +1,31 @@
+{
+  "name": "Terrace Weather",
+  "slug": "terrace-weather",
+  "category": "weather",
+  "description": "Terrace open/closed verdict for restaurants, from the weather forecast",
+  "docsUrl": "https://terrace.javiermateo.dev/swagger-ui.html",
+  "host": "terrace.javiermateo.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://terrace.javiermateo.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://terrace.javiermateo.dev/v3/api-docs",
+  "baseUrlCheckedAt": "2026-12-06T04:43:27.186Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:56.513Z",
+  "corsMeasuredPath": "/api/v1/terrace/profiles",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/api/v1/terrace/profiles",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

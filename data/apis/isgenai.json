@@ -1,0 +1,20 @@
+{
+  "name": "isGenAI",
+  "slug": "isgenai",
+  "category": "photography",
+  "description": "Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts",
+  "docsUrl": "https://isgenai.com/api",
+  "host": "isgenai.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

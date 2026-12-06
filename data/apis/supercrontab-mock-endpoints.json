@@ -1,0 +1,20 @@
+{
+  "name": "Supercrontab Mock Endpoints",
+  "slug": "supercrontab-mock-endpoints",
+  "category": "test-data",
+  "description": "Mock endpoints in 8 formats, each returning any of 14 HTTP status codes",
+  "docsUrl": "https://supercrontab.com/mock",
+  "host": "supercrontab.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

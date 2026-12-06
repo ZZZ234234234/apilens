@@ -1,0 +1,20 @@
+{
+  "name": "Chainlink",
+  "slug": "chainlink",
+  "category": "blockchain",
+  "description": "Build hybrid smart contracts with Chainlink",
+  "docsUrl": "https://chain.link/developer-resources",
+  "host": "chain.link",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

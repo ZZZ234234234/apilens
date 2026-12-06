@@ -1,0 +1,20 @@
+{
+  "name": "NekosBest",
+  "slug": "nekosbest",
+  "category": "anime",
+  "description": "Neko Images & Anime roleplaying GIFs",
+  "docsUrl": "https://docs.nekos.best",
+  "host": "docs.nekos.best",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

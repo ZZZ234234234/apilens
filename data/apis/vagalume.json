@@ -1,0 +1,24 @@
+{
+  "name": "Vagalume",
+  "slug": "vagalume",
+  "category": "music",
+  "description": "Crowdsourced lyrics and music knowledge",
+  "docsUrl": "https://api.vagalume.com.br/docs/",
+  "host": "api.vagalume.com.br",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.vagalume.com.br",
+  "baseUrlSource": "derived",
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:48:35.673Z"
+}

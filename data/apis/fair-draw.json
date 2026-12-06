@@ -1,0 +1,31 @@
+{
+  "name": "Fair Draw",
+  "slug": "fair-draw",
+  "category": "development",
+  "description": "Verifiable random draws bound to the drand public randomness beacon",
+  "docsUrl": "https://bettip.co.za/fair-draw/api/",
+  "host": "bettip.co.za",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://bettip.co.za",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://bettip.co.za/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:52:40.558Z",
+  "corsProbePath": "/gosloto/next.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:31:18.961Z",
+  "corsMeasuredPath": "/gosloto/next.json",
+  "corsScope": "documented_endpoint"
+}

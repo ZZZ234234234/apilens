@@ -1,0 +1,20 @@
+{
+  "name": "CountryStateCity",
+  "slug": "countrystatecity",
+  "category": "geocoding",
+  "description": "World countries, states, regions, provinces, cities & towns in JSON, SQL, XML, YAML, & CSV format",
+  "docsUrl": "https://countrystatecity.in/",
+  "host": "countrystatecity.in",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

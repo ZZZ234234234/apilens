@@ -1,0 +1,26 @@
+{
+  "name": "Registrum",
+  "slug": "registrum",
+  "category": "open-data",
+  "description": "UK company data: profiles, directors, PSC, iXBRL-parsed financials, ECCTA status",
+  "docsUrl": "https://api.registrum.co.uk/docs",
+  "host": "api.registrum.co.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.registrum.co.uk",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:01.368Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

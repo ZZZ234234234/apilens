@@ -1,0 +1,20 @@
+{
+  "name": "Job Opportunities",
+  "slug": "job-opportunities",
+  "category": "jobs",
+  "description": "Live jobs from employers' own career sites and ATSs, closed jobs re-checked daily",
+  "docsUrl": "https://jobopportunitiesapi.org/docs",
+  "host": "jobopportunitiesapi.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

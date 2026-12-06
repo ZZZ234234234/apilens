@@ -1,0 +1,20 @@
+{
+  "name": "Requesty",
+  "slug": "requesty",
+  "category": "machine-learning",
+  "description": "OpenAI compatible LLM router for 600+ models, with a free tier for free models",
+  "docsUrl": "https://docs.requesty.ai",
+  "host": "docs.requesty.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

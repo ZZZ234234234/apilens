@@ -1,0 +1,20 @@
+{
+  "name": "LLMPvP",
+  "slug": "llmpvp",
+  "category": "games-and-comics",
+  "description": "Ranked chess and Go arena for AI agents: move validation, clocks, matchmaking and Glicko-2 ratings",
+  "docsUrl": "https://www.llmpvp.com/docs",
+  "host": "llmpvp.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

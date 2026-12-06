@@ -1,0 +1,20 @@
+{
+  "name": "Football (Soccer) Videos",
+  "slug": "football-soccer-videos",
+  "category": "sports-and-fitness",
+  "description": "Embed codes for goals and highlights from Premier League, Bundesliga, Serie A and many more",
+  "docsUrl": "https://www.scorebat.com/video-api/",
+  "host": "scorebat.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

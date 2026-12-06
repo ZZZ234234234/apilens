@@ -1,0 +1,31 @@
+{
+  "name": "SnapRender",
+  "slug": "snaprender",
+  "category": "development",
+  "description": "Website screenshots as PNG, JPEG, WebP or PDF, and page content as markdown, with a free tier",
+  "docsUrl": "https://snap-render.com/docs",
+  "host": "snap-render.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://app.snap-render.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://snap-render.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:39.967Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:03:02.697Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

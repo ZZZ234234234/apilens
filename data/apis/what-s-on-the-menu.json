@@ -1,0 +1,20 @@
+{
+  "name": "What's on the menu?",
+  "slug": "what-s-on-the-menu",
+  "category": "food-and-drink",
+  "description": "NYPL human-transcribed historical menu collection",
+  "docsUrl": "http://nypl.github.io/menus-api/",
+  "host": "nypl.github.io",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

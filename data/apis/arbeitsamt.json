@@ -1,0 +1,20 @@
+{
+  "name": "Arbeitsamt",
+  "slug": "arbeitsamt",
+  "category": "jobs",
+  "description": "API for the \"Arbeitsamt\", which is a german Job board aggregator",
+  "docsUrl": "https://jobsuche.api.bund.dev/",
+  "host": "jobsuche.api.bund.dev",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "CryptoMarket",
+  "slug": "cryptomarket",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies Trading platform",
+  "docsUrl": "https://api.exchange.cryptomkt.com/",
+  "host": "api.exchange.cryptomkt.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.exchange.cryptomkt.com",
+  "baseUrlSource": "derived"
+}

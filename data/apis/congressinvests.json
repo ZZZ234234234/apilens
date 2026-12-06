@@ -1,0 +1,31 @@
+{
+  "name": "CongressInvests",
+  "slug": "congressinvests",
+  "category": "finance",
+  "description": "Real-time U.S. congressional stock trade disclosures from Senate EFD and House Clerk",
+  "docsUrl": "https://congressinvests.com",
+  "host": "congressinvests.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://congressinvests.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://congressinvests.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:01.637Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:52:08.117Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

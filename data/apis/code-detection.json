@@ -1,0 +1,20 @@
+{
+  "name": "Code Detection",
+  "slug": "code-detection",
+  "category": "text-analysis",
+  "description": "Detect, label, format and enrich the code in your app or in your data pipeline",
+  "docsUrl": "https://codedetectionapi.runtime.dev",
+  "host": "codedetectionapi.runtime.dev",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "The Board Game Database",
+  "slug": "the-board-game-database",
+  "category": "games-and-comics",
+  "description": "Board games in 7 languages: players, play time, designers, publishers, awards and rules",
+  "docsUrl": "https://docs.theboardgamedb.com/",
+  "host": "docs.theboardgamedb.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.theboardgamedb.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://docs.theboardgamedb.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:28.034Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

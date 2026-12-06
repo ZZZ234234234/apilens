@@ -1,0 +1,32 @@
+{
+  "name": "nRouter",
+  "slug": "nrouter",
+  "category": "machine-learning",
+  "description": "OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records",
+  "docsUrl": "https://nrouter.ai/docs",
+  "host": "nrouter.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.nrouter.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://nrouter.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:39:08.053Z",
+  "corsProbePath": "/capabilities",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:52:58.998Z",
+  "corsMeasuredPath": "/capabilities",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

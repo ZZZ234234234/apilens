@@ -1,0 +1,20 @@
+{
+  "name": "Postmon",
+  "slug": "postmon",
+  "category": "tracking",
+  "description": "An API to query Brazilian ZIP codes and orders easily, quickly and free",
+  "docsUrl": "http://postmon.com.br",
+  "host": "postmon.com.br",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

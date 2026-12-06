@@ -1,0 +1,20 @@
+{
+  "name": "EOD Historical Data",
+  "slug": "eod-historical-data",
+  "category": "finance",
+  "description": "Real-time and historical stock market data with 150+ exchanges",
+  "docsUrl": "https://eodhd.com/",
+  "host": "eodhd.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

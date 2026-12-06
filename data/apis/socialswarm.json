@@ -1,0 +1,20 @@
+{
+  "name": "SocialSwarm",
+  "slug": "socialswarm",
+  "category": "social",
+  "description": "Turn articles into ready-to-post X thread drafts with different hooks",
+  "docsUrl": "https://social-swarm-main-aa77a19.zuplo.site",
+  "host": "social-swarm-main-aa77a19.zuplo.site",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

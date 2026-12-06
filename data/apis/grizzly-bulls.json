@@ -1,0 +1,20 @@
+{
+  "name": "Grizzly Bulls",
+  "slug": "grizzly-bulls",
+  "category": "finance",
+  "description": "U.S. GDP, CPI, unemployment, and payroll history",
+  "docsUrl": "https://grizzlybulls.com/economic-data-api",
+  "host": "grizzlybulls.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

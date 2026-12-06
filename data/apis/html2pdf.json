@@ -1,0 +1,20 @@
+{
+  "name": "Html2PDF",
+  "slug": "html2pdf",
+  "category": "documents-and-productivity",
+  "description": "HTML/URL to PDF",
+  "docsUrl": "https://html2pdf.app/",
+  "host": "html2pdf.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

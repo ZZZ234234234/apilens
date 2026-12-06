@@ -1,0 +1,20 @@
+{
+  "name": "Framejet",
+  "slug": "framejet",
+  "category": "development",
+  "description": "Website screenshot API with cookie banners and chat widgets removed; free tier",
+  "docsUrl": "https://framejet.dev/docs",
+  "host": "framejet.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

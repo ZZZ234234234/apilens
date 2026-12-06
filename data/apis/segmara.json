@@ -1,0 +1,20 @@
+{
+  "name": "Segmara",
+  "slug": "segmara",
+  "category": "finance",
+  "description": "IPO calendars, filing stages and estimated lockup dates",
+  "docsUrl": "https://segmara.com/syndicate",
+  "host": "segmara.com",
+  "auth": "user-agent",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

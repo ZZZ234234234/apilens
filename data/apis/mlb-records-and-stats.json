@@ -1,0 +1,20 @@
+{
+  "name": "MLB Records and Stats",
+  "slug": "mlb-records-and-stats",
+  "category": "sports-and-fitness",
+  "description": "Current and historical MLB statistics",
+  "docsUrl": "https://appac.github.io/mlb-data-api-docs/",
+  "host": "appac.github.io",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

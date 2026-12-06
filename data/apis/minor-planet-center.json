@@ -1,0 +1,20 @@
+{
+  "name": "Minor Planet Center",
+  "slug": "minor-planet-center",
+  "category": "science-and-math",
+  "description": "Asterank.com Information",
+  "docsUrl": "http://www.asterank.com/mpc",
+  "host": "asterank.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NaMoMemes",
+  "slug": "namomemes",
+  "category": "entertainment",
+  "description": "Memes on Narendra Modi",
+  "docsUrl": "https://github.com/theIYD/NaMoMemes",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

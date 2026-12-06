@@ -1,0 +1,20 @@
+{
+  "name": "ArcNautical",
+  "slug": "arcnautical",
+  "category": "transportation",
+  "description": "Screen any ship by IMO for OFAC/EU/UN/UK sanctions, ownership opacity and a vetting grade",
+  "docsUrl": "https://arcnautical.com/developers/",
+  "host": "arcnautical.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

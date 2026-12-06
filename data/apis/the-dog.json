@@ -1,0 +1,20 @@
+{
+  "name": "The Dog",
+  "slug": "the-dog",
+  "category": "animals",
+  "description": "A public service all about Dogs, free to use when making your fancy new App, Website or Service",
+  "docsUrl": "https://thedogapi.com/",
+  "host": "thedogapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

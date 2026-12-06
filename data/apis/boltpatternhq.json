@@ -1,0 +1,20 @@
+{
+  "name": "BoltPatternHQ",
+  "slug": "boltpatternhq",
+  "category": "vehicle",
+  "description": "Vehicle wheel fitment, bolt pattern (PCD), offset, and center bore specifications",
+  "docsUrl": "https://boltpatternhq.com/mcp/",
+  "host": "boltpatternhq.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

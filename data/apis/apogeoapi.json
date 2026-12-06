@@ -1,0 +1,31 @@
+{
+  "name": "ApogeoAPI",
+  "slug": "apogeoapi",
+  "category": "geocoding",
+  "description": "Bundled API for countries, states, cities, IP geolocation, and live exchange rates",
+  "docsUrl": "https://apogeoapi.com",
+  "host": "apogeoapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.apogeoapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://apogeoapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:13.155Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:15.647Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/countries",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

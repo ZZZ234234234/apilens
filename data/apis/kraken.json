@@ -1,0 +1,20 @@
+{
+  "name": "Kraken",
+  "slug": "kraken",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies Exchange",
+  "docsUrl": "https://docs.kraken.com/exchange/guides/rest/introduction",
+  "host": "docs.kraken.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

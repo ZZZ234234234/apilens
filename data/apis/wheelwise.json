@@ -1,0 +1,20 @@
+{
+  "name": "Wheelwise",
+  "slug": "wheelwise",
+  "category": "vehicle",
+  "description": "UK used-car listings with fair-price grade, 36-month resale forecast and monthly cost per advert",
+  "docsUrl": "https://cars.limoja.ai/api/search?q=BMW&limit=1",
+  "host": "cars.limoja.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

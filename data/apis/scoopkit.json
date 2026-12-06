@@ -1,0 +1,20 @@
+{
+  "name": "Scoopkit",
+  "slug": "scoopkit",
+  "category": "news",
+  "description": "AI-industry news deduplicated into structured events with a versioned category taxonomy",
+  "docsUrl": "https://scoopkit.dev",
+  "host": "scoopkit.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

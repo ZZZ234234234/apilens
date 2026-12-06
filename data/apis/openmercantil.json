@@ -1,0 +1,32 @@
+{
+  "name": "OpenMercantil",
+  "slug": "openmercantil",
+  "category": "government",
+  "description": "Spanish company public data and BORME event timelines",
+  "docsUrl": "https://openmercantil.es/api/documentacion",
+  "host": "openmercantil.es",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://openmercantil.es",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://openmercantil.es/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:10.644Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:53:28.373Z",
+  "corsMeasuredPath": "/api/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/html; charset=utf-8"
+}

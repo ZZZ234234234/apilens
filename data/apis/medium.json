@@ -1,0 +1,20 @@
+{
+  "name": "Medium",
+  "slug": "medium",
+  "category": "personality",
+  "description": "Community of readers and writers offering unique perspectives on ideas",
+  "docsUrl": "https://github.com/Medium/medium-api-docs",
+  "host": "github.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Nonobench",
+  "slug": "nonobench",
+  "category": "machine-learning",
+  "description": "Open-source benchmark of how well LLMs solve nonogram puzzles",
+  "docsUrl": "https://www.nonobench.com/how-it-works",
+  "host": "nonobench.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Political Polls",
+  "slug": "political-polls",
+  "category": "government",
+  "description": "Election vote-intention polls and averages by country, each poll with its release link",
+  "docsUrl": "https://pushbuild.com/apis/political-polls.html",
+  "host": "pushbuild.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

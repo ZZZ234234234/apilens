@@ -1,0 +1,31 @@
+{
+  "name": "Neotimo DGFiP Mirror",
+  "slug": "neotimo-dgfip-mirror",
+  "category": "government",
+  "description": "French DGFiP registry of certified e-invoicing platforms (Plateformes Agréées), searchable by SIRET",
+  "docsUrl": "https://neotimo.com/annuaire-dgfip",
+  "host": "neotimo.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.neotimo.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://neotimo.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:03:25.543Z",
+  "corsProbePath": "/directory-service/v1/healthcheck",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:36:08.293Z",
+  "corsMeasuredPath": "/directory-service/v1/healthcheck",
+  "corsScope": "documented_endpoint"
+}

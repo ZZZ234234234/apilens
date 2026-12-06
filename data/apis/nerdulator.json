@@ -1,0 +1,27 @@
+{
+  "name": "Nerdulator",
+  "slug": "nerdulator",
+  "category": "development",
+  "description": "Everything derivable from one value: numbers, dates, colours, UUIDs, cron expressions",
+  "docsUrl": "https://nerdulator.com/api",
+  "host": "nerdulator.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://nerdulator.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://nerdulator.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:03:25.531Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

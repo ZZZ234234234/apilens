@@ -1,0 +1,20 @@
+{
+  "name": "PumpFunData",
+  "slug": "pumpfundata",
+  "category": "cryptocurrency",
+  "description": "Historical Pump.fun and PumpSwap AMM swap data as hourly Parquet files",
+  "docsUrl": "https://pumpfundata.com/docs",
+  "host": "pumpfundata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "High Valyrian Translators",
+  "slug": "high-valyrian-translators",
+  "category": "dictionaries",
+  "description": "High Valyrian dictionary (400 words with IPA) and Dothraki phrases as free open JSON datasets",
+  "docsUrl": "https://github.com/HVTranslators/high-valyrian-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

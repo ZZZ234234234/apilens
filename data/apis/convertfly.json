@@ -1,0 +1,27 @@
+{
+  "name": "ConvertFly",
+  "slug": "convertfly",
+  "category": "documents-and-productivity",
+  "description": "Convert documents, images, audio, video, ebooks and archives between formats",
+  "docsUrl": "https://convertfly.io/docs/api",
+  "host": "convertfly.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://convertfly.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://convertfly.io/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:49:35.994Z",
+  "corsProbePath": "/jobs",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

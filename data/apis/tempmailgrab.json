@@ -1,0 +1,27 @@
+{
+  "name": "TempMailGrab",
+  "slug": "tempmailgrab",
+  "category": "email",
+  "description": "Disposable inboxes for email testing with OTP extraction and webhooks",
+  "docsUrl": "https://tempmailgrab.com/api-docs",
+  "host": "tempmailgrab.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tempmailgrab.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tempmailgrab.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:12:25.965Z",
+  "corsProbePath": "/byod",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

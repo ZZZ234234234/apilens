@@ -1,0 +1,20 @@
+{
+  "name": "Helious",
+  "slug": "helious",
+  "category": "finance",
+  "description": "US Treasury auction results with the tail and bidder split, plus scored economic releases",
+  "docsUrl": "https://helious.io/developers/",
+  "host": "helious.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

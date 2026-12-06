@@ -1,0 +1,20 @@
+{
+  "name": "JCDecaux Bike",
+  "slug": "jcdecaux-bike",
+  "category": "sports-and-fitness",
+  "description": "JCDecaux's self-service bicycles",
+  "docsUrl": "https://developer.jcdecaux.com/",
+  "host": "developer.jcdecaux.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

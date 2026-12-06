@@ -1,0 +1,20 @@
+{
+  "name": "Rejax",
+  "slug": "rejax",
+  "category": "development",
+  "description": "Reverse AJAX service to notify clients",
+  "docsUrl": "https://rejax.io/",
+  "host": "rejax.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

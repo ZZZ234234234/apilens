@@ -1,0 +1,20 @@
+{
+  "name": "Juju",
+  "slug": "juju",
+  "category": "jobs",
+  "description": "Job search engine",
+  "docsUrl": "http://www.juju.com/publisher/spec/",
+  "host": "juju.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

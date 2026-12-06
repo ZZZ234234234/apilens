@@ -1,0 +1,26 @@
+{
+  "name": "Data.gov",
+  "slug": "data-gov",
+  "category": "government",
+  "description": "US Government Data",
+  "docsUrl": "https://api.data.gov/",
+  "host": "api.data.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.data.gov",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:09.138Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

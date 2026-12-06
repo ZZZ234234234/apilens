@@ -1,0 +1,20 @@
+{
+  "name": "Astroletra",
+  "slug": "astroletra",
+  "category": "science-and-math",
+  "description": "Moon phase and sign, aspects, retrogrades and next lunation by time zone",
+  "docsUrl": "https://astroletra.com/datos/api/",
+  "host": "astroletra.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

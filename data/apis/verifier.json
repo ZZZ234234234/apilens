@@ -1,0 +1,20 @@
+{
+  "name": "Verifier",
+  "slug": "verifier",
+  "category": "email",
+  "description": "Verifies that a given email is real",
+  "docsUrl": "https://verifier.meetchopra.com/docs#/",
+  "host": "verifier.meetchopra.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

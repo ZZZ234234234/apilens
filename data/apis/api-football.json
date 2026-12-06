@@ -1,0 +1,20 @@
+{
+  "name": "API-FOOTBALL",
+  "slug": "api-football",
+  "category": "sports-and-fitness",
+  "description": "Get information about Football Leagues & Cups",
+  "docsUrl": "https://www.api-football.com/documentation-v3",
+  "host": "api-football.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

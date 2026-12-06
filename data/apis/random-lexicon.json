@@ -1,0 +1,20 @@
+{
+  "name": "Random Lexicon",
+  "slug": "random-lexicon",
+  "category": "dictionaries",
+  "description": "Random words and definitions using optional filters",
+  "docsUrl": "https://randomlexicon.com/api-reference",
+  "host": "randomlexicon.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

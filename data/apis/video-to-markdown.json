@@ -1,0 +1,20 @@
+{
+  "name": "Video to Markdown",
+  "slug": "video-to-markdown",
+  "category": "video",
+  "description": "Turn a YouTube URL into a markdown thumbnail image link",
+  "docsUrl": "https://video-to-markdown.com/api",
+  "host": "video-to-markdown.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

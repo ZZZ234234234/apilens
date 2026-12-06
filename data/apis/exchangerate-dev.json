@@ -1,0 +1,20 @@
+{
+  "name": "Exchangerate.dev",
+  "slug": "exchangerate-dev",
+  "category": "currency-exchange",
+  "description": "Live & historical FX, 168 pairs back to 1999, Frankfurter-compatible, free 10k/mo",
+  "docsUrl": "https://exchangerate.dev/docs",
+  "host": "exchangerate.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "BitcoinYield",
+  "slug": "bitcoinyield",
+  "category": "cryptocurrency",
+  "description": "Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer",
+  "docsUrl": "https://bitcoinyield.co/docs",
+  "host": "bitcoinyield.co",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Proxifly",
+  "slug": "proxifly",
+  "category": "development",
+  "description": "Rotating proxy API that returns tested HTTP, SOCKS4 and SOCKS5 proxies, filterable by country",
+  "docsUrl": "https://proxifly.dev",
+  "host": "proxifly.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

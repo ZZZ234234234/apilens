@@ -1,0 +1,20 @@
+{
+  "name": "HG Weather",
+  "slug": "hg-weather",
+  "category": "weather",
+  "description": "Provides weather forecast data for cities in Brazil",
+  "docsUrl": "https://hgbrasil.com/status/weather",
+  "host": "hgbrasil.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

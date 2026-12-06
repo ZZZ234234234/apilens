@@ -1,0 +1,20 @@
+{
+  "name": "Arbeitnow",
+  "slug": "arbeitnow",
+  "category": "jobs",
+  "description": "API for Job board aggregator in Europe / Remote",
+  "docsUrl": "https://documenter.getpostman.com/view/18545278/UVJbJdKh",
+  "host": "documenter.getpostman.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

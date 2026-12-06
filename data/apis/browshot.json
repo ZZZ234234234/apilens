@@ -1,0 +1,20 @@
+{
+  "name": "Browshot",
+  "slug": "browshot",
+  "category": "development",
+  "description": "Easily make screenshots of web pages in any screen size, as any device",
+  "docsUrl": "https://browshot.com/api/documentation",
+  "host": "browshot.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

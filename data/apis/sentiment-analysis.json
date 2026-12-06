@@ -1,0 +1,20 @@
+{
+  "name": "Sentiment Analysis",
+  "slug": "sentiment-analysis",
+  "category": "text-analysis",
+  "description": "Multilingual sentiment analysis of texts from different sources",
+  "docsUrl": "https://www.meaningcloud.com/developer/sentiment-analysis",
+  "host": "meaningcloud.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

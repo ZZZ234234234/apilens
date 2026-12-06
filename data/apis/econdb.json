@@ -1,0 +1,20 @@
+{
+  "name": "Econdb",
+  "slug": "econdb",
+  "category": "finance",
+  "description": "Global macroeconomic data",
+  "docsUrl": "https://www.econdb.com/api/",
+  "host": "econdb.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

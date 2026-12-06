@@ -1,0 +1,20 @@
+{
+  "name": "Callook.info",
+  "slug": "callook-info",
+  "category": "open-data",
+  "description": "United States ham radio callsigns",
+  "docsUrl": "https://callook.info",
+  "host": "callook.info",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

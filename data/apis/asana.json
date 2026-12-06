@@ -1,0 +1,20 @@
+{
+  "name": "Asana",
+  "slug": "asana",
+  "category": "documents-and-productivity",
+  "description": "Programmatic access to all data in your asana system",
+  "docsUrl": "https://developers.asana.com/docs",
+  "host": "developers.asana.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

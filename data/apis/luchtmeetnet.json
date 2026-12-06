@@ -1,0 +1,20 @@
+{
+  "name": "Luchtmeetnet",
+  "slug": "luchtmeetnet",
+  "category": "environment",
+  "description": "Predicted and actual air quality components for The Netherlands (RIVM)",
+  "docsUrl": "https://api-docs.luchtmeetnet.nl/",
+  "host": "api-docs.luchtmeetnet.nl",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "TheCocktailDB",
+  "slug": "thecocktaildb",
+  "category": "food-and-drink",
+  "description": "Cocktail Recipes",
+  "docsUrl": "https://www.thecocktaildb.com/api.php",
+  "host": "thecocktaildb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

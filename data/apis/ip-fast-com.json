@@ -1,0 +1,20 @@
+{
+  "name": "ip-fast.com",
+  "slug": "ip-fast-com",
+  "category": "development",
+  "description": "IP address, country and city",
+  "docsUrl": "https://ip-fast.com/docs/",
+  "host": "ip-fast.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

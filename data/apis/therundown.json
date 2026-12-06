@@ -1,0 +1,20 @@
+{
+  "name": "TheRundown",
+  "slug": "therundown",
+  "category": "sports-and-fitness",
+  "description": "Real-time sports data: odds, scores, stats & prediction markets, 30+ leagues, 18+ sportsbooks",
+  "docsUrl": "https://therundown.io/",
+  "host": "therundown.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

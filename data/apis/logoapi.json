@@ -1,0 +1,31 @@
+{
+  "name": "Logoapi",
+  "slug": "logoapi",
+  "category": "business",
+  "description": "SVG logos by domain, stock ticker or crypto symbol, plus favicons and search by name. No signup",
+  "docsUrl": "https://logoapi.sh/docs",
+  "host": "logoapi.sh",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://logoapi.sh",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://logoapi.sh/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:44.072Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:57:47.879Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/search",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Velib metropolis, Paris, France",
+  "slug": "velib-metropolis-paris-france",
+  "category": "transportation",
+  "description": "Velib Open Data API",
+  "docsUrl": "https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole",
+  "host": "velib-metropole.fr",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

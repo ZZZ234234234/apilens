@@ -1,0 +1,20 @@
+{
+  "name": "Bacon Ipsum",
+  "slug": "bacon-ipsum",
+  "category": "test-data",
+  "description": "A Meatier Lorem Ipsum Generator",
+  "docsUrl": "https://baconipsum.com/json-api/",
+  "host": "baconipsum.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

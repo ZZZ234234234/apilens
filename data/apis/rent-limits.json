@@ -1,0 +1,20 @@
+{
+  "name": "Rent Limits",
+  "slug": "rent-limits",
+  "category": "government",
+  "description": "HUD Fair Market Rents by US ZIP; paid tiers add tax-credit and Section 8 limits",
+  "docsUrl": "https://glazeddata.com/rent-limits/api/",
+  "host": "glazeddata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

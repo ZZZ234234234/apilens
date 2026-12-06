@@ -1,0 +1,27 @@
+{
+  "name": "CoinLobster",
+  "slug": "coinlobster",
+  "category": "cryptocurrency",
+  "description": "Live executed whale trades across 15 exchanges and on-chain DEX with an unusualness radar",
+  "docsUrl": "https://coinlobster.com/developers",
+  "host": "coinlobster.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://coinlobster.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://coinlobster.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:54.639Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Open Data NHS Scotland",
+  "slug": "open-data-nhs-scotland",
+  "category": "health",
+  "description": "Medical reference data and statistics by Public Health Scotland",
+  "docsUrl": "https://www.opendata.nhs.scot",
+  "host": "opendata.nhs.scot",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

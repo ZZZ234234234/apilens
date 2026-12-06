@@ -1,0 +1,20 @@
+{
+  "name": "Represent by Open North",
+  "slug": "represent-by-open-north",
+  "category": "government",
+  "description": "Find Canadian Government Representatives",
+  "docsUrl": "https://represent.opennorth.ca/",
+  "host": "represent.opennorth.ca",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

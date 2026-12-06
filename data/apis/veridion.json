@@ -1,0 +1,31 @@
+{
+  "name": "Veridion",
+  "slug": "veridion",
+  "category": "government",
+  "description": "US congressional stock-trade disclosures and the President's OGE reports, linked to each filing",
+  "docsUrl": "https://www.veridionmarkets.com/data-api/docs",
+  "host": "veridionmarkets.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.veridionmarkets.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.veridionmarkets.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:15:55.656Z",
+  "corsProbePath": "/api/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:44:14.468Z",
+  "corsMeasuredPath": "/api/v1/status",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Travel Risk Aviation",
+  "slug": "travel-risk-aviation",
+  "category": "transportation",
+  "description": "Flight status, airports, airlines, airline safety and in-flight Wi-Fi data",
+  "docsUrl": "https://api.travelriskapi.com/ext/reference/",
+  "host": "api.travelriskapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.travelriskapi.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:50.059Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

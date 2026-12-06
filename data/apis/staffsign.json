@@ -1,0 +1,31 @@
+{
+  "name": "staffSign",
+  "slug": "staffsign",
+  "category": "documents-and-productivity",
+  "description": "Digital employment contract API with QES/eIDAS support for HR and staffing",
+  "docsUrl": "https://staffsign.de/docs",
+  "host": "staffsign.de",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.promotionbasis.de",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://staffsign.de/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:53.181Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:03:37.505Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/staffsign/contracts",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Trove",
+  "slug": "trove",
+  "category": "news",
+  "description": "Search through the National Library of Australia collection of 1000s of digitised newspapers",
+  "docsUrl": "https://trove.nla.gov.au/about/create-something/using-api",
+  "host": "trove.nla.gov.au",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

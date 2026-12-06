@@ -1,0 +1,26 @@
+{
+  "name": "Verif Entreprise FR",
+  "slug": "verif-entreprise-fr",
+  "category": "business",
+  "description": "French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview",
+  "docsUrl": "https://api-production-24833.up.railway.app",
+  "host": "api-production-24833.up.railway.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api-production-24833.up.railway.app",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:04.963Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Humanitarian Data Exchange",
+  "slug": "humanitarian-data-exchange",
+  "category": "health",
+  "description": "Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations",
+  "docsUrl": "https://data.humdata.org/",
+  "host": "data.humdata.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

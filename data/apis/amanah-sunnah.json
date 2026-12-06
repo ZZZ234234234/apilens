@@ -1,0 +1,27 @@
+{
+  "name": "Amanah Sunnah",
+  "slug": "amanah-sunnah",
+  "category": "books",
+  "description": "Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators",
+  "docsUrl": "https://sunnah.amanahagent.cloud/developers",
+  "host": "sunnah.amanahagent.cloud",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://sunnah.amanahagent.cloud",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://sunnah.amanahagent.cloud/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:03.488Z",
+  "corsProbePath": "/nawawi",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

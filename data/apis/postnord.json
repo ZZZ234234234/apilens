@@ -1,0 +1,20 @@
+{
+  "name": "PostNord",
+  "slug": "postnord",
+  "category": "tracking",
+  "description": "Provides information about parcels in transport for Sweden and Denmark",
+  "docsUrl": "https://developer.postnord.com/api",
+  "host": "developer.postnord.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "AI For Thai",
+  "slug": "ai-for-thai",
+  "category": "machine-learning",
+  "description": "Free Various Thai AI API",
+  "docsUrl": "https://aiforthai.in.th/index.php",
+  "host": "aiforthai.in.th",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "T21",
+  "slug": "t21",
+  "category": "finance",
+  "description": "Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time",
+  "docsUrl": "https://t21.one/en/developers/",
+  "host": "t21.one",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

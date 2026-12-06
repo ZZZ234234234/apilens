@@ -1,0 +1,24 @@
+{
+  "name": "SoilPoint",
+  "slug": "soilpoint",
+  "category": "environment",
+  "description": "US soil properties at a lat/lon from USDA SSURGO: texture, drainage, pH, organic matter",
+  "docsUrl": "https://soilpoint.dev/docs",
+  "host": "soilpoint.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://soilpoint.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://soilpoint.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:42.819Z"
+}

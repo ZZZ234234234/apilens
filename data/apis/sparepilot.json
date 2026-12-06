@@ -1,0 +1,20 @@
+{
+  "name": "Sparepilot",
+  "slug": "sparepilot",
+  "category": "shopping",
+  "description": "Spare parts catalog, OEM cross-references & price comparison for garden power equipment",
+  "docsUrl": "https://sparepilot.com/developers",
+  "host": "sparepilot.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

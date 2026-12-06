@@ -1,0 +1,20 @@
+{
+  "name": "Fun Facts",
+  "slug": "fun-facts",
+  "category": "games-and-comics",
+  "description": "Random Fun Facts",
+  "docsUrl": "https://asli-fun-fact-api.herokuapp.com/",
+  "host": "asli-fun-fact-api.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

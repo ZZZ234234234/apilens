@@ -1,0 +1,32 @@
+{
+  "name": "Mother's Day Calendar",
+  "slug": "mother-s-day-calendar",
+  "category": "calendar",
+  "description": "Mother's Day dates, country rules, sources and confidence as static JSON and CSV",
+  "docsUrl": "https://mothersdaycalendar.com/en/api/",
+  "host": "mothersdaycalendar.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://mothersdaycalendar.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://mothersdaycalendar.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:02:46.785Z",
+  "corsProbePath": "/api/v1/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:35:18.730Z",
+  "corsMeasuredPath": "/api/v1/index.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

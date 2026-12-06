@@ -1,0 +1,26 @@
+{
+  "name": "w14n",
+  "slug": "w14n",
+  "category": "open-data",
+  "description": "Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates",
+  "docsUrl": "https://api.w14n.dev/v1",
+  "host": "api.w14n.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.w14n.dev",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:08.523Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

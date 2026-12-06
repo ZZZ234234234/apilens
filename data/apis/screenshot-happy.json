@@ -1,0 +1,20 @@
+{
+  "name": "Screenshot Happy",
+  "slug": "screenshot-happy",
+  "category": "development",
+  "description": "Website screenshot API (PNG/JPEG/PDF) with full-page capture and visual-diff monitors",
+  "docsUrl": "https://screenshot-api-production-ffd7.up.railway.app/docs",
+  "host": "screenshot-api-production-ffd7.up.railway.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "EditalMD",
+  "slug": "editalmd",
+  "category": "government",
+  "description": "Brazilian public procurement (PNCP) notices as Markdown with deadlines and requirements",
+  "docsUrl": "https://editalmd.com/api/",
+  "host": "editalmd.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

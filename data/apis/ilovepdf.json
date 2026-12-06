@@ -1,0 +1,20 @@
+{
+  "name": "iLovePDF",
+  "slug": "ilovepdf",
+  "category": "documents-and-productivity",
+  "description": "Convert, merge, split, extract text and add page numbers for PDFs. Free for 250 documents/month",
+  "docsUrl": "https://developer.ilovepdf.com/",
+  "host": "developer.ilovepdf.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

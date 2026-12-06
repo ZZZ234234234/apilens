@@ -1,0 +1,20 @@
+{
+  "name": "License-API",
+  "slug": "license-api",
+  "category": "development",
+  "description": "Unofficial REST API for choosealicense.com",
+  "docsUrl": "https://github.com/cmccandless/license-api/blob/master/README.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

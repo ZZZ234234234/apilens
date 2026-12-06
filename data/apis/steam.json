@@ -1,0 +1,20 @@
+{
+  "name": "Steam",
+  "slug": "steam",
+  "category": "games-and-comics",
+  "description": "Steam Web API documentation",
+  "docsUrl": "https://steamapi.xpaw.me/",
+  "host": "steamapi.xpaw.me",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "SuperDuperBundle",
+  "slug": "superduperbundle",
+  "category": "games-and-comics",
+  "description": "Lowest listed PC game key prices across official and key stores, by name or Steam app ID",
+  "docsUrl": "https://superduperbundle.com/tools/api/",
+  "host": "superduperbundle.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://superduperbundle.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://superduperbundle.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:11:54.894Z",
+  "corsProbePath": "/lookup/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

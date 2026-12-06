@@ -1,0 +1,20 @@
+{
+  "name": "BTCGlobe",
+  "slug": "btcglobe",
+  "category": "cryptocurrency",
+  "description": "Bitcoin height, fees, mempool and peer data served live from two self-hosted nodes",
+  "docsUrl": "https://btcglobe.live/join#makers",
+  "host": "btcglobe.live",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Tradoshi",
+  "slug": "tradoshi",
+  "category": "finance",
+  "description": "Rankings of trading schools and prop firms, every criterion with its source",
+  "docsUrl": "https://tradoshi.com/en/developers",
+  "host": "tradoshi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tradoshi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tradoshi.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:13:52.410Z",
+  "corsProbePath": "/schools",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:43:22.780Z",
+  "corsMeasuredPath": "/schools",
+  "corsScope": "documented_endpoint"
+}

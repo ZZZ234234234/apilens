@@ -1,0 +1,20 @@
+{
+  "name": "New York Times",
+  "slug": "new-york-times",
+  "category": "news",
+  "description": "The New York Times Developer Network",
+  "docsUrl": "https://developer.nytimes.com/",
+  "host": "developer.nytimes.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

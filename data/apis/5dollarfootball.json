@@ -1,0 +1,27 @@
+{
+  "name": "5DollarFootball",
+  "slug": "5dollarfootball",
+  "category": "sports-and-fitness",
+  "description": "Football fixtures, results, standings and historical odds with corner and card lines",
+  "docsUrl": "https://5dollarfootballapi.com/",
+  "host": "5dollarfootballapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.5dollarfootballapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://5dollarfootballapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:09.712Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

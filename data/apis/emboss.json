@@ -1,0 +1,24 @@
+{
+  "name": "Emboss",
+  "slug": "emboss",
+  "category": "documents-and-productivity",
+  "description": "Make PDF forms fillable, fill them from JSON or documents, and read filled forms back",
+  "docsUrl": "https://getemboss.ai/docs",
+  "host": "getemboss.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.getemboss.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://getemboss.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:35.242Z"
+}

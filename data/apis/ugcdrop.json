@@ -1,0 +1,31 @@
+{
+  "name": "UGCdrop",
+  "slug": "ugcdrop",
+  "category": "video",
+  "description": "Search real UGC video clips (reactions, hooks, b-roll) by emotion, niche, age and setting",
+  "docsUrl": "https://ugcdrop.com/api",
+  "host": "ugcdrop.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ugcdrop.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ugcdrop.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:14:48.962Z",
+  "corsProbePath": "/tags",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:43:54.323Z",
+  "corsMeasuredPath": "/tags",
+  "corsScope": "documented_endpoint"
+}

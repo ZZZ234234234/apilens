@@ -1,0 +1,20 @@
+{
+  "name": "IPinfo",
+  "slug": "ipinfo",
+  "category": "development",
+  "description": "Another simple IP Address API",
+  "docsUrl": "https://ipinfo.io/developers",
+  "host": "ipinfo.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

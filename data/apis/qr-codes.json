@@ -1,0 +1,20 @@
+{
+  "name": "QR Codes",
+  "slug": "qr-codes",
+  "category": "development",
+  "description": "Generate QR codes via a single GET request, with logo embedding and custom colors",
+  "docsUrl": "https://qr-api.62-238-102-93.sslip.io/docs",
+  "host": "qr-api.62-238-102-93.sslip.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

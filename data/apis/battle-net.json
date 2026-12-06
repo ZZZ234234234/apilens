@@ -1,0 +1,31 @@
+{
+  "name": "Battle.net",
+  "slug": "battle-net",
+  "category": "games-and-comics",
+  "description": "Diablo III, Hearthstone, StarCraft II and World of Warcraft game data APIs",
+  "docsUrl": "https://develop.battle.net/documentation/guides/getting-started",
+  "host": "develop.battle.net",
+  "auth": "oauth",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://community.developer.battle.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://develop.battle.net/v3/api-docs",
+  "baseUrlCheckedAt": "2026-12-06T04:30:32.179Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:28.203Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

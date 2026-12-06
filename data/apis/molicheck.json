@@ -1,0 +1,20 @@
+{
+  "name": "Molicheck",
+  "slug": "molicheck",
+  "category": "science-and-math",
+  "description": "Anonymous JSON lab/GMP calculators (molarity, dilution, ICH limits); no API key",
+  "docsUrl": "https://molicheck.com/api",
+  "host": "molicheck.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

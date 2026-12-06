@@ -1,0 +1,26 @@
+{
+  "name": "Solar System OpenData",
+  "slug": "solar-system-opendata",
+  "category": "science-and-math",
+  "description": "Data and facts on solar system bodies and planets",
+  "docsUrl": "https://api.le-systeme-solaire.net",
+  "host": "api.le-systeme-solaire.net",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.le-systeme-solaire.net",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:21.090Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

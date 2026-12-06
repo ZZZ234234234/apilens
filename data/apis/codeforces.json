@@ -1,0 +1,20 @@
+{
+  "name": "Codeforces",
+  "slug": "codeforces",
+  "category": "programming",
+  "description": "Get access to Codeforces data",
+  "docsUrl": "https://codeforces.com/apiHelp",
+  "host": "codeforces.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

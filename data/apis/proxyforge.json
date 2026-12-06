@@ -1,0 +1,20 @@
+{
+  "name": "ProxyForge",
+  "slug": "proxyforge",
+  "category": "development",
+  "description": "Free auto-updating list of live-tested proxies (HTTP/HTTPS/SOCKS4/SOCKS5), refreshed every 6 h",
+  "docsUrl": "https://proxyforge.dev",
+  "host": "proxyforge.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

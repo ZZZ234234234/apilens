@@ -1,0 +1,20 @@
+{
+  "name": "Getty Images",
+  "slug": "getty-images",
+  "category": "photography",
+  "description": "Build applications using the world's most powerful imagery",
+  "docsUrl": "http://developers.gettyimages.com/en/",
+  "host": "developers.gettyimages.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "SuredBits",
+  "slug": "suredbits",
+  "category": "sports-and-fitness",
+  "description": "Query sports data, including teams, players, games, scores and statistics",
+  "docsUrl": "https://suredbits.com/api/",
+  "host": "suredbits.com",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

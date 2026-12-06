@@ -1,0 +1,20 @@
+{
+  "name": "The Vampire Diaries",
+  "slug": "the-vampire-diaries",
+  "category": "video",
+  "description": "TV Show Data",
+  "docsUrl": "https://vampire-diaries-api.netlify.app/",
+  "host": "vampire-diaries-api.netlify.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

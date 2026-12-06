@@ -1,0 +1,20 @@
+{
+  "name": "MMO Games",
+  "slug": "mmo-games",
+  "category": "games-and-comics",
+  "description": "MMO Games Database, News and Giveaways",
+  "docsUrl": "https://www.mmobomb.com/api",
+  "host": "mmobomb.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Zube",
+  "slug": "zube",
+  "category": "documents-and-productivity",
+  "description": "Full stack project management",
+  "docsUrl": "https://zube.io/docs/api",
+  "host": "zube.io",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

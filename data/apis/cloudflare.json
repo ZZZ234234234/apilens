@@ -1,0 +1,26 @@
+{
+  "name": "Cloudflare",
+  "slug": "cloudflare",
+  "category": "development",
+  "description": "Manage DNS, CDN, Workers and other services; documented with an official OpenAPI 3.0 spec",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "host": "developers.cloudflare.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "API access is free; usage is billed for the underlying products."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "tags": [
+    "dns",
+    "cdn",
+    "infrastructure"
+  ],
+  "verifiedAt": "2026-12-02"
+}

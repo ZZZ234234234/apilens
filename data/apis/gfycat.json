@@ -1,0 +1,20 @@
+{
+  "name": "Gfycat",
+  "slug": "gfycat",
+  "category": "photography",
+  "description": "Jiffier GIFs",
+  "docsUrl": "https://developers.gfycat.com/api/",
+  "host": "developers.gfycat.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

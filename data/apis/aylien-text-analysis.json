@@ -1,0 +1,20 @@
+{
+  "name": "Aylien Text Analysis",
+  "slug": "aylien-text-analysis",
+  "category": "text-analysis",
+  "description": "A collection of information retrieval and natural language APIs",
+  "docsUrl": "https://docs.aylien.com/textapi/#getting-started",
+  "host": "docs.aylien.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

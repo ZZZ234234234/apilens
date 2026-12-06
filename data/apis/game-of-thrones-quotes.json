@@ -1,0 +1,20 @@
+{
+  "name": "Game of Thrones Quotes",
+  "slug": "game-of-thrones-quotes",
+  "category": "video",
+  "description": "Some Game of Thrones quotes",
+  "docsUrl": "https://gameofthronesquotes.xyz/",
+  "host": "gameofthronesquotes.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

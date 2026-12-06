@@ -1,0 +1,20 @@
+{
+  "name": "Finance Clearly Tax Rates",
+  "slug": "finance-clearly-tax-rates",
+  "category": "finance",
+  "description": "Current UK and US tax rates, allowances and thresholds",
+  "docsUrl": "https://financeclearly.com/tax-rates-api/",
+  "host": "financeclearly.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

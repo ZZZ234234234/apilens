@@ -1,0 +1,20 @@
+{
+  "name": "GNews",
+  "slug": "gnews",
+  "category": "news",
+  "description": "Search for news from various sources",
+  "docsUrl": "https://gnews.io/",
+  "host": "gnews.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

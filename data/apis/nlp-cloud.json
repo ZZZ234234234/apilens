@@ -1,0 +1,20 @@
+{
+  "name": "NLP Cloud",
+  "slug": "nlp-cloud",
+  "category": "machine-learning",
+  "description": "NLP API using spaCy and transformers for NER, sentiments, classification, summarization, and more",
+  "docsUrl": "https://nlpcloud.io",
+  "host": "nlpcloud.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "BlazePhoenix",
+  "slug": "blazephoenix",
+  "category": "cryptocurrency",
+  "description": "On-chain DEX aggregator quotes and route execution data",
+  "docsUrl": "https://blazephoenix.xyz/api",
+  "host": "blazephoenix.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://blazephoenix.xyz",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://blazephoenix.xyz/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:46:22.389Z",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:26:56.157Z",
+  "corsMeasuredPath": "/api/health",
+  "corsScope": "documented_endpoint"
+}

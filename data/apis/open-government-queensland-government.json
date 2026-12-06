@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Queensland Government",
+  "slug": "open-government-queensland-government",
+  "category": "government",
+  "description": "Queensland Government Open Data",
+  "docsUrl": "https://www.data.qld.gov.au/",
+  "host": "data.qld.gov.au",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

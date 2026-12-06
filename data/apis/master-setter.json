@@ -1,0 +1,27 @@
+{
+  "name": "Master Setter",
+  "slug": "master-setter",
+  "category": "games-and-comics",
+  "description": "Pokémon TCG cards and sets in 14 languages, with every printing and variant",
+  "docsUrl": "https://api.master-setter.com",
+  "host": "api.master-setter.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.master-setter.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:48:27.036Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsContentType": "text/html; charset=utf-8"
+}

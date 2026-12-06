@@ -1,0 +1,20 @@
+{
+  "name": "Yelp",
+  "slug": "yelp",
+  "category": "open-data",
+  "description": "Find Local Business",
+  "docsUrl": "https://www.yelp.com/developers/documentation/v3",
+  "host": "yelp.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

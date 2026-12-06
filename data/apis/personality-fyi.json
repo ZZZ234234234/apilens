@@ -1,0 +1,20 @@
+{
+  "name": "Personality.fyi",
+  "slug": "personality-fyi",
+  "category": "personality",
+  "description": "Free MBTI personality types and OEJTS test scoring",
+  "docsUrl": "https://personality.fyi/api",
+  "host": "personality.fyi",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

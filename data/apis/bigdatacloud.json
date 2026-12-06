@@ -1,0 +1,20 @@
+{
+  "name": "BigDataCloud",
+  "slug": "bigdatacloud",
+  "category": "geocoding",
+  "description": "Provides fast and accurate IP geolocation APIs along with security checks and confidence area",
+  "docsUrl": "https://www.bigdatacloud.com/docs",
+  "host": "bigdatacloud.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

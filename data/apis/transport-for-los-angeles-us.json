@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Los Angeles, US",
+  "slug": "transport-for-los-angeles-us",
+  "category": "transportation",
+  "description": "Data about positions of Metro vehicles in real time and travel their routes",
+  "docsUrl": "https://developer.metro.net/api/",
+  "host": "developer.metro.net",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

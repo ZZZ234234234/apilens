@@ -1,0 +1,20 @@
+{
+  "name": "Codeship",
+  "slug": "codeship",
+  "category": "continuous-integration",
+  "description": "Codeship is a Continuous Integration Platform in the cloud",
+  "docsUrl": "https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/",
+  "host": "docs.cloudbees.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Styvio",
+  "slug": "styvio",
+  "category": "finance",
+  "description": "Realtime and historical stock data and current stock sentiment",
+  "docsUrl": "https://www.Styvio.com",
+  "host": "styvio.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

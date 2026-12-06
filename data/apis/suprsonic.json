@@ -1,0 +1,31 @@
+{
+  "name": "Suprsonic",
+  "slug": "suprsonic",
+  "category": "development",
+  "description": "Unified agent API: search, scrape, enrich, image gen, TTS, STT, messaging. One key, 20+ capabilities",
+  "docsUrl": "https://suprsonic.ai",
+  "host": "suprsonic.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://suprsonic.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://suprsonic.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:06.638Z",
+  "corsProbePath": "/api/pay",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:56:09.677Z",
+  "corsMeasuredPath": "/api/pay",
+  "corsScope": "documented_endpoint"
+}

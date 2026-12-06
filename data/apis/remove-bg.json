@@ -1,0 +1,20 @@
+{
+  "name": "Remove.bg",
+  "slug": "remove-bg",
+  "category": "photography",
+  "description": "Image Background removal",
+  "docsUrl": "https://www.remove.bg/api",
+  "host": "remove.bg",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

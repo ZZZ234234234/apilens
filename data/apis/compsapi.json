@@ -1,0 +1,31 @@
+{
+  "name": "CompsAPI",
+  "slug": "compsapi",
+  "category": "shopping",
+  "description": "Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces",
+  "docsUrl": "https://compsapi.com/docs",
+  "host": "compsapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.compsapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://compsapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:59.863Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:59:20.074Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

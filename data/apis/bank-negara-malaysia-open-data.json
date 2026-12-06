@@ -1,0 +1,20 @@
+{
+  "name": "Bank Negara Malaysia Open Data",
+  "slug": "bank-negara-malaysia-open-data",
+  "category": "government",
+  "description": "Malaysia Central Bank Open Data",
+  "docsUrl": "https://apikijangportal.bnm.gov.my/",
+  "host": "apikijangportal.bnm.gov.my",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

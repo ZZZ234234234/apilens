@@ -1,0 +1,20 @@
+{
+  "name": "Base",
+  "slug": "base",
+  "category": "development",
+  "description": "Building quick backends",
+  "docsUrl": "https://www.base-api.io/",
+  "host": "base-api.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "PotterDB",
+  "slug": "potterdb",
+  "category": "entertainment",
+  "description": "Harry Potter universe database with characters, spells, potions and more",
+  "docsUrl": "https://docs.potterdb.com/",
+  "host": "docs.potterdb.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "PeakMetrics",
+  "slug": "peakmetrics",
+  "category": "open-data",
+  "description": "News articles and public datasets",
+  "docsUrl": "https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

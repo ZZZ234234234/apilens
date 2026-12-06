@@ -1,0 +1,20 @@
+{
+  "name": "Nitrosend",
+  "slug": "nitrosend",
+  "category": "email",
+  "description": "Send marketing and transactional email; manage contacts, segments and flows",
+  "docsUrl": "https://docs.nitrosend.com/api",
+  "host": "docs.nitrosend.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

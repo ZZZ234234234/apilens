@@ -1,0 +1,20 @@
+{
+  "name": "xkcd",
+  "slug": "xkcd",
+  "category": "games-and-comics",
+  "description": "Retrieve xkcd comics as JSON",
+  "docsUrl": "https://xkcd.com/json.html",
+  "host": "xkcd.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

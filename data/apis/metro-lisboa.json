@@ -1,0 +1,20 @@
+{
+  "name": "Metro Lisboa",
+  "slug": "metro-lisboa",
+  "category": "transportation",
+  "description": "Delays in subway lines",
+  "docsUrl": "http://app.metrolisboa.pt/status/getLinhas.php",
+  "host": "app.metrolisboa.pt",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

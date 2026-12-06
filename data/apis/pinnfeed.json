@@ -1,0 +1,31 @@
+{
+  "name": "PinnFeed",
+  "slug": "pinnfeed",
+  "category": "sports-and-fitness",
+  "description": "Real-time Pinnacle odds over REST and WebSocket, with no-vig prices, drops and closing lines",
+  "docsUrl": "https://pinnfeed.io/docs",
+  "host": "pinnfeed.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://pinnfeed.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://pinnfeed.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:06:47.195Z",
+  "corsProbePath": "/v1/account",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:38:32.243Z",
+  "corsMeasuredPath": "/v1/account",
+  "corsScope": "documented_endpoint"
+}

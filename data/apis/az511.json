@@ -1,0 +1,20 @@
+{
+  "name": "AZ511",
+  "slug": "az511",
+  "category": "transportation",
+  "description": "Access traffic data from the ADOT API",
+  "docsUrl": "https://www.az511.com/developers/doc",
+  "host": "az511.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

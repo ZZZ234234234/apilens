@@ -1,0 +1,20 @@
+{
+  "name": "CEA Digital",
+  "slug": "cea-digital",
+  "category": "business",
+  "description": "Real estate LLC skip trace, video hook transcripts, eBay sold comps and building permits",
+  "docsUrl": "https://ceadigital.io/tools",
+  "host": "ceadigital.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

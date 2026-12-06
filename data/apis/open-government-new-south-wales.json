@@ -1,0 +1,26 @@
+{
+  "name": "Open Government, New South Wales",
+  "slug": "open-government-new-south-wales",
+  "category": "government",
+  "description": "New South Wales Government Open Data",
+  "docsUrl": "https://api.nsw.gov.au/",
+  "host": "api.nsw.gov.au",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.nsw.gov.au",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:47:08.061Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

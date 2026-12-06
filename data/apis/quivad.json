@@ -1,0 +1,32 @@
+{
+  "name": "QuiVad",
+  "slug": "quivad",
+  "category": "finance",
+  "description": "Net short positions disclosed to 23 market regulators, fund by fund, since 2010",
+  "docsUrl": "https://www.quivad.com/api",
+  "host": "quivad.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.quivad.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.quivad.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:11.133Z",
+  "corsProbePath": "/api/moves",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:39:30.209Z",
+  "corsMeasuredPath": "/api/moves",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/plain; charset=utf-8"
+}

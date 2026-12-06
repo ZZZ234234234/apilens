@@ -1,0 +1,20 @@
+{
+  "name": "ZipRecruiter",
+  "slug": "ziprecruiter",
+  "category": "jobs",
+  "description": "Job search app and website",
+  "docsUrl": "https://www.ziprecruiter.com/publishers",
+  "host": "ziprecruiter.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

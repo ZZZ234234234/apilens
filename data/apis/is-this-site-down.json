@@ -1,0 +1,20 @@
+{
+  "name": "Is This Site Down?",
+  "slug": "is-this-site-down",
+  "category": "development",
+  "description": "Check if any website is down, from two continents; live status, uptime history and TLS expiry",
+  "docsUrl": "https://downforjustmeoreveryone.com/api",
+  "host": "downforjustmeoreveryone.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

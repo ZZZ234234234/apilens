@@ -1,0 +1,20 @@
+{
+  "name": "University of Oslo",
+  "slug": "university-of-oslo",
+  "category": "open-data",
+  "description": "Courses, lecture videos, detailed information for courses etc. for the University of Oslo (Norway)",
+  "docsUrl": "https://data.uio.no/",
+  "host": "data.uio.no",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "GeekFlare",
+  "slug": "geekflare",
+  "category": "development",
+  "description": "Provide numerous capabilities for important testing and monitoring methods for websites",
+  "docsUrl": "https://apidocs.geekflare.com/docs/geekflare-api",
+  "host": "apidocs.geekflare.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

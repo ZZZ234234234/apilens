@@ -1,0 +1,20 @@
+{
+  "name": "TILLA",
+  "slug": "tilla",
+  "category": "finance",
+  "description": "Crypto, US stocks, FX, macro and spot ETF flows on one UTC clock, with 280,675 derived indicators",
+  "docsUrl": "https://tillacrypto.com/docs",
+  "host": "tillacrypto.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

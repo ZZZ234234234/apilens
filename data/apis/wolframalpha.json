@@ -1,0 +1,20 @@
+{
+  "name": "WolframAlpha",
+  "slug": "wolframalpha",
+  "category": "machine-learning",
+  "description": "Provides specific answers to questions using data and algorithms",
+  "docsUrl": "https://products.wolframalpha.com/api/",
+  "host": "products.wolframalpha.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

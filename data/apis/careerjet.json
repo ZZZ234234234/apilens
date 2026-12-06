@@ -1,0 +1,20 @@
+{
+  "name": "Careerjet",
+  "slug": "careerjet",
+  "category": "jobs",
+  "description": "Job search engine",
+  "docsUrl": "https://www.careerjet.com/partners/api/",
+  "host": "careerjet.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

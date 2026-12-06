@@ -1,0 +1,20 @@
+{
+  "name": "ReplyNodes",
+  "slug": "replynodes",
+  "category": "development",
+  "description": "Convert a public web page into clean Markdown",
+  "docsUrl": "https://replynodes.com/markdown-api/",
+  "host": "replynodes.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

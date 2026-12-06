@@ -1,0 +1,20 @@
+{
+  "name": "Speak AI",
+  "slug": "speak-ai",
+  "category": "machine-learning",
+  "description": "Transcribe and analyze audio and video in 100+ languages",
+  "docsUrl": "https://docs.speakai.co",
+  "host": "docs.speakai.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

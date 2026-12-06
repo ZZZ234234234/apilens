@@ -1,0 +1,20 @@
+{
+  "name": "Techy",
+  "slug": "techy",
+  "category": "entertainment",
+  "description": "JSON and Plaintext API for tech-savvy sounding phrases",
+  "docsUrl": "https://techy-api.vercel.app/",
+  "host": "techy-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

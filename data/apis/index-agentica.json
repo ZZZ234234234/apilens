@@ -1,0 +1,31 @@
+{
+  "name": "Index Agentica",
+  "slug": "index-agentica",
+  "category": "development",
+  "description": "Agent-first directory of skills, MCP servers, tools, protocols and APIs as JSON, markdown, llms.txt",
+  "docsUrl": "https://indexagentica.com/agents/",
+  "host": "indexagentica.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://indexagentica.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://indexagentica.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:11.969Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:21.042Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/contribute.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

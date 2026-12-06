@@ -1,0 +1,31 @@
+{
+  "name": "SteamGPT",
+  "slug": "steamgpt",
+  "category": "games-and-comics",
+  "description": "Steam profiles, SteamID conversion, VAC/game bans, FACEIT stats and friends",
+  "docsUrl": "https://steamgpt.net",
+  "host": "steamgpt.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://steamgpt.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://steamgpt.net/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:58.658Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:10.955Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/ready",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

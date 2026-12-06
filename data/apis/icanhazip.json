@@ -1,0 +1,20 @@
+{
+  "name": "Icanhazip",
+  "slug": "icanhazip",
+  "category": "development",
+  "description": "IP Address API",
+  "docsUrl": "https://major.io/icanhazip-com-faq/",
+  "host": "major.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Carbon Interface",
+  "slug": "carbon-interface",
+  "category": "environment",
+  "description": "API to calculate carbon (C02) emissions estimates for common C02 emitting activities",
+  "docsUrl": "https://docs.carboninterface.com/",
+  "host": "docs.carboninterface.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

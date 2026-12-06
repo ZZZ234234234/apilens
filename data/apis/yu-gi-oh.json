@@ -1,0 +1,20 @@
+{
+  "name": "Yu-Gi-Oh!",
+  "slug": "yu-gi-oh",
+  "category": "games-and-comics",
+  "description": "Yu-Gi-Oh! TCG Information",
+  "docsUrl": "https://db.ygoprodeck.com/api-guide/",
+  "host": "db.ygoprodeck.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

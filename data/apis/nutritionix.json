@@ -1,0 +1,20 @@
+{
+  "name": "Nutritionix",
+  "slug": "nutritionix",
+  "category": "health",
+  "description": "Worlds largest verified nutrition database",
+  "docsUrl": "https://developer.nutritionix.com/",
+  "host": "developer.nutritionix.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

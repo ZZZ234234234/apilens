@@ -1,0 +1,31 @@
+{
+  "name": "Statistics of the World",
+  "slug": "statistics-of-the-world",
+  "category": "open-data",
+  "description": "Economic data for 218 countries — GDP, population, inflation, and 440+ indicators from IMF and World Bank",
+  "docsUrl": "https://statisticsoftheworld.com/api-docs",
+  "host": "statisticsoftheworld.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://statisticsoftheworld.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://statisticsoftheworld.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:58.166Z",
+  "corsProbePath": "/api/v1/countries",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:56:03.554Z",
+  "corsMeasuredPath": "/api/v1/countries",
+  "corsScope": "documented_endpoint"
+}

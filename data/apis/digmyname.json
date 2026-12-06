@@ -1,0 +1,20 @@
+{
+  "name": "DigMyName",
+  "slug": "digmyname",
+  "category": "development",
+  "description": "Domain availability and registrar pricing across 52 TLDs",
+  "docsUrl": "https://digmyname.com/api",
+  "host": "digmyname.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

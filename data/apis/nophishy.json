@@ -1,0 +1,20 @@
+{
+  "name": "NoPhishy",
+  "slug": "nophishy",
+  "category": "anti-malware",
+  "description": "Check links to see if they're known phishing attempts",
+  "docsUrl": "https://rapidapi.com/Amiichu/api/exerra-phishing-check/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

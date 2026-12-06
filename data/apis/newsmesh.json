@@ -1,0 +1,20 @@
+{
+  "name": "NewsMesh",
+  "slug": "newsmesh",
+  "category": "news",
+  "description": "Premium news data from thousands of sources",
+  "docsUrl": "https://newsmesh.co/docs",
+  "host": "newsmesh.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

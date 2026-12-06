@@ -1,0 +1,20 @@
+{
+  "name": "Jobs2Careers",
+  "slug": "jobs2careers",
+  "category": "jobs",
+  "description": "Job aggregator",
+  "docsUrl": "https://docs.talroo.com/api/search",
+  "host": "docs.talroo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Saudi Arabia",
+  "slug": "open-government-saudi-arabia",
+  "category": "government",
+  "description": "Saudi Arabia Government Open Data",
+  "docsUrl": "https://data.gov.sa",
+  "host": "data.gov.sa",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "221",
+  "slug": "221",
+  "category": "open-data",
+  "description": "Senegal reference data: public holidays, mobile operators, banks, communes, legal forms",
+  "docsUrl": "https://221.orvlabs.com/documentation",
+  "host": "221.orvlabs.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

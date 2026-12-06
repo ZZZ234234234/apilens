@@ -1,0 +1,37 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Everything under data/ is committed, including:
+#   data/apis/             one JSON file per entry (the catalog)
+#   data/probe-history/    raw probe samples, so charts work on a fresh clone
+#   data/probes.json       rolled-up availability summary
+#   data/cors-checks.json  raw evidence behind every measured CORS value
+#   data/reachability.json which hosts this vantage point can reach
+#   data/baseurl-discovery.json / baseurl-refine.json / endpoint-discovery.json
+#
+# That is deliberate: the dataset is the product, and a fork that drops it has
+# nothing to serve.
+
+# env
+.env
+.env.local
+.env*.local
+
+# upstream cache (regenerate with pnpm data:import)
+_seed/seed.json
+_seed/public-apis.md
+_seed/*.mjs
+
+# development screenshots and one-off scripts
+_shots*/
+
+# misc
+*.log
+.DS_Store
+Thumbs.db
+next-env.d.ts
+tsconfig.tsbuildinfo
+.vercel

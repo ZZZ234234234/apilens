@@ -1,0 +1,20 @@
+{
+  "name": "BRAINIALL",
+  "slug": "brainiall",
+  "category": "machine-learning",
+  "description": "PT-BR and Spanish audio transcription with diarization and SRT/VTT",
+  "docsUrl": "https://github.com/fasuizu-br/brainiall-transcription-skill",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

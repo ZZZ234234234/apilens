@@ -1,0 +1,20 @@
+{
+  "name": "Voxell Forge",
+  "slug": "voxell-forge",
+  "category": "machine-learning",
+  "description": "OpenAI-compatible text embeddings API, free-forever model with no credit card required",
+  "docsUrl": "https://voxell.ai/docs/#forge",
+  "host": "voxell.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

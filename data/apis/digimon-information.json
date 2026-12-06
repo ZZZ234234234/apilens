@@ -1,0 +1,20 @@
+{
+  "name": "Digimon Information",
+  "slug": "digimon-information",
+  "category": "games-and-comics",
+  "description": "Provides information about digimon creatures",
+  "docsUrl": "https://digimon-api.vercel.app/",
+  "host": "digimon-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

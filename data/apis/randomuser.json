@@ -1,0 +1,20 @@
+{
+  "name": "RandomUser",
+  "slug": "randomuser",
+  "category": "test-data",
+  "description": "Generates and list user data",
+  "docsUrl": "https://randomuser.me",
+  "host": "randomuser.me",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

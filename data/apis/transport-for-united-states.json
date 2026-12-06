@@ -1,0 +1,20 @@
+{
+  "name": "Transport for United States",
+  "slug": "transport-for-united-states",
+  "category": "transportation",
+  "description": "NextBus API",
+  "docsUrl": "https://retro.umoiq.com/xmlFeedDocs/NextBusXMLFeed.pdf",
+  "host": "retro.umoiq.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

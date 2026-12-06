@@ -1,0 +1,27 @@
+{
+  "name": "Lightdrift",
+  "slug": "lightdrift",
+  "category": "photography",
+  "description": "Search 1.85M openly licensed images by text or image, with license and attribution per result",
+  "docsUrl": "https://docs.lightdrift.ai",
+  "host": "docs.lightdrift.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.lightdrift.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://docs.lightdrift.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:34.042Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

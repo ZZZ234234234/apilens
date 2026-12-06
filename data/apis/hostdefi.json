@@ -1,0 +1,31 @@
+{
+  "name": "HostDeFi",
+  "slug": "hostdefi",
+  "category": "cryptocurrency",
+  "description": "Free A+–F token-safety grades across Solana and EVM chains",
+  "docsUrl": "https://hostdefi.com/docs/api/",
+  "host": "hostdefi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hostdefi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hostdefi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:55.125Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:05.817Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

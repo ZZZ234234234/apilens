@@ -1,0 +1,20 @@
+{
+  "name": "RubyGems",
+  "slug": "rubygems",
+  "category": "development",
+  "description": "Ruby gem metadata, versions, dependencies and search",
+  "docsUrl": "https://guides.rubygems.org/rubygems-org-api/",
+  "host": "guides.rubygems.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

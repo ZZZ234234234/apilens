@@ -1,0 +1,20 @@
+{
+  "name": "ContactLint",
+  "slug": "contactlint",
+  "category": "email",
+  "description": "Validate email syntax, MX, disposable and role addresses with typo suggestions, plus phone numbers",
+  "docsUrl": "https://contactlint.com/",
+  "host": "contactlint.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

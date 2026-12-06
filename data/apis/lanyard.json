@@ -1,0 +1,20 @@
+{
+  "name": "Lanyard",
+  "slug": "lanyard",
+  "category": "social",
+  "description": "Retrieve your presence on Discord through an HTTP REST API or WebSocket",
+  "docsUrl": "https://github.com/Phineas/lanyard",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "AmberOne",
+  "slug": "amberone",
+  "category": "development",
+  "description": "Turn any website into a build-ready Android, iOS, PWA or Electron app project",
+  "docsUrl": "https://scubamike124.github.io/amberone-api/",
+  "host": "scubamike124.github.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

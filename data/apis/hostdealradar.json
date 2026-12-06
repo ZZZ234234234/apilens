@@ -1,0 +1,31 @@
+{
+  "name": "HostDealRadar",
+  "slug": "hostdealradar",
+  "category": "development",
+  "description": "Source-backed hosting price and provider record lookup",
+  "docsUrl": "https://hostdealradar.com/ai/",
+  "host": "hostdealradar.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hostdealradar.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hostdealradar.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:56.430Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:04.303Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/agent/lookup",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

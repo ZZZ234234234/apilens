@@ -1,0 +1,20 @@
+{
+  "name": "Football Standings",
+  "slug": "football-standings",
+  "category": "sports-and-fitness",
+  "description": "Display football standings e.g epl, la liga, serie a etc. The data is based on espn site",
+  "docsUrl": "https://github.com/azharimm/football-standings-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

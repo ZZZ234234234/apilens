@@ -1,0 +1,20 @@
+{
+  "name": "OpenQuran",
+  "slug": "openquran",
+  "category": "books",
+  "description": "Free AI search that returns Quran surah and verse references from a plain-language query",
+  "docsUrl": "https://openquran.app/en/developers",
+  "host": "openquran.app",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

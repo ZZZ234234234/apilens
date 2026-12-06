@@ -1,0 +1,26 @@
+{
+  "name": "chucknorris.io",
+  "slug": "chucknorris-io",
+  "category": "entertainment",
+  "description": "JSON API for hand curated Chuck Norris jokes",
+  "docsUrl": "https://api.chucknorris.io",
+  "host": "api.chucknorris.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.chucknorris.io",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:55.663Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

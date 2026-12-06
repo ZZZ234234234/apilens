@@ -1,0 +1,20 @@
+{
+  "name": "Lyrics.ovh",
+  "slug": "lyrics-ovh",
+  "category": "music",
+  "description": "Simple API to retrieve the lyrics of a song",
+  "docsUrl": "https://lyricsovh.docs.apiary.io",
+  "host": "lyricsovh.docs.apiary.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

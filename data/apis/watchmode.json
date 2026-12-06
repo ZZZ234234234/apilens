@@ -1,0 +1,26 @@
+{
+  "name": "Watchmode",
+  "slug": "watchmode",
+  "category": "video",
+  "description": "API for finding out the streaming availability of movies & shows",
+  "docsUrl": "https://api.watchmode.com/",
+  "host": "api.watchmode.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.watchmode.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:11.207Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

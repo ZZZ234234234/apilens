@@ -1,0 +1,20 @@
+{
+  "name": "Signaliz",
+  "slug": "signaliz",
+  "category": "business",
+  "description": "GTM enrichment, lead generation, email verification, and company signals",
+  "docsUrl": "https://signaliz.docs.buildwithfern.com/signaliz-api-public-docs/introduction",
+  "host": "signaliz.docs.buildwithfern.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

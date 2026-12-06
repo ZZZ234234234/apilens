@@ -1,0 +1,20 @@
+{
+  "name": "TasteDive",
+  "slug": "tastedive",
+  "category": "entertainment",
+  "description": "Content-based recommendations for movies, music, TV shows, books, games, and podcasts",
+  "docsUrl": "https://tastedive.com/read/api",
+  "host": "tastedive.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

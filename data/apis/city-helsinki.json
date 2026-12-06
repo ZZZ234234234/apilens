@@ -1,0 +1,20 @@
+{
+  "name": "City, Helsinki",
+  "slug": "city-helsinki",
+  "category": "government",
+  "description": "Helsinki(FI) City Open Data",
+  "docsUrl": "https://hri.fi/en_gb/",
+  "host": "hri.fi",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

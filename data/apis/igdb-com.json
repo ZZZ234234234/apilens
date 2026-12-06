@@ -1,0 +1,20 @@
+{
+  "name": "IGDB.com",
+  "slug": "igdb-com",
+  "category": "games-and-comics",
+  "description": "Video Game Database",
+  "docsUrl": "https://api-docs.igdb.com",
+  "host": "api-docs.igdb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

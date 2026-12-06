@@ -1,0 +1,22 @@
+{
+  "name": "Doge-Meme",
+  "slug": "doge-meme",
+  "category": "social",
+  "description": "Top meme posts from r/dogecoin which include 'Meme' flair",
+  "docsUrl": "https://api.doge-meme.lol/docs",
+  "host": "api.doge-meme.lol",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.doge-meme.lol",
+  "baseUrlSource": "derived"
+}

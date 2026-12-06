@@ -1,0 +1,20 @@
+{
+  "name": "Chainpoint",
+  "slug": "chainpoint",
+  "category": "blockchain",
+  "description": "Chainpoint is a global network for anchoring data to the Bitcoin blockchain",
+  "docsUrl": "https://tierion.com/chainpoint/",
+  "host": "tierion.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

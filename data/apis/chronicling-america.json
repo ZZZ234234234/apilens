@@ -1,0 +1,20 @@
+{
+  "name": "Chronicling America",
+  "slug": "chronicling-america",
+  "category": "news",
+  "description": "Provides access to millions of pages of historic US newspapers from the Library of Congress",
+  "docsUrl": "http://chroniclingamerica.loc.gov/about/api/",
+  "host": "chroniclingamerica.loc.gov",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

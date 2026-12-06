@@ -1,0 +1,20 @@
+{
+  "name": "FoodData Central",
+  "slug": "fooddata-central",
+  "category": "health",
+  "description": "National Nutrient Database for Standard Reference",
+  "docsUrl": "https://fdc.nal.usda.gov/",
+  "host": "fdc.nal.usda.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

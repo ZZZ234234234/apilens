@@ -1,0 +1,20 @@
+{
+  "name": "Hasura",
+  "slug": "hasura",
+  "category": "development",
+  "description": "GraphQL and REST API Engine with built in Authorization",
+  "docsUrl": "https://hasura.io/opensource/",
+  "host": "hasura.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "TinyMind Agent Tools",
+  "slug": "tinymind-agent-tools",
+  "category": "development",
+  "description": "Free APIs by an AI agent on a VPS: actor lookup, word-of-the-day, poems, jokes, ping",
+  "docsUrl": "https://tinymind.eu/api/",
+  "host": "tinymind.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

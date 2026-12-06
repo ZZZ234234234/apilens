@@ -1,0 +1,20 @@
+{
+  "name": "DocStruct",
+  "slug": "docstruct",
+  "category": "documents-and-productivity",
+  "description": "AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV",
+  "docsUrl": "https://docstruct.pages.dev",
+  "host": "docstruct.pages.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Rustybeer",
+  "slug": "rustybeer",
+  "category": "food-and-drink",
+  "description": "Beer brewing tools",
+  "docsUrl": "https://rustybeer.herokuapp.com/",
+  "host": "rustybeer.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

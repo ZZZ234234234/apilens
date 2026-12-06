@@ -1,0 +1,32 @@
+{
+  "name": "latest@",
+  "slug": "latest",
+  "category": "development",
+  "description": "Latest versions and end-of-life dates for 500+ software products",
+  "docsUrl": "https://latestat.com/api",
+  "host": "latestat.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://latestat.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://latestat.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:29.347Z",
+  "corsProbePath": "/feed.xml",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:50:37.590Z",
+  "corsMeasuredPath": "/feed.xml",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/rss+xml; charset=utf-8"
+}

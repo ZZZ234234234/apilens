@@ -1,0 +1,20 @@
+{
+  "name": "Stytch",
+  "slug": "stytch",
+  "category": "authentication-and-authorization",
+  "description": "User infrastructure for modern applications",
+  "docsUrl": "https://stytch.com/",
+  "host": "stytch.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

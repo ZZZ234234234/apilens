@@ -1,0 +1,20 @@
+{
+  "name": "Programming Quotes",
+  "slug": "programming-quotes",
+  "category": "personality",
+  "description": "Programming Quotes API for open source projects",
+  "docsUrl": "https://github.com/skolakoda/programming-quotes-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

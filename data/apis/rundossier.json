@@ -1,0 +1,20 @@
+{
+  "name": "RunDossier",
+  "slug": "rundossier",
+  "category": "business",
+  "description": "Pre-meeting briefing on a person from public professional and web sources, as JSON",
+  "docsUrl": "https://rundossier.com/docs/api",
+  "host": "rundossier.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

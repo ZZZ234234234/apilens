@@ -1,0 +1,32 @@
+{
+  "name": "CarVector",
+  "slug": "carvector",
+  "category": "vehicle",
+  "description": "Vehicle specs, images, recalls, and DTC codes across 1925-2029",
+  "docsUrl": "https://carvector.io/docs",
+  "host": "carvector.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.carvector.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://carvector.io/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:47:46.108Z",
+  "corsProbePath": "/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:22.938Z",
+  "corsMeasuredPath": "/v1/status",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

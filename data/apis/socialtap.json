@@ -1,0 +1,20 @@
+{
+  "name": "SocialTap",
+  "slug": "socialtap",
+  "category": "social",
+  "description": "Public profiles, posts, comments and transcripts from 35 social platforms in one schema",
+  "docsUrl": "https://socialtap.dev/docs/",
+  "host": "socialtap.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

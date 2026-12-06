@@ -1,0 +1,20 @@
+{
+  "name": "Tyk",
+  "slug": "tyk",
+  "category": "development",
+  "description": "Api and service management platform",
+  "docsUrl": "https://tyk.io/open-source-api-gateway/",
+  "host": "tyk.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

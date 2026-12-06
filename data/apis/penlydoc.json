@@ -1,0 +1,31 @@
+{
+  "name": "PenlyDoc",
+  "slug": "penlydoc",
+  "category": "documents-and-productivity",
+  "description": "EU e-signature API: templates, embedded signing page, webhooks and sealed PDFs; free tier",
+  "docsUrl": "https://penlydoc.com/docs",
+  "host": "penlydoc.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://penlydoc.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://penlydoc.com/v3/api-docs",
+  "baseUrlCheckedAt": "2026-12-06T04:40:36.971Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:45.929Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/branding",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

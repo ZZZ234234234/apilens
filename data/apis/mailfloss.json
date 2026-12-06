@@ -1,0 +1,20 @@
+{
+  "name": "mailfloss",
+  "slug": "mailfloss",
+  "category": "email",
+  "description": "Stop spam signups: block disposable and invalid emails and suggest typo fixes. 500 free a month",
+  "docsUrl": "https://developers.mailfloss.com",
+  "host": "developers.mailfloss.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Slack",
+  "slug": "slack",
+  "category": "social",
+  "description": "Team Instant Messaging",
+  "docsUrl": "https://api.slack.com/",
+  "host": "api.slack.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.slack.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:19.417Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

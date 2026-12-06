@@ -1,0 +1,31 @@
+{
+  "name": "Census EV",
+  "slug": "census-ev",
+  "category": "vehicle",
+  "description": "Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history",
+  "docsUrl": "https://censusev.com/api/v1",
+  "host": "censusev.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://censusev.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://censusev.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:47:42.889Z",
+  "corsProbePath": "/api/v1/listings",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:41.668Z",
+  "corsMeasuredPath": "/api/v1/listings",
+  "corsScope": "documented_endpoint"
+}

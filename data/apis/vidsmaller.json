@@ -1,0 +1,31 @@
+{
+  "name": "VidSmaller",
+  "slug": "vidsmaller",
+  "category": "video",
+  "description": "Compress videos to an exact target file size, with estimates and async jobs",
+  "docsUrl": "https://vidsmaller.com/api-docs",
+  "host": "vidsmaller.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vidsmaller.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vidsmaller.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:08.592Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:06:01.360Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/platforms",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

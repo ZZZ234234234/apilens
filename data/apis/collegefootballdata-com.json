@@ -1,0 +1,20 @@
+{
+  "name": "CollegeFootballData.com",
+  "slug": "collegefootballdata-com",
+  "category": "sports-and-fitness",
+  "description": "Unofficial detailed American college football statistics, records, and results API",
+  "docsUrl": "https://collegefootballdata.com",
+  "host": "collegefootballdata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

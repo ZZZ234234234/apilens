@@ -1,0 +1,20 @@
+{
+  "name": "AniList",
+  "slug": "anilist",
+  "category": "anime",
+  "description": "Anime discovery & tracking",
+  "docsUrl": "https://github.com/AniList/ApiV2-GraphQL-Docs",
+  "host": "github.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

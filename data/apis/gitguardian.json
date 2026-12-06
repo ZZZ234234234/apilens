@@ -1,0 +1,26 @@
+{
+  "name": "GitGuardian",
+  "slug": "gitguardian",
+  "category": "security",
+  "description": "Scan files for secrets (API Keys, database credentials)",
+  "docsUrl": "https://api.gitguardian.com/doc",
+  "host": "api.gitguardian.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.gitguardian.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:49.081Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

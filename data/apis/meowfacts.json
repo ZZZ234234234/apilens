@@ -1,0 +1,20 @@
+{
+  "name": "MeowFacts",
+  "slug": "meowfacts",
+  "category": "animals",
+  "description": "Get random cat facts",
+  "docsUrl": "https://github.com/wh-iterabb-it/meowfacts",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

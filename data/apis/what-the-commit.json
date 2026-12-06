@@ -1,0 +1,32 @@
+{
+  "name": "What The Commit",
+  "slug": "what-the-commit",
+  "category": "test-data",
+  "description": "Random commit message generator",
+  "docsUrl": "http://whatthecommit.com/index.txt",
+  "host": "whatthecommit.com",
+  "auth": "none",
+  "https": false,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://whatthecommit.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "http://whatthecommit.com/.well-known/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:17:17.002Z",
+  "corsProbePath": "/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:44:46.884Z",
+  "corsMeasuredPath": "/index.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json, application/json"
+}

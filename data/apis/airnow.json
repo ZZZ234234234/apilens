@@ -1,0 +1,20 @@
+{
+  "name": "AirNow",
+  "slug": "airnow",
+  "category": "environment",
+  "description": "US EPA air quality data and forecasts",
+  "docsUrl": "https://docs.airnowapi.org/",
+  "host": "docs.airnowapi.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

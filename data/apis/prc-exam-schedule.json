@@ -1,0 +1,22 @@
+{
+  "name": "PRC Exam Schedule",
+  "slug": "prc-exam-schedule",
+  "category": "government",
+  "description": "Unofficial Philippine Professional Regulation Commission's examination schedule",
+  "docsUrl": "https://api.whenisthenextboardexam.com/docs/",
+  "host": "api.whenisthenextboardexam.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.whenisthenextboardexam.com",
+  "baseUrlSource": "derived"
+}

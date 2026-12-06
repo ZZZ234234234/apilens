@@ -1,0 +1,31 @@
+{
+  "name": "SignOps",
+  "slug": "signops",
+  "category": "authentication-and-authorization",
+  "description": "Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key",
+  "docsUrl": "https://signops.dev/docs/",
+  "host": "signops.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.signops.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://signops.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:27.253Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:37.474Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

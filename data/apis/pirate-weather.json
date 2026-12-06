@@ -1,0 +1,20 @@
+{
+  "name": "Pirate Weather",
+  "slug": "pirate-weather",
+  "category": "weather",
+  "description": "Free weather API with forecast data similar to Dark Sky",
+  "docsUrl": "https://pirateweather.readthedocs.io/en/latest/",
+  "host": "pirateweather.readthedocs.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

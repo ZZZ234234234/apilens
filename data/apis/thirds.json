@@ -1,0 +1,20 @@
+{
+  "name": "Thirds",
+  "slug": "thirds",
+  "category": "documents-and-productivity",
+  "description": "Create branded PDFs and images from HTML or reusable templates",
+  "docsUrl": "https://thirds.ai/docs/api",
+  "host": "thirds.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dialogflow",
+  "slug": "dialogflow",
+  "category": "machine-learning",
+  "description": "Natural Language Processing",
+  "docsUrl": "https://cloud.google.com/dialogflow/docs/",
+  "host": "cloud.google.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

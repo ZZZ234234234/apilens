@@ -1,0 +1,31 @@
+{
+  "name": "Pick an Agency",
+  "slug": "pick-an-agency",
+  "category": "business",
+  "description": "Search 47,000+ marketing agencies by service, location and rating",
+  "docsUrl": "https://www.pickanagency.com/developers",
+  "host": "pickanagency.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.pickanagency.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.pickanagency.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:38.803Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:00:55.866Z",
+  "corsMeasuredPath": "/search",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/search",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

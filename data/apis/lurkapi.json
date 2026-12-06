@@ -1,0 +1,31 @@
+{
+  "name": "LurkAPI",
+  "slug": "lurkapi",
+  "category": "social",
+  "description": "Public posts, profiles, ads and transcripts from 16 social platforms as JSON",
+  "docsUrl": "https://lurkapi.com/docs",
+  "host": "lurkapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.lurkapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://lurkapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:57.501Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:57:56.692Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/youtube/channel",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

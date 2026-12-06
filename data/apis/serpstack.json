@@ -1,0 +1,20 @@
+{
+  "name": "serpstack",
+  "slug": "serpstack",
+  "category": "development",
+  "description": "Real-Time & Accurate Google Search Results API",
+  "docsUrl": "https://serpstack.com/",
+  "host": "serpstack.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

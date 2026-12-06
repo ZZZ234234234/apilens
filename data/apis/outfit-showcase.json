@@ -1,0 +1,20 @@
+{
+  "name": "Outfit Showcase",
+  "slug": "outfit-showcase",
+  "category": "shopping",
+  "description": "Issue a 30-day, 100-use virtual clothing try-on showcase link per request",
+  "docsUrl": "https://github.com/hanchenxing1/outfit-showcase-card-api",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

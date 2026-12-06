@@ -1,0 +1,20 @@
+{
+  "name": "Go Module Proxy",
+  "slug": "go-module-proxy",
+  "category": "development",
+  "description": "Go module versions and source metadata",
+  "docsUrl": "https://go.dev/ref/mod#goproxy-protocol",
+  "host": "go.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

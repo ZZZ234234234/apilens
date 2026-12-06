@@ -1,0 +1,20 @@
+{
+  "name": "RAWG.io",
+  "slug": "rawg-io",
+  "category": "games-and-comics",
+  "description": "500,000+ games for 50 platforms including mobiles",
+  "docsUrl": "https://rawg.io/apidocs",
+  "host": "rawg.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

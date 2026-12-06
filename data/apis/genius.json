@@ -1,0 +1,20 @@
+{
+  "name": "Genius",
+  "slug": "genius",
+  "category": "music",
+  "description": "Crowdsourced lyrics and music knowledge",
+  "docsUrl": "https://docs.genius.com/",
+  "host": "docs.genius.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

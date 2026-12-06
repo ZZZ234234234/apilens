@@ -1,0 +1,20 @@
+{
+  "name": "MyPincode",
+  "slug": "mypincode",
+  "category": "geocoding",
+  "description": "Indian PIN code and postal office lookup",
+  "docsUrl": "https://mypincode.live",
+  "host": "mypincode.live",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

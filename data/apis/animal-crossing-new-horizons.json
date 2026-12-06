@@ -1,0 +1,20 @@
+{
+  "name": "Animal Crossing: New Horizons",
+  "slug": "animal-crossing-new-horizons",
+  "category": "games-and-comics",
+  "description": "API for critters, fossils, art, music, furniture and villagers",
+  "docsUrl": "http://acnhapi.com/",
+  "host": "acnhapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

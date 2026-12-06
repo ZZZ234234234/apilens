@@ -1,0 +1,31 @@
+{
+  "name": "CalcBloc",
+  "slug": "calcbloc",
+  "category": "finance",
+  "description": "Take-home pay, employer cost and official tax tables for US, UK, AU, NZ, CA, IE, IN",
+  "docsUrl": "https://calcbloc.com/developers",
+  "host": "calcbloc.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://calcbloc.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://calcbloc.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:47:25.696Z",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:05.295Z",
+  "corsMeasuredPath": "/api/health",
+  "corsScope": "documented_endpoint"
+}

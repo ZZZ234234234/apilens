@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Ottawa, Canada",
+  "slug": "transport-for-ottawa-canada",
+  "category": "transportation",
+  "description": "OC Transpo API",
+  "docsUrl": "https://www.octranspo.com/en/plan-your-trip/travel-tools/developers",
+  "host": "octranspo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

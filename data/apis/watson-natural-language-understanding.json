@@ -1,0 +1,20 @@
+{
+  "name": "Watson Natural Language Understanding",
+  "slug": "watson-natural-language-understanding",
+  "category": "text-analysis",
+  "description": "Natural language processing for advanced text analysis",
+  "docsUrl": "https://cloud.ibm.com/apidocs/natural-language-understanding",
+  "host": "cloud.ibm.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

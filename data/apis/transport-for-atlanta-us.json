@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Atlanta, US",
+  "slug": "transport-for-atlanta-us",
+  "category": "transportation",
+  "description": "Marta",
+  "docsUrl": "http://www.itsmarta.com/app-developer-resources.aspx",
+  "host": "itsmarta.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

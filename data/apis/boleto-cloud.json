@@ -1,0 +1,20 @@
+{
+  "name": "Boleto.Cloud",
+  "slug": "boleto-cloud",
+  "category": "finance",
+  "description": "A api to generate boletos in Brazil",
+  "docsUrl": "https://boleto.cloud/",
+  "host": "boleto.cloud",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

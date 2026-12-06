@@ -1,0 +1,20 @@
+{
+  "name": "Image Upload",
+  "slug": "image-upload",
+  "category": "photography",
+  "description": "Image Optimization",
+  "docsUrl": "https://apilayer.com/marketplace/image_upload-api",
+  "host": "apilayer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

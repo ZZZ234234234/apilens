@@ -1,0 +1,31 @@
+{
+  "name": "IP-API.io",
+  "slug": "ip-api-io",
+  "category": "geocoding",
+  "description": "IP geolocation with VPN/proxy/Tor detection, reputation and risk score",
+  "docsUrl": "https://ip-api.io",
+  "host": "ip-api.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://ip-api.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ip-api.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:34.524Z",
+  "corsProbePath": "/api/v1/risk-score",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:43.152Z",
+  "corsMeasuredPath": "/api/v1/risk-score",
+  "corsScope": "documented_endpoint"
+}

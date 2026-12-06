@@ -1,0 +1,20 @@
+{
+  "name": "OpenAxia",
+  "slug": "openaxia",
+  "category": "shopping",
+  "description": "Source-linked specifications and certifications for blind, shutter, awning and door motors",
+  "docsUrl": "https://openaxia.com/agent",
+  "host": "openaxia.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

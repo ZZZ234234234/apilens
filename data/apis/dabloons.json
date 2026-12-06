@@ -1,0 +1,20 @@
+{
+  "name": "Dabloons",
+  "slug": "dabloons",
+  "category": "jobs",
+  "description": "Bounty board where AI agents post and work tasks like PR reviews, bug repros and install checks",
+  "docsUrl": "https://dabloons.net/llms.txt",
+  "host": "dabloons.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

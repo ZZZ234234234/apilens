@@ -1,0 +1,27 @@
+{
+  "name": "CloudConvert",
+  "slug": "cloudconvert",
+  "category": "documents-and-productivity",
+  "description": "Online file converter for audio, video, document, ebook, archive, image, spreadsheet, presentation",
+  "docsUrl": "https://cloudconvert.com/api/v2",
+  "host": "cloudconvert.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cloudconvert.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cloudconvert.com/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:48:23.271Z",
+  "corsProbePath": "/sitemap.md",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Trash Nothing",
+  "slug": "trash-nothing",
+  "category": "social",
+  "description": "A freecycling community with thousands of free items posted every day",
+  "docsUrl": "https://trashnothing.com/developer",
+  "host": "trashnothing.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

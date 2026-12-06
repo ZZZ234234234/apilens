@@ -1,0 +1,31 @@
+{
+  "name": "DummyJSON",
+  "slug": "dummyjson",
+  "category": "test-data",
+  "description": "Fake REST API with products, users, posts, comments, todos and more",
+  "docsUrl": "https://dummyjson.com/",
+  "host": "dummyjson.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://dummyjson.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://dummyjson.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:21.082Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:54:13.834Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/products",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

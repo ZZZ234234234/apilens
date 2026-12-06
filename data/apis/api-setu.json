@@ -1,0 +1,20 @@
+{
+  "name": "API Setu",
+  "slug": "api-setu",
+  "category": "open-data",
+  "description": "An Indian Government platform that provides a lot of APIS for KYC, business, education & employment",
+  "docsUrl": "https://www.apisetu.gov.in/",
+  "host": "apisetu.gov.in",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

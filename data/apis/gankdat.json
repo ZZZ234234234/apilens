@@ -1,0 +1,31 @@
+{
+  "name": "gankdat",
+  "slug": "gankdat",
+  "category": "government",
+  "description": "UK & EU tenders, UK planning, UK sanctions, US exclusions, UK insolvency and incorporations as JSON",
+  "docsUrl": "https://gankdat.com/docs",
+  "host": "gankdat.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://gankdat.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://gankdat.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:43.058Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:48:43.192Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint"
+}

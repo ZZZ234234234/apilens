@@ -1,0 +1,20 @@
+{
+  "name": "IMDbOT",
+  "slug": "imdbot",
+  "category": "video",
+  "description": "Unofficial IMDb Movie / Series Information",
+  "docsUrl": "https://github.com/SpEcHiDe/IMDbOT",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

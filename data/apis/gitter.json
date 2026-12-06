@@ -1,0 +1,20 @@
+{
+  "name": "Gitter",
+  "slug": "gitter",
+  "category": "development",
+  "description": "Chat for Developers",
+  "docsUrl": "https://developer.gitter.im/docs/welcome",
+  "host": "developer.gitter.im",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

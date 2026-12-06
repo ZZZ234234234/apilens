@@ -1,0 +1,20 @@
+{
+  "name": "TacoFancy",
+  "slug": "tacofancy",
+  "category": "food-and-drink",
+  "description": "Community-driven taco database",
+  "docsUrl": "https://github.com/evz/tacofancy-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Kelley Blue Book",
+  "slug": "kelley-blue-book",
+  "category": "vehicle",
+  "description": "Vehicle info, pricing, configuration, plus much more",
+  "docsUrl": "http://developer.kbb.com/#!/data/1-Default",
+  "host": "developer.kbb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

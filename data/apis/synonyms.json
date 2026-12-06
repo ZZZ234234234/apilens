@@ -1,0 +1,20 @@
+{
+  "name": "Synonyms",
+  "slug": "synonyms",
+  "category": "dictionaries",
+  "description": "Synonyms, thesaurus and antonyms information for any given word",
+  "docsUrl": "https://www.synonyms.com/synonyms_api.php",
+  "host": "synonyms.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Srp Energy",
+  "slug": "srp-energy",
+  "category": "environment",
+  "description": "Hourly usage energy report for Srp customers",
+  "docsUrl": "https://srpenergy-api-client-python.readthedocs.io/en/latest/api.html",
+  "host": "srpenergy-api-client-python.readthedocs.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

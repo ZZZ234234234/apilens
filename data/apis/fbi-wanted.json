@@ -1,0 +1,20 @@
+{
+  "name": "FBI Wanted",
+  "slug": "fbi-wanted",
+  "category": "government",
+  "description": "Access information on the FBI Wanted program",
+  "docsUrl": "https://www.fbi.gov/wanted/api",
+  "host": "fbi.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Lichess",
+  "slug": "lichess",
+  "category": "games-and-comics",
+  "description": "Access to all data of users, games, puzzles and etc on Lichess",
+  "docsUrl": "https://lichess.org/api",
+  "host": "lichess.org",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "OpenUV",
+  "slug": "openuv",
+  "category": "weather",
+  "description": "Real-time UV Index Forecast",
+  "docsUrl": "https://www.openuv.io",
+  "host": "openuv.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NCBI E-utilities",
+  "slug": "ncbi-e-utilities",
+  "category": "science-and-math",
+  "description": "Biomedical literature, sequences and gene databases",
+  "docsUrl": "https://www.ncbi.nlm.nih.gov/books/NBK25501/",
+  "host": "ncbi.nlm.nih.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Musixmatch",
+  "slug": "musixmatch",
+  "category": "music",
+  "description": "Lyrics, translations and track metadata, with licensing constraints.",
+  "docsUrl": "https://developer.musixmatch.com/",
+  "host": "developer.musixmatch.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Pandlens",
+  "slug": "pandlens",
+  "category": "geocoding",
+  "description": "Dutch property, building, energy label, 3D roof/solar, parcel and neighbourhood data by postal code",
+  "docsUrl": "https://pandlens.nl/docs",
+  "host": "pandlens.nl",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Coinbase",
+  "slug": "coinbase",
+  "category": "cryptocurrency",
+  "description": "Bitcoin, Bitcoin Cash, Litecoin and Ethereum Prices",
+  "docsUrl": "https://developers.coinbase.com",
+  "host": "developers.coinbase.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

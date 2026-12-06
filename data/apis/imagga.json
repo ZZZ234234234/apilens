@@ -1,0 +1,20 @@
+{
+  "name": "Imagga",
+  "slug": "imagga",
+  "category": "machine-learning",
+  "description": "Image Recognition Solutions like Tagging, Visual Search, NSFW moderation",
+  "docsUrl": "https://imagga.com/",
+  "host": "imagga.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

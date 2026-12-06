@@ -1,0 +1,20 @@
+{
+  "name": "kanari",
+  "slug": "kanari",
+  "category": "environment",
+  "description": "Real-time worldwide wildfire detections, water bomber tracking and open fire archive",
+  "docsUrl": "https://kanari.io/en/api",
+  "host": "kanari.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

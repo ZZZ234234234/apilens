@@ -1,0 +1,20 @@
+{
+  "name": "Nomics",
+  "slug": "nomics",
+  "category": "cryptocurrency",
+  "description": "Historical and realtime cryptocurrency prices and market data",
+  "docsUrl": "https://nomics.com/docs/",
+  "host": "nomics.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

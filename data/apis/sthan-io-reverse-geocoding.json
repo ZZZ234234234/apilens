@@ -1,0 +1,20 @@
+{
+  "name": "sthan.io Reverse Geocoding",
+  "slug": "sthan-io-reverse-geocoding",
+  "category": "geocoding",
+  "description": "Convert latitude and longitude to the nearest US street address",
+  "docsUrl": "https://sthan.io/products/reverse-geocoding-usa",
+  "host": "sthan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Jina AI",
+  "slug": "jina-ai",
+  "category": "machine-learning",
+  "description": "Free AI API for embeddings, reranking, and text processing",
+  "docsUrl": "https://jina.ai",
+  "host": "jina.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

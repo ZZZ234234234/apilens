@@ -1,0 +1,26 @@
+{
+  "name": "Bitquery",
+  "slug": "bitquery",
+  "category": "blockchain",
+  "description": "Onchain GraphQL APIs & DEX APIs",
+  "docsUrl": "https://graphql.bitquery.io/ide",
+  "host": "graphql.bitquery.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://graphql.bitquery.io",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:31.857Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

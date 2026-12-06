@@ -1,0 +1,20 @@
+{
+  "name": "Uebermaps",
+  "slug": "uebermaps",
+  "category": "geocoding",
+  "description": "Discover and share maps with friends",
+  "docsUrl": "https://uebermaps.com/api/v2",
+  "host": "uebermaps.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "IPInfoDB",
+  "slug": "ipinfodb",
+  "category": "geocoding",
+  "description": "Free Geolocation tools and APIs for country, region, city and time zone lookup by IP address",
+  "docsUrl": "https://www.ipinfodb.com/api",
+  "host": "ipinfodb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

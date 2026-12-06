@@ -1,0 +1,22 @@
+{
+  "name": "Catalogopolis",
+  "slug": "catalogopolis",
+  "category": "video",
+  "description": "Doctor Who API",
+  "docsUrl": "https://api.catalogopolis.xyz/docs/",
+  "host": "api.catalogopolis.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.catalogopolis.xyz",
+  "baseUrlSource": "derived"
+}

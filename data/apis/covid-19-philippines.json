@@ -1,0 +1,20 @@
+{
+  "name": "Covid-19 Philippines",
+  "slug": "covid-19-philippines",
+  "category": "health",
+  "description": "Unofficial Covid-19 Web API for Philippines from data collected by DOH",
+  "docsUrl": "https://github.com/Simperfy/Covid-19-API-Philippines-DOH",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

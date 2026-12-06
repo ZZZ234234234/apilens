@@ -1,0 +1,32 @@
+{
+  "name": "QRX",
+  "slug": "qrx",
+  "category": "development",
+  "description": "Artistic, branded QR codes from a text prompt and a link, checked to scan",
+  "docsUrl": "https://qrx.codes/developers",
+  "host": "qrx.codes",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://qrx.codes",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://qrx.codes/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:01.580Z",
+  "corsProbePath": "/v1/codes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:39:28.422Z",
+  "corsMeasuredPath": "/v1/codes",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/problem+json; charset=utf-8"
+}

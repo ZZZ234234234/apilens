@@ -1,0 +1,20 @@
+{
+  "name": "FillerLists",
+  "slug": "fillerlists",
+  "category": "anime",
+  "description": "Filler, mixed and canon labels for every episode of 13 long anime (JSON and CSV)",
+  "docsUrl": "https://fillerlists.com/data",
+  "host": "fillerlists.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

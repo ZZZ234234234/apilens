@@ -1,0 +1,20 @@
+{
+  "name": "PostStack",
+  "slug": "poststack",
+  "category": "email",
+  "description": "EU-hosted email API for transactional and marketing email, with contacts, broadcasts, and analytics",
+  "docsUrl": "https://poststack.dev/docs",
+  "host": "poststack.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

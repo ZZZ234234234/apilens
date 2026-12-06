@@ -1,0 +1,32 @@
+{
+  "name": "IP99",
+  "slug": "ip99",
+  "category": "geocoding",
+  "description": "IP geolocation with proxy, VPN and datacenter risk and the age of the evidence",
+  "docsUrl": "https://ip99.com/api",
+  "host": "ip99.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://ip99.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ip99.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:35.467Z",
+  "corsProbePath": "/v1/me",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:43.702Z",
+  "corsMeasuredPath": "/v1/me",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "VPS Scouter",
+  "slug": "vps-scouter",
+  "category": "science-and-math",
+  "description": "Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0",
+  "docsUrl": "https://vpsscouter.com/data",
+  "host": "vpsscouter.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

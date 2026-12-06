@@ -1,0 +1,20 @@
+{
+  "name": "freehire",
+  "slug": "freehire",
+  "category": "jobs",
+  "description": "Open-source search engine aggregating tech jobs from company ATS boards",
+  "docsUrl": "https://freehire.dev/docs/api",
+  "host": "freehire.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

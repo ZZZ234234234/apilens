@@ -1,0 +1,20 @@
+{
+  "name": "Scryfall",
+  "slug": "scryfall",
+  "category": "games-and-comics",
+  "description": "Magic: The Gathering database",
+  "docsUrl": "https://scryfall.com/docs/api",
+  "host": "scryfall.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

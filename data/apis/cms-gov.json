@@ -1,0 +1,20 @@
+{
+  "name": "CMS.gov",
+  "slug": "cms-gov",
+  "category": "health",
+  "description": "Access to the data from the CMS - medicare.gov",
+  "docsUrl": "https://data.cms.gov/provider-data/",
+  "host": "data.cms.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

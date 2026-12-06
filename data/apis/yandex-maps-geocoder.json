@@ -1,0 +1,20 @@
+{
+  "name": "Yandex.Maps Geocoder",
+  "slug": "yandex-maps-geocoder",
+  "category": "geocoding",
+  "description": "Use geocoding to get an object's coordinates from its address",
+  "docsUrl": "https://yandex.com/dev/maps/geocoder",
+  "host": "yandex.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

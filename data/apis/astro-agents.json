@@ -1,0 +1,31 @@
+{
+  "name": "Astro Agents",
+  "slug": "astro-agents",
+  "category": "personality",
+  "description": "Deterministic Western and Vedic astrology: natal charts, transits, kundli, dashas, panchang",
+  "docsUrl": "https://astro-agent.dev/llms.txt",
+  "host": "astro-agent.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://astro-agent.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://astro-agent.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:12.107Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:58:58.235Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

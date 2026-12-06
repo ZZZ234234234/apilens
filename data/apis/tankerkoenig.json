@@ -1,0 +1,20 @@
+{
+  "name": "Tankerkoenig",
+  "slug": "tankerkoenig",
+  "category": "transportation",
+  "description": "German realtime gas/diesel prices",
+  "docsUrl": "https://creativecommons.tankerkoenig.de/swagger/",
+  "host": "creativecommons.tankerkoenig.de",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

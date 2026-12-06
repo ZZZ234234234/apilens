@@ -1,0 +1,20 @@
+{
+  "name": "CurrencyBeacon",
+  "slug": "currencybeacon",
+  "category": "currency-exchange",
+  "description": "Real-time and historical currency exchange rates with free tier",
+  "docsUrl": "https://currencybeacon.com/",
+  "host": "currencybeacon.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

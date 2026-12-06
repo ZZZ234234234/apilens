@@ -1,0 +1,22 @@
+{
+  "name": "BCLaws",
+  "slug": "bclaws",
+  "category": "government",
+  "description": "Access to the laws of British Columbia",
+  "docsUrl": "https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html",
+  "host": "bclaws.gov.bc.ca",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T08:41:18.271Z"
+}

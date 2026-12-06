@@ -1,0 +1,20 @@
+{
+  "name": "AniAPI",
+  "slug": "aniapi",
+  "category": "anime",
+  "description": "Anime discovery, streaming & syncing with trackers",
+  "docsUrl": "https://aniapi.com/docs/",
+  "host": "aniapi.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

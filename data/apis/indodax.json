@@ -1,0 +1,20 @@
+{
+  "name": "Indodax",
+  "slug": "indodax",
+  "category": "cryptocurrency",
+  "description": "Trade your Bitcoin and other assets with rupiah",
+  "docsUrl": "https://github.com/btcid/indodax-official-api-docs",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "The Report of the Week",
+  "slug": "the-report-of-the-week",
+  "category": "food-and-drink",
+  "description": "Food & Drink Reviews",
+  "docsUrl": "https://github.com/andyklimczak/TheReportOfTheWeek-API",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

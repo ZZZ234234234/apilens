@@ -1,0 +1,32 @@
+{
+  "name": "btcnode.uk",
+  "slug": "btcnode-uk",
+  "category": "cryptocurrency",
+  "description": "Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints.",
+  "docsUrl": "https://btcnode.uk",
+  "host": "btcnode.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://btcnode.uk",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://btcnode.uk/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:00.688Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:44:35.086Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

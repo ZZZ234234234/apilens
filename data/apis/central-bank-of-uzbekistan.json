@@ -1,0 +1,20 @@
+{
+  "name": "Central Bank of Uzbekistan",
+  "slug": "central-bank-of-uzbekistan",
+  "category": "currency-exchange",
+  "description": "Official exchange rates and currency conversion",
+  "docsUrl": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
+  "host": "cbu.uz",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

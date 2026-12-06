@@ -1,0 +1,20 @@
+{
+  "name": "Hearthstone",
+  "slug": "hearthstone",
+  "category": "games-and-comics",
+  "description": "Hearthstone Cards Information",
+  "docsUrl": "http://hearthstoneapi.com/",
+  "host": "hearthstoneapi.com",
+  "auth": "x-mashape-key",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Cazimi",
+  "slug": "cazimi",
+  "category": "science-and-math",
+  "description": "Planetary retrograde stations, shadows and cazimi to the minute (JPL DE421)",
+  "docsUrl": "https://cazimi.live/methodology#api",
+  "host": "cazimi.live",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cazimi.live",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cazimi.live/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:47:37.838Z",
+  "corsProbePath": "/api/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:24.595Z",
+  "corsMeasuredPath": "/api/v1/status",
+  "corsScope": "documented_endpoint"
+}

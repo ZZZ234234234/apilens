@@ -1,0 +1,22 @@
+{
+  "name": "LocalGov.jp",
+  "slug": "localgov-jp",
+  "category": "government",
+  "description": "Japan grants and subsidies (central J-Grants + 1,916 municipalities)",
+  "docsUrl": "https://localgov.jp/",
+  "host": "localgov.jp",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:25:53.124Z"
+}

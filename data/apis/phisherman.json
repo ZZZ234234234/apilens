@@ -1,0 +1,20 @@
+{
+  "name": "Phisherman",
+  "slug": "phisherman",
+  "category": "anti-malware",
+  "description": "IP/domain/URL reputation",
+  "docsUrl": "https://phisherman.gg/",
+  "host": "phisherman.gg",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

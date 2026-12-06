@@ -1,0 +1,20 @@
+{
+  "name": "Zoho Books",
+  "slug": "zoho-books",
+  "category": "finance",
+  "description": "Online accounting software, built for your business",
+  "docsUrl": "https://www.zoho.com/books/api/v3/",
+  "host": "zoho.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "AlienVault Open Threat Exchange (OTX)",
+  "slug": "alienvault-open-threat-exchange-otx",
+  "category": "anti-malware",
+  "description": "IP/domain/URL reputation",
+  "docsUrl": "https://otx.alienvault.com/api",
+  "host": "otx.alienvault.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

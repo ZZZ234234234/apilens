@@ -1,0 +1,20 @@
+{
+  "name": "ProxyCrawl",
+  "slug": "proxycrawl",
+  "category": "development",
+  "description": "Scraping and crawling anticaptcha service",
+  "docsUrl": "https://proxycrawl.com",
+  "host": "proxycrawl.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

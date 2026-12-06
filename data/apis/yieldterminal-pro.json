@@ -1,0 +1,31 @@
+{
+  "name": "YieldTerminal Pro",
+  "slug": "yieldterminal-pro",
+  "category": "finance",
+  "description": "Quarterly revenue, net income and EPS read from company results filings, each with its SEC link",
+  "docsUrl": "https://yieldterminalpro.com/developers",
+  "host": "yieldterminalpro.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://yieldterminalpro.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://yieldterminalpro.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:58.915Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:06:33.189Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/data-status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

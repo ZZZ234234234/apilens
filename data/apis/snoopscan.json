@@ -1,0 +1,20 @@
+{
+  "name": "SnoopScan",
+  "slug": "snoopscan",
+  "category": "development",
+  "description": "Scrape, crawl, map and search the web as clean markdown or JSON, with a free monthly tier",
+  "docsUrl": "https://snoopscan.com/docs",
+  "host": "snoopscan.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

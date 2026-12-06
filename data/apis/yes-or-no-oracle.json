@@ -1,0 +1,31 @@
+{
+  "name": "Yes or No Oracle",
+  "slug": "yes-or-no-oracle",
+  "category": "entertainment",
+  "description": "Random yes/no/maybe answers in 7 themed oracle voices (Magic 8 Ball, Tarot, and more)",
+  "docsUrl": "https://yesnooracle.app/api",
+  "host": "yesnooracle.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://yesnooracle.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://yesnooracle.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:58.199Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:06:30.658Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/oracle",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

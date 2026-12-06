@@ -1,0 +1,20 @@
+{
+  "name": "ZMOK",
+  "slug": "zmok",
+  "category": "cryptocurrency",
+  "description": "Ethereum JSON RPC API and Web3 provider",
+  "docsUrl": "https://zmok.io",
+  "host": "zmok.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

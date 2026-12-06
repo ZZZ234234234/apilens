@@ -1,0 +1,28 @@
+{
+  "name": "ShortsIntel",
+  "slug": "shortsintel",
+  "category": "social",
+  "description": "TikTok, Instagram Reels, YouTube Shorts and Meta ad data, plus AI video analysis",
+  "docsUrl": "https://www.shortsintel.com/docs",
+  "host": "shortsintel.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.shortsintel.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.shortsintel.com/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:38.424Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:40:49.167Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dangerous Discord Database",
+  "slug": "dangerous-discord-database",
+  "category": "social",
+  "description": "Database of malicious Discord accounts",
+  "docsUrl": "https://discord.riverside.rocks/docs/index.php",
+  "host": "discord.riverside.rocks",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

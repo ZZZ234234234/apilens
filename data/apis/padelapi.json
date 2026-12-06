@@ -1,0 +1,20 @@
+{
+  "name": "PadelAPI",
+  "slug": "padelapi",
+  "category": "sports-and-fitness",
+  "description": "Query professional padel tournament data, player stats, and live match results",
+  "docsUrl": "https://padelapi.org/docs",
+  "host": "padelapi.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

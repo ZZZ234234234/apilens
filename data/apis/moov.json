@@ -1,0 +1,20 @@
+{
+  "name": "Moov",
+  "slug": "moov",
+  "category": "finance",
+  "description": "The Moov API makes it simple for platforms to send, receive, and store money",
+  "docsUrl": "https://docs.moov.io/api/",
+  "host": "docs.moov.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

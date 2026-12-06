@@ -1,0 +1,20 @@
+{
+  "name": "Covid-19 Live Data",
+  "slug": "covid-19-live-data",
+  "category": "health",
+  "description": "Global and countrywise data of Covid 19 daily Summary, confirmed cases, recovered and deaths",
+  "docsUrl": "https://github.com/mathdroid/covid-19-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

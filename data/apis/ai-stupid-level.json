@@ -1,0 +1,31 @@
+{
+  "name": "AI Stupid Level",
+  "slug": "ai-stupid-level",
+  "category": "machine-learning",
+  "description": "Benchmark scores, rankings and drift data for major LLM APIs, re-measured on a fixed schedule",
+  "docsUrl": "https://aistupidlevel.info/api-docs",
+  "host": "aistupidlevel.info",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://aistupidlevel.info",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://aistupidlevel.info/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:44:41.481Z",
+  "corsProbePath": "/v1/usage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:24:53.465Z",
+  "corsMeasuredPath": "/v1/usage",
+  "corsScope": "documented_endpoint"
+}

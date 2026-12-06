@@ -1,0 +1,20 @@
+{
+  "name": "Fear Gauge by Trifecta Signals",
+  "slug": "fear-gauge-by-trifecta-signals",
+  "category": "finance",
+  "description": "Daily close-based stock market sentiment gauge (0-100) as free JSON",
+  "docsUrl": "https://github.com/trifectasignals/fear-gauge-feed",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

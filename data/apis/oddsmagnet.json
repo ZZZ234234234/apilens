@@ -1,0 +1,20 @@
+{
+  "name": "Oddsmagnet",
+  "slug": "oddsmagnet",
+  "category": "sports-and-fitness",
+  "description": "Odds history from multiple UK bookmakers",
+  "docsUrl": "https://data.oddsmagnet.com",
+  "host": "data.oddsmagnet.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

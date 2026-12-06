@@ -1,0 +1,31 @@
+{
+  "name": "Vuntum",
+  "slug": "vuntum",
+  "category": "open-data",
+  "description": "Sourced, dated facts on consumer robots and physical AI, licensed CC BY-NC 4.0",
+  "docsUrl": "https://vuntum.com/en/api-mcp",
+  "host": "vuntum.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vuntum.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vuntum.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:16:27.887Z",
+  "corsProbePath": "/api/v1/manufacturers",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:44:32.522Z",
+  "corsMeasuredPath": "/api/v1/manufacturers",
+  "corsScope": "documented_endpoint"
+}

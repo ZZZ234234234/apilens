@@ -1,0 +1,20 @@
+{
+  "name": "Bureau of Labor Statistics",
+  "slug": "bureau-of-labor-statistics",
+  "category": "government",
+  "description": "US labor statistics: inflation, unemployment, wages and productivity",
+  "docsUrl": "https://www.bls.gov/developers/",
+  "host": "bls.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

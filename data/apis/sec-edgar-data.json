@@ -1,0 +1,20 @@
+{
+  "name": "SEC EDGAR Data",
+  "slug": "sec-edgar-data",
+  "category": "finance",
+  "description": "API to access annual reports of public US companies",
+  "docsUrl": "https://www.sec.gov/edgar/sec-api-documentation",
+  "host": "sec.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

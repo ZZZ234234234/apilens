@@ -1,0 +1,31 @@
+{
+  "name": "claudecookie",
+  "slug": "claudecookie",
+  "category": "development",
+  "description": "Convert cookie formats, check Claude sessions and generate Claude Code credentials",
+  "docsUrl": "https://claudecookie.com/api/",
+  "host": "claudecookie.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://claudecookie.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://claudecookie.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:34.130Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:45:22.107Z",
+  "corsMeasuredPath": "/api/v1/health",
+  "corsScope": "documented_endpoint"
+}

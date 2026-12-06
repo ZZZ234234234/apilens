@@ -1,0 +1,20 @@
+{
+  "name": "GZW Data",
+  "slug": "gzw-data",
+  "category": "games-and-comics",
+  "description": "Gray Zone Warfare weapons, missions, loot, armor and game data",
+  "docsUrl": "https://gzw-data.vercel.app/docs/",
+  "host": "gzw-data.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

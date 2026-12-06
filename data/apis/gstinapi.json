@@ -1,0 +1,32 @@
+{
+  "name": "gstinapi",
+  "slug": "gstinapi",
+  "category": "business",
+  "description": "Verify Indian GST numbers (GSTIN): legal name, status, address and return filing history; free tier",
+  "docsUrl": "https://www.gstinapi.in/docs",
+  "host": "gstinapi.in",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://gstinapi.in",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.gstinapi.in/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:35.568Z",
+  "corsProbePath": "/v1/watchlists",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:02.263Z",
+  "corsMeasuredPath": "/v1/watchlists",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

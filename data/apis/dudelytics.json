@@ -1,0 +1,20 @@
+{
+  "name": "Dudelytics",
+  "slug": "dudelytics",
+  "category": "cryptocurrency",
+  "description": "Productive crypto indices, daily benchmarks, sector indices and market-stress data",
+  "docsUrl": "https://dudelytics.com/en/dpmi/data/",
+  "host": "dudelytics.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

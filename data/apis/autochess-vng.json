@@ -1,0 +1,20 @@
+{
+  "name": "Autochess VNG",
+  "slug": "autochess-vng",
+  "category": "games-and-comics",
+  "description": "Rest Api for Autochess VNG",
+  "docsUrl": "https://github.com/didadadida93/autochess-vng-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

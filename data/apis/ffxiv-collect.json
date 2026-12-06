@@ -1,0 +1,20 @@
+{
+  "name": "FFXIV Collect",
+  "slug": "ffxiv-collect",
+  "category": "games-and-comics",
+  "description": "Final Fantasy XIV data on collectables",
+  "docsUrl": "https://ffxivcollect.com/",
+  "host": "ffxivcollect.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

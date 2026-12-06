@@ -1,0 +1,20 @@
+{
+  "name": "Website Security Scanner",
+  "slug": "website-security-scanner",
+  "category": "security",
+  "description": "Passive website security audit: TLS, security headers, exposed files and a 0-100 score",
+  "docsUrl": "https://rapidapi.com/Hitler-HlDevZDwP/api/website-security-scanner-api",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Clair",
+  "slug": "clair",
+  "category": "development",
+  "description": "Live public web data as JSON: Google Search, Maps, News, Amazon, jobs, reviews & more, one API key",
+  "docsUrl": "https://clair.im",
+  "host": "clair.im",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

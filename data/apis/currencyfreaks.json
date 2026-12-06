@@ -1,0 +1,20 @@
+{
+  "name": "CurrencyFreaks",
+  "slug": "currencyfreaks",
+  "category": "currency-exchange",
+  "description": "Provides current and historical currency exchange rates with free plan 1K requests/month",
+  "docsUrl": "https://currencyfreaks.com/",
+  "host": "currencyfreaks.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

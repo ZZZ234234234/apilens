@@ -1,0 +1,20 @@
+{
+  "name": "Quote Garden",
+  "slug": "quote-garden",
+  "category": "personality",
+  "description": "REST API for more than 5000 famous quotes",
+  "docsUrl": "https://pprathameshmore.github.io/QuoteGarden/",
+  "host": "pprathameshmore.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NBA Data",
+  "slug": "nba-data",
+  "category": "sports-and-fitness",
+  "description": "All NBA Stats DATA, Games, Livescore, Standings, Statistics",
+  "docsUrl": "https://rapidapi.com/api-sports/api/api-nba/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Songkick",
+  "slug": "songkick",
+  "category": "music",
+  "description": "Music Events",
+  "docsUrl": "https://www.songkick.com/developer/",
+  "host": "songkick.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

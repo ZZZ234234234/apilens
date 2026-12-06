@@ -1,0 +1,20 @@
+{
+  "name": "Binlist",
+  "slug": "binlist",
+  "category": "finance",
+  "description": "Public access to a database of IIN/BIN information",
+  "docsUrl": "https://binlist.net/",
+  "host": "binlist.net",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

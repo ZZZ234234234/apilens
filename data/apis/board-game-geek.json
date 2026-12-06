@@ -1,0 +1,20 @@
+{
+  "name": "Board Game Geek",
+  "slug": "board-game-geek",
+  "category": "games-and-comics",
+  "description": "Board games, RPG and videogames",
+  "docsUrl": "https://boardgamegeek.com/wiki/page/BGG_XML_API2",
+  "host": "boardgamegeek.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

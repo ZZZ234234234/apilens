@@ -1,0 +1,22 @@
+{
+  "name": "Coronavirus",
+  "slug": "coronavirus",
+  "category": "health",
+  "description": "HTTP API for Latest Covid-19 Data",
+  "docsUrl": "https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme",
+  "host": "pipedream.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T09:48:16.564Z"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Fuck Off as a Service",
+  "slug": "fuck-off-as-a-service",
+  "category": "social",
+  "description": "Asks someone to fuck off",
+  "docsUrl": "https://www.foaas.com",
+  "host": "foaas.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Odds-API",
+  "slug": "odds-api",
+  "category": "sports-and-fitness",
+  "description": "Real-time sports betting odds from 450+ bookmakers across 34 sports via REST and WebSocket",
+  "docsUrl": "https://docs.odds-api.io",
+  "host": "docs.odds-api.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

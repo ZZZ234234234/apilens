@@ -1,0 +1,31 @@
+{
+  "name": "Mapa Oswiatowa",
+  "slug": "mapa-oswiatowa",
+  "category": "open-data",
+  "description": "Polish schools, preschools, nurseries and universities from public registers, with exam results",
+  "docsUrl": "https://mapaoswiatowa.pl/dla-deweloperow",
+  "host": "mapaoswiatowa.pl",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mapaoswiatowa.pl",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://mapaoswiatowa.pl/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:05.765Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:00:23.462Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

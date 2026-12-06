@@ -1,0 +1,26 @@
+{
+  "name": "WattFigure",
+  "slug": "wattfigure",
+  "category": "environment",
+  "description": "US electricity rates by state, with appliance and EV charging running costs",
+  "docsUrl": "https://api.wattfigure.com/",
+  "host": "api.wattfigure.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.wattfigure.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:12.423Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

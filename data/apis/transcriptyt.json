@@ -1,0 +1,31 @@
+{
+  "name": "TranscriptYT",
+  "slug": "transcriptyt",
+  "category": "video",
+  "description": "YouTube transcripts as JSON, text, SRT or VTT in 150+ languages, with AI fallback",
+  "docsUrl": "https://transcript-yt.com/docs",
+  "host": "transcript-yt.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://transcript-yt.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://transcript-yt.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:59.699Z",
+  "corsProbePath": "/v1/video",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:56:29.413Z",
+  "corsMeasuredPath": "/v1/video",
+  "corsScope": "documented_endpoint"
+}

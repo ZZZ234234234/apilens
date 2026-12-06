@@ -1,0 +1,20 @@
+{
+  "name": "Mockaroo",
+  "slug": "mockaroo",
+  "category": "test-data",
+  "description": "Generate fake data to JSON, CSV, TXT, SQL and XML",
+  "docsUrl": "https://www.mockaroo.com/docs",
+  "host": "mockaroo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Peptide Library",
+  "slug": "peptide-library",
+  "category": "health",
+  "description": "Peptide research profiles, cited studies and regulatory status; vendor prices with a free key",
+  "docsUrl": "https://peptidelibrary.app/developers/docs",
+  "host": "peptidelibrary.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.peptidelibrary.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://peptidelibrary.app/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:06:29.324Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:38:21.760Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint"
+}

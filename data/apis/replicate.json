@@ -1,0 +1,20 @@
+{
+  "name": "Replicate",
+  "slug": "replicate",
+  "category": "machine-learning",
+  "description": "Run open-source AI models in the cloud including image generation, LLMs and audio models",
+  "docsUrl": "https://replicate.com/docs/reference/http",
+  "host": "replicate.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

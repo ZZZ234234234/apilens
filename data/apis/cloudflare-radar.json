@@ -1,0 +1,20 @@
+{
+  "name": "Cloudflare Radar",
+  "slug": "cloudflare-radar",
+  "category": "open-data",
+  "description": "Internet traffic, attack, outage and domain ranking trends from Cloudflare's network",
+  "docsUrl": "https://developers.cloudflare.com/radar/",
+  "host": "developers.cloudflare.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

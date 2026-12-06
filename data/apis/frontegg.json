@@ -1,0 +1,20 @@
+{
+  "name": "Frontegg",
+  "slug": "frontegg",
+  "category": "authentication-and-authorization",
+  "description": "Customer identity for B2B SaaS: authentication, SSO, SCIM, MFA, RBAC and multi-tenancy",
+  "docsUrl": "https://developers.frontegg.com/ciam/api/overview",
+  "host": "developers.frontegg.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

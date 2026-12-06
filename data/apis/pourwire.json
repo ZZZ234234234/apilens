@@ -1,0 +1,20 @@
+{
+  "name": "PourWire",
+  "slug": "pourwire",
+  "category": "government",
+  "description": "New restaurant and bar liquor license applications in 7 US metros (TX, NY, Los Angeles)",
+  "docsUrl": "https://github.com/Tintin-Intellegence-Limited/us-liquor-license-applications#free-json-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

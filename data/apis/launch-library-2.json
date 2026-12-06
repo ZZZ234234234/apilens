@@ -1,0 +1,20 @@
+{
+  "name": "Launch Library 2",
+  "slug": "launch-library-2",
+  "category": "science-and-math",
+  "description": "Spaceflight launches and events database",
+  "docsUrl": "https://thespacedevs.com/llapi",
+  "host": "thespacedevs.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

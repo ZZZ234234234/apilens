@@ -1,0 +1,20 @@
+{
+  "name": "Sendgrid",
+  "slug": "sendgrid",
+  "category": "email",
+  "description": "A cloud-based SMTP provider that allows you to send emails without having to maintain email servers",
+  "docsUrl": "https://docs.sendgrid.com/api-reference/",
+  "host": "docs.sendgrid.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

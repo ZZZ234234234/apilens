@@ -1,0 +1,20 @@
+{
+  "name": "Netlify",
+  "slug": "netlify",
+  "category": "development",
+  "description": "Netlify is a hosting service for the programmable web",
+  "docsUrl": "https://docs.netlify.com/api/get-started/",
+  "host": "docs.netlify.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

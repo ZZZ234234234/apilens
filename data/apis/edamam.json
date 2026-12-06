@@ -1,0 +1,20 @@
+{
+  "name": "Edamam",
+  "slug": "edamam",
+  "category": "health",
+  "description": "Food and nutrition data API with recipe search",
+  "docsUrl": "https://developer.edamam.com/",
+  "host": "developer.edamam.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

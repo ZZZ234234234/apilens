@@ -1,0 +1,31 @@
+{
+  "name": "OpenFoot API",
+  "slug": "openfoot-api",
+  "category": "sports-and-fitness",
+  "description": "Football fixtures, results, standings, lineups, live events and shot-level xG across 75 competitions",
+  "docsUrl": "https://openfootapi.com/docs",
+  "host": "openfootapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://openfootapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://openfootapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:36.906Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:37:26.776Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Audiomack",
+  "slug": "audiomack",
+  "category": "music",
+  "description": "Api of the streaming music hub Audiomack",
+  "docsUrl": "https://www.audiomack.com/data-api/docs",
+  "host": "audiomack.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

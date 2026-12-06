@@ -1,0 +1,20 @@
+{
+  "name": "Pictograph",
+  "slug": "pictograph",
+  "category": "machine-learning",
+  "description": "Train custom vision models and run them as real-time detection endpoints, with a free tier",
+  "docsUrl": "https://pictograph.io/docs/api-reference",
+  "host": "pictograph.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

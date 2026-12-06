@@ -1,0 +1,27 @@
+{
+  "name": "Close Knit",
+  "slug": "close-knit",
+  "category": "open-data",
+  "description": "Neighbourhoods and homes in London and England: sale prices, rents, crime, schools, flood risk",
+  "docsUrl": "https://getcloseknit.com/openapi.json",
+  "host": "getcloseknit.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://getcloseknit.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://getcloseknit.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:37.656Z",
+  "corsProbePath": "/api/v1/reach/meta",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

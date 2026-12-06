@@ -1,0 +1,20 @@
+{
+  "name": "Lua Decompiler",
+  "slug": "lua-decompiler",
+  "category": "development",
+  "description": "Online Lua 5.1 Decompiler",
+  "docsUrl": "https://lua-decompiler.ferib.dev/",
+  "host": "lua-decompiler.ferib.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

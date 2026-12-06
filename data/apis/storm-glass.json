@@ -1,0 +1,20 @@
+{
+  "name": "Storm Glass",
+  "slug": "storm-glass",
+  "category": "weather",
+  "description": "Global marine weather from multiple sources",
+  "docsUrl": "https://stormglass.io/",
+  "host": "stormglass.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "IBANforge",
+  "slug": "ibanforge",
+  "category": "finance",
+  "description": "IBAN checks and sourced bank/BIC references; free format checks and a keyless validation trial",
+  "docsUrl": "https://ibanforge.com/docs",
+  "host": "ibanforge.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

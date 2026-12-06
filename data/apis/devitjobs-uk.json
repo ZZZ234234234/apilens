@@ -1,0 +1,20 @@
+{
+  "name": "DevITjobs UK",
+  "slug": "devitjobs-uk",
+  "category": "jobs",
+  "description": "Jobs with GraphQL",
+  "docsUrl": "https://devitjobs.uk/job_feed.xml",
+  "host": "devitjobs.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "PM25.in",
+  "slug": "pm25-in",
+  "category": "environment",
+  "description": "Air quality of China",
+  "docsUrl": "http://www.pm25.in/api_doc",
+  "host": "pm25.in",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "weBump",
+  "slug": "webump",
+  "category": "games-and-comics",
+  "description": "Connect games to nearby players' profiles, small saves and recent visitors with consent",
+  "docsUrl": "https://developer.webump.app/",
+  "host": "developer.webump.app",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.webump.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.webump.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:40.390Z",
+  "corsProbePath": "/v1/me",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:57:26.542Z",
+  "corsMeasuredPath": "/v1/me",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Icelandic APIs",
+  "slug": "icelandic-apis",
+  "category": "transportation",
+  "description": "Open APIs that deliver services in or regarding Iceland",
+  "docsUrl": "http://docs.apis.is/",
+  "host": "docs.apis.is",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

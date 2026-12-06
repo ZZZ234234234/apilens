@@ -1,0 +1,20 @@
+{
+  "name": "The Color API",
+  "slug": "the-color-api",
+  "category": "art-and-design",
+  "description": "Convert and generate color schemes",
+  "docsUrl": "https://www.thecolorapi.com",
+  "host": "thecolorapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

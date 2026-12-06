@@ -1,0 +1,20 @@
+{
+  "name": "openFDA",
+  "slug": "openfda",
+  "category": "health",
+  "description": "Public FDA data about drugs, devices and foods",
+  "docsUrl": "https://open.fda.gov",
+  "host": "open.fda.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

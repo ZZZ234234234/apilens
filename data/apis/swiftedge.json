@@ -1,0 +1,32 @@
+{
+  "name": "Swiftedge",
+  "slug": "swiftedge",
+  "category": "cryptocurrency",
+  "description": "Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets",
+  "docsUrl": "https://swiftedge.uk/developers",
+  "host": "swiftedge.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://swiftedge.uk",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://swiftedge.uk/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:12:03.114Z",
+  "corsProbePath": "/api/v1/markets",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:42:37.172Z",
+  "corsMeasuredPath": "/api/v1/markets",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

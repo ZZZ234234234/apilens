@@ -1,0 +1,20 @@
+{
+  "name": "Web Series Quotes Generator",
+  "slug": "web-series-quotes-generator",
+  "category": "video",
+  "description": "API generates various Web Series Quote Images",
+  "docsUrl": "https://github.com/yogeshwaran01/web-series-quotes",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

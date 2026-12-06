@@ -1,0 +1,31 @@
+{
+  "name": "TerraScoutX",
+  "slug": "terrascoutx",
+  "category": "open-data",
+  "description": "US property records by address: parcel, owner, appraised value, tax, flood zone and nearby schools",
+  "docsUrl": "https://terrascoutx.com/developers/",
+  "host": "terrascoutx.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.terrascoutx.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://terrascoutx.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:26.440Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:58.441Z",
+  "corsMeasuredPath": "/v1/coverage",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/v1/coverage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

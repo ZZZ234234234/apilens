@@ -1,0 +1,20 @@
+{
+  "name": "MicroENV",
+  "slug": "microenv",
+  "category": "development",
+  "description": "Fake Rest API for developers",
+  "docsUrl": "https://microenv.com/",
+  "host": "microenv.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

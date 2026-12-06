@@ -1,0 +1,20 @@
+{
+  "name": "Onyx Bazaar",
+  "slug": "onyx-bazaar",
+  "category": "open-data",
+  "description": "Free public leaderboard of x402 paid HTTP services indexed from Coinbase CDP discovery API",
+  "docsUrl": "https://onyx-actions.onrender.com/bazaar",
+  "host": "onyx-actions.onrender.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

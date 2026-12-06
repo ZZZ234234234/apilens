@@ -1,0 +1,20 @@
+{
+  "name": "QuelLLM",
+  "slug": "quelllm",
+  "category": "machine-learning",
+  "description": "Open-weight language model catalogue with memory requirements and installation metadata",
+  "docsUrl": "https://quelllm.fr/api/",
+  "host": "quelllm.fr",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Google Books",
+  "slug": "google-books",
+  "category": "books",
+  "description": "Search the Google Books index and retrieve volume metadata.",
+  "docsUrl": "https://developers.google.com/books/",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

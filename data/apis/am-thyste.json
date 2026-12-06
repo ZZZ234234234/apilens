@@ -1,0 +1,22 @@
+{
+  "name": "Améthyste",
+  "slug": "am-thyste",
+  "category": "art-and-design",
+  "description": "Generate images for Discord users",
+  "docsUrl": "https://api.amethyste.moe/",
+  "host": "api.amethyste.moe",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.amethyste.moe",
+  "baseUrlSource": "derived"
+}

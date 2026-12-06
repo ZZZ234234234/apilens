@@ -1,0 +1,20 @@
+{
+  "name": "Edamam nutrition",
+  "slug": "edamam-nutrition",
+  "category": "food-and-drink",
+  "description": "Nutrition Analysis",
+  "docsUrl": "https://developer.edamam.com/edamam-docs-nutrition-api",
+  "host": "developer.edamam.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

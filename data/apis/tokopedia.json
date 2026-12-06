@@ -1,0 +1,20 @@
+{
+  "name": "Tokopedia",
+  "slug": "tokopedia",
+  "category": "shopping",
+  "description": "Tokopedia's Official API for integration of various services from Tokopedia",
+  "docsUrl": "https://developer.tokopedia.com/openapi/guide/#/",
+  "host": "developer.tokopedia.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ScrapingBot",
+  "slug": "scrapingbot",
+  "category": "development",
+  "description": "Web scraping, AI extraction, and public TikTok, Instagram, Google and Amazon data as JSON",
+  "docsUrl": "https://scrapingbot.io",
+  "host": "scrapingbot.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

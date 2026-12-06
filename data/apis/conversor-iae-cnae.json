@@ -1,0 +1,27 @@
+{
+  "name": "Conversor IAE CNAE",
+  "slug": "conversor-iae-cnae",
+  "category": "government",
+  "description": "Spanish IAE/CNAE tax activity codes, 2009→2025 crosswalk and AEAT obligations",
+  "docsUrl": "https://www.conversoriaecnae.es/api/v1/docs",
+  "host": "conversoriaecnae.es",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.conversoriaecnae.es",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.conversoriaecnae.es/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:02.875Z",
+  "corsProbePath": "/usage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

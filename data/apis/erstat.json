@@ -1,0 +1,20 @@
+{
+  "name": "ERstat",
+  "slug": "erstat",
+  "category": "health",
+  "description": "Live Canadian emergency room closures and service disruptions, by province",
+  "docsUrl": "https://erstat.ca/developers",
+  "host": "erstat.ca",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

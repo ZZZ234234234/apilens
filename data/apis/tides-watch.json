@@ -1,0 +1,28 @@
+{
+  "name": "tides.watch",
+  "slug": "tides-watch",
+  "category": "weather",
+  "description": "Worldwide tide times and heights from official and open sources",
+  "docsUrl": "https://tides.watch/api/",
+  "host": "tides.watch",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.tides.watch",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tides.watch/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:13:19.308Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:43:00.133Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

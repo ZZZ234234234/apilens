@@ -1,0 +1,24 @@
+{
+  "name": "Hailtrades",
+  "slug": "hailtrades",
+  "category": "business",
+  "description": "Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences",
+  "docsUrl": "https://hailtrades.com/for-agents",
+  "host": "hailtrades.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hailtrades.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hailtrades.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:36.177Z"
+}

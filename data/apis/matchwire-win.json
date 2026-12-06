@@ -1,0 +1,20 @@
+{
+  "name": "matchwire.win",
+  "slug": "matchwire-win",
+  "category": "finance",
+  "description": "Matched prediction-market games across Kalshi, Polymarket US/Intl and Predict.fun",
+  "docsUrl": "https://matchwire.win/docs/",
+  "host": "matchwire.win",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

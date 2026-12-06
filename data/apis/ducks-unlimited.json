@@ -1,0 +1,20 @@
+{
+  "name": "Ducks Unlimited",
+  "slug": "ducks-unlimited",
+  "category": "geocoding",
+  "description": "API explorer that gives a query URL with a JSON response of locations and cities",
+  "docsUrl": "https://gis.ducks.org/datasets/du-university-chapters/api",
+  "host": "gis.ducks.org",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

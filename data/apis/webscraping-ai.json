@@ -1,0 +1,31 @@
+{
+  "name": "WebScraping.AI",
+  "slug": "webscraping-ai",
+  "category": "development",
+  "description": "Web Scraping API with built-in proxies and JS rendering",
+  "docsUrl": "https://webscraping.ai/",
+  "host": "webscraping.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.webscraping.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://webscraping.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:39.095Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:06:06.209Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/html",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

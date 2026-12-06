@@ -1,0 +1,20 @@
+{
+  "name": "Packagist",
+  "slug": "packagist",
+  "category": "development",
+  "description": "PHP Composer package versions and dist metadata",
+  "docsUrl": "https://packagist.org/apidoc",
+  "host": "packagist.org",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

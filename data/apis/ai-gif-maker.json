@@ -1,0 +1,20 @@
+{
+  "name": "AI GIF Maker",
+  "slug": "ai-gif-maker",
+  "category": "photography",
+  "description": "Turn text into animated GIFs with AI GIF Maker",
+  "docsUrl": "https://aigifmaker.readthedocs.io/en/latest/",
+  "host": "aigifmaker.readthedocs.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Aviation Safety Data",
+  "slug": "aviation-safety-data",
+  "category": "transportation",
+  "description": "164,068 aircraft accident narratives from 128 official investigation authorities, plus FAA data",
+  "docsUrl": "https://himaxym.com/developers",
+  "host": "himaxym.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

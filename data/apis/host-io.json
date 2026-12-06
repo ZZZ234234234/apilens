@@ -1,0 +1,20 @@
+{
+  "name": "Host.io",
+  "slug": "host-io",
+  "category": "development",
+  "description": "Domains Data API for Developers",
+  "docsUrl": "https://host.io",
+  "host": "host.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

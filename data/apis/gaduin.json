@@ -1,0 +1,27 @@
+{
+  "name": "GADUIN",
+  "slug": "gaduin",
+  "category": "transportation",
+  "description": "Flight status, airport and rail station boards, ship traffic at 28 chokepoints, 667 port boards",
+  "docsUrl": "https://gaduin.com/docs/api",
+  "host": "gaduin.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://gaduin.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://gaduin.com/.well-known/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:54:23.944Z",
+  "corsProbePath": "/markets",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

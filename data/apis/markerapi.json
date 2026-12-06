@@ -1,0 +1,20 @@
+{
+  "name": "markerapi",
+  "slug": "markerapi",
+  "category": "business",
+  "description": "Trademark Search",
+  "docsUrl": "https://markerapi.com",
+  "host": "markerapi.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "CAPEsandbox",
+  "slug": "capesandbox",
+  "category": "anti-malware",
+  "description": "Malware execution and analysis",
+  "docsUrl": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+  "host": "capev2.readthedocs.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "RemoteOK",
+  "slug": "remoteok",
+  "category": "jobs",
+  "description": "Remote job board for digital nomads",
+  "docsUrl": "https://remoteok.com/api",
+  "host": "remoteok.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

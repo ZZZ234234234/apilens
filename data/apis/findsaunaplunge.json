@@ -1,0 +1,20 @@
+{
+  "name": "FindSaunaPlunge",
+  "slug": "findsaunaplunge",
+  "category": "health",
+  "description": "US cold plunge and sauna venues with dated, source-quoted temperatures and prices",
+  "docsUrl": "https://findsaunaplunge.com/api/",
+  "host": "findsaunaplunge.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Mozilla tls scanner",
+  "slug": "mozilla-tls-scanner",
+  "category": "security",
+  "description": "Mozilla observatory tls scanner",
+  "docsUrl": "https://github.com/mozilla/tls-observatory#api-endpoints",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

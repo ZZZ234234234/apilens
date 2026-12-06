@@ -1,0 +1,20 @@
+{
+  "name": "Humor",
+  "slug": "humor",
+  "category": "games-and-comics",
+  "description": "Humor, Jokes, and Memes",
+  "docsUrl": "https://humorapi.com",
+  "host": "humorapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

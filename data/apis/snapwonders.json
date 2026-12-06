@@ -1,0 +1,31 @@
+{
+  "name": "snapWONDERS",
+  "slug": "snapwonders",
+  "category": "photography",
+  "description": "Photo and video forensic analysis, steganography and media format conversion",
+  "docsUrl": "https://snapwonders.com/developers",
+  "host": "snapwonders.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://snapwonders.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://snapwonders.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:50.784Z",
+  "corsProbePath": "/api/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:41:18.768Z",
+  "corsMeasuredPath": "/api/status",
+  "corsScope": "documented_endpoint"
+}

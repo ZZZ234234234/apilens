@@ -1,0 +1,31 @@
+{
+  "name": "HolidayExplore",
+  "slug": "holidayexplore",
+  "category": "calendar",
+  "description": "Global public holidays and bank closures",
+  "docsUrl": "https://holidayexplore.com/api-docs/",
+  "host": "holidayexplore.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://holidayexplore.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://holidayexplore.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:56:48.540Z",
+  "corsProbePath": "/api/v1/countries",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:32:31.827Z",
+  "corsMeasuredPath": "/api/v1/countries",
+  "corsScope": "documented_endpoint"
+}

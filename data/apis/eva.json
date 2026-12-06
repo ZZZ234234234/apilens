@@ -1,0 +1,31 @@
+{
+  "name": "EVA",
+  "slug": "eva",
+  "category": "email",
+  "description": "Validate email addresses",
+  "docsUrl": "https://eva.pingutil.com/",
+  "host": "eva.pingutil.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://pingutil.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://eva.pingutil.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:49.460Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:47:57.583Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint"
+}

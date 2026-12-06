@@ -1,0 +1,20 @@
+{
+  "name": "3DTexel",
+  "slug": "3dtexel",
+  "category": "art-and-design",
+  "description": "Search free CC0 PBR materials, HDRIs, decals and 3D models for games",
+  "docsUrl": "https://3dtexel.com/developers/#public-api",
+  "host": "3dtexel.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

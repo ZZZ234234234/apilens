@@ -1,0 +1,20 @@
+{
+  "name": "USGS Water Services",
+  "slug": "usgs-water-services",
+  "category": "science-and-math",
+  "description": "Water quality and level info for rivers and lakes",
+  "docsUrl": "https://waterservices.usgs.gov/",
+  "host": "waterservices.usgs.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

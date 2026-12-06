@@ -1,0 +1,20 @@
+{
+  "name": "City, Gdańsk",
+  "slug": "city-gda-sk",
+  "category": "government",
+  "description": "Gdańsk (PL) City Open Data",
+  "docsUrl": "https://ckan.multimediagdansk.pl/en",
+  "host": "ckan.multimediagdansk.pl",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

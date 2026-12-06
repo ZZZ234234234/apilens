@@ -1,0 +1,20 @@
+{
+  "name": "DeepScout",
+  "slug": "deepscout",
+  "category": "shopping",
+  "description": "Scrape product data from any e-shop and match the same products across shops, without EAN",
+  "docsUrl": "https://docs.deepscout.ai",
+  "host": "docs.deepscout.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

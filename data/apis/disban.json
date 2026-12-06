@@ -1,0 +1,32 @@
+{
+  "name": "Disban",
+  "slug": "disban",
+  "category": "email",
+  "description": "Classify email domains as disposable, free, alias, testing or parked to block fake signups",
+  "docsUrl": "https://disban.io/docs",
+  "host": "disban.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://disban.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://disban.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:56.344Z",
+  "corsProbePath": "/api/features",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:47:26.507Z",
+  "corsMeasuredPath": "/api/features",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

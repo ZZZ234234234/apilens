@@ -1,0 +1,20 @@
+{
+  "name": "Hong Kong Observatory",
+  "slug": "hong-kong-observatory",
+  "category": "weather",
+  "description": "Provide weather information, earthquake information, and climate data",
+  "docsUrl": "https://www.hko.gov.hk/en/abouthko/opendata_intro.htm",
+  "host": "hko.gov.hk",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

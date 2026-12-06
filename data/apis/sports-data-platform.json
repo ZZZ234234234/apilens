@@ -1,0 +1,20 @@
+{
+  "name": "Sports Data Platform",
+  "slug": "sports-data-platform",
+  "category": "sports-and-fitness",
+  "description": "Historical football standings (1938-2026), match stats and closing odds via OpenAPI 3.1",
+  "docsUrl": "https://sportsdataplatform.me/docs",
+  "host": "sportsdataplatform.me",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "GeoApi",
+  "slug": "geoapi",
+  "category": "geocoding",
+  "description": "French geographical data",
+  "docsUrl": "https://api.gouv.fr/api/geoapi.html",
+  "host": "api.gouv.fr",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.gouv.fr",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:47.962Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

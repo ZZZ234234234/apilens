@@ -1,0 +1,20 @@
+{
+  "name": "Semantria",
+  "slug": "semantria",
+  "category": "text-analysis",
+  "description": "Text Analytics with sentiment analysis, categorization & named entity extraction",
+  "docsUrl": "https://semantria.readme.io/docs",
+  "host": "semantria.readme.io",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

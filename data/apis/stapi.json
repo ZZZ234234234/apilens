@@ -1,0 +1,20 @@
+{
+  "name": "STAPI",
+  "slug": "stapi",
+  "category": "video",
+  "description": "Information on all things Star Trek",
+  "docsUrl": "http://stapi.co",
+  "host": "stapi.co",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

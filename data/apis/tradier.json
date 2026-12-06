@@ -1,0 +1,20 @@
+{
+  "name": "Tradier",
+  "slug": "tradier",
+  "category": "finance",
+  "description": "US equity/option market data (delayed, intraday, historical)",
+  "docsUrl": "https://developer.tradier.com",
+  "host": "developer.tradier.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

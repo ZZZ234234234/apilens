@@ -1,0 +1,20 @@
+{
+  "name": "Geoapify",
+  "slug": "geoapify",
+  "category": "geocoding",
+  "description": "Forward and reverse geocoding, address autocomplete",
+  "docsUrl": "https://www.geoapify.com/api/geocoding-api/",
+  "host": "geoapify.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Lemmy",
+  "slug": "lemmy",
+  "category": "social",
+  "description": "Federated link aggregator and forum; read posts, comments and communities on any instance",
+  "docsUrl": "https://join-lemmy.org/api/main",
+  "host": "join-lemmy.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

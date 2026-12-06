@@ -1,0 +1,20 @@
+{
+  "name": "AIS Hub",
+  "slug": "ais-hub",
+  "category": "transportation",
+  "description": "Real-time data of any marine and inland vessel equipped with AIS tracking system",
+  "docsUrl": "http://www.aishub.net/api",
+  "host": "aishub.net",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

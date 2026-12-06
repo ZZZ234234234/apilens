@@ -1,0 +1,20 @@
+{
+  "name": "Sheetsu",
+  "slug": "sheetsu",
+  "category": "development",
+  "description": "Easy google sheets integration",
+  "docsUrl": "https://sheetsu.com/",
+  "host": "sheetsu.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

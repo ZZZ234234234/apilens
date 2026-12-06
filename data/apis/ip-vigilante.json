@@ -1,0 +1,20 @@
+{
+  "name": "IP Vigilante",
+  "slug": "ip-vigilante",
+  "category": "geocoding",
+  "description": "Free IP Geolocation API",
+  "docsUrl": "https://www.ipvigilante.com/",
+  "host": "ipvigilante.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

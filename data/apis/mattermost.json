@@ -1,0 +1,26 @@
+{
+  "name": "Mattermost",
+  "slug": "mattermost",
+  "category": "documents-and-productivity",
+  "description": "An open source platform for developer collaboration",
+  "docsUrl": "https://api.mattermost.com/",
+  "host": "api.mattermost.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mattermost.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:13.008Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

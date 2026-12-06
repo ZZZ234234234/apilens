@@ -1,0 +1,20 @@
+{
+  "name": "1Forge",
+  "slug": "1forge",
+  "category": "currency-exchange",
+  "description": "Forex currency market data",
+  "docsUrl": "https://1forge.com/forex-data-api/api-documentation",
+  "host": "1forge.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

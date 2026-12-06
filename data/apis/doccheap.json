@@ -1,0 +1,20 @@
+{
+  "name": "DocCheap",
+  "slug": "doccheap",
+  "category": "documents-and-productivity",
+  "description": "Read passports, ID cards and driver's licences into JSON, $0.01 per recognised document",
+  "docsUrl": "https://doc.cheap/docs",
+  "host": "doc.cheap",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

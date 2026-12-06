@@ -1,0 +1,20 @@
+{
+  "name": "Jooble",
+  "slug": "jooble",
+  "category": "jobs",
+  "description": "Job search engine",
+  "docsUrl": "https://jooble.org/api/about",
+  "host": "jooble.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

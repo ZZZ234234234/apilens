@@ -1,0 +1,20 @@
+{
+  "name": "CARTO",
+  "slug": "carto",
+  "category": "open-data",
+  "description": "Location Information Prediction",
+  "docsUrl": "https://carto.com/",
+  "host": "carto.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

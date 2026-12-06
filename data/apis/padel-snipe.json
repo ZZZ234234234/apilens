@@ -1,0 +1,20 @@
+{
+  "name": "Padel Snipe",
+  "slug": "padel-snipe",
+  "category": "sports-and-fitness",
+  "description": "4,000+ mapped padel clubs across 9 European countries with GPS and courts",
+  "docsUrl": "https://padelsnipe.com/fr/world/api",
+  "host": "padelsnipe.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

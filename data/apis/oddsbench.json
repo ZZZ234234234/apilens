@@ -1,0 +1,20 @@
+{
+  "name": "OddsBench",
+  "slug": "oddsbench",
+  "category": "sports-and-fitness",
+  "description": "Independent monthly latency benchmark of sports odds APIs, with free JSON and CSV data",
+  "docsUrl": "https://oddsbench.xyz/api/",
+  "host": "oddsbench.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

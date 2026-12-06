@@ -1,0 +1,20 @@
+{
+  "name": "Valo.Data",
+  "slug": "valo-data",
+  "category": "games-and-comics",
+  "description": "Pokémon TCG cards in EN/FR/JA/ZH, Cardmarket, US market and eBay prices, PSA populations, 14 TCGs",
+  "docsUrl": "https://valotcg.com/developers/api/pokemon",
+  "host": "valotcg.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

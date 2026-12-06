@@ -1,0 +1,32 @@
+{
+  "name": "Belfirm",
+  "slug": "belfirm",
+  "category": "business",
+  "description": "Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames",
+  "docsUrl": "https://belfirm.be/en/docs/",
+  "host": "belfirm.be",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.belfirm.be",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://belfirm.be/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:45:46.866Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:26:45.971Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

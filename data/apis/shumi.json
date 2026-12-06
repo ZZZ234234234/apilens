@@ -1,0 +1,20 @@
+{
+  "name": "Shumi",
+  "slug": "shumi",
+  "category": "cryptocurrency",
+  "description": "Crypto market data: prices, trends, funding rates, sentiment, narratives and market regime",
+  "docsUrl": "https://docs.shumi.ai/api-reference/introduction",
+  "host": "docs.shumi.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

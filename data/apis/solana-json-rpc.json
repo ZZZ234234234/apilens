@@ -1,0 +1,20 @@
+{
+  "name": "Solana JSON RPC",
+  "slug": "solana-json-rpc",
+  "category": "cryptocurrency",
+  "description": "Provides various endpoints to interact with the Solana Blockchain",
+  "docsUrl": "https://docs.solana.com/developing/clients/jsonrpc-api",
+  "host": "docs.solana.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Get Started with Web3",
+  "slug": "get-started-with-web3",
+  "category": "blockchain",
+  "description": "Bilingual Web3 lessons, glossary search and role-based learning paths",
+  "docsUrl": "https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "AI Law Tracker",
+  "slug": "ai-law-tracker",
+  "category": "government",
+  "description": "AI regulation laws by jurisdiction (US, EU, global) as read-only JSON; free tier",
+  "docsUrl": "https://ai-law-tracker.com/developers",
+  "host": "ai-law-tracker.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

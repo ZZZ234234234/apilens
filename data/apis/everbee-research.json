@@ -1,0 +1,20 @@
+{
+  "name": "EverBee Research",
+  "slug": "everbee-research",
+  "category": "shopping",
+  "description": "Etsy listing, shop and keyword analytics: estimated sales, revenue, search volume and competition",
+  "docsUrl": "https://research-open-api.everbee.com/docs/swagger.html",
+  "host": "research-open-api.everbee.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

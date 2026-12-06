@@ -1,0 +1,20 @@
+{
+  "name": "flatmark",
+  "slug": "flatmark",
+  "category": "documents-and-productivity",
+  "description": "Convert PDF, Word, PowerPoint, Excel and HTML documents to Markdown for RAG and agents",
+  "docsUrl": "https://flatmark.dev/docs",
+  "host": "flatmark.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

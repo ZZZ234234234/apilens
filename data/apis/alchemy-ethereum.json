@@ -1,0 +1,31 @@
+{
+  "name": "Alchemy Ethereum",
+  "slug": "alchemy-ethereum",
+  "category": "cryptocurrency",
+  "description": "Ethereum Node-as-a-Service Provider",
+  "docsUrl": "https://www.alchemy.com/docs/",
+  "host": "alchemy.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.alchemy.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.alchemy.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:58.910Z",
+  "corsProbePath": "/index.md",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:34.600Z",
+  "corsMeasuredPath": "/index.md",
+  "corsScope": "documented_endpoint"
+}

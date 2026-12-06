@@ -1,0 +1,20 @@
+{
+  "name": "Harry Potter Charactes",
+  "slug": "harry-potter-charactes",
+  "category": "video",
+  "description": "Harry Potter Characters Data with with imagery",
+  "docsUrl": "https://hp-api.herokuapp.com/",
+  "host": "hp-api.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

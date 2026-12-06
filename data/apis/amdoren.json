@@ -1,0 +1,20 @@
+{
+  "name": "Amdoren",
+  "slug": "amdoren",
+  "category": "currency-exchange",
+  "description": "Free currency API with over 150 currencies",
+  "docsUrl": "https://www.amdoren.com/currency-api/",
+  "host": "amdoren.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

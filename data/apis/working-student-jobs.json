@@ -1,0 +1,27 @@
+{
+  "name": "Working Student Jobs",
+  "slug": "working-student-jobs",
+  "category": "jobs",
+  "description": "Working student and internship jobs in Germany, filterable by city, field and language",
+  "docsUrl": "https://www.workingstudentjobs.de/developers",
+  "host": "workingstudentjobs.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.workingstudentjobs.de",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.workingstudentjobs.de/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:48.812Z",
+  "corsProbePath": "/jobs",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

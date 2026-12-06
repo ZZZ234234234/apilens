@@ -1,0 +1,24 @@
+{
+  "name": "Intellibook",
+  "slug": "intellibook",
+  "category": "calendar",
+  "description": "Appointment booking and availability API for salons and clinics",
+  "docsUrl": "https://www.intellibookai.com/docs",
+  "host": "intellibookai.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.intellibookai.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.intellibookai.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:24.733Z"
+}

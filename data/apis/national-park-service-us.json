@@ -1,0 +1,20 @@
+{
+  "name": "National Park Service, US",
+  "slug": "national-park-service-us",
+  "category": "government",
+  "description": "Data from the US National Park Service",
+  "docsUrl": "https://www.nps.gov/subjects/developer/",
+  "host": "nps.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

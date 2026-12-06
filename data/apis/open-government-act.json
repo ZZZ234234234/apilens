@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, ACT",
+  "slug": "open-government-act",
+  "category": "government",
+  "description": "Australian Capital Territory Open Data",
+  "docsUrl": "https://www.data.act.gov.au/",
+  "host": "data.act.gov.au",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

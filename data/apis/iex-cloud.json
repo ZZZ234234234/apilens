@@ -1,0 +1,20 @@
+{
+  "name": "IEX Cloud",
+  "slug": "iex-cloud",
+  "category": "finance",
+  "description": "Realtime & Historical Stock and Market Data",
+  "docsUrl": "https://iexcloud.io/docs/api/",
+  "host": "iexcloud.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

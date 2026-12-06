@@ -1,0 +1,20 @@
+{
+  "name": "JokeAPI",
+  "slug": "jokeapi",
+  "category": "entertainment",
+  "description": "Programmable jokes in multiple languages with filtering options",
+  "docsUrl": "https://v2.jokeapi.dev/",
+  "host": "v2.jokeapi.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

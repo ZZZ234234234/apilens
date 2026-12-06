@@ -1,0 +1,20 @@
+{
+  "name": "SukuuData",
+  "slug": "sukuudata",
+  "category": "government",
+  "description": "Ghana's schools, 2026 SHS placement register and CSSPS choice validation",
+  "docsUrl": "https://sukuudata.com/quickstart",
+  "host": "sukuudata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

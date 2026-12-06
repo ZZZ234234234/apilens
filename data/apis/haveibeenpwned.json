@@ -1,0 +1,27 @@
+{
+  "name": "HaveIBeenPwned",
+  "slug": "haveibeenpwned",
+  "category": "security",
+  "description": "Passwords which have previously been exposed in data breaches",
+  "docsUrl": "https://haveibeenpwned.com/API/v3",
+  "host": "haveibeenpwned.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://haveibeenpwned.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://haveibeenpwned.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:41.006Z",
+  "corsProbePath": "/subscription/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

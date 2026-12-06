@@ -1,0 +1,20 @@
+{
+  "name": "Battuta",
+  "slug": "battuta",
+  "category": "geocoding",
+  "description": "A (country/region/city) in-cascade location API",
+  "docsUrl": "http://battuta.medunes.net",
+  "host": "battuta.medunes.net",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

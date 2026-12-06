@@ -1,0 +1,20 @@
+{
+  "name": "RealBots",
+  "slug": "realbots",
+  "category": "security",
+  "description": "Verify whether requests claiming to be GPTBot, ClaudeBot & other AI crawlers are real",
+  "docsUrl": "https://aibots.kaderagha.com/api-docs",
+  "host": "aibots.kaderagha.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

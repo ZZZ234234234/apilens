@@ -1,0 +1,20 @@
+{
+  "name": "EIA Open Data",
+  "slug": "eia-open-data",
+  "category": "environment",
+  "description": "US energy statistics: electricity, petroleum, gas",
+  "docsUrl": "https://www.eia.gov/opendata/",
+  "host": "eia.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Bitrise",
+  "slug": "bitrise",
+  "category": "continuous-integration",
+  "description": "Build tool and processes integrations to create efficient development pipelines",
+  "docsUrl": "https://api-docs.bitrise.io/",
+  "host": "api-docs.bitrise.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

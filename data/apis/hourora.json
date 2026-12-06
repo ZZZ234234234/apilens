@@ -1,0 +1,27 @@
+{
+  "name": "Hourora",
+  "slug": "hourora",
+  "category": "development",
+  "description": "Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup",
+  "docsUrl": "https://hourora.app/en/developers",
+  "host": "hourora.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hourora.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hourora.app/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:57:01.760Z",
+  "corsProbePath": "/time",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

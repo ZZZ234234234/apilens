@@ -1,0 +1,20 @@
+{
+  "name": "ScrapeNinja",
+  "slug": "scrapeninja",
+  "category": "development",
+  "description": "Scraping API with Chrome fingerprint and residential proxies",
+  "docsUrl": "https://scrapeninja.net",
+  "host": "scrapeninja.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Remote Calc",
+  "slug": "remote-calc",
+  "category": "science-and-math",
+  "description": "Decodes base64 encoding and parses it to return a solution to the calculation in JSON",
+  "docsUrl": "https://github.com/elizabethadegbaju/remotecalc",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

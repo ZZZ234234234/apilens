@@ -1,0 +1,20 @@
+{
+  "name": "Httpbin",
+  "slug": "httpbin",
+  "category": "development",
+  "description": "A Simple HTTP Request & Response Service",
+  "docsUrl": "https://httpbin.org/",
+  "host": "httpbin.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

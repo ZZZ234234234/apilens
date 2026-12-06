@@ -1,0 +1,20 @@
+{
+  "name": "Dataflow Kit COVID-19",
+  "slug": "dataflow-kit-covid-19",
+  "category": "health",
+  "description": "COVID-19 live statistics into sites per hour",
+  "docsUrl": "https://covid-19.dataflowkit.com",
+  "host": "covid-19.dataflowkit.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Fruityvice",
+  "slug": "fruityvice",
+  "category": "food-and-drink",
+  "description": "Data about all kinds of fruit",
+  "docsUrl": "https://www.fruityvice.com",
+  "host": "fruityvice.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

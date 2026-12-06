@@ -1,0 +1,20 @@
+{
+  "name": "DataCite",
+  "slug": "datacite",
+  "category": "science-and-math",
+  "description": "Search and retrieve DOI metadata for research datasets and publications",
+  "docsUrl": "https://support.datacite.org/docs/rest-api",
+  "host": "support.datacite.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ImmoAnalyse",
+  "slug": "immoanalyse",
+  "category": "open-data",
+  "description": "German property valuations (ImmoWertV), address geocoding and asking rents for all municipalities",
+  "docsUrl": "https://immoanalyse.pro/api-docs",
+  "host": "immoanalyse.pro",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://immoanalyse.pro",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://immoanalyse.pro/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:57:51.512Z",
+  "corsProbePath": "/types",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Cryptonator",
+  "slug": "cryptonator",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies Exchange Rates",
+  "docsUrl": "https://www.cryptonator.com/api/",
+  "host": "cryptonator.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

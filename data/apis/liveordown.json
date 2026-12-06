@@ -1,0 +1,32 @@
+{
+  "name": "LiveOrDown",
+  "slug": "liveordown",
+  "category": "development",
+  "description": "Live up/down status of 240+ online services, checked every minute from 3 regions",
+  "docsUrl": "https://liveordown.com/developers",
+  "host": "liveordown.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://liveordown.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://liveordown.com/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:00:53.066Z",
+  "corsProbePath": "/v1/status.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:34:20.139Z",
+  "corsMeasuredPath": "/v1/status.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

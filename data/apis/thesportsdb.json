@@ -1,0 +1,20 @@
+{
+  "name": "TheSportsDB",
+  "slug": "thesportsdb",
+  "category": "sports-and-fitness",
+  "description": "Crowd-Sourced Sports Data and Artwork",
+  "docsUrl": "https://www.thesportsdb.com/api.php",
+  "host": "thesportsdb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

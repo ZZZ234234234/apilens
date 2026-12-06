@@ -1,0 +1,20 @@
+{
+  "name": "7digital",
+  "slug": "7digital",
+  "category": "music",
+  "description": "Api of Music store 7digital",
+  "docsUrl": "https://docs.7digital.com/reference",
+  "host": "docs.7digital.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

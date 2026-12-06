@@ -1,0 +1,26 @@
+{
+  "name": "GeneradorDNI",
+  "slug": "generadordni",
+  "category": "test-data",
+  "description": "Data generator API. Profiles, vehicles, banks and cards, etc",
+  "docsUrl": "https://api.generadordni.es",
+  "host": "api.generadordni.es",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.generadordni.es",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:45.243Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

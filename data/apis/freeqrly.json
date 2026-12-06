@@ -1,0 +1,20 @@
+{
+  "name": "FreeQrly",
+  "slug": "freeqrly",
+  "category": "development",
+  "description": "Generate static QR codes (URL, WiFi, vCard, text, geo) as SVG or PNG. Free, no API key",
+  "docsUrl": "https://freeqrly.com/developers/",
+  "host": "freeqrly.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

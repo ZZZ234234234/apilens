@@ -1,0 +1,20 @@
+{
+  "name": "SearchPinCode",
+  "slug": "searchpincode",
+  "category": "geocoding",
+  "description": "Indian postal PIN code lookup, post office locator and district data",
+  "docsUrl": "https://searchpincode.in/api",
+  "host": "searchpincode.in",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

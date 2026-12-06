@@ -1,0 +1,27 @@
+{
+  "name": "FertilityClinics",
+  "slug": "fertilityclinics",
+  "category": "health",
+  "description": "US fertility and IVF clinics built from CDC public data",
+  "docsUrl": "https://fertilityclinics.fyi/developers",
+  "host": "fertilityclinics.fyi",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://fertilityclinics.fyi",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://fertilityclinics.fyi/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:53:08.623Z",
+  "corsProbePath": "/listings",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Phone Specification",
+  "slug": "phone-specification",
+  "category": "phone",
+  "description": "Rest Api for Phone specifications",
+  "docsUrl": "https://github.com/azharimm/phone-specs-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

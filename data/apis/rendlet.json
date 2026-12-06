@@ -1,0 +1,31 @@
+{
+  "name": "Rendlet",
+  "slug": "rendlet",
+  "category": "development",
+  "description": "HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month",
+  "docsUrl": "https://rendlet.com/docs.md",
+  "host": "rendlet.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://rendlet.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://rendlet.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:41.980Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:16:16.663Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/templates",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

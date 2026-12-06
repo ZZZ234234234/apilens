@@ -1,0 +1,20 @@
+{
+  "name": "Weir",
+  "slug": "weir",
+  "category": "social",
+  "description": "Public Reddit and X (Twitter) data: search, posts, comment threads, profiles and followers",
+  "docsUrl": "https://docs.weirapp.io",
+  "host": "docs.weirapp.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "MailMint",
+  "slug": "mailmint",
+  "category": "email",
+  "description": "Parse inbound emails into JSON fields you define, each with a confidence score and evidence",
+  "docsUrl": "https://mailmint.app.mintapis.com/docs",
+  "host": "mailmint.app.mintapis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://mailmint.app.mintapis.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://mailmint.app.mintapis.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:03.531Z",
+  "corsProbePath": "/mailboxes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

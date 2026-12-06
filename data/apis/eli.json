@@ -1,0 +1,20 @@
+{
+  "name": "ELI",
+  "slug": "eli",
+  "category": "text-analysis",
+  "description": "Natural Language Processing Tools for Thai Language",
+  "docsUrl": "https://nlp.insightera.co.th/docs/v1.0",
+  "host": "nlp.insightera.co.th",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

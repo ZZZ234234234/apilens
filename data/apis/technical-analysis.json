@@ -1,0 +1,20 @@
+{
+  "name": "Technical Analysis",
+  "slug": "technical-analysis",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrency prices and technical analysis",
+  "docsUrl": "https://technical-analysis-api.com",
+  "host": "technical-analysis-api.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "B2B Email & Domain Scorer",
+  "slug": "b2b-email-and-domain-scorer",
+  "category": "email",
+  "description": "Email verification: MX, disposable/free/role detection, typo fix and a keep/fix/drop action",
+  "docsUrl": "https://rapidapi.com/MohamedBahaa/api/b2b-email-domain-scorer",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "TotalShiftLeft Sandbox",
+  "slug": "totalshiftleft-sandbox",
+  "category": "test-data",
+  "description": "Free multi-protocol sandbox: REST, GraphQL & SOAP with OAuth2/JWT auth and OpenAPI 3.0 spec",
+  "docsUrl": "https://demo.totalshiftleft.ai/",
+  "host": "demo.totalshiftleft.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://demo.totalshiftleft.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://demo.totalshiftleft.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:54.616Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:00.199Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

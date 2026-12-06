@@ -1,0 +1,20 @@
+{
+  "name": "Neetix Liveliness",
+  "slug": "neetix-liveliness",
+  "category": "security",
+  "description": "Face liveness, presentation-attack detection and 1:1 face match for identity verification",
+  "docsUrl": "https://liveliness.neetix.in/api-reference",
+  "host": "liveliness.neetix.in",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

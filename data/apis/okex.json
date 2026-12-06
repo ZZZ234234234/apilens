@@ -1,0 +1,20 @@
+{
+  "name": "OKEx",
+  "slug": "okex",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrency exchange based in Seychelles",
+  "docsUrl": "https://www.okex.com/docs/",
+  "host": "okex.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

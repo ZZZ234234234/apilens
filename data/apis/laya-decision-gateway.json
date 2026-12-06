@@ -1,0 +1,20 @@
+{
+  "name": "Laya Decision Gateway",
+  "slug": "laya-decision-gateway",
+  "category": "machine-learning",
+  "description": "Sub-35ms AI gateway for prompt injection defense, support ticket triage & content moderation",
+  "docsUrl": "https://laya.harshad.eu.org",
+  "host": "laya.harshad.eu.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

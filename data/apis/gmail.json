@@ -1,0 +1,20 @@
+{
+  "name": "Gmail",
+  "slug": "gmail",
+  "category": "business",
+  "description": "Flexible, RESTful access to the user's inbox",
+  "docsUrl": "https://developers.google.com/gmail/api/",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

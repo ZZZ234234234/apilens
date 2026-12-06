@@ -1,0 +1,20 @@
+{
+  "name": "Open Charge Map",
+  "slug": "open-charge-map",
+  "category": "transportation",
+  "description": "Global public registry of electric vehicle charging locations",
+  "docsUrl": "https://openchargemap.org/site/develop/api",
+  "host": "openchargemap.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

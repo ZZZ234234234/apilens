@@ -1,0 +1,32 @@
+{
+  "name": "BirkinBagStock",
+  "slug": "birkinbagstock",
+  "category": "shopping",
+  "description": "Independent Hermès resale index: inventory, market prices, auction calendar and results",
+  "docsUrl": "https://birkinbagstock.com/.well-known/openapi.json",
+  "host": "birkinbagstock.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://birkinbagstock.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://birkinbagstock.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:35.855Z",
+  "corsProbePath": "/data/dataset-metadata.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T11:12:46.725Z",
+  "corsMeasuredPath": "/data/dataset-metadata.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/html; charset=utf-8"
+}

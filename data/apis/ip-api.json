@@ -1,0 +1,20 @@
+{
+  "name": "ip-api",
+  "slug": "ip-api",
+  "category": "geocoding",
+  "description": "Find location with IP address or domain",
+  "docsUrl": "https://ip-api.com/docs",
+  "host": "ip-api.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

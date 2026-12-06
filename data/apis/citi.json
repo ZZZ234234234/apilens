@@ -1,0 +1,20 @@
+{
+  "name": "Citi",
+  "slug": "citi",
+  "category": "finance",
+  "description": "All Citigroup account and statement data APIs",
+  "docsUrl": "https://sandbox.developerhub.citi.com/api-catalog-list",
+  "host": "sandbox.developerhub.citi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

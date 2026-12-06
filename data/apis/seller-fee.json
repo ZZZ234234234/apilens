@@ -1,0 +1,20 @@
+{
+  "name": "Seller Fee",
+  "slug": "seller-fee",
+  "category": "business",
+  "description": "Marketplace and payment fees for Gumroad, Etsy, Stripe and PayPal with net payout breakdowns",
+  "docsUrl": "https://seller-fee-api.narwhalapis.workers.dev",
+  "host": "seller-fee-api.narwhalapis.workers.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

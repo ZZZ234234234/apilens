@@ -1,0 +1,20 @@
+{
+  "name": "Jikan",
+  "slug": "jikan",
+  "category": "anime",
+  "description": "Unofficial MyAnimeList API",
+  "docsUrl": "https://jikan.moe",
+  "host": "jikan.moe",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

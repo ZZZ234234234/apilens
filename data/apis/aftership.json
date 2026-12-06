@@ -1,0 +1,20 @@
+{
+  "name": "Aftership",
+  "slug": "aftership",
+  "category": "tracking",
+  "description": "API to update, manage and track shipment efficiently",
+  "docsUrl": "https://developers.aftership.com/reference/quick-start",
+  "host": "developers.aftership.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

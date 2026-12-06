@@ -1,0 +1,26 @@
+{
+  "name": "SWAPI GraphQL",
+  "slug": "swapi-graphql",
+  "category": "video",
+  "description": "Star Wars GraphQL API",
+  "docsUrl": "https://graphql.org/swapi-graphql",
+  "host": "graphql.org",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://graphql.org",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:31.806Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

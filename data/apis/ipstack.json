@@ -1,0 +1,20 @@
+{
+  "name": "IPstack",
+  "slug": "ipstack",
+  "category": "geocoding",
+  "description": "Locate and identify website visitors by IP address",
+  "docsUrl": "https://ipstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+  "host": "ipstack.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

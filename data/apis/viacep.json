@@ -1,0 +1,20 @@
+{
+  "name": "ViaCep",
+  "slug": "viacep",
+  "category": "geocoding",
+  "description": "Brazil RESTful zip codes API",
+  "docsUrl": "https://viacep.com.br",
+  "host": "viacep.com.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

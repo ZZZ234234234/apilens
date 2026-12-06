@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Toronto, Canada",
+  "slug": "transport-for-toronto-canada",
+  "category": "transportation",
+  "description": "TTC",
+  "docsUrl": "https://myttc.ca/developers",
+  "host": "myttc.ca",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

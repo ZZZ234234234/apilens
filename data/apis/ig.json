@@ -1,0 +1,20 @@
+{
+  "name": "IG",
+  "slug": "ig",
+  "category": "finance",
+  "description": "Spreadbetting and CFD Market Data",
+  "docsUrl": "https://labs.ig.com/gettingstarted",
+  "host": "labs.ig.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Sportmonks Football",
+  "slug": "sportmonks-football",
+  "category": "sports-and-fitness",
+  "description": "Football score/schedule, news api, tv channels, stats, history, display standing e.g. epl, la liga",
+  "docsUrl": "https://docs.sportmonks.com/football/",
+  "host": "docs.sportmonks.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

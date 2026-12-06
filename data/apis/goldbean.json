@@ -1,0 +1,31 @@
+{
+  "name": "GoldBean",
+  "slug": "goldbean",
+  "category": "machine-learning",
+  "description": "OCR, Translation, NLP & ERNIE LLM via Baidu AI (free tier available)",
+  "docsUrl": "https://goldbean-api.xyz/docs",
+  "host": "goldbean-api.xyz",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://goldbean-api.xyz",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://goldbean-api.xyz/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:06.253Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:55:27.109Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

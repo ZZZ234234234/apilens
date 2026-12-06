@@ -1,0 +1,32 @@
+{
+  "name": "WallstreetBets",
+  "slug": "wallstreetbets",
+  "category": "finance",
+  "description": "WallstreetBets Stock Comments Sentiment Analysis",
+  "docsUrl": "https://dashboard.nbshare.io/apps/reddit/api/",
+  "host": "dashboard.nbshare.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tradestie.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://dashboard.nbshare.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:16:27.762Z",
+  "corsProbePath": "/v1/options/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:44:36.012Z",
+  "corsMeasuredPath": "/v1/options/",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

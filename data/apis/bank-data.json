@@ -1,0 +1,20 @@
+{
+  "name": "Bank Data",
+  "slug": "bank-data",
+  "category": "finance",
+  "description": "Instant IBAN and SWIFT number validation across the globe",
+  "docsUrl": "https://apilayer.com/marketplace/bank_data-api",
+  "host": "apilayer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

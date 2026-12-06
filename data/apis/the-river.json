@@ -1,0 +1,20 @@
+{
+  "name": "The River",
+  "slug": "the-river",
+  "category": "cryptocurrency",
+  "description": "Tokenized US stock prices across issuers on Base and Robinhood Chain, plus unsigned trade builds",
+  "docsUrl": "https://app.theriver.markets/docs?s=public-apis",
+  "host": "app.theriver.markets",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

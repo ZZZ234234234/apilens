@@ -1,0 +1,20 @@
+{
+  "name": "QiuXiaoCe Football",
+  "slug": "qiuxiaoce-football",
+  "category": "sports-and-fitness",
+  "description": "Football teams, leagues, standings, scorers and match intelligence data",
+  "docsUrl": "https://www.qiuxiaoce.com/data-docs/",
+  "host": "qiuxiaoce.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

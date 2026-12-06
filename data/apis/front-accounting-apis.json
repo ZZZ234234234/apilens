@@ -1,0 +1,20 @@
+{
+  "name": "Front Accounting APIs",
+  "slug": "front-accounting-apis",
+  "category": "finance",
+  "description": "Front accounting is multilingual and multicurrency software for small businesses",
+  "docsUrl": "https://frontaccounting.com/fawiki/index.php?n=Devel.SimpleAPIModule",
+  "host": "frontaccounting.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

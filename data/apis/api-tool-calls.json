@@ -1,0 +1,27 @@
+{
+  "name": "API Tool Calls",
+  "slug": "api-tool-calls",
+  "category": "development",
+  "description": "API Tool Calls: Home cost planners, page to Markdown, SEO checks and recalls",
+  "docsUrl": "https://apitoolcalls.com/api/",
+  "host": "apitoolcalls.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://apitoolcalls.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://apitoolcalls.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:06.092Z",
+  "corsProbePath": "/api/basement-water",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

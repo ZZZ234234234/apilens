@@ -1,0 +1,26 @@
+{
+  "name": "YNAB",
+  "slug": "ynab",
+  "category": "finance",
+  "description": "Budgeting & Planning",
+  "docsUrl": "https://api.youneedabudget.com/",
+  "host": "api.youneedabudget.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.youneedabudget.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:16.885Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

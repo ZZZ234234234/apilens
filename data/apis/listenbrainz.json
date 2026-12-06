@@ -1,0 +1,20 @@
+{
+  "name": "ListenBrainz",
+  "slug": "listenbrainz",
+  "category": "music",
+  "description": "Open music listening data: scrobble history, statistics and recommendations",
+  "docsUrl": "https://listenbrainz.readthedocs.io/en/latest/users/api/index.html",
+  "host": "listenbrainz.readthedocs.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

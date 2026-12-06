@@ -1,0 +1,20 @@
+{
+  "name": "Drivet URL Shortener",
+  "slug": "drivet-url-shortener",
+  "category": "url-shorteners",
+  "description": "Shorten a long URL easily and fast",
+  "docsUrl": "https://wiki.drivet.xyz/en/url-shortener/add-links",
+  "host": "wiki.drivet.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

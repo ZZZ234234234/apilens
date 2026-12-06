@@ -1,0 +1,32 @@
+{
+  "name": "AI Economics Tools",
+  "slug": "ai-economics-tools",
+  "category": "machine-learning",
+  "description": "Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek",
+  "docsUrl": "https://piszczek.pl/tools/api",
+  "host": "piszczek.pl",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://piszczek.pl",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://piszczek.pl/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:58.585Z",
+  "corsProbePath": "/tools/api",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:31.357Z",
+  "corsMeasuredPath": "/tools/api",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "eBird",
+  "slug": "ebird",
+  "category": "animals",
+  "description": "Retrieve recent or notable birding observations within a region",
+  "docsUrl": "https://documenter.getpostman.com/view/664302/S1ENwy59",
+  "host": "documenter.getpostman.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

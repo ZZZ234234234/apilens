@@ -1,0 +1,20 @@
+{
+  "name": "UK Bank Holidays",
+  "slug": "uk-bank-holidays",
+  "category": "calendar",
+  "description": "Bank holidays in England and Wales, Scotland and Northern Ireland",
+  "docsUrl": "https://www.gov.uk/bank-holidays.json",
+  "host": "gov.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

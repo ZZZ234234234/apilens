@@ -1,0 +1,20 @@
+{
+  "name": "AmiiboAPI",
+  "slug": "amiiboapi",
+  "category": "games-and-comics",
+  "description": "Nintendo Amiibo Information",
+  "docsUrl": "https://amiiboapi.com/",
+  "host": "amiiboapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

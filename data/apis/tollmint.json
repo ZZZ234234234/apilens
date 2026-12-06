@@ -1,0 +1,26 @@
+{
+  "name": "Tollmint",
+  "slug": "tollmint",
+  "category": "government",
+  "description": "Advertising, subscription, AI-disclosure and accessibility rules across the US, EU and UK",
+  "docsUrl": "https://api.tollmint.com",
+  "host": "api.tollmint.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.tollmint.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:38.260Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

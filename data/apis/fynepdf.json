@@ -1,0 +1,20 @@
+{
+  "name": "FynePDF",
+  "slug": "fynepdf",
+  "category": "documents-and-productivity",
+  "description": "Compress, convert, OCR, redact, merge, split and generate PDFs, and read them with AI",
+  "docsUrl": "https://fynepdf.com/developers/docs",
+  "host": "fynepdf.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

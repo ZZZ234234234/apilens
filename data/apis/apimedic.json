@@ -1,0 +1,20 @@
+{
+  "name": "ApiMedic",
+  "slug": "apimedic",
+  "category": "sports-and-fitness",
+  "description": "ApiMedic offers a medical symptom checker API primarily for patients",
+  "docsUrl": "https://apimedic.com/",
+  "host": "apimedic.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Giphy",
+  "slug": "giphy",
+  "category": "photography",
+  "description": "Get all your gifs",
+  "docsUrl": "https://developers.giphy.com/docs/",
+  "host": "developers.giphy.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

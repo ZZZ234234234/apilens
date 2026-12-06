@@ -1,0 +1,20 @@
+{
+  "name": "Untappd",
+  "slug": "untappd",
+  "category": "food-and-drink",
+  "description": "Social beer sharing",
+  "docsUrl": "https://untappd.com/api/docs",
+  "host": "untappd.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Istanbul (İBB) Open Data",
+  "slug": "istanbul-i-bb-open-data",
+  "category": "government",
+  "description": "Data sets from the İstanbul Metropolitan Municipality (İBB)",
+  "docsUrl": "https://data.ibb.gov.tr",
+  "host": "data.ibb.gov.tr",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "TieredTravel",
+  "slug": "tieredtravel",
+  "category": "transportation",
+  "description": "Daily travel costs at budget, mid-range and luxury for 100 cities, plus walking routes",
+  "docsUrl": "https://tieredtravel.com/api-docs",
+  "host": "tieredtravel.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tieredtravel.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tieredtravel.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:45.368Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:54.359Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

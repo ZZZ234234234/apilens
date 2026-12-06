@@ -1,0 +1,20 @@
+{
+  "name": "OpenF1",
+  "slug": "openf1",
+  "category": "sports-and-fitness",
+  "description": "Real-time and historical Formula 1 data including laps, car telemetry and positions",
+  "docsUrl": "https://openf1.org/",
+  "host": "openf1.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "MadeOnSol",
+  "slug": "madeonsol",
+  "category": "cryptocurrency",
+  "description": "Real-time Solana & Robinhood Chain KOL trades, deployer reputation, and DEX activity",
+  "docsUrl": "https://madeonsol.com/developer",
+  "host": "madeonsol.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://madeonsol.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://madeonsol.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:01:17.544Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

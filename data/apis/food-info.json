@@ -1,0 +1,20 @@
+{
+  "name": "Food Info",
+  "slug": "food-info",
+  "category": "food-and-drink",
+  "description": "Nutrition data for millions of foods from six national food composition datasets",
+  "docsUrl": "https://food-info.org/developer",
+  "host": "food-info.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

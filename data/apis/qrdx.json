@@ -1,0 +1,31 @@
+{
+  "name": "QRdx",
+  "slug": "qrdx",
+  "category": "development",
+  "description": "Styled QR codes as SVG, PNG or EPS from a URL, with gradients, frames and logos",
+  "docsUrl": "https://qrdx.dev/docs/developers/image-api",
+  "host": "qrdx.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.qrdx.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://qrdx.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:17.416Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:01:13.978Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/codes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

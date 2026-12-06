@@ -1,0 +1,20 @@
+{
+  "name": "TradingCalendars",
+  "slug": "tradingcalendars",
+  "category": "calendar",
+  "description": "Market holidays and business days for FX, banks, payment systems and exchanges, with early closes",
+  "docsUrl": "https://tradingcalendars.com/documentation",
+  "host": "tradingcalendars.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Yumi Wheel Evidence",
+  "slug": "yumi-wheel-evidence",
+  "category": "development",
+  "description": "Intersect wheel tags for explicit PyPI releases with caller-supplied tags",
+  "docsUrl": "https://noqt.no-qt.chatgpt.site/yumi/wheel-evidence",
+  "host": "noqt.no-qt.chatgpt.site",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

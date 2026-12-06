@@ -1,0 +1,20 @@
+{
+  "name": "CraftMyPDF",
+  "slug": "craftmypdf",
+  "category": "documents-and-productivity",
+  "description": "Generate PDF documents from templates with a drop-and-drop editor and a simple API",
+  "docsUrl": "https://craftmypdf.com",
+  "host": "craftmypdf.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

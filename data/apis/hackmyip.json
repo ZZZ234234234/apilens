@@ -1,0 +1,31 @@
+{
+  "name": "HackMyIP",
+  "slug": "hackmyip",
+  "category": "geocoding",
+  "description": "IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups",
+  "docsUrl": "https://hackmyip.com/api",
+  "host": "hackmyip.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hackmyip.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://hackmyip.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:36.322Z",
+  "corsProbePath": "/api/ip",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:06.235Z",
+  "corsMeasuredPath": "/api/ip",
+  "corsScope": "documented_endpoint"
+}

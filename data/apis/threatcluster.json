@@ -1,0 +1,20 @@
+{
+  "name": "ThreatCluster",
+  "slug": "threatcluster",
+  "category": "security",
+  "description": "Threat intelligence: incident clusters, validated IOCs, CVEs, ransomware leak-site victims",
+  "docsUrl": "https://threatcluster.io/api/public/v1/docs",
+  "host": "threatcluster.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

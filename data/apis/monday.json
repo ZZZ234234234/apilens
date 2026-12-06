@@ -1,0 +1,20 @@
+{
+  "name": "Monday",
+  "slug": "monday",
+  "category": "documents-and-productivity",
+  "description": "Programmatically access and update data inside a monday.com account",
+  "docsUrl": "https://api.developer.monday.com/docs",
+  "host": "api.developer.monday.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

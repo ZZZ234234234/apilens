@@ -1,0 +1,20 @@
+{
+  "name": "Economia.Awesome",
+  "slug": "economia-awesome",
+  "category": "currency-exchange",
+  "description": "Portuguese free currency prices and conversion with no rate limits",
+  "docsUrl": "https://docs.awesomeapi.com.br/api-de-moedas",
+  "host": "docs.awesomeapi.com.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

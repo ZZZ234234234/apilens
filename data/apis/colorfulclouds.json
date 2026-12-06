@@ -1,0 +1,21 @@
+{
+  "name": "ColorfulClouds",
+  "slug": "colorfulclouds",
+  "category": "weather",
+  "description": "Live weather conditions and short forecasts by coordinates.",
+  "docsUrl": "https://open.caiyunapp.com/ColorfulClouds_Weather_API",
+  "host": "open.caiyunapp.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

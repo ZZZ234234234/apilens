@@ -1,0 +1,20 @@
+{
+  "name": "Verome",
+  "slug": "verome",
+  "category": "music",
+  "description": "Music API for searching, streaming and exploring music data from YouTube Music, YouTube, and Last.fm",
+  "docsUrl": "https://github.com/Kirazul/Verome-API",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

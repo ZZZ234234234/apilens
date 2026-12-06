@@ -1,0 +1,20 @@
+{
+  "name": "Perspective",
+  "slug": "perspective",
+  "category": "machine-learning",
+  "description": "NLP API to return probability that if text is toxic, obscene, insulting or threatening",
+  "docsUrl": "https://perspectiveapi.com",
+  "host": "perspectiveapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "keycdn IP Location Finder",
+  "slug": "keycdn-ip-location-finder",
+  "category": "geocoding",
+  "description": "Get the IP geolocation data through the simple REST API. All the responses are JSON encoded",
+  "docsUrl": "https://tools.keycdn.com/geo",
+  "host": "tools.keycdn.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Mailtrap",
+  "slug": "mailtrap",
+  "category": "email",
+  "description": "Email API and SMTP for sending transactional and bulk emails, with email testing sandbox for safe development",
+  "docsUrl": "https://mailtrap.io",
+  "host": "mailtrap.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

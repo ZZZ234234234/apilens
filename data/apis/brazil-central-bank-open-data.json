@@ -1,0 +1,20 @@
+{
+  "name": "Brazil Central Bank Open Data",
+  "slug": "brazil-central-bank-open-data",
+  "category": "government",
+  "description": "Brazil Central Bank Open Data",
+  "docsUrl": "https://dadosabertos.bcb.gov.br/",
+  "host": "dadosabertos.bcb.gov.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

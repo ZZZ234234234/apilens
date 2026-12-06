@@ -1,0 +1,20 @@
+{
+  "name": "Gemini",
+  "slug": "gemini",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies Exchange",
+  "docsUrl": "https://docs.gemini.com/rest-api/",
+  "host": "docs.gemini.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

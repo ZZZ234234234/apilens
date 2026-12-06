@@ -1,0 +1,20 @@
+{
+  "name": "adresse.data.gouv.fr",
+  "slug": "adresse-data-gouv-fr",
+  "category": "geocoding",
+  "description": "Address database of France, geocoding and reverse",
+  "docsUrl": "https://adresse.data.gouv.fr",
+  "host": "adresse.data.gouv.fr",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

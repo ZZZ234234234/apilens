@@ -1,0 +1,20 @@
+{
+  "name": "Materials Platform for Data Science",
+  "slug": "materials-platform-for-data-science",
+  "category": "science-and-math",
+  "description": "Curated experimental data for materials science",
+  "docsUrl": "https://mpds.io",
+  "host": "mpds.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

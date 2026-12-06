@@ -1,0 +1,26 @@
+{
+  "name": "Assinafy",
+  "slug": "assinafy",
+  "category": "documents-and-productivity",
+  "description": "Brazilian e-signature API with a free plan",
+  "docsUrl": "https://api.assinafy.com.br/v1/docs",
+  "host": "api.assinafy.com.br",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.assinafy.com.br",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:13.479Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

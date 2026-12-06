@@ -1,0 +1,20 @@
+{
+  "name": "Valorant (non-official)",
+  "slug": "valorant-non-official",
+  "category": "games-and-comics",
+  "description": "An extensive API containing data of most Valorant in-game items, assets and more",
+  "docsUrl": "https://valorant-api.com",
+  "host": "valorant-api.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

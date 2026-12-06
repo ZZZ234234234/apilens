@@ -1,0 +1,20 @@
+{
+  "name": "Turkpidya",
+  "slug": "turkpidya",
+  "category": "open-data",
+  "description": "Türkiye data: gold prices, lira rates, earthquakes, prayer times, fuel, duty pharmacies",
+  "docsUrl": "https://turkpidya.com/developers/",
+  "host": "turkpidya.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

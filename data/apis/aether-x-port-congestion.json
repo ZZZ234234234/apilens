@@ -1,0 +1,20 @@
+{
+  "name": "Aether-X Port Congestion",
+  "slug": "aether-x-port-congestion",
+  "category": "transportation",
+  "description": "Real-time port congestion risk scores, ETA delays and waiting vessels for 15 global ports",
+  "docsUrl": "https://aether-x-oracle-production.up.railway.app/docs",
+  "host": "aether-x-oracle-production.up.railway.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

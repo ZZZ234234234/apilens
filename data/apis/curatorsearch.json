@@ -1,0 +1,31 @@
+{
+  "name": "CuratorSearch",
+  "slug": "curatorsearch",
+  "category": "jobs",
+  "description": "Museum and gallery jobs from 400+ institutions' own careers pages, with advertised salaries",
+  "docsUrl": "https://curatorsearch.com/developers",
+  "host": "curatorsearch.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://curatorsearch.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://curatorsearch.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:26.403Z",
+  "corsProbePath": "/api/jobs",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:46:40.090Z",
+  "corsMeasuredPath": "/api/jobs",
+  "corsScope": "documented_endpoint"
+}

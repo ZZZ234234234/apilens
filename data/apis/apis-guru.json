@@ -1,0 +1,26 @@
+{
+  "name": "APIs.guru",
+  "slug": "apis-guru",
+  "category": "development",
+  "description": "Wikipedia for Web APIs, OpenAPI/Swagger specs for public APIs",
+  "docsUrl": "https://apis.guru/api-doc/",
+  "host": "apis.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://apis.guru",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:01.867Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

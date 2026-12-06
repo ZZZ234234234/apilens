@@ -1,0 +1,20 @@
+{
+  "name": "Sport Places",
+  "slug": "sport-places",
+  "category": "sports-and-fitness",
+  "description": "Crowd-source sports places around the world",
+  "docsUrl": "https://developers.decathlon.com/products/sport-places",
+  "host": "developers.decathlon.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

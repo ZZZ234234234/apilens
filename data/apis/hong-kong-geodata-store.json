@@ -1,0 +1,20 @@
+{
+  "name": "Hong Kong GeoData Store",
+  "slug": "hong-kong-geodata-store",
+  "category": "geocoding",
+  "description": "API for accessing geo-data of Hong Kong",
+  "docsUrl": "https://geodata.gov.hk/gs/",
+  "host": "geodata.gov.hk",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

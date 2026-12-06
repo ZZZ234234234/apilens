@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Philadelphia, US",
+  "slug": "transport-for-philadelphia-us",
+  "category": "transportation",
+  "description": "SEPTA APIs",
+  "docsUrl": "http://www3.septa.org/hackathon/",
+  "host": "www3.septa.org",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

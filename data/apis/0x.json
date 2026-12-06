@@ -1,0 +1,20 @@
+{
+  "name": "0x",
+  "slug": "0x",
+  "category": "cryptocurrency",
+  "description": "API for querying token and pool stats across various liquidity pools",
+  "docsUrl": "https://docs.0x.org/",
+  "host": "docs.0x.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

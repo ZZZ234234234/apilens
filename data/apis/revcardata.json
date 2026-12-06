@@ -1,0 +1,20 @@
+{
+  "name": "RevCarData",
+  "slug": "revcardata",
+  "category": "vehicle",
+  "description": "86,000+ global vehicle specifications and EV metrics",
+  "docsUrl": "https://revcardata.com",
+  "host": "revcardata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

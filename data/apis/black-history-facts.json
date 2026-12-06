@@ -1,0 +1,31 @@
+{
+  "name": "Black History Facts",
+  "slug": "black-history-facts",
+  "category": "open-data",
+  "description": "Contribute or search one of the largest black history fact databases on the web",
+  "docsUrl": "https://www.blackhistoryapi.io/docs",
+  "host": "blackhistoryapi.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://rest.blackhistoryapi.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.blackhistoryapi.io/swagger.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:46.993Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:48.799Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/metadata/all",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

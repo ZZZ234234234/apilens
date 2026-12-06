@@ -1,0 +1,20 @@
+{
+  "name": "Open Disease",
+  "slug": "open-disease",
+  "category": "health",
+  "description": "API for Current cases and more stuff about COVID-19 and Influenza",
+  "docsUrl": "https://disease.sh/",
+  "host": "disease.sh",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

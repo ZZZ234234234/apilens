@@ -1,0 +1,20 @@
+{
+  "name": "Yes No",
+  "slug": "yes-no",
+  "category": "test-data",
+  "description": "Generate yes or no randomly",
+  "docsUrl": "https://yesno.wtf/api",
+  "host": "yesno.wtf",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

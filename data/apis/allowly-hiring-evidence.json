@@ -1,0 +1,20 @@
+{
+  "name": "Allowly Hiring Evidence",
+  "slug": "allowly-hiring-evidence",
+  "category": "jobs",
+  "description": "Deterministic hiring policy decisions and signed evidence records",
+  "docsUrl": "https://allowly.ai/docs/solutions/hiring/api/",
+  "host": "allowly.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

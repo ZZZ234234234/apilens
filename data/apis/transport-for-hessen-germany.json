@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Hessen, Germany",
+  "slug": "transport-for-hessen-germany",
+  "category": "transportation",
+  "description": "RMV API (Public Transport in Hessen)",
+  "docsUrl": "https://opendata.rmv.de/site/start.html",
+  "host": "opendata.rmv.de",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "SolidPing",
+  "slug": "solidping",
+  "category": "development",
+  "description": "Create and run uptime checks, read results and incidents, manage status pages, with a free tier",
+  "docsUrl": "https://docs.solidping.io/docs/api",
+  "host": "docs.solidping.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

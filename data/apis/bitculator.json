@@ -1,0 +1,20 @@
+{
+  "name": "Bitculator",
+  "slug": "bitculator",
+  "category": "cryptocurrency",
+  "description": "Crypto prices, OHLCV history, sentiment, technical indicators, exchanges and liquidations",
+  "docsUrl": "https://bitculator.com/en/documentation/api/v1",
+  "host": "bitculator.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "USAJOBS",
+  "slug": "usajobs",
+  "category": "jobs",
+  "description": "US government job board",
+  "docsUrl": "https://developer.usajobs.gov/",
+  "host": "developer.usajobs.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

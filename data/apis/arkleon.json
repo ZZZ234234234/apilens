@@ -1,0 +1,31 @@
+{
+  "name": "Arkleon",
+  "slug": "arkleon",
+  "category": "finance",
+  "description": "Point-in-time SEC EDGAR fundamentals over /v1",
+  "docsUrl": "https://arkleon.com",
+  "host": "arkleon.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://arkleon.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://arkleon.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:12.926Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:23.587Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/filings",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

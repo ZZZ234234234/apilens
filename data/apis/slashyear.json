@@ -1,0 +1,31 @@
+{
+  "name": "SlashYear",
+  "slug": "slashyear",
+  "category": "open-data",
+  "description": "Dated historical events as JSON, each quoted from a cited Wikipedia revision",
+  "docsUrl": "https://slashyear.com/api",
+  "host": "slashyear.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://slashyear.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://slashyear.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:50.011Z",
+  "corsProbePath": "/api/years.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:41:06.918Z",
+  "corsMeasuredPath": "/api/years.json",
+  "corsScope": "documented_endpoint"
+}

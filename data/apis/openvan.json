@@ -1,0 +1,32 @@
+{
+  "name": "OpenVan",
+  "slug": "openvan",
+  "category": "transportation",
+  "description": "Fuel prices for 121 countries, food cost index & vanlife weather scores for RV travel",
+  "docsUrl": "https://openvan.camp/docs",
+  "host": "openvan.camp",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://openvan.camp",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://openvan.camp/.well-known/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:58.730Z",
+  "corsProbePath": "/api/stories",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:37:45.077Z",
+  "corsMeasuredPath": "/api/stories",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/html; charset=utf-8"
+}

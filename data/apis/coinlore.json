@@ -1,0 +1,20 @@
+{
+  "name": "Coinlore",
+  "slug": "coinlore",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies prices, volume and more",
+  "docsUrl": "https://www.coinlore.com/cryptocurrency-data-api",
+  "host": "coinlore.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

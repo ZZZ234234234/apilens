@@ -1,0 +1,20 @@
+{
+  "name": "CountdownsHQ",
+  "slug": "countdownshq",
+  "category": "calendar",
+  "description": "Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries",
+  "docsUrl": "https://countdownshq.com/developers",
+  "host": "countdownshq.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

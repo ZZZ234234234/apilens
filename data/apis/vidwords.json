@@ -1,0 +1,24 @@
+{
+  "name": "VidWords",
+  "slug": "vidwords",
+  "category": "video",
+  "description": "YouTube transcripts and subtitles as TXT, SRT, VTT or DOCX, plus AI video analysis",
+  "docsUrl": "https://vidwords.com/api-docs",
+  "host": "vidwords.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vidwords.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vidwords.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:11.134Z"
+}

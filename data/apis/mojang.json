@@ -1,0 +1,20 @@
+{
+  "name": "Mojang",
+  "slug": "mojang",
+  "category": "games-and-comics",
+  "description": "Mojang / Minecraft API",
+  "docsUrl": "https://wiki.vg/Mojang_API",
+  "host": "wiki.vg",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

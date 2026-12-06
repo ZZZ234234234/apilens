@@ -1,0 +1,20 @@
+{
+  "name": "Hyperliquid Market Data",
+  "slug": "hyperliquid-market-data",
+  "category": "cryptocurrency",
+  "description": "Hyperliquid open interest, funding and cross-venue predicted rates per coin",
+  "docsUrl": "https://rapidapi.com/theliminalguy/api/hyperliquid-market-data-oi-funding-open-interest",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

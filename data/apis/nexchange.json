@@ -1,0 +1,20 @@
+{
+  "name": "Nexchange",
+  "slug": "nexchange",
+  "category": "cryptocurrency",
+  "description": "Automated cryptocurrency exchange service",
+  "docsUrl": "https://nexchange2.docs.apiary.io/",
+  "host": "nexchange2.docs.apiary.io",
+  "auth": "none",
+  "https": false,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

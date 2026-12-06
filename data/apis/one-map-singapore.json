@@ -1,0 +1,20 @@
+{
+  "name": "One Map, Singapore",
+  "slug": "one-map-singapore",
+  "category": "geocoding",
+  "description": "Singapore Land Authority REST API services for Singapore addresses",
+  "docsUrl": "https://www.onemap.gov.sg/docs/",
+  "host": "onemap.gov.sg",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

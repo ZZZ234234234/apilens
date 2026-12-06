@@ -1,0 +1,20 @@
+{
+  "name": "Grab",
+  "slug": "grab",
+  "category": "transportation",
+  "description": "Track deliveries, ride fares, payments and loyalty points",
+  "docsUrl": "https://developer.grab.com/docs/",
+  "host": "developer.grab.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

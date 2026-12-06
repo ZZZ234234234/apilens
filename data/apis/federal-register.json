@@ -1,0 +1,20 @@
+{
+  "name": "Federal Register",
+  "slug": "federal-register",
+  "category": "government",
+  "description": "The Daily Journal of the United States Government",
+  "docsUrl": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api",
+  "host": "federalregister.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

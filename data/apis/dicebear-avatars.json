@@ -1,0 +1,20 @@
+{
+  "name": "Dicebear Avatars",
+  "slug": "dicebear-avatars",
+  "category": "test-data",
+  "description": "Generate random pixel-art avatars",
+  "docsUrl": "https://avatars.dicebear.com/",
+  "host": "avatars.dicebear.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

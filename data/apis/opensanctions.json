@@ -1,0 +1,20 @@
+{
+  "name": "OpenSanctions",
+  "slug": "opensanctions",
+  "category": "open-data",
+  "description": "Data on international sanctions, crime and politically exposed persons",
+  "docsUrl": "https://www.opensanctions.org/docs/api/",
+  "host": "opensanctions.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

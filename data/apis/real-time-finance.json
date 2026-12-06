@@ -1,0 +1,20 @@
+{
+  "name": "Real Time Finance",
+  "slug": "real-time-finance",
+  "category": "finance",
+  "description": "Websocket API to access realtime stock data",
+  "docsUrl": "https://github.com/Real-time-finance/finance-websocket-API/",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

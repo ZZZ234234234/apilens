@@ -1,0 +1,26 @@
+{
+  "name": "Countly",
+  "slug": "countly",
+  "category": "open-source-projects",
+  "description": "Countly web analytics",
+  "docsUrl": "https://api.count.ly/",
+  "host": "api.count.ly",
+  "auth": "none",
+  "https": false,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.count.ly",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:43:35.092Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

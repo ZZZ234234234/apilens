@@ -1,0 +1,20 @@
+{
+  "name": "Watchdata",
+  "slug": "watchdata",
+  "category": "blockchain",
+  "description": "Provide simple and reliable API access to Ethereum blockchain",
+  "docsUrl": "https://docs.watchdata.io",
+  "host": "docs.watchdata.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Anycrap",
+  "slug": "anycrap",
+  "category": "entertainment",
+  "description": "35,000+ absurdist AI-generated product concepts with names, descriptions, and images",
+  "docsUrl": "https://anycrap.shop/developers",
+  "host": "anycrap.shop",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://anycrap.shop",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://anycrap.shop/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:06.735Z",
+  "corsProbePath": "/products",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

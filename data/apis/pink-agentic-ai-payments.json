@@ -1,0 +1,20 @@
+{
+  "name": "Pink Agentic AI Payments",
+  "slug": "pink-agentic-ai-payments",
+  "category": "finance",
+  "description": "Approval layer for AI agent payments: per-agent budgets, rules, single-use credentials, sandbox",
+  "docsUrl": "https://pinkwallet.com/agentic/developers/",
+  "host": "pinkwallet.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

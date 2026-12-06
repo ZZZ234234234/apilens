@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Belgium",
+  "slug": "open-government-belgium",
+  "category": "government",
+  "description": "Belgium Government Open Data",
+  "docsUrl": "https://data.gov.be/",
+  "host": "data.gov.be",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

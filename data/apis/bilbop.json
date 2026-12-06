@@ -1,0 +1,22 @@
+{
+  "name": "bilbop",
+  "slug": "bilbop",
+  "category": "cryptocurrency",
+  "description": "Solana USDC x402 pay-per-call tools for agents: SPL mint info, token brief, text summarize, Piper TTS, brand feedback",
+  "docsUrl": "https://api.bilbop.org",
+  "host": "api.bilbop.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.bilbop.org",
+  "baseUrlSource": "derived"
+}

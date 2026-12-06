@@ -1,0 +1,20 @@
+{
+  "name": "LottoLens PH",
+  "slug": "lottolens-ph",
+  "category": "open-data",
+  "description": "Fixed Philippine PCSO historical results and normal draw schedules",
+  "docsUrl": "https://remo65588-boop.github.io/lottolens-ph-public-data/api/",
+  "host": "remo65588-boop.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

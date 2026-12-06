@@ -1,0 +1,20 @@
+{
+  "name": "Contentful Images",
+  "slug": "contentful-images",
+  "category": "development",
+  "description": "Used to retrieve and apply transformations to images",
+  "docsUrl": "https://www.contentful.com/developers/docs/references/images-api/",
+  "host": "contentful.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

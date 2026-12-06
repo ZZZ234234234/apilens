@@ -1,0 +1,20 @@
+{
+  "name": "OLX Poland",
+  "slug": "olx-poland",
+  "category": "shopping",
+  "description": "Integrate with local sites by posting, managing adverts and communicating with OLX users",
+  "docsUrl": "https://developer.olx.pl/api/doc#section/",
+  "host": "developer.olx.pl",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

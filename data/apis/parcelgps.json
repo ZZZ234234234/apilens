@@ -1,0 +1,20 @@
+{
+  "name": "ParcelGPS",
+  "slug": "parcelgps",
+  "category": "geocoding",
+  "description": "European cadastral parcels by reference or point: coordinates, area, land use and geometry",
+  "docsUrl": "https://www.parcelgps.com/en/developers",
+  "host": "parcelgps.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

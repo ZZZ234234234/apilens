@@ -1,0 +1,31 @@
+{
+  "name": "quizapi.io",
+  "slug": "quizapi-io",
+  "category": "games-and-comics",
+  "description": "Access to various kind of quiz questions",
+  "docsUrl": "https://quizapi.io/",
+  "host": "quizapi.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://quizapi.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://quizapi.io/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:15.790Z",
+  "corsProbePath": "/api/v1/metadata",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:39:33.469Z",
+  "corsMeasuredPath": "/api/v1/metadata",
+  "corsScope": "documented_endpoint"
+}

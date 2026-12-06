@@ -1,0 +1,20 @@
+{
+  "name": "Hyrule Compendium",
+  "slug": "hyrule-compendium",
+  "category": "games-and-comics",
+  "description": "Data on all interactive items from The Legend of Zelda: BOTW",
+  "docsUrl": "https://github.com/gadhagod/Hyrule-Compendium-API",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

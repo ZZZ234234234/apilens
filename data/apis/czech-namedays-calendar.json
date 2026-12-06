@@ -1,0 +1,20 @@
+{
+  "name": "Czech Namedays Calendar",
+  "slug": "czech-namedays-calendar",
+  "category": "calendar",
+  "description": "Lookup for a name and returns nameday date",
+  "docsUrl": "https://svatky.adresa.info",
+  "host": "svatky.adresa.info",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

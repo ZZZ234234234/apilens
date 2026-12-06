@@ -1,0 +1,32 @@
+{
+  "name": "Litport Free Proxy",
+  "slug": "litport-free-proxy",
+  "category": "development",
+  "description": "Live-tested HTTP, SOCKS4, and SOCKS5 proxies with latency, uptime, and geolocation",
+  "docsUrl": "https://litport.net/docs/free-proxy-api",
+  "host": "litport.net",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://litport.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://litport.net/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:00:55.221Z",
+  "corsProbePath": "/api/free-proxy",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:34:16.199Z",
+  "corsMeasuredPath": "/api/free-proxy",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

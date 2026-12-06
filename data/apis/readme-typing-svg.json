@@ -1,0 +1,20 @@
+{
+  "name": "Readme typing SVG",
+  "slug": "readme-typing-svg",
+  "category": "photography",
+  "description": "Customizable typing and deleting text SVG",
+  "docsUrl": "https://github.com/DenverCoder1/readme-typing-svg",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

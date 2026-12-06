@@ -1,0 +1,31 @@
+{
+  "name": "TwittrAPI",
+  "slug": "twittrapi",
+  "category": "social",
+  "description": "Public Twitter/X data: profiles, tweets, replies, search, followers, lists, communities, trends",
+  "docsUrl": "https://www.twittrapi.com/docs",
+  "host": "twittrapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.twittrapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.twittrapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:31.580Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:23.763Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/balance",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

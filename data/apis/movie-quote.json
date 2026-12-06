@@ -1,0 +1,20 @@
+{
+  "name": "Movie Quote",
+  "slug": "movie-quote",
+  "category": "video",
+  "description": "Random Movie and Series Quotes",
+  "docsUrl": "https://github.com/F4R4N/movie-quote/",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

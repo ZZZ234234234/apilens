@@ -1,0 +1,20 @@
+{
+  "name": "City, Toronto Open Data",
+  "slug": "city-toronto-open-data",
+  "category": "government",
+  "description": "Toronto (CA) City Open Data",
+  "docsUrl": "https://open.toronto.ca/",
+  "host": "open.toronto.ca",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

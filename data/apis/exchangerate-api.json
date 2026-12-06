@@ -1,0 +1,20 @@
+{
+  "name": "ExchangeRate-API",
+  "slug": "exchangerate-api",
+  "category": "currency-exchange",
+  "description": "Free currency conversion",
+  "docsUrl": "https://www.exchangerate-api.com",
+  "host": "exchangerate-api.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

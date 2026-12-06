@@ -1,0 +1,20 @@
+{
+  "name": "Warrant",
+  "slug": "warrant",
+  "category": "authentication-and-authorization",
+  "description": "APIs for authorization and access control",
+  "docsUrl": "https://warrant.dev/",
+  "host": "warrant.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

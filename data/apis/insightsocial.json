@@ -1,0 +1,31 @@
+{
+  "name": "InsightSocial",
+  "slug": "insightsocial",
+  "category": "social",
+  "description": "Public profiles, posts, comments and followers from 25 social platforms, free tier",
+  "docsUrl": "https://www.insightsocial.app/docs",
+  "host": "insightsocial.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.insightsocial.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.insightsocial.app/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:58:17.796Z",
+  "corsProbePath": "/v1/google/business/info",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:32:59.289Z",
+  "corsMeasuredPath": "/v1/google/business/info",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Shortcut",
+  "slug": "shortcut",
+  "category": "documents-and-productivity",
+  "description": "Manage stories, epics, iterations and objectives in a Shortcut workspace",
+  "docsUrl": "https://developer.shortcut.com",
+  "host": "developer.shortcut.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

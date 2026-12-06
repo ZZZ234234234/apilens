@@ -1,0 +1,32 @@
+{
+  "name": "PDFMint",
+  "slug": "pdfmint",
+  "category": "documents-and-productivity",
+  "description": "HTML, Markdown or a URL to PDF or PNG, with a no-key demo endpoint and a free tier",
+  "docsUrl": "https://pdf.mintapis.com/docs",
+  "host": "pdf.mintapis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://pdf.mintapis.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://pdf.mintapis.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:33.136Z",
+  "corsProbePath": "/v1/me",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:53:56.298Z",
+  "corsMeasuredPath": "/v1/me",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

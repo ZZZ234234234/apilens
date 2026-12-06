@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Canada",
+  "slug": "open-government-canada",
+  "category": "government",
+  "description": "Canadian Government Open Data",
+  "docsUrl": "http://open.canada.ca/en",
+  "host": "open.canada.ca",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

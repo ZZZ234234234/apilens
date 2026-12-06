@@ -1,0 +1,26 @@
+{
+  "name": "uchecker",
+  "slug": "uchecker",
+  "category": "email",
+  "description": "Bulk email verification with full SMTP server responses",
+  "docsUrl": "https://api.uchecker.net/docs",
+  "host": "api.uchecker.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.uchecker.net",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:54.771Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tomorrow",
+  "slug": "tomorrow",
+  "category": "weather",
+  "description": "Weather API Powered by Proprietary Technology",
+  "docsUrl": "https://docs.tomorrow.io",
+  "host": "docs.tomorrow.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

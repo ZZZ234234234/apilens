@@ -1,0 +1,20 @@
+{
+  "name": "emissaoja",
+  "slug": "emissaoja",
+  "category": "documents-and-productivity",
+  "description": "Issue Brazilian NFS-e service invoices via Emissor Nacional, no digital certificate; free sandbox",
+  "docsUrl": "https://emissaoja.com.br/docs/",
+  "host": "emissaoja.com.br",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Transcript Dock",
+  "slug": "transcript-dock",
+  "category": "video",
+  "description": "Transcripts of YouTube, TikTok and Instagram videos, with timing and SRT or VTT exports",
+  "docsUrl": "https://www.transcriptdock.com/docs",
+  "host": "transcriptdock.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

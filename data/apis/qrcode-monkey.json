@@ -1,0 +1,20 @@
+{
+  "name": "Qrcode Monkey",
+  "slug": "qrcode-monkey",
+  "category": "development",
+  "description": "Integrate custom and unique looking QR codes into your system or workflow",
+  "docsUrl": "https://www.qrcode-monkey.com/qr-code-api-with-logo/",
+  "host": "qrcode-monkey.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

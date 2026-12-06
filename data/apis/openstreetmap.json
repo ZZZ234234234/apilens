@@ -1,0 +1,20 @@
+{
+  "name": "OpenStreetMap",
+  "slug": "openstreetmap",
+  "category": "geocoding",
+  "description": "Navigation, geolocation and geographical data",
+  "docsUrl": "http://wiki.openstreetmap.org/wiki/API",
+  "host": "wiki.openstreetmap.org",
+  "auth": "oauth",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

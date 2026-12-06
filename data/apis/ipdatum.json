@@ -1,0 +1,31 @@
+{
+  "name": "IPDatum",
+  "slug": "ipdatum",
+  "category": "geocoding",
+  "description": "IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius",
+  "docsUrl": "https://www.ipdatum.com/docs",
+  "host": "ipdatum.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ipdatum.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.ipdatum.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:36.858Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:37.986Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

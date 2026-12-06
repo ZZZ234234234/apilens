@@ -1,0 +1,20 @@
+{
+  "name": "City, New York Open Data",
+  "slug": "city-new-york-open-data",
+  "category": "government",
+  "description": "New York (US) City Open Data",
+  "docsUrl": "https://opendata.cityofnewyork.us/",
+  "host": "opendata.cityofnewyork.us",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

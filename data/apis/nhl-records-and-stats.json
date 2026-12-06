@@ -1,0 +1,20 @@
+{
+  "name": "NHL Records and Stats",
+  "slug": "nhl-records-and-stats",
+  "category": "sports-and-fitness",
+  "description": "NHL historical data and statistics",
+  "docsUrl": "https://gitlab.com/dword4/nhlapi",
+  "host": "gitlab.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

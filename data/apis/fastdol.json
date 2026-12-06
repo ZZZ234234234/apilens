@@ -1,0 +1,20 @@
+{
+  "name": "FastDOL",
+  "slug": "fastdol",
+  "category": "government",
+  "description": "Federal enforcement records for US employers: OSHA, WHD, MSHA, EPA, NLRB, and more",
+  "docsUrl": "https://www.fastdol.com/docs",
+  "host": "fastdol.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

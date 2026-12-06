@@ -1,0 +1,20 @@
+{
+  "name": "Smithsonian Open Access",
+  "slug": "smithsonian-open-access",
+  "category": "art-and-design",
+  "description": "Smithsonian collection metadata and open-access digital media",
+  "docsUrl": "https://github.com/Smithsonian/smithsonian-openaccess",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

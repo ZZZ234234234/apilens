@@ -1,0 +1,20 @@
+{
+  "name": "IP2Location",
+  "slug": "ip2location",
+  "category": "geocoding",
+  "description": "IP geolocation web service to get more than 55 parameters",
+  "docsUrl": "https://www.ip2location.com/web-service/ip2location",
+  "host": "ip2location.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

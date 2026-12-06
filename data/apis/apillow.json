@@ -1,0 +1,31 @@
+{
+  "name": "APIllow",
+  "slug": "apillow",
+  "category": "open-data",
+  "description": "Zillow property data: 50+ fields per listing by address, URL, ZPID or ZIP, with sold data and comps",
+  "docsUrl": "https://apillow.co/docs.html",
+  "host": "apillow.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.apillow.co",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://apillow.co/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:10.371Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:11.465Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/usage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Apache Superset",
+  "slug": "apache-superset",
+  "category": "business",
+  "description": "API to manage your BI dashboards and data sources on Superset",
+  "docsUrl": "https://superset.apache.org/docs/api",
+  "host": "superset.apache.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

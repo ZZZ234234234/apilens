@@ -1,0 +1,31 @@
+{
+  "name": "AI Trainer Work",
+  "slug": "ai-trainer-work",
+  "category": "jobs",
+  "description": "Open AI training jobs (RLHF, data annotation, expert evaluation) from 20+ platforms, with pay",
+  "docsUrl": "https://aitrainer.work/open-data#api",
+  "host": "aitrainer.work",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://aitrainer.work",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://aitrainer.work/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:58.563Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:48:10.887Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/jobs.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

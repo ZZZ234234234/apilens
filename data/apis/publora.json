@@ -1,0 +1,31 @@
+{
+  "name": "Publora",
+  "slug": "publora",
+  "category": "social",
+  "description": "Publish and schedule posts to ten social networks from one endpoint",
+  "docsUrl": "https://docs.publora.com",
+  "host": "docs.publora.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.publora.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://docs.publora.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:13.620Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:01:10.264Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/platform-connections",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

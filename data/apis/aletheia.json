@@ -1,0 +1,20 @@
+{
+  "name": "Aletheia",
+  "slug": "aletheia",
+  "category": "finance",
+  "description": "Insider trading data, earnings call analysis, financial statements, and more",
+  "docsUrl": "https://aletheiaapi.com/",
+  "host": "aletheiaapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

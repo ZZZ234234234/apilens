@@ -1,0 +1,20 @@
+{
+  "name": "Coinremitter",
+  "slug": "coinremitter",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies Payment & Prices",
+  "docsUrl": "https://coinremitter.com/docs",
+  "host": "coinremitter.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "FDA Recalls",
+  "slug": "fda-recalls",
+  "category": "health",
+  "description": "Latest FDA food, drug and product recall notices as JSON with keyword search",
+  "docsUrl": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-fda-product-food-recalls",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

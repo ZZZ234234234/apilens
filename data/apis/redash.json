@@ -1,0 +1,20 @@
+{
+  "name": "Redash",
+  "slug": "redash",
+  "category": "business",
+  "description": "Access your queries and dashboards on Redash",
+  "docsUrl": "https://redash.io/help/user-guide/integrations-and-api/api",
+  "host": "redash.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

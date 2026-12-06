@@ -1,0 +1,20 @@
+{
+  "name": "Biriyani As A Service",
+  "slug": "biriyani-as-a-service",
+  "category": "personality",
+  "description": "Biriyani images placeholder",
+  "docsUrl": "https://biriyani.anoram.com/",
+  "host": "biriyani.anoram.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "jstash",
+  "slug": "jstash",
+  "category": "development",
+  "description": "Save JSON with one request and get a URL; private JSON for each signed-in user of your app",
+  "docsUrl": "https://jstash.app/docs/",
+  "host": "jstash.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

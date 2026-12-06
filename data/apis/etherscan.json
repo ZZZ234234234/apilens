@@ -1,0 +1,20 @@
+{
+  "name": "Etherscan",
+  "slug": "etherscan",
+  "category": "blockchain",
+  "description": "Ethereum explorer API",
+  "docsUrl": "https://etherscan.io/apis",
+  "host": "etherscan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

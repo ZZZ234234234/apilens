@@ -1,0 +1,31 @@
+{
+  "name": "Canada Service Map",
+  "slug": "canada-service-map",
+  "category": "government",
+  "description": "Canadian public services, who handles them, official links and offices",
+  "docsUrl": "https://canadaservicemap.ca/developers",
+  "host": "canadaservicemap.ca",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://canadaservicemap.ca",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://canadaservicemap.ca/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:08.330Z",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:44:43.968Z",
+  "corsMeasuredPath": "/api/health",
+  "corsScope": "documented_endpoint"
+}

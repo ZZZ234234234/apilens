@@ -1,0 +1,20 @@
+{
+  "name": "7Timer!",
+  "slug": "7timer",
+  "category": "weather",
+  "description": "Weather, especially for Astroweather",
+  "docsUrl": "http://www.7timer.info/doc.php?lang=en",
+  "host": "7timer.info",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

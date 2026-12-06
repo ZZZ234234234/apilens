@@ -1,0 +1,20 @@
+{
+  "name": "SwiftKanban",
+  "slug": "swiftkanban",
+  "category": "business",
+  "description": "Kanban software, Visualize Work, Increase Organizations Lead Time, Throughput & Productivity",
+  "docsUrl": "https://www.digite.com/knowledge-base/swiftkanban/article/api-for-swift-kanban-web-services/#restapi",
+  "host": "digite.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

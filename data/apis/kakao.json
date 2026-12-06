@@ -1,0 +1,20 @@
+{
+  "name": "Kakao",
+  "slug": "kakao",
+  "category": "social",
+  "description": "Kakao Login, Share on KakaoTalk, Social Plugins and more",
+  "docsUrl": "https://developers.kakao.com/",
+  "host": "developers.kakao.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

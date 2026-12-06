@@ -1,0 +1,33 @@
+{
+  "name": "IPify",
+  "slug": "ipify",
+  "category": "development",
+  "description": "A simple IP Address API",
+  "docsUrl": "https://www.ipify.org/",
+  "host": "ipify.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "Unlimited free for the basic endpoint; paid for higher volume."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ipify.org",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/?format=json",
+      "summary": "Return the caller's public IP"
+    }
+  ],
+  "tags": [
+    "ip",
+    "networking"
+  ],
+  "verifiedAt": "2026-12-02"
+}

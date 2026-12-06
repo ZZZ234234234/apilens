@@ -1,0 +1,26 @@
+{
+  "name": "UFCalendar Fight Data",
+  "slug": "ufcalendar-fight-data",
+  "category": "sports-and-fitness",
+  "description": "UFC, PFL, OKTAGON, BKFC and RIZIN events, results, round stats, rankings history",
+  "docsUrl": "https://api.ufcalendar.com/docs",
+  "host": "api.ufcalendar.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ufcalendar.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:55.935Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

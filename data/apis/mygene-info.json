@@ -1,0 +1,20 @@
+{
+  "name": "MyGene.info",
+  "slug": "mygene-info",
+  "category": "science-and-math",
+  "description": "Gene annotation queries and ID lookup",
+  "docsUrl": "https://docs.mygene.info/",
+  "host": "docs.mygene.info",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

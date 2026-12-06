@@ -1,0 +1,20 @@
+{
+  "name": "GDBrowser",
+  "slug": "gdbrowser",
+  "category": "games-and-comics",
+  "description": "Easy way to use the Geometry Dash Servers",
+  "docsUrl": "https://gdbrowser.com/api",
+  "host": "gdbrowser.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

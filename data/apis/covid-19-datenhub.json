@@ -1,0 +1,20 @@
+{
+  "name": "Covid-19 Datenhub",
+  "slug": "covid-19-datenhub",
+  "category": "health",
+  "description": "Maps, datasets, applications and more in the context of COVID-19",
+  "docsUrl": "https://npgeo-corona-npgeo-de.hub.arcgis.com",
+  "host": "npgeo-corona-npgeo-de.hub.arcgis.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

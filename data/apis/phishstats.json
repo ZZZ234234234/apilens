@@ -1,0 +1,20 @@
+{
+  "name": "PhishStats",
+  "slug": "phishstats",
+  "category": "security",
+  "description": "Phishing database",
+  "docsUrl": "https://phishstats.info/",
+  "host": "phishstats.info",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

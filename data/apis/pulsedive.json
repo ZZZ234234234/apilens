@@ -1,0 +1,20 @@
+{
+  "name": "Pulsedive",
+  "slug": "pulsedive",
+  "category": "security",
+  "description": "Scan, search and collect threat intelligence data in real-time",
+  "docsUrl": "https://pulsedive.com/api/",
+  "host": "pulsedive.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

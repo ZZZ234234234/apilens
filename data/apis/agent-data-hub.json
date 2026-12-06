@@ -1,0 +1,26 @@
+{
+  "name": "Agent Data Hub",
+  "slug": "agent-data-hub",
+  "category": "open-data",
+  "description": "Official statistics, central bank rates and FX, with source and licence in every answer",
+  "docsUrl": "https://api.agentdatahub.de/docs",
+  "host": "api.agentdatahub.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.agentdatahub.de",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:41:23.421Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

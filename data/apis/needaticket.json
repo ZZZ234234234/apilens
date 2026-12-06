@@ -1,0 +1,20 @@
+{
+  "name": "NeedATicket",
+  "slug": "needaticket",
+  "category": "events",
+  "description": "UK and US resale ticket prices from StubHub",
+  "docsUrl": "https://needaticket.co.uk/developers",
+  "host": "needaticket.co.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

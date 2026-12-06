@@ -1,0 +1,27 @@
+{
+  "name": "Enterno",
+  "slug": "enterno",
+  "category": "development",
+  "description": "HTTP headers, DNS, SSL, WHOIS and redirect checks as plain text, JSON or CSV",
+  "docsUrl": "https://enterno.io/en/api-docs",
+  "host": "enterno.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://enterno.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://enterno.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:38.251Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

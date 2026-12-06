@@ -1,0 +1,20 @@
+{
+  "name": "Level",
+  "slug": "level",
+  "category": "jobs",
+  "description": "Job listings rated by AI level, from Little AI to Builds AI; REST, RSS and MCP",
+  "docsUrl": "https://jobsbylevel.com/developers",
+  "host": "jobsbylevel.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

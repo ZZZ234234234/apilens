@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Italy",
+  "slug": "open-government-italy",
+  "category": "government",
+  "description": "Italy Government Open Data",
+  "docsUrl": "https://www.dati.gov.it/",
+  "host": "dati.gov.it",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

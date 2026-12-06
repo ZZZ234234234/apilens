@@ -1,0 +1,26 @@
+{
+  "name": "iNaturalist",
+  "slug": "inaturalist",
+  "category": "science-and-math",
+  "description": "Citizen-science wildlife observations with species identification and mapping",
+  "docsUrl": "https://api.inaturalist.org/v1/docs/",
+  "host": "api.inaturalist.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.inaturalist.org",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:10.157Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

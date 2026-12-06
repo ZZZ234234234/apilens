@@ -1,0 +1,20 @@
+{
+  "name": "Path of Exile",
+  "slug": "path-of-exile",
+  "category": "games-and-comics",
+  "description": "Path of Exile Game Information",
+  "docsUrl": "https://www.pathofexile.com/developer/docs",
+  "host": "pathofexile.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

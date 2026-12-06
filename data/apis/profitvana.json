@@ -1,0 +1,20 @@
+{
+  "name": "Profitvana",
+  "slug": "profitvana",
+  "category": "shopping",
+  "description": "Seller fees for 31 marketplaces and payment processors, verified monthly",
+  "docsUrl": "https://www.profitvana.com/developers",
+  "host": "profitvana.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

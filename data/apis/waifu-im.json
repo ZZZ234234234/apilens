@@ -1,0 +1,20 @@
+{
+  "name": "Waifu.im",
+  "slug": "waifu-im",
+  "category": "anime",
+  "description": "Get waifu pictures from an archive of over 4000 images and multiple tags",
+  "docsUrl": "https://waifu.im/docs",
+  "host": "waifu.im",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

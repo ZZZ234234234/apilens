@@ -1,0 +1,32 @@
+{
+  "name": "SocialAPI",
+  "slug": "socialapi",
+  "category": "social",
+  "description": "Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more",
+  "docsUrl": "https://socialapi.sh/docs",
+  "host": "socialapi.sh",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.socialapi.sh",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://socialapi.sh/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:40.694Z",
+  "corsProbePath": "/v1/credits",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:30.797Z",
+  "corsMeasuredPath": "/v1/credits",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

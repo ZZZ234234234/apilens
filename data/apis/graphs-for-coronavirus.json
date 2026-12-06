@@ -1,0 +1,20 @@
+{
+  "name": "Graphs for Coronavirus",
+  "slug": "graphs-for-coronavirus",
+  "category": "news",
+  "description": "Each Country separately and Worldwide Graphs for Coronavirus. Daily updates",
+  "docsUrl": "https://corona.dnsforfamily.com/api.txt",
+  "host": "corona.dnsforfamily.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

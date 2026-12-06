@@ -1,0 +1,20 @@
+{
+  "name": "OpenVisionAPI",
+  "slug": "openvisionapi",
+  "category": "machine-learning",
+  "description": "Open source computer vision API based on open source models",
+  "docsUrl": "https://openvisionapi.com",
+  "host": "openvisionapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

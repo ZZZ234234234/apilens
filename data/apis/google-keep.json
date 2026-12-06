@@ -1,0 +1,20 @@
+{
+  "name": "Google Keep",
+  "slug": "google-keep",
+  "category": "development",
+  "description": "API to read, write, and format Google Keep notes",
+  "docsUrl": "https://developers.google.com/keep/api/reference/rest",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

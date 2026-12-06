@@ -1,0 +1,26 @@
+{
+  "name": "W System EU Business Data",
+  "slug": "w-system-eu-business-data",
+  "category": "business",
+  "description": "EU VAT (VIES) and EORI validation, company registers, EU/UN/OFAC/UK sanctions screening",
+  "docsUrl": "https://api.wsystem.dev/docs",
+  "host": "api.wsystem.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.wsystem.dev",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:07.398Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

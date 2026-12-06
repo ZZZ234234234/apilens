@@ -1,0 +1,31 @@
+{
+  "name": "Realtime Sports",
+  "slug": "realtime-sports",
+  "category": "sports-and-fitness",
+  "description": "Live scores, play-by-play, schedules and odds for NFL, NBA, MLB, NHL, NCAA and soccer",
+  "docsUrl": "https://www.realtimesportsapi.com/docs",
+  "host": "realtimesportsapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.realtimesportsapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.realtimesportsapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:34.324Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:21.307Z",
+  "corsMeasuredPath": "/sports",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/sports",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

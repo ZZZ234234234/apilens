@@ -1,0 +1,20 @@
+{
+  "name": "Mercury",
+  "slug": "mercury",
+  "category": "documents-and-productivity",
+  "description": "Extract the readable article body from any web page URL.",
+  "docsUrl": "https://mercury.postlight.com/web-parser/",
+  "host": "mercury.postlight.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

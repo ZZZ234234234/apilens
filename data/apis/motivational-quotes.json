@@ -1,0 +1,20 @@
+{
+  "name": "Motivational Quotes",
+  "slug": "motivational-quotes",
+  "category": "video",
+  "description": "Random Motivational Quotes",
+  "docsUrl": "https://nodejs-quoteapp.herokuapp.com/",
+  "host": "nodejs-quoteapp.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

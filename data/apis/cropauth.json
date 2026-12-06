@@ -1,0 +1,20 @@
+{
+  "name": "cropauth",
+  "slug": "cropauth",
+  "category": "open-data",
+  "description": "German and French plant protection product authorisations, with a dated daily change feed",
+  "docsUrl": "https://cropauth-api.axolo6.workers.dev/",
+  "host": "cropauth-api.axolo6.workers.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

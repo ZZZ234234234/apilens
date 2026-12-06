@@ -1,0 +1,20 @@
+{
+  "name": "Frankfurter",
+  "slug": "frankfurter",
+  "category": "currency-exchange",
+  "description": "Exchange rates, currency conversion and time series",
+  "docsUrl": "https://frankfurter.dev",
+  "host": "frankfurter.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

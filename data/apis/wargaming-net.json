@@ -1,0 +1,20 @@
+{
+  "name": "Wargaming.net",
+  "slug": "wargaming-net",
+  "category": "games-and-comics",
+  "description": "Wargaming.net info and stats",
+  "docsUrl": "https://developers.wargaming.net/",
+  "host": "developers.wargaming.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

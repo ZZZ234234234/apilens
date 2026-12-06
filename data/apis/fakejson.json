@@ -1,0 +1,20 @@
+{
+  "name": "FakeJSON",
+  "slug": "fakejson",
+  "category": "test-data",
+  "description": "Service to generate test and fake data",
+  "docsUrl": "https://fakejson.com",
+  "host": "fakejson.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

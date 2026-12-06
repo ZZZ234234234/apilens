@@ -1,0 +1,20 @@
+{
+  "name": "Waifu.pics",
+  "slug": "waifu-pics",
+  "category": "anime",
+  "description": "Image sharing platform for anime images",
+  "docsUrl": "https://waifu.pics/docs",
+  "host": "waifu.pics",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

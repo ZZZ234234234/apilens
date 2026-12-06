@@ -1,0 +1,20 @@
+{
+  "name": "Dwellir",
+  "slug": "dwellir",
+  "category": "blockchain",
+  "description": "RPC endpoints for 150+ blockchain networks, including Ethereum, Solana, Polkadot and Hyperliquid",
+  "docsUrl": "https://www.dwellir.com/docs",
+  "host": "dwellir.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

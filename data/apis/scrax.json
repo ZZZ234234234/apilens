@@ -1,0 +1,20 @@
+{
+  "name": "Scrax",
+  "slug": "scrax",
+  "category": "development",
+  "description": "Web scraping API that only bills for successful scrapes",
+  "docsUrl": "https://rapidapi.com/mtaahoperators/api/scrax",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

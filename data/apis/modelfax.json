@@ -1,0 +1,20 @@
+{
+  "name": "Modelfax",
+  "slug": "modelfax",
+  "category": "machine-learning",
+  "description": "LLM pricing, context windows and deprecation dates, schema-validated and updated daily",
+  "docsUrl": "https://bytebrujo.github.io/modelfax/",
+  "host": "bytebrujo.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

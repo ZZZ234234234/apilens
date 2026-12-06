@@ -1,0 +1,20 @@
+{
+  "name": "Railworks",
+  "slug": "railworks",
+  "category": "transportation",
+  "description": "Irish Rail planned engineering works: affected stations, DART closures, change log and ICS feeds",
+  "docsUrl": "https://railworks.paddez.com/docs",
+  "host": "railworks.paddez.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

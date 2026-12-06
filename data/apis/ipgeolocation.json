@@ -1,0 +1,20 @@
+{
+  "name": "ipgeolocation",
+  "slug": "ipgeolocation",
+  "category": "geocoding",
+  "description": "IP Geolocation AP with free plan 30k requests per month",
+  "docsUrl": "https://ipgeolocation.io/",
+  "host": "ipgeolocation.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

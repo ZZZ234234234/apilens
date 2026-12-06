@@ -1,0 +1,20 @@
+{
+  "name": "LinkedIn",
+  "slug": "linkedin",
+  "category": "social",
+  "description": "The foundation of all digital integrations with LinkedIn",
+  "docsUrl": "https://docs.microsoft.com/en-us/linkedin/?context=linkedin/context",
+  "host": "docs.microsoft.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

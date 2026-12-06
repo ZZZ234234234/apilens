@@ -1,0 +1,20 @@
+{
+  "name": "Web of Trust",
+  "slug": "web-of-trust",
+  "category": "anti-malware",
+  "description": "IP/domain/URL reputation",
+  "docsUrl": "https://support.mywot.com/hc/en-us/sections/360004477734-API-",
+  "host": "support.mywot.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

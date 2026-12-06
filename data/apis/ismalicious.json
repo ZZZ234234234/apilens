@@ -1,0 +1,31 @@
+{
+  "name": "isMalicious",
+  "slug": "ismalicious",
+  "category": "security",
+  "description": "Reputation of IPs, domains, URLs and file hashes from aggregated threat feeds, plus CVE lookups",
+  "docsUrl": "https://ismalicious.com/api-docs",
+  "host": "ismalicious.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ismalicious.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ismalicious.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:46.822Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:47.943Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/cases",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

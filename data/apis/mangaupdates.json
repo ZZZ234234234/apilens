@@ -1,0 +1,26 @@
+{
+  "name": "MangaUpdates",
+  "slug": "mangaupdates",
+  "category": "anime",
+  "description": "Manga database: series, releases, groups and reading lists",
+  "docsUrl": "https://api.mangaupdates.com/",
+  "host": "api.mangaupdates.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mangaupdates.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:54.579Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Zornade",
+  "slug": "zornade",
+  "category": "geocoding",
+  "description": "Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (88M parcels)",
+  "docsUrl": "https://app.zornade.com/api/",
+  "host": "app.zornade.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

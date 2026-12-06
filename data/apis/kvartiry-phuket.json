@@ -1,0 +1,27 @@
+{
+  "name": "Kvartiry-Phuket",
+  "slug": "kvartiry-phuket",
+  "category": "open-data",
+  "description": "Russian-language Phuket real estate guides, asking prices, condo assessment rates, weather, beaches",
+  "docsUrl": "https://kvartiry-phuket.com/otkrytye-dannye/#english",
+  "host": "kvartiry-phuket.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://kvartiry-phuket.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://kvartiry-phuket.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:00:24.633Z",
+  "corsProbePath": "/api/weather-now",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

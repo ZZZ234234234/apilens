@@ -1,0 +1,20 @@
+{
+  "name": "SavePage.io",
+  "slug": "savepage-io",
+  "category": "development",
+  "description": "A free, RESTful API used to screenshot any desktop, or mobile website",
+  "docsUrl": "https://www.savepage.io",
+  "host": "savepage.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Storj",
+  "slug": "storj",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Decentralized Open-Source Cloud Storage",
+  "docsUrl": "https://docs.storj.io/dcs/",
+  "host": "docs.storj.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

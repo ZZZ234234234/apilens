@@ -1,0 +1,32 @@
+{
+  "name": "NameGender",
+  "slug": "namegender",
+  "category": "development",
+  "description": "Gender from a first name, full name, email or username, with probability",
+  "docsUrl": "https://namegender.com/docs",
+  "host": "namegender.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://namegender.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://namegender.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:39.167Z",
+  "corsProbePath": "/api/v1/me",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:52:00.631Z",
+  "corsMeasuredPath": "/api/v1/me",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/html; charset=utf-8"
+}

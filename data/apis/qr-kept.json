@@ -1,0 +1,20 @@
+{
+  "name": "QR Kept",
+  "slug": "qr-kept",
+  "category": "development",
+  "description": "Free QR code API: one GET request returns an SVG, no key or account",
+  "docsUrl": "https://qrkept.com/free-qr-code-api",
+  "host": "qrkept.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

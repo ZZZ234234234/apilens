@@ -1,0 +1,20 @@
+{
+  "name": "Premier League Standings",
+  "slug": "premier-league-standings",
+  "category": "sports-and-fitness",
+  "description": "All Current Premier League Standings and Statistics",
+  "docsUrl": "https://rapidapi.com/heisenbug/api/premier-league-live-scores/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

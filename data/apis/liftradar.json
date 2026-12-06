@@ -1,0 +1,31 @@
+{
+  "name": "LiftRadar",
+  "slug": "liftradar",
+  "category": "sports-and-fitness",
+  "description": "Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level",
+  "docsUrl": "https://liftradar.eu/api",
+  "host": "liftradar.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://liftradar.eu",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://liftradar.eu/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:33.503Z",
+  "corsProbePath": "/json/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:50:40.549Z",
+  "corsMeasuredPath": "/json/index.json",
+  "corsScope": "documented_endpoint"
+}

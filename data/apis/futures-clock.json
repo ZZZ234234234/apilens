@@ -1,0 +1,20 @@
+{
+  "name": "Futures Clock",
+  "slug": "futures-clock",
+  "category": "finance",
+  "description": "Trading hours and session windows for 65 futures products on 16 global exchanges",
+  "docsUrl": "https://futuresclock.com/en/data-methodology/#open-data",
+  "host": "futuresclock.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

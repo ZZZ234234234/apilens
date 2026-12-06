@@ -1,0 +1,20 @@
+{
+  "name": "US Freelancer Tax",
+  "slug": "us-freelancer-tax",
+  "category": "finance",
+  "description": "2026 US self-employment tax, quarterly estimates, QBI, mileage and home office deductions",
+  "docsUrl": "https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api",
+  "host": "narwhalthepong.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

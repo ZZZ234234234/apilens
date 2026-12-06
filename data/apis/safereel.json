@@ -1,0 +1,20 @@
+{
+  "name": "SafeReel",
+  "slug": "safereel",
+  "category": "machine-learning",
+  "description": "NSFW detection for images and full-length videos by URL, free tier",
+  "docsUrl": "https://safereel.ai/docs",
+  "host": "safereel.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

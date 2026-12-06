@@ -1,0 +1,22 @@
+{
+  "name": "The Null Pointer",
+  "slug": "the-null-pointer",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "No-bullshit file hosting and URL shortening service",
+  "docsUrl": "https://0x0.st",
+  "host": "0x0.st",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T08:30:24.642Z"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Coinlib",
+  "slug": "coinlib",
+  "category": "cryptocurrency",
+  "description": "Crypto Currency Prices",
+  "docsUrl": "https://coinlib.io/",
+  "host": "coinlib.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://coinlib.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://coinlib.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:53.277Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:51:24.731Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/analysis",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ATS Jobs",
+  "slug": "ats-jobs",
+  "category": "jobs",
+  "description": "Open jobs from a company's Greenhouse, Lever, Ashby or SmartRecruiters board in one schema",
+  "docsUrl": "https://rapidapi.com/fikrimarhan/api/ats-jobs-api4",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

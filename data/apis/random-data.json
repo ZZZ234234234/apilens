@@ -1,0 +1,20 @@
+{
+  "name": "Random Data",
+  "slug": "random-data",
+  "category": "test-data",
+  "description": "Random data generator",
+  "docsUrl": "https://random-data-api.com",
+  "host": "random-data-api.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

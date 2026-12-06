@@ -1,0 +1,20 @@
+{
+  "name": "Trello",
+  "slug": "trello",
+  "category": "business",
+  "description": "Boards, lists and cards to help you organize and prioritize your projects",
+  "docsUrl": "https://developers.trello.com/",
+  "host": "developers.trello.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

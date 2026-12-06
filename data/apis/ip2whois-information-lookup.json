@@ -1,0 +1,20 @@
+{
+  "name": "IP2WHOIS Information Lookup",
+  "slug": "ip2whois-information-lookup",
+  "category": "development",
+  "description": "WHOIS domain name lookup",
+  "docsUrl": "https://www.ip2whois.com/",
+  "host": "ip2whois.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

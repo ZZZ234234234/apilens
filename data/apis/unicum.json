@@ -1,0 +1,27 @@
+{
+  "name": "Unicum",
+  "slug": "unicum",
+  "category": "games-and-comics",
+  "description": "World of Tanks player, clan and tank stats, ratings and leaderboards for EU, NA and Asia",
+  "docsUrl": "https://unicum.gg/docs",
+  "host": "unicum.gg",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://unicum.gg",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://unicum.gg/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:15:12.878Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

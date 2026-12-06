@@ -1,0 +1,20 @@
+{
+  "name": "Big Data Explained",
+  "slug": "big-data-explained",
+  "category": "open-data",
+  "description": "Cloud data warehouse list prices, read daily from AWS and Azure pricing APIs, with price history",
+  "docsUrl": "https://bigdataexplained.com/data",
+  "host": "bigdataexplained.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

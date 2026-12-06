@@ -1,0 +1,20 @@
+{
+  "name": "DownStatus",
+  "slug": "downstatus",
+  "category": "development",
+  "description": "Real-time status for GitHub, AWS, Discord and 90+ services",
+  "docsUrl": "https://isitdownstatus.com",
+  "host": "isitdownstatus.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

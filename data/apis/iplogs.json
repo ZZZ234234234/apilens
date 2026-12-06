@@ -1,0 +1,20 @@
+{
+  "name": "IPLogs",
+  "slug": "iplogs",
+  "category": "security",
+  "description": "Free VPN, proxy, Tor and datacenter IP detection. 13 sources, active probing",
+  "docsUrl": "https://iplogs.com/docs",
+  "host": "iplogs.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

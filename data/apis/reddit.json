@@ -1,0 +1,20 @@
+{
+  "name": "Reddit",
+  "slug": "reddit",
+  "category": "social",
+  "description": "Homepage of the internet",
+  "docsUrl": "https://www.reddit.com/dev/api",
+  "host": "reddit.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

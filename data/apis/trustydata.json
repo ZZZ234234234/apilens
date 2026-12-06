@@ -1,0 +1,20 @@
+{
+  "name": "TrustyData",
+  "slug": "trustydata",
+  "category": "geocoding",
+  "description": "French address checks, INSEE company search and routing on official open data",
+  "docsUrl": "https://trustydata.fr/docs/",
+  "host": "trustydata.fr",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "IPScanner",
+  "slug": "ipscanner",
+  "category": "security",
+  "description": "IP network class (residential, mobile, hosting, VPN, residential proxy, Tor) with a confidence score",
+  "docsUrl": "https://ipscanner.io/api-documentation",
+  "host": "ipscanner.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

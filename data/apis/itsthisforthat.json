@@ -1,0 +1,20 @@
+{
+  "name": "ItsThisForThat",
+  "slug": "itsthisforthat",
+  "category": "test-data",
+  "description": "Generate Random startup ideas",
+  "docsUrl": "https://itsthisforthat.com/api.php",
+  "host": "itsthisforthat.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

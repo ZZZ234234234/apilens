@@ -1,0 +1,20 @@
+{
+  "name": "ApicAgent",
+  "slug": "apicagent",
+  "category": "development",
+  "description": "Extract device details from user-agent string",
+  "docsUrl": "https://www.apicagent.com",
+  "host": "apicagent.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Grenoble, France",
+  "slug": "transport-for-grenoble-france",
+  "category": "transportation",
+  "description": "Grenoble public transport",
+  "docsUrl": "https://www.mobilites-m.fr/pages/opendata/OpenDataApi.html",
+  "host": "mobilites-m.fr",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

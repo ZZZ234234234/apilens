@@ -1,0 +1,20 @@
+{
+  "name": "Postman Echo",
+  "slug": "postman-echo",
+  "category": "data-validation",
+  "description": "Test api server to receive and return value from HTTP method",
+  "docsUrl": "https://www.postman-echo.com",
+  "host": "postman-echo.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

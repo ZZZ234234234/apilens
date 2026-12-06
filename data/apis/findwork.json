@@ -1,0 +1,20 @@
+{
+  "name": "Findwork",
+  "slug": "findwork",
+  "category": "jobs",
+  "description": "Job listings and role data aimed at developers and technical candidates.",
+  "docsUrl": "https://findwork.dev/developers/",
+  "host": "findwork.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

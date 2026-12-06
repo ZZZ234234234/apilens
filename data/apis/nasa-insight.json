@@ -1,0 +1,26 @@
+{
+  "name": "NASA InSight",
+  "slug": "nasa-insight",
+  "category": "science-and-math",
+  "description": "Mars weather data from InSight lander",
+  "docsUrl": "https://api.nasa.gov/",
+  "host": "api.nasa.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.nasa.gov",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:35.223Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

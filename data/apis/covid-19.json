@@ -1,0 +1,20 @@
+{
+  "name": "Covid-19",
+  "slug": "covid-19",
+  "category": "health",
+  "description": "Covid 19 spread, infection and recovery",
+  "docsUrl": "https://covid19api.com/",
+  "host": "covid19api.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

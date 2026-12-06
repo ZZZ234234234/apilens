@@ -1,0 +1,20 @@
+{
+  "name": "Urantia Papers",
+  "slug": "urantia-papers",
+  "category": "books",
+  "description": "Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations",
+  "docsUrl": "https://urantia.dev",
+  "host": "urantia.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "pic2svg",
+  "slug": "pic2svg",
+  "category": "art-and-design",
+  "description": "Trace raster images to SVG with a free daily allowance",
+  "docsUrl": "https://pic2svg.com/mcp/",
+  "host": "pic2svg.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

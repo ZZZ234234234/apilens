@@ -1,0 +1,34 @@
+{
+  "name": "Leadgen Romania",
+  "slug": "leadgen-romania",
+  "category": "business",
+  "description": "Romanian company registry, ANAF tax status and financial statements",
+  "docsUrl": "https://leadgen.adrianhomelab.com/docs",
+  "host": "leadgen.adrianhomelab.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.adrianhomelab.com",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://leadgen.adrianhomelab.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:32.348Z",
+  "baseUrlRefinedFrom": "https://leadgen-api.adrianhomelab.com",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:50:39.234Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/plain; charset=utf-8"
+}

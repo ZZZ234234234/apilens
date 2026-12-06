@@ -1,0 +1,20 @@
+{
+  "name": "justmeme.wtf",
+  "slug": "justmeme-wtf",
+  "category": "entertainment",
+  "description": "Free meme API with 2400+ templates, search, trending, and AI generation",
+  "docsUrl": "https://justmeme.wtf/api-docs",
+  "host": "justmeme.wtf",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

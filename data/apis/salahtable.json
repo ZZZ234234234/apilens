@@ -1,0 +1,24 @@
+{
+  "name": "SalahTable",
+  "slug": "salahtable",
+  "category": "calendar",
+  "description": "Islamic prayer times for 400+ cities, by day or month, with six calculation methods",
+  "docsUrl": "https://salahtable.com/prayer-times-api",
+  "host": "salahtable.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://salahtable.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://salahtable.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:58.202Z"
+}

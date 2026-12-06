@@ -1,0 +1,20 @@
+{
+  "name": "BitcoinCharts",
+  "slug": "bitcoincharts",
+  "category": "cryptocurrency",
+  "description": "Financial and Technical Data related to the Bitcoin Network",
+  "docsUrl": "https://bitcoincharts.com/about/exchanges/",
+  "host": "bitcoincharts.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

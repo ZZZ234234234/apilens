@@ -1,0 +1,20 @@
+{
+  "name": "India EV Charging Stations",
+  "slug": "india-ev-charging-stations",
+  "category": "transportation",
+  "description": "Directory of public EV charging stations across India with connector and power specs",
+  "docsUrl": "https://ev-charging-stations-api.vercel.app/docs",
+  "host": "ev-charging-stations-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

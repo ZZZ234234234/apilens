@@ -1,0 +1,48 @@
+{
+  "name": "JSONPlaceholder",
+  "slug": "jsonplaceholder",
+  "category": "development",
+  "description": "Fake REST API for testing and prototyping",
+  "docsUrl": "https://jsonplaceholder.typicode.com",
+  "host": "jsonplaceholder.typicode.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "free",
+    "freeTier": true,
+    "notes": "Fake REST API for prototyping. No key, no limits worth worrying about."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://jsonplaceholder.typicode.com",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/posts",
+      "summary": "100 sample posts"
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "summary": "10 sample users"
+    },
+    {
+      "method": "POST",
+      "path": "/posts",
+      "summary": "Echo a created resource (not persisted)"
+    }
+  ],
+  "tags": [
+    "mock",
+    "testing",
+    "prototyping"
+  ],
+  "verifiedAt": "2026-12-02",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-02T14:28:25.111Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

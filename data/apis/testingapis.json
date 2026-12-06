@@ -1,0 +1,20 @@
+{
+  "name": "TestingAPIs",
+  "slug": "testingapis",
+  "category": "test-data",
+  "description": "Free fake REST API with products, posts, todos, any HTTP status code and request echo",
+  "docsUrl": "https://testingapis.com/docs/",
+  "host": "testingapis.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

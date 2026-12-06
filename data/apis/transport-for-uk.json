@@ -1,0 +1,20 @@
+{
+  "name": "Transport for UK",
+  "slug": "transport-for-uk",
+  "category": "transportation",
+  "description": "Transport API and dataset for UK",
+  "docsUrl": "https://developer.transportapi.com",
+  "host": "developer.transportapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

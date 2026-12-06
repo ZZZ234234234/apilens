@@ -1,0 +1,20 @@
+{
+  "name": "Google Calendar",
+  "slug": "google-calendar",
+  "category": "calendar",
+  "description": "Display, create and modify Google calendar events",
+  "docsUrl": "https://developers.google.com/google-apps/calendar/",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Brainshop.ai",
+  "slug": "brainshop-ai",
+  "category": "development",
+  "description": "Make A Free A.I Brain",
+  "docsUrl": "https://brainshop.ai/",
+  "host": "brainshop.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

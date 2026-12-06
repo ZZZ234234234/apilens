@@ -1,0 +1,31 @@
+{
+  "name": "Crime Data",
+  "slug": "crime-data",
+  "category": "government",
+  "description": "US police-reported incidents for 12 cities: radius search, stats, GeoJSON, MCP",
+  "docsUrl": "https://crimedata.dev/docs",
+  "host": "crimedata.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://crimedata.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://crimedata.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:19.435Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:59:27.254Z",
+  "corsMeasuredPath": "/v1/incidents",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/v1/incidents",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

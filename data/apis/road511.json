@@ -1,0 +1,27 @@
+{
+  "name": "Road511",
+  "slug": "road511",
+  "category": "transportation",
+  "description": "Unified traffic data from 65 US/CA jurisdictions: events, cameras, signs, bridges, truck routes",
+  "docsUrl": "https://road511.com/docs.html",
+  "host": "road511.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.road511.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://road511.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:52.918Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Cisco Spark",
+  "slug": "cisco-spark",
+  "category": "social",
+  "description": "Team Collaboration Software",
+  "docsUrl": "https://developer.ciscospark.com",
+  "host": "developer.ciscospark.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

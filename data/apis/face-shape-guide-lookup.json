@@ -1,0 +1,31 @@
+{
+  "name": "Face Shape Guide Lookup",
+  "slug": "face-shape-guide-lookup",
+  "category": "art-and-design",
+  "description": "Read-only lookup for published face-shape guide records",
+  "docsUrl": "https://myfaceshapechart.com/openapi.json",
+  "host": "myfaceshapechart.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://myfaceshapechart.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://myfaceshapechart.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:52.686Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:54:35.099Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/agent/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "RoWatcher",
+  "slug": "rowatcher",
+  "category": "games-and-comics",
+  "description": "Roblox game player counts every 5 minutes, plus daily history",
+  "docsUrl": "https://rowatcher.com/docs/api",
+  "host": "rowatcher.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

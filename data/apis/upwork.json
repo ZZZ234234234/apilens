@@ -1,0 +1,20 @@
+{
+  "name": "Upwork",
+  "slug": "upwork",
+  "category": "jobs",
+  "description": "Freelance job board and management system",
+  "docsUrl": "https://developers.upwork.com/",
+  "host": "developers.upwork.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

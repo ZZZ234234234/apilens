@@ -1,0 +1,20 @@
+{
+  "name": "IBM Text to Speech",
+  "slug": "ibm-text-to-speech",
+  "category": "development",
+  "description": "Convert text to speech",
+  "docsUrl": "https://cloud.ibm.com/docs/text-to-speech/getting-started.html",
+  "host": "cloud.ibm.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

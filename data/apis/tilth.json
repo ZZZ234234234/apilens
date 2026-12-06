@@ -1,0 +1,20 @@
+{
+  "name": "Tilth",
+  "slug": "tilth",
+  "category": "open-data",
+  "description": "Free daily UK fertiliser price index across nine grades, CC BY 4.0 licensed",
+  "docsUrl": "https://www.tilth.uk/data",
+  "host": "tilth.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

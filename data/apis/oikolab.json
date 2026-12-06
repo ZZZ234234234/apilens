@@ -1,0 +1,20 @@
+{
+  "name": "Oikolab",
+  "slug": "oikolab",
+  "category": "weather",
+  "description": "70+ years of global, hourly historical and forecast weather data from NOAA and ECMWF",
+  "docsUrl": "https://docs.oikolab.com",
+  "host": "docs.oikolab.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

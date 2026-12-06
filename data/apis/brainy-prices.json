@@ -1,0 +1,32 @@
+{
+  "name": "Brainy Prices",
+  "slug": "brainy-prices",
+  "category": "finance",
+  "description": "UAE living costs: KHDA fees, DLD rents, fuel, utilities, telecom and relocation, with dated sources",
+  "docsUrl": "https://prices.brainy.ae/developers.html",
+  "host": "prices.brainy.ae",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://prices.brainy.ae",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://prices.brainy.ae/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:46:57.942Z",
+  "corsProbePath": "/api/v1/health-insurance",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:01.209Z",
+  "corsMeasuredPath": "/api/v1/health-insurance",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

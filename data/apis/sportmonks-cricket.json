@@ -1,0 +1,20 @@
+{
+  "name": "Sportmonks Cricket",
+  "slug": "sportmonks-cricket",
+  "category": "sports-and-fitness",
+  "description": "Live cricket score, player statistics and fantasy API",
+  "docsUrl": "https://docs.sportmonks.com/cricket/",
+  "host": "docs.sportmonks.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

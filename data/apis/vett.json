@@ -1,0 +1,20 @@
+{
+  "name": "Vett",
+  "slug": "vett",
+  "category": "government",
+  "description": "Screen names & companies against OFAC, PEP, watchlists & recalls",
+  "docsUrl": "https://wimberly.solutions/api/free-sanctions-check/",
+  "host": "wimberly.solutions",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

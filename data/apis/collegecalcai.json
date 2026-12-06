@@ -1,0 +1,31 @@
+{
+  "name": "CollegeCalcAI",
+  "slug": "collegecalcai",
+  "category": "open-data",
+  "description": "US college admission chance estimates and admissions data for 1,100+ colleges",
+  "docsUrl": "https://collegecalcai.com/developers",
+  "host": "collegecalcai.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://collegecalcai.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://collegecalcai.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:55.117Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:51:58.188Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/score-range",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

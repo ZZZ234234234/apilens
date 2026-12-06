@@ -1,0 +1,21 @@
+{
+  "name": "Napster",
+  "slug": "napster",
+  "category": "music",
+  "description": "Streaming catalog metadata, artist and track search.",
+  "docsUrl": "https://developer.napster.com/api/v2.2",
+  "host": "developer.napster.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

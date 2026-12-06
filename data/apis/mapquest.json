@@ -1,0 +1,28 @@
+{
+  "name": "MapQuest",
+  "slug": "mapquest",
+  "category": "geocoding",
+  "description": "To access tools and resources to map the world",
+  "docsUrl": "https://developer.mapquest.com/",
+  "host": "developer.mapquest.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://developer.mapquest.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.mapquest.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:02.373Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:58:20.227Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

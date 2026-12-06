@@ -1,0 +1,20 @@
+{
+  "name": "Readark",
+  "slug": "readark",
+  "category": "books",
+  "description": "Dark romance books with spice and darkness ratings, subgenres, tropes and authors",
+  "docsUrl": "https://readark.app/developers/",
+  "host": "readark.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

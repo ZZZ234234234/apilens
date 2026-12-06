@@ -1,0 +1,20 @@
+{
+  "name": "Pexafy",
+  "slug": "pexafy",
+  "category": "photography",
+  "description": "Semantic image search across 9+ free stock photo sources with a unified JSON schema",
+  "docsUrl": "https://docs.pexafy.com",
+  "host": "docs.pexafy.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

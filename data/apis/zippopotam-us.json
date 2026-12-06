@@ -1,0 +1,20 @@
+{
+  "name": "Zippopotam.us",
+  "slug": "zippopotam-us",
+  "category": "geocoding",
+  "description": "Get information about place such as country, city, state, etc",
+  "docsUrl": "http://www.zippopotam.us",
+  "host": "zippopotam.us",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

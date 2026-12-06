@@ -1,0 +1,24 @@
+{
+  "name": "Sales Tax Calculator",
+  "slug": "sales-tax-calculator",
+  "category": "finance",
+  "description": "Computes exact sales tax amounts and breakdowns for checkout and billing",
+  "docsUrl": "https://salestaxcalculatorapi.com",
+  "host": "salestaxcalculatorapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.salestaxcalculatorapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://salestaxcalculatorapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:57.618Z"
+}

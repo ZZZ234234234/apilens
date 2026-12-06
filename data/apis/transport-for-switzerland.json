@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Switzerland",
+  "slug": "transport-for-switzerland",
+  "category": "transportation",
+  "description": "Official Swiss Public Transport Open Data",
+  "docsUrl": "https://opentransportdata.swiss/en/",
+  "host": "opentransportdata.swiss",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "RegBase Japan Company Verification",
+  "slug": "regbase-japan-company-verification",
+  "category": "business",
+  "description": "Signed evidence records for Japanese companies by corporate number, with Ed25519 verification",
+  "docsUrl": "https://regbase.local-connect-design.trade",
+  "host": "regbase.local-connect-design.trade",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://regbase.local-connect-design.trade",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://regbase.local-connect-design.trade/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:40.511Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:54:43.940Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

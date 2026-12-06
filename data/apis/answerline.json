@@ -1,0 +1,31 @@
+{
+  "name": "AnswerLine",
+  "slug": "answerline",
+  "category": "development",
+  "description": "Answers, citations and sources from AI assistants and Google surfaces through one API",
+  "docsUrl": "https://answerline.dev",
+  "host": "answerline.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.answerline.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://answerline.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:04.439Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:48:43.672Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/async/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

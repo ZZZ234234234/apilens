@@ -1,0 +1,20 @@
+{
+  "name": "Dogs",
+  "slug": "dogs",
+  "category": "animals",
+  "description": "Based on the Stanford Dogs Dataset",
+  "docsUrl": "https://dog.ceo/dog-api/",
+  "host": "dog.ceo",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

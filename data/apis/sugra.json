@@ -1,0 +1,20 @@
+{
+  "name": "Sugra",
+  "slug": "sugra",
+  "category": "finance",
+  "description": "One API for market data, economics, commodities, climate, and global news. LLM-ready JSON",
+  "docsUrl": "https://sugra.ai",
+  "host": "sugra.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

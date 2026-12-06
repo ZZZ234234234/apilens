@@ -1,0 +1,20 @@
+{
+  "name": "Hirak OCR",
+  "slug": "hirak-ocr",
+  "category": "text-analysis",
+  "description": "Image to text -text recognition- from image more than 100 language, accurate, unlimited requests",
+  "docsUrl": "https://ocr.hirak.site/",
+  "host": "ocr.hirak.site",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

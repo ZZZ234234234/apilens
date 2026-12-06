@@ -1,0 +1,20 @@
+{
+  "name": "Interpol Red Notices",
+  "slug": "interpol-red-notices",
+  "category": "government",
+  "description": "Access and search Interpol Red Notices",
+  "docsUrl": "https://interpol.api.bund.dev/",
+  "host": "interpol.api.bund.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

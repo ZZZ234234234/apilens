@@ -1,0 +1,31 @@
+{
+  "name": "ScriptMasterLabs MCP",
+  "slug": "scriptmasterlabs-mcp",
+  "category": "cryptocurrency",
+  "description": "Model Context Protocol server with web search, social search & LLM chat paid via x402",
+  "docsUrl": "https://mcp-x402.onrender.com",
+  "host": "mcp-x402.onrender.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://mcp-x402.onrender.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://mcp-x402.onrender.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:11.801Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:02:18.430Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/x402/ip-info",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

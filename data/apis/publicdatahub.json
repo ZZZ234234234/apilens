@@ -1,0 +1,20 @@
+{
+  "name": "PublicDataHub",
+  "slug": "publicdatahub",
+  "category": "open-data",
+  "description": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance",
+  "docsUrl": "https://publicdatahub.org/api",
+  "host": "publicdatahub.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

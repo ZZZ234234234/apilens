@@ -1,0 +1,20 @@
+{
+  "name": "PolyKal Fees",
+  "slug": "polykal-fees",
+  "category": "finance",
+  "description": "Kalshi & Polymarket trading fee rates and formulas as verified JSON",
+  "docsUrl": "https://polymarket-kalshi.com/fee-schedule/",
+  "host": "polymarket-kalshi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mailjet",
+  "slug": "mailjet",
+  "category": "business",
+  "description": "Marketing email can be sent and mail templates made in MJML or HTML can be sent using API",
+  "docsUrl": "https://www.mailjet.com/",
+  "host": "mailjet.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

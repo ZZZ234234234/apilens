@@ -1,0 +1,32 @@
+{
+  "name": "HousingFeed",
+  "slug": "housingfeed",
+  "category": "open-data",
+  "description": "US rental listings from property managers' own websites, verified weekly",
+  "docsUrl": "https://housingfeed.com/docs",
+  "host": "housingfeed.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://housingfeed.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://housingfeed.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:55.001Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:59:56.054Z",
+  "corsMeasuredPath": "/api/v1/sample",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/api/v1/sample",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsContentType": "application/json"
+}

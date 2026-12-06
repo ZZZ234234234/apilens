@@ -1,0 +1,27 @@
+{
+  "name": "Wordnik",
+  "slug": "wordnik",
+  "category": "dictionaries",
+  "description": "Dictionary Data",
+  "docsUrl": "https://developer.wordnik.com",
+  "host": "developer.wordnik.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.wordnik.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.wordnik.com/api-docs/swagger.json",
+  "baseUrlCheckedAt": "2026-12-06T12:17:24.621Z",
+  "corsProbePath": "/words.json/randomWord",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

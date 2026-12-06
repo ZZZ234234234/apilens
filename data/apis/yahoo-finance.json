@@ -1,0 +1,20 @@
+{
+  "name": "Yahoo Finance",
+  "slug": "yahoo-finance",
+  "category": "finance",
+  "description": "Real time low latency Yahoo Finance API for stock market, crypto currencies, and currency exchange",
+  "docsUrl": "https://www.yahoofinanceapi.com/",
+  "host": "yahoofinanceapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

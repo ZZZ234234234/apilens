@@ -1,0 +1,20 @@
+{
+  "name": "Météo-France",
+  "slug": "m-t-o-france",
+  "category": "weather",
+  "description": "French weather forecasts and alerts",
+  "docsUrl": "https://portail-api.meteofrance.fr/",
+  "host": "portail-api.meteofrance.fr",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

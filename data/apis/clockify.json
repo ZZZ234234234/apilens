@@ -1,0 +1,20 @@
+{
+  "name": "Clockify",
+  "slug": "clockify",
+  "category": "documents-and-productivity",
+  "description": "Clockify's REST-based API can be used to push/pull data to/from it & integrate it with other systems",
+  "docsUrl": "https://clockify.me/developers-api",
+  "host": "clockify.me",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

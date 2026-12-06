@@ -1,0 +1,20 @@
+{
+  "name": "Mozilla http scanner",
+  "slug": "mozilla-http-scanner",
+  "category": "security",
+  "description": "Mozilla observatory http scanner",
+  "docsUrl": "https://github.com/mozilla/http-observatory/blob/master/httpobs/docs/api.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

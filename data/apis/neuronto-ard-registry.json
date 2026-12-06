@@ -1,0 +1,31 @@
+{
+  "name": "Neuronto ARD Registry",
+  "slug": "neuronto-ard-registry",
+  "category": "open-source-projects",
+  "description": "Search index of MCP servers, agents and APIs, with the tools each server actually exposes",
+  "docsUrl": "https://neuronto.com/api-docs",
+  "host": "neuronto.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://neuronto.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://neuronto.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:53.230Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:59:41.777Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

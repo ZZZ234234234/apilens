@@ -1,0 +1,20 @@
+{
+  "name": "Recreation Information Database",
+  "slug": "recreation-information-database",
+  "category": "open-data",
+  "description": "Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US)",
+  "docsUrl": "https://ridb.recreation.gov/",
+  "host": "ridb.recreation.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Auregistre",
+  "slug": "auregistre",
+  "category": "open-data",
+  "description": "French company history from the official gazette (BODACC) since 2008, with insolvency counts",
+  "docsUrl": "https://auregistre.fr/api",
+  "host": "auregistre.fr",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://auregistre.fr",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://auregistre.fr/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:45:33.119Z",
+  "corsProbePath": "/changes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

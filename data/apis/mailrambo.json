@@ -1,0 +1,32 @@
+{
+  "name": "MailRambo",
+  "slug": "mailrambo",
+  "category": "email",
+  "description": "Verify email deliverability with a strict yes/no, disposable and catch-all detection",
+  "docsUrl": "https://www.mailrambo.com/developers",
+  "host": "mailrambo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.mailrambo.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.mailrambo.com/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:01:27.661Z",
+  "corsProbePath": "/v1/account",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:34:34.777Z",
+  "corsMeasuredPath": "/v1/account",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

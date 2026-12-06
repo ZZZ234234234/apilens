@@ -1,0 +1,20 @@
+{
+  "name": "GamerPower",
+  "slug": "gamerpower",
+  "category": "games-and-comics",
+  "description": "Game Giveaways Tracker",
+  "docsUrl": "https://www.gamerpower.com/api-read",
+  "host": "gamerpower.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

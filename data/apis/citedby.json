@@ -1,0 +1,24 @@
+{
+  "name": "CitedBy",
+  "slug": "citedby",
+  "category": "development",
+  "description": "Which AI crawlers can read a site: robots.txt and server answer for each",
+  "docsUrl": "https://citedby.eu/ai-access-api",
+  "host": "citedby.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://citedby.eu",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://citedby.eu/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:27.347Z"
+}

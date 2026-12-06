@@ -1,0 +1,20 @@
+{
+  "name": "Right to Disconnect",
+  "slug": "right-to-disconnect",
+  "category": "government",
+  "description": "Right-to-disconnect employment law by EU country: binding status, statute, and sanctions",
+  "docsUrl": "https://righttodisconnect.jdries.nl/api/",
+  "host": "righttodisconnect.jdries.nl",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

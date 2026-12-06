@@ -1,0 +1,20 @@
+{
+  "name": "Google Slides",
+  "slug": "google-slides",
+  "category": "development",
+  "description": "API to read, write, and format Google Slides presentations",
+  "docsUrl": "https://developers.google.com/slides/api/reference/rest",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

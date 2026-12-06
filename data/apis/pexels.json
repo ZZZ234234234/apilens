@@ -1,0 +1,20 @@
+{
+  "name": "Pexels",
+  "slug": "pexels",
+  "category": "photography",
+  "description": "Free Stock Photos and Videos",
+  "docsUrl": "https://www.pexels.com/api/",
+  "host": "pexels.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

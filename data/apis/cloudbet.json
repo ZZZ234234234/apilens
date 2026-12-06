@@ -1,0 +1,20 @@
+{
+  "name": "Cloudbet",
+  "slug": "cloudbet",
+  "category": "sports-and-fitness",
+  "description": "Official Cloudbet API provides real-time sports odds and betting API to place bets programmatically",
+  "docsUrl": "https://www.cloudbet.com/api/",
+  "host": "cloudbet.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

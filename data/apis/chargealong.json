@@ -1,0 +1,20 @@
+{
+  "name": "ChargeAlong",
+  "slug": "chargealong",
+  "category": "transportation",
+  "description": "EV charging sites in AU, NZ, US, UK and Canada, with nearby search and trip planning",
+  "docsUrl": "https://chargealong.io/docs/",
+  "host": "chargealong.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

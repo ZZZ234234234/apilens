@@ -1,0 +1,31 @@
+{
+  "name": "AppGoat",
+  "slug": "appgoat",
+  "category": "development",
+  "description": "App Store and Google Play apps, reviews, keywords, rankings, top charts and competitors",
+  "docsUrl": "https://docs.appgoat.ai",
+  "host": "docs.appgoat.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.appgoat.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://docs.appgoat.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:10.502Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:17.139Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/charts",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

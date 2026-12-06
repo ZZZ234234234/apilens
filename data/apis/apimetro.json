@@ -1,0 +1,20 @@
+{
+  "name": "Apimetro",
+  "slug": "apimetro",
+  "category": "transportation",
+  "description": "Geospatial data for Mexico City public transport system (Metro, Metrobús, Cablebús, RTP, etc.)",
+  "docsUrl": "https://apimetro.dev/swagger/index.html",
+  "host": "apimetro.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

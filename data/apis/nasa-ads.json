@@ -1,0 +1,20 @@
+{
+  "name": "NASA ADS",
+  "slug": "nasa-ads",
+  "category": "science-and-math",
+  "description": "NASA Astrophysics Data System",
+  "docsUrl": "https://ui.adsabs.harvard.edu/help/api/api-docs.html",
+  "host": "ui.adsabs.harvard.edu",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

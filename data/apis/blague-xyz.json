@@ -1,0 +1,20 @@
+{
+  "name": "Blague.xyz",
+  "slug": "blague-xyz",
+  "category": "development",
+  "description": "La plus grande API de Blagues FR/The biggest FR jokes API",
+  "docsUrl": "https://blague.xyz/",
+  "host": "blague.xyz",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

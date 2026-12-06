@@ -1,0 +1,20 @@
+{
+  "name": "Twitter",
+  "slug": "twitter",
+  "category": "social",
+  "description": "Read and write Twitter data",
+  "docsUrl": "https://developer.twitter.com/en/docs",
+  "host": "developer.twitter.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

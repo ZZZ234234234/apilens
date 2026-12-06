@@ -1,0 +1,20 @@
+{
+  "name": "Public Holidays",
+  "slug": "public-holidays",
+  "category": "calendar",
+  "description": "Data on national, regional, and religious holidays via API",
+  "docsUrl": "https://www.abstractapi.com/holidays-api",
+  "host": "abstractapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

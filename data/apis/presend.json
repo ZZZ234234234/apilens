@@ -1,0 +1,31 @@
+{
+  "name": "Presend",
+  "slug": "presend",
+  "category": "security",
+  "description": "Security and developer utility API -- malware, vulnerability, and domain checks, no signup",
+  "docsUrl": "https://presend.pages.dev/api",
+  "host": "presend.pages.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://presend.pages.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://presend.pages.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:07:28.502Z",
+  "corsProbePath": "/uuid",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:39:09.021Z",
+  "corsMeasuredPath": "/uuid",
+  "corsScope": "documented_endpoint"
+}

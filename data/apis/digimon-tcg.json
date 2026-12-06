@@ -1,0 +1,20 @@
+{
+  "name": "Digimon TCG",
+  "slug": "digimon-tcg",
+  "category": "games-and-comics",
+  "description": "Search for Digimon cards in digimoncard.io",
+  "docsUrl": "https://documenter.getpostman.com/view/14059948/TzecB4fH",
+  "host": "documenter.getpostman.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

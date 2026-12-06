@@ -1,0 +1,20 @@
+{
+  "name": "FuelEconomy",
+  "slug": "fueleconomy",
+  "category": "vehicle",
+  "description": "US EPA fuel economy data by year, make and model",
+  "docsUrl": "https://www.fueleconomy.gov/feg/ws/index.shtml",
+  "host": "fueleconomy.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

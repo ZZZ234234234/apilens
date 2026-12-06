@@ -1,0 +1,32 @@
+{
+  "name": "Fax for Agents",
+  "slug": "fax-for-agents",
+  "category": "phone",
+  "description": "Fax API, hosted MCP server and SDKs so AI agents send and receive faxes, free sandbox",
+  "docsUrl": "https://faxforagents.com/docs/",
+  "host": "faxforagents.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.faxforagents.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://faxforagents.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:58.822Z",
+  "corsProbePath": "/v1/service-status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:48:03.700Z",
+  "corsMeasuredPath": "/v1/service-status",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

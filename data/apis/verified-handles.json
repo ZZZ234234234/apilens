@@ -1,0 +1,32 @@
+{
+  "name": "Verified Handles",
+  "slug": "verified-handles",
+  "category": "open-data",
+  "description": "Official social media handles and identifiers of 155,000+ notable people and organisations",
+  "docsUrl": "https://verifiedhandles.org/developers",
+  "host": "verifiedhandles.org",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://verifiedhandles.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://verifiedhandles.org/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:16:01.086Z",
+  "corsProbePath": "/get_data",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:44:19.516Z",
+  "corsMeasuredPath": "/get_data",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

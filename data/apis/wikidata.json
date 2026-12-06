@@ -1,0 +1,20 @@
+{
+  "name": "Wikidata",
+  "slug": "wikidata",
+  "category": "open-data",
+  "description": "Collaboratively edited knowledge base operated by the Wikimedia Foundation",
+  "docsUrl": "https://www.wikidata.org/w/api.php?action=help",
+  "host": "wikidata.org",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

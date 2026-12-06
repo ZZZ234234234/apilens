@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Belgium",
+  "slug": "transport-for-belgium",
+  "category": "transportation",
+  "description": "The iRail API is a third-party API for Belgian public transport by train",
+  "docsUrl": "https://docs.irail.be/",
+  "host": "docs.irail.be",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

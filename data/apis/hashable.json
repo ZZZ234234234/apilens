@@ -1,0 +1,20 @@
+{
+  "name": "Hashable",
+  "slug": "hashable",
+  "category": "security",
+  "description": "A REST API to access high level cryptographic functions and methods",
+  "docsUrl": "https://hashable.space/pages/api/",
+  "host": "hashable.space",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

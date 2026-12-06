@@ -1,0 +1,22 @@
+{
+  "name": "ContextFetch",
+  "slug": "contextfetch",
+  "category": "machine-learning",
+  "description": "Web search for AI agents, each result as Markdown pruned to the passages relevant to the query",
+  "docsUrl": "https://contextfetch.dev/docs",
+  "host": "contextfetch.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T05:34:45.482Z"
+}

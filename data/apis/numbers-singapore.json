@@ -1,0 +1,27 @@
+{
+  "name": "Numbers, Singapore",
+  "slug": "numbers-singapore",
+  "category": "finance",
+  "description": "Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date",
+  "docsUrl": "https://numbers.sg/developers/",
+  "host": "numbers.sg",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://numbers.sg",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://numbers.sg/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:03:56.329Z",
+  "corsProbePath": "/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

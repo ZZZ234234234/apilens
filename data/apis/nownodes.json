@@ -1,0 +1,20 @@
+{
+  "name": "Nownodes",
+  "slug": "nownodes",
+  "category": "blockchain",
+  "description": "Blockchain-as-a-service solution that provides high-quality connection via API",
+  "docsUrl": "https://nownodes.io/",
+  "host": "nownodes.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Universalis",
+  "slug": "universalis",
+  "category": "games-and-comics",
+  "description": "Final Fantasy XIV market board data",
+  "docsUrl": "https://universalis.app/docs/index.html",
+  "host": "universalis.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

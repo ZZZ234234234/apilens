@@ -1,0 +1,20 @@
+{
+  "name": "Airtel IP",
+  "slug": "airtel-ip",
+  "category": "geocoding",
+  "description": "IP Geolocation API. Collecting data from multiple sources",
+  "docsUrl": "https://sys.airtel.lv/ip2country/1.1.1.1/?full=true",
+  "host": "sys.airtel.lv",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

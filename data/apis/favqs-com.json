@@ -1,0 +1,20 @@
+{
+  "name": "FavQs.com",
+  "slug": "favqs-com",
+  "category": "personality",
+  "description": "FavQs allows you to collect, discover and share your favorite quotes",
+  "docsUrl": "https://favqs.com/api",
+  "host": "favqs.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "JobDataLake",
+  "slug": "jobdatalake",
+  "category": "jobs",
+  "description": "1M+ enriched job listings from 20,000+ companies with salary, skills, seniority",
+  "docsUrl": "https://www.jobdatalake.com/docs",
+  "host": "jobdatalake.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

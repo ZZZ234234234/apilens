@@ -1,0 +1,20 @@
+{
+  "name": "Codex",
+  "slug": "codex",
+  "category": "development",
+  "description": "Online Compiler for Various Languages",
+  "docsUrl": "https://github.com/Jaagrav/CodeX",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

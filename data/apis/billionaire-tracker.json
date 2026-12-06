@@ -1,0 +1,27 @@
+{
+  "name": "Billionaire Tracker",
+  "slug": "billionaire-tracker",
+  "category": "finance",
+  "description": "Live net worth, rank and daily change for 3,400+ billionaires, free tier for the top 25",
+  "docsUrl": "https://billionairetracker.us/developers",
+  "host": "billionairetracker.us",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://billionairetracker.us",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://billionairetracker.us/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:46:08.794Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

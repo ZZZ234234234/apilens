@@ -1,0 +1,20 @@
+{
+  "name": "GeoScore",
+  "slug": "geoscore",
+  "category": "text-analysis",
+  "description": "Score content for AI search citation readiness with a 0-100 GEO score and 8 structural metrics",
+  "docsUrl": "https://geoscoreapi.com",
+  "host": "geoscoreapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

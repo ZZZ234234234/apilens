@@ -1,0 +1,20 @@
+{
+  "name": "Bittrex",
+  "slug": "bittrex",
+  "category": "cryptocurrency",
+  "description": "Next Generation Crypto Trading Platform",
+  "docsUrl": "https://bittrex.github.io/api/v3",
+  "host": "bittrex.github.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

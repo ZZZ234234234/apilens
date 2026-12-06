@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Ireland",
+  "slug": "open-government-ireland",
+  "category": "government",
+  "description": "Ireland Government Open Data",
+  "docsUrl": "https://data.gov.ie/pages/developers",
+  "host": "data.gov.ie",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

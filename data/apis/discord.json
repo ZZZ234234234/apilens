@@ -1,0 +1,20 @@
+{
+  "name": "Discord",
+  "slug": "discord",
+  "category": "social",
+  "description": "Make bots for Discord, integrate Discord onto an external platform",
+  "docsUrl": "https://discord.com/developers/docs/intro",
+  "host": "discord.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

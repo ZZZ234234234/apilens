@@ -1,0 +1,20 @@
+{
+  "name": "Blynk-Cloud",
+  "slug": "blynk-cloud",
+  "category": "development",
+  "description": "Control IoT Devices from Blynk IoT Cloud",
+  "docsUrl": "https://blynkapi.docs.apiary.io/#",
+  "host": "blynkapi.docs.apiary.io",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

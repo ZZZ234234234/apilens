@@ -1,0 +1,31 @@
+{
+  "name": "ToolForte",
+  "slug": "toolforte",
+  "category": "development",
+  "description": "Deterministic utilities: IBAN/VAT validation, cron parsing, regex, diffs, Dutch holidays, test data",
+  "docsUrl": "https://toolforte.com/developers",
+  "host": "toolforte.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://toolforte.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://toolforte.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:53.738Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:02:27.664Z",
+  "corsMeasuredPath": "/api/v1/memory",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/api/v1/memory",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

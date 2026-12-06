@@ -1,0 +1,31 @@
+{
+  "name": "Razorpay IFSC",
+  "slug": "razorpay-ifsc",
+  "category": "finance",
+  "description": "Indian Financial Systems Code (Bank Branch Codes)",
+  "docsUrl": "https://razorpay.com/docs/",
+  "host": "razorpay.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.razorpay.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://razorpay.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:33.623Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:01:30.766Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/orders",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

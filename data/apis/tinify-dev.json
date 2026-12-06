@@ -1,0 +1,20 @@
+{
+  "name": "Tinify.dev",
+  "slug": "tinify-dev",
+  "category": "photography",
+  "description": "Image compression, resize and crop API with usage metadata",
+  "docsUrl": "https://tinify.dev/developers",
+  "host": "tinify.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

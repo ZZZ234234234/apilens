@@ -1,0 +1,20 @@
+{
+  "name": "Tredict",
+  "slug": "tredict",
+  "category": "sports-and-fitness",
+  "description": "Get and set activities, health data and more",
+  "docsUrl": "https://www.tredict.com/blog/oauth_docs/",
+  "host": "tredict.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

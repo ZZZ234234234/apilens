@@ -1,0 +1,31 @@
+{
+  "name": "VettedHome",
+  "slug": "vettedhome",
+  "category": "open-data",
+  "description": "UK guides to property problems and home energy decisions, each with its primary sources",
+  "docsUrl": "https://vettedhome.co.uk/api/",
+  "host": "vettedhome.co.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://vettedhome.co.uk",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://vettedhome.co.uk/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:09.006Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:54.269Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/topics",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

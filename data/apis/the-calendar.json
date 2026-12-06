@@ -1,0 +1,20 @@
+{
+  "name": "The Calendar",
+  "slug": "the-calendar",
+  "category": "calendar",
+  "description": "Public holidays for US states and 30 countries plus sports and finance calendars as static JSON",
+  "docsUrl": "https://the-calendar.net/api/",
+  "host": "the-calendar.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

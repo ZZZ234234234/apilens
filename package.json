@@ -1,0 +1,46 @@
+{
+  "name": "apilens",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open-source API directory with live docs availability monitoring. Self-hostable, dataset included, MIT licensed.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate.mjs",
+    "coverage": "node scripts/coverage.mjs",
+    "data:import": "node scripts/import-public-apis.mjs",
+    "data:curate": "node scripts/curate.mjs",
+    "data:baseurl": "node scripts/derive-baseurl.mjs",
+    "data:openapi": "node scripts/discover-baseurl.mjs",
+    "data:audit": "node scripts/audit-baseurl.mjs",
+    "data:refine": "node scripts/refine-baseurl.mjs",
+    "data:endpoints": "node scripts/discover-endpoint.mjs",
+    "data:export": "node scripts/export-dataset.mjs",
+    "probe": "node scripts/probe.mjs",
+    "probe:cors": "node scripts/probe-cors.mjs",
+    "probe:dry": "node scripts/probe.mjs --dry-run --limit 20",
+    "reachability": "node scripts/reachability.mjs",
+    "reachability:all": "node scripts/reachability.mjs --all"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "HackerOne",
+  "slug": "hackerone",
+  "category": "security",
+  "description": "The industry’s first hacker API that helps increase productivity towards creative bug bounty hunting",
+  "docsUrl": "https://api.hackerone.com/",
+  "host": "api.hackerone.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.hackerone.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:58.995Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

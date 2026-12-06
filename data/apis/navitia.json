@@ -1,0 +1,20 @@
+{
+  "name": "Navitia",
+  "slug": "navitia",
+  "category": "transportation",
+  "description": "The open API for building cool stuff with transport data",
+  "docsUrl": "https://doc.navitia.io/",
+  "host": "doc.navitia.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

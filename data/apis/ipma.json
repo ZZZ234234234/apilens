@@ -1,0 +1,26 @@
+{
+  "name": "IPMA",
+  "slug": "ipma",
+  "category": "weather",
+  "description": "Portuguese weather and climate data",
+  "docsUrl": "https://api.ipma.pt/open-data/",
+  "host": "api.ipma.pt",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ipma.pt",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:13.968Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

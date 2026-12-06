@@ -1,0 +1,20 @@
+{
+  "name": "VoxOdds",
+  "slug": "voxodds",
+  "category": "finance",
+  "description": "Polymarket and Kalshi odds, all-in executable quotes, EV checks and audited forecast scores",
+  "docsUrl": "https://voxodds.com/api",
+  "host": "voxodds.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

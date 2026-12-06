@@ -1,0 +1,20 @@
+{
+  "name": "Queimadas INPE",
+  "slug": "queimadas-inpe",
+  "category": "geocoding",
+  "description": "Access to heat focus data (probable wildfire)",
+  "docsUrl": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
+  "host": "terrabrasilis.dpi.inpe.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

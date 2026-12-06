@@ -1,0 +1,20 @@
+{
+  "name": "RandomFox",
+  "slug": "randomfox",
+  "category": "animals",
+  "description": "Random pictures of foxes",
+  "docsUrl": "https://randomfox.ca/floof/",
+  "host": "randomfox.ca",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

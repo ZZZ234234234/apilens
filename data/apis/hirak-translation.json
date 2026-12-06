@@ -1,0 +1,20 @@
+{
+  "name": "Hirak Translation",
+  "slug": "hirak-translation",
+  "category": "text-analysis",
+  "description": "Translate between 21 of most used languages, accurate, unlimited requests",
+  "docsUrl": "https://translate.hirak.site/",
+  "host": "translate.hirak.site",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

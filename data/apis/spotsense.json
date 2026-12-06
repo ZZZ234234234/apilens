@@ -1,0 +1,20 @@
+{
+  "name": "SpotSense",
+  "slug": "spotsense",
+  "category": "geocoding",
+  "description": "Add location based interactions to your mobile app",
+  "docsUrl": "https://spotsense.io/",
+  "host": "spotsense.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

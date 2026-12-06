@@ -1,0 +1,31 @@
+{
+  "name": "US Mortgage Calculator",
+  "slug": "us-mortgage-calculator",
+  "category": "finance",
+  "description": "Mortgage payment, amortization, affordability and 50-state property tax data",
+  "docsUrl": "https://www.usmortgagecalc.com/developers/api",
+  "host": "usmortgagecalc.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.usmortgagecalc.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.usmortgagecalc.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:57.356Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:02:43.645Z",
+  "corsMeasuredPath": "/api/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

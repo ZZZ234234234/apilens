@@ -1,0 +1,20 @@
+{
+  "name": "SwiftNodes",
+  "slug": "swiftnodes",
+  "category": "blockchain",
+  "description": "Multi-chain blockchain RPC nodes (Ethereum, Solana and 75+ networks)",
+  "docsUrl": "https://swiftnodes.io",
+  "host": "swiftnodes.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

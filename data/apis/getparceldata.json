@@ -1,0 +1,20 @@
+{
+  "name": "GetParcelData",
+  "slug": "getparceldata",
+  "category": "geocoding",
+  "description": "US parcel boundaries, owners and assessor values by APN, point or polygon",
+  "docsUrl": "https://getparceldata.com/api",
+  "host": "getparceldata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

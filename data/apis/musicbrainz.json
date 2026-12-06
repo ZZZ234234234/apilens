@@ -1,0 +1,21 @@
+{
+  "name": "MusicBrainz",
+  "slug": "musicbrainz",
+  "category": "music",
+  "description": "Open music encyclopedia: artists, releases, recordings and relationships.",
+  "docsUrl": "https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2",
+  "host": "musicbrainz.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "CoinCap",
+  "slug": "coincap",
+  "category": "cryptocurrency",
+  "description": "Real time Cryptocurrency prices through a RESTful API",
+  "docsUrl": "https://docs.coincap.io/",
+  "host": "docs.coincap.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

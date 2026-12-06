@@ -1,0 +1,20 @@
+{
+  "name": "apilayer languagelayer",
+  "slug": "apilayer-languagelayer",
+  "category": "text-analysis",
+  "description": "Language Detection JSON API supporting 173 languages",
+  "docsUrl": "https://languagelayer.com/",
+  "host": "languagelayer.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

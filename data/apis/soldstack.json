@@ -1,0 +1,24 @@
+{
+  "name": "SoldStack",
+  "slug": "soldstack",
+  "category": "shopping",
+  "description": "Sold resale listings from Poshmark with median price, days to sell and net payout after fees",
+  "docsUrl": "https://soldstack.fly.dev/docs",
+  "host": "soldstack.fly.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://soldstack.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://soldstack.fly.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:43.004Z"
+}

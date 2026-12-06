@@ -1,0 +1,20 @@
+{
+  "name": "Shrtlnk",
+  "slug": "shrtlnk",
+  "category": "url-shorteners",
+  "description": "Simple and efficient short link creation",
+  "docsUrl": "https://shrtlnk.dev/",
+  "host": "shrtlnk.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

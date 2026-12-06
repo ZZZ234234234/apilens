@@ -1,0 +1,20 @@
+{
+  "name": "Covid-19 JHU CSSE",
+  "slug": "covid-19-jhu-csse",
+  "category": "health",
+  "description": "Open-source API for exploring Covid19 cases based on JHU CSSE",
+  "docsUrl": "https://nuttaphat.com/covid19-api/",
+  "host": "nuttaphat.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

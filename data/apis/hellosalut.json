@@ -1,0 +1,20 @@
+{
+  "name": "HelloSalut",
+  "slug": "hellosalut",
+  "category": "geocoding",
+  "description": "Get hello translation following user language",
+  "docsUrl": "https://fourtonfish.com/project/hellosalut-api/",
+  "host": "fourtonfish.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

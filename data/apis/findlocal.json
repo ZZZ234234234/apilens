@@ -1,0 +1,27 @@
+{
+  "name": "FindLocal",
+  "slug": "findlocal",
+  "category": "events",
+  "description": "Hyper-local US events: concerts, trivia, open mics, readings, storytimes",
+  "docsUrl": "https://findlocal.community/docs",
+  "host": "findlocal.community",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://findlocal.community",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://findlocal.community/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:14.424Z",
+  "corsProbePath": "/events",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "pdfrender",
+  "slug": "pdfrender",
+  "category": "documents-and-productivity",
+  "description": "HTML and CSS to PDF with page headers, footers and page numbers, no headless browser",
+  "docsUrl": "https://pdfrender.dev/docs",
+  "host": "pdfrender.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

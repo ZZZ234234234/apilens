@@ -1,0 +1,20 @@
+{
+  "name": "QWeather",
+  "slug": "qweather",
+  "category": "weather",
+  "description": "Location-based weather data",
+  "docsUrl": "https://dev.qweather.com/en/",
+  "host": "dev.qweather.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

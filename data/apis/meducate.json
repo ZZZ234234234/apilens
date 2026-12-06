@@ -1,0 +1,31 @@
+{
+  "name": "Meducate",
+  "slug": "meducate",
+  "category": "health",
+  "description": "Structured MedlinePlus health topics with ICD-11 codes",
+  "docsUrl": "https://meducateapi.com/docs",
+  "host": "meducateapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.meducateapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://meducateapi.com/api-docs/swagger.json",
+  "baseUrlCheckedAt": "2026-12-06T12:01:50.287Z",
+  "corsProbePath": "/api/v1/topics",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:34:54.038Z",
+  "corsMeasuredPath": "/api/v1/topics",
+  "corsScope": "documented_endpoint"
+}

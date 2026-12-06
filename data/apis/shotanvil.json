@@ -1,0 +1,20 @@
+{
+  "name": "Shotanvil",
+  "slug": "shotanvil",
+  "category": "development",
+  "description": "Screenshot, PDF and HTML rendering API with a free tier, API key or x402 auth",
+  "docsUrl": "https://shotanvil.com",
+  "host": "shotanvil.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

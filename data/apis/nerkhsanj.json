@@ -1,0 +1,20 @@
+{
+  "name": "Nerkhsanj",
+  "slug": "nerkhsanj",
+  "category": "currency-exchange",
+  "description": "Iran free-market USD, EUR, CNY, gold and coin rates in toman, live and daily archive since 2010",
+  "docsUrl": "https://nerkh.jahankhahan.shop/developers/en",
+  "host": "nerkh.jahankhahan.shop",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

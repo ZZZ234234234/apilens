@@ -1,0 +1,20 @@
+{
+  "name": "PunkAPI",
+  "slug": "punkapi",
+  "category": "food-and-drink",
+  "description": "Brewdog Beer Recipes",
+  "docsUrl": "https://punkapi.com/",
+  "host": "punkapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

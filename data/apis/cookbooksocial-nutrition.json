@@ -1,0 +1,20 @@
+{
+  "name": "CookbookSocial Nutrition",
+  "slug": "cookbooksocial-nutrition",
+  "category": "food-and-drink",
+  "description": "Nutrition data for 4,631 ingredients with food names in 19 languages",
+  "docsUrl": "https://cookbooksocial.app/api",
+  "host": "cookbooksocial.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

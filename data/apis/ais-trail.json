@@ -1,0 +1,31 @@
+{
+  "name": "AIS Trail",
+  "slug": "ais-trail",
+  "category": "transportation",
+  "description": "Live and historical AIS ship positions, vessel search, port calls and events worldwide",
+  "docsUrl": "https://aistrail.com/docs/",
+  "host": "aistrail.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.aistrail.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://aistrail.com/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:44:57.037Z",
+  "corsProbePath": "/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:25:00.991Z",
+  "corsMeasuredPath": "/v1/status",
+  "corsScope": "documented_endpoint"
+}

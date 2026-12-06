@@ -1,0 +1,43 @@
+{
+  "name": "HackerNews",
+  "slug": "hackernews",
+  "category": "social",
+  "description": "Social news for CS and entrepreneurship",
+  "docsUrl": "https://github.com/HackerNews/API",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "free",
+    "freeTier": true,
+    "notes": "Public Firebase endpoint, no key."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://hacker-news.firebaseio.com/v0",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/topstories.json",
+      "summary": "IDs of the current top stories"
+    },
+    {
+      "method": "GET",
+      "path": "/item/{id}.json",
+      "summary": "A single story or comment"
+    }
+  ],
+  "tags": [
+    "news",
+    "community",
+    "firebase"
+  ],
+  "verifiedAt": "2026-12-02",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:34:07.272Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

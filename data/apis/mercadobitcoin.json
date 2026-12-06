@@ -1,0 +1,20 @@
+{
+  "name": "MercadoBitcoin",
+  "slug": "mercadobitcoin",
+  "category": "cryptocurrency",
+  "description": "Brazilian Cryptocurrency Information",
+  "docsUrl": "https://www.mercadobitcoin.com.br/api-doc/",
+  "host": "mercadobitcoin.com.br",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

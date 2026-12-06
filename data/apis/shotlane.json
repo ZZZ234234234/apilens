@@ -1,0 +1,32 @@
+{
+  "name": "Shotlane",
+  "slug": "shotlane",
+  "category": "development",
+  "description": "Screenshots, PDFs and Markdown of any web page in Chrome, with a free tier",
+  "docsUrl": "https://shotlane.dev/docs",
+  "host": "shotlane.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://shotlane.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://shotlane.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:25.650Z",
+  "corsProbePath": "/v1/screenshot",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:07.861Z",
+  "corsMeasuredPath": "/v1/screenshot",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

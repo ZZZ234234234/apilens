@@ -1,0 +1,20 @@
+{
+  "name": "Auto Body Shop Directory",
+  "slug": "auto-body-shop-directory",
+  "category": "vehicle",
+  "description": "Find auto body shops by ZIP code, city, location, or profile",
+  "docsUrl": "https://autobodyshopnear.com/developers/body-shop-api",
+  "host": "autobodyshopnear.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "EPA",
+  "slug": "epa",
+  "category": "government",
+  "description": "Web services and data sets from the US Environmental Protection Agency",
+  "docsUrl": "https://www.epa.gov/developers/data-data-products#apis",
+  "host": "epa.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

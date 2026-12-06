@@ -1,0 +1,31 @@
+{
+  "name": "Galaxy Movies",
+  "slug": "galaxy-movies",
+  "category": "video",
+  "description": "Daily arrivals and departures per US streaming service",
+  "docsUrl": "https://galaxymovies.app/api/streaming-changes?provider=netflix",
+  "host": "galaxymovies.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://galaxymovies.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://galaxymovies.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:41.447Z",
+  "corsProbePath": "/api/ext/where",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:48:38.098Z",
+  "corsMeasuredPath": "/api/ext/where",
+  "corsScope": "documented_endpoint"
+}

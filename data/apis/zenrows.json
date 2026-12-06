@@ -1,0 +1,27 @@
+{
+  "name": "ZenRows",
+  "slug": "zenrows",
+  "category": "development",
+  "description": "Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies",
+  "docsUrl": "https://www.zenrows.com/",
+  "host": "zenrows.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.zenrows.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.zenrows.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:46:02.489Z",
+  "corsProbePath": "/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

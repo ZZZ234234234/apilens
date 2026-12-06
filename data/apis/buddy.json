@@ -1,0 +1,20 @@
+{
+  "name": "Buddy",
+  "slug": "buddy",
+  "category": "continuous-integration",
+  "description": "The fastest continuous integration and continuous delivery platform",
+  "docsUrl": "https://buddy.works/docs/api/getting-started/overview",
+  "host": "buddy.works",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

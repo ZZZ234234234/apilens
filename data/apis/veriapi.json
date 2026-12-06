@@ -1,0 +1,31 @@
+{
+  "name": "VeriApi",
+  "slug": "veriapi",
+  "category": "currency-exchange",
+  "description": "Turkish exchange rates, gold prices, prayer times, earthquakes and holidays",
+  "docsUrl": "https://veriapi.pro/dokumantasyon",
+  "host": "veriapi.pro",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.veriapi.pro",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://veriapi.pro/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:09.300Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:43.095Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/piyasa/metaller",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

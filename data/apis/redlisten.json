@@ -1,0 +1,31 @@
+{
+  "name": "Redlisten",
+  "slug": "redlisten",
+  "category": "social",
+  "description": "Public Reddit posts and comments: search, live feeds, keyword alerts and trends",
+  "docsUrl": "https://redlisten.com",
+  "host": "redlisten.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.redlisten.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://redlisten.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:37.678Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:23.979Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

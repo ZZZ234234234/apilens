@@ -1,0 +1,20 @@
+{
+  "name": "GenMagic",
+  "slug": "genmagic",
+  "category": "video",
+  "description": "One key for 90+ image and video models (Veo, Kling, Seedance, FLUX) plus speech, OpenAI-compatible",
+  "docsUrl": "https://genmagic.co/developers",
+  "host": "genmagic.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

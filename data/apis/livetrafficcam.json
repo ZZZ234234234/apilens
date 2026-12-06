@@ -1,0 +1,20 @@
+{
+  "name": "LiveTrafficCam",
+  "slug": "livetrafficcam",
+  "category": "transportation",
+  "description": "Live US state DOT traffic cameras with verified live status and measured uptime",
+  "docsUrl": "https://bzsasson.github.io/traffic-camera-sources/api.html",
+  "host": "bzsasson.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

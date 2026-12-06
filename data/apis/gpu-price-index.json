@@ -1,0 +1,20 @@
+{
+  "name": "GPU Price Index",
+  "slug": "gpu-price-index",
+  "category": "open-data",
+  "description": "On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)",
+  "docsUrl": "https://bestneoclouds.com/gpu-price-index/",
+  "host": "bestneoclouds.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

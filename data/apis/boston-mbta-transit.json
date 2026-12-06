@@ -1,0 +1,20 @@
+{
+  "name": "Boston MBTA Transit",
+  "slug": "boston-mbta-transit",
+  "category": "transportation",
+  "description": "Stations and predicted arrivals for MBTA",
+  "docsUrl": "https://www.mbta.com/developers/v3-api",
+  "host": "mbta.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

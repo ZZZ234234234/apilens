@@ -1,0 +1,20 @@
+{
+  "name": "AU Odds",
+  "slug": "au-odds",
+  "category": "sports-and-fitness",
+  "description": "Timestamped odds from 11 Australian bookmakers, with line history and devigged consensus",
+  "docsUrl": "https://lucasfox.dev/odds/docs/",
+  "host": "lucasfox.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

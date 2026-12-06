@@ -1,0 +1,20 @@
+{
+  "name": "Google Earth Engine",
+  "slug": "google-earth-engine",
+  "category": "geocoding",
+  "description": "A cloud-based platform for planetary-scale environmental data analysis",
+  "docsUrl": "https://developers.google.com/earth-engine/",
+  "host": "developers.google.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

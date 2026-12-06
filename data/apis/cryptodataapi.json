@@ -1,0 +1,32 @@
+{
+  "name": "CryptoDataAPI",
+  "slug": "cryptodataapi",
+  "category": "cryptocurrency",
+  "description": "Prices, derivatives, funding, liquidations, Hyperliquid, ETF flows, volatility index and regimes",
+  "docsUrl": "https://cryptodataapi.com/api/docs",
+  "host": "cryptodataapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cryptodataapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cryptodataapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:27.587Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:46:37.885Z",
+  "corsMeasuredPath": "/api/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

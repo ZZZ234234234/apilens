@@ -1,0 +1,20 @@
+{
+  "name": "WhensTheRace",
+  "slug": "whenstherace",
+  "category": "sports-and-fitness",
+  "description": "F1 season schedule with UTC session start times as JSON, RSS and iCal",
+  "docsUrl": "https://whenstherace.com/f1-schedule-json/",
+  "host": "whenstherace.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

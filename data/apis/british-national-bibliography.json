@@ -1,0 +1,20 @@
+{
+  "name": "British National Bibliography",
+  "slug": "british-national-bibliography",
+  "category": "books",
+  "description": "Bibliographic records for books published in the UK and Ireland.",
+  "docsUrl": "http://bnb.data.bl.uk/",
+  "host": "bnb.data.bl.uk",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

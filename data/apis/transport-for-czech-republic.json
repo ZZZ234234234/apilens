@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Czech Republic",
+  "slug": "transport-for-czech-republic",
+  "category": "transportation",
+  "description": "Czech transport API",
+  "docsUrl": "https://www.chaps.cz/eng/products/idos-internet",
+  "host": "chaps.cz",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

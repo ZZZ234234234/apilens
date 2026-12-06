@@ -1,0 +1,20 @@
+{
+  "name": "QR Code by LifeStep",
+  "slug": "qr-code-by-lifestep",
+  "category": "development",
+  "description": "Generate QR codes as PNG or SVG with size, border and color options",
+  "docsUrl": "https://qr.lifestep.io",
+  "host": "qr.lifestep.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

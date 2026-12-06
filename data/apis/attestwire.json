@@ -1,0 +1,26 @@
+{
+  "name": "Attestwire",
+  "slug": "attestwire",
+  "category": "data-validation",
+  "description": "Validate EN 16931 e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol BIS",
+  "docsUrl": "https://api.attestwire.com/docs",
+  "host": "api.attestwire.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.attestwire.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:19.912Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Amadeus for Developers",
+  "slug": "amadeus-for-developers",
+  "category": "transportation",
+  "description": "Travel Search - Limited usage",
+  "docsUrl": "https://developers.amadeus.com/self-service",
+  "host": "developers.amadeus.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

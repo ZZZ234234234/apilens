@@ -1,0 +1,20 @@
+{
+  "name": "Geek-Jokes",
+  "slug": "geek-jokes",
+  "category": "games-and-comics",
+  "description": "Fetch a random geeky/programming related joke for use in all sorts of applications",
+  "docsUrl": "https://github.com/sameerkumar18/geek-joke-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

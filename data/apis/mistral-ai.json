@@ -1,0 +1,20 @@
+{
+  "name": "Mistral AI",
+  "slug": "mistral-ai",
+  "category": "machine-learning",
+  "description": "High-performance LLM API by Mistral AI including Mistral and Mixtral models, with a free tier",
+  "docsUrl": "https://docs.mistral.ai/api/",
+  "host": "docs.mistral.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

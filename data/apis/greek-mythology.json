@@ -1,0 +1,20 @@
+{
+  "name": "Greek Mythology",
+  "slug": "greek-mythology",
+  "category": "books",
+  "description": "Greek gods, monsters, heroes, places and Spartan customs, with ancient source citations",
+  "docsUrl": "https://acenes-of-sparta.pages.dev/api/",
+  "host": "acenes-of-sparta.pages.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

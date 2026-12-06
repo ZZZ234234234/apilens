@@ -1,0 +1,20 @@
+{
+  "name": "Daily Food Recalls",
+  "slug": "daily-food-recalls",
+  "category": "food-and-drink",
+  "description": "U.S. FDA and USDA food recalls, merged and normalized, updated daily",
+  "docsUrl": "https://dailyfoodrecalls.com/api/",
+  "host": "dailyfoodrecalls.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

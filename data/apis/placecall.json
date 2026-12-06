@@ -1,0 +1,22 @@
+{
+  "name": "PlaceCall",
+  "slug": "placecall",
+  "category": "phone",
+  "description": "AI agent places phone calls to US businesses and returns the outcome, transcript and recording",
+  "docsUrl": "https://api.voygr.tech/docs",
+  "host": "api.voygr.tech",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.voygr.tech",
+  "baseUrlSource": "derived"
+}

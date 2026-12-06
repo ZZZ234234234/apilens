@@ -1,0 +1,20 @@
+{
+  "name": "RevAddress",
+  "slug": "revaddress",
+  "category": "data-validation",
+  "description": "US address standardization, congressional and state legislative districts, Census data; free tier",
+  "docsUrl": "https://revaddress.com/docs/",
+  "host": "revaddress.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

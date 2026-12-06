@@ -1,0 +1,24 @@
+{
+  "name": "Hebrew Calendar",
+  "slug": "hebrew-calendar",
+  "category": "calendar",
+  "description": "Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc",
+  "docsUrl": "https://www.hebcal.com/home/developer-apis",
+  "host": "hebcal.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.hebcal.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.hebcal.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:56:31.248Z"
+}

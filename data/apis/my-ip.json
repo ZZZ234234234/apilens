@@ -1,0 +1,20 @@
+{
+  "name": "MY IP",
+  "slug": "my-ip",
+  "category": "development",
+  "description": "Get IP address information",
+  "docsUrl": "https://www.myip.com/api-docs/",
+  "host": "myip.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

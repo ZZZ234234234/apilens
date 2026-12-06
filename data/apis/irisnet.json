@@ -1,0 +1,20 @@
+{
+  "name": "Irisnet",
+  "slug": "irisnet",
+  "category": "machine-learning",
+  "description": "Realtime content moderation API that blocks or blurs unwanted images in real-time",
+  "docsUrl": "https://irisnet.de/api/",
+  "host": "irisnet.de",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

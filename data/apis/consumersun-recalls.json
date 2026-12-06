@@ -1,0 +1,20 @@
+{
+  "name": "ConsumerSun Recalls",
+  "slug": "consumersun-recalls",
+  "category": "open-data",
+  "description": "US product, food, drug, device and vehicle recalls from CPSC, FDA and NHTSA",
+  "docsUrl": "https://consumersun.com/data/recalls.json",
+  "host": "consumersun.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

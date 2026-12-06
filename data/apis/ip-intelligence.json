@@ -1,0 +1,20 @@
+{
+  "name": "IP Intelligence",
+  "slug": "ip-intelligence",
+  "category": "security",
+  "description": "Country, ASN, datacenter, cloud and Tor detection with an explainable risk score for any IP",
+  "docsUrl": "https://dataandapis.com/apis/ip-intelligence",
+  "host": "dataandapis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

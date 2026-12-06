@@ -1,0 +1,20 @@
+{
+  "name": "AdapterSpot",
+  "slug": "adapterspot",
+  "category": "machine-learning",
+  "description": "Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON",
+  "docsUrl": "https://adapterspot.com/en/api/",
+  "host": "adapterspot.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

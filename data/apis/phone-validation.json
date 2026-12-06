@@ -1,0 +1,20 @@
+{
+  "name": "Phone Validation",
+  "slug": "phone-validation",
+  "category": "phone",
+  "description": "Validate phone numbers globally",
+  "docsUrl": "https://www.abstractapi.com/phone-validation-api",
+  "host": "abstractapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

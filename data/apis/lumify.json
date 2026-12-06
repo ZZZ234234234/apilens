@@ -1,0 +1,32 @@
+{
+  "name": "Lumify",
+  "slug": "lumify",
+  "category": "sports-and-fitness",
+  "description": "Real-time sports intelligence: scores, odds, betting splits & AI bet analysis across 8 sports",
+  "docsUrl": "https://lumify.ai/docs",
+  "host": "lumify.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://lumify.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://lumify.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:55.985Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:50:49.361Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

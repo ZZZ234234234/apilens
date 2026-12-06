@@ -1,0 +1,20 @@
+{
+  "name": "AI Dev Jobs",
+  "slug": "ai-dev-jobs",
+  "category": "jobs",
+  "description": "AI/ML engineering job aggregator with REST, RSS, and MCP endpoints",
+  "docsUrl": "https://aidevboard.com/openapi.yaml",
+  "host": "aidevboard.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

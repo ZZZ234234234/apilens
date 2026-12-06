@@ -1,0 +1,20 @@
+{
+  "name": "JSON2Video",
+  "slug": "json2video",
+  "category": "video",
+  "description": "Create and edit videos programmatically: watermarks,resizing,slideshows,voice-over,text animations",
+  "docsUrl": "https://json2video.com",
+  "host": "json2video.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

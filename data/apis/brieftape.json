@@ -1,0 +1,20 @@
+{
+  "name": "BriefTape",
+  "slug": "brieftape",
+  "category": "finance",
+  "description": "Real-time AI-summarized SEC filings, Fed, FDA and BLS data, ticker-tagged",
+  "docsUrl": "https://brieftape.com",
+  "host": "brieftape.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tomba email finder",
+  "slug": "tomba-email-finder",
+  "category": "business",
+  "description": "Email Finder for B2B sales and email marketing and email verifier",
+  "docsUrl": "https://tomba.io/api",
+  "host": "tomba.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

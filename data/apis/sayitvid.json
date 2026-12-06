@@ -1,0 +1,31 @@
+{
+  "name": "SayItVid",
+  "slug": "sayitvid",
+  "category": "dictionaries",
+  "description": "English video pronunciation search with timestamps, IPA phonetics and subtitle context",
+  "docsUrl": "https://sayitvid.com",
+  "host": "sayitvid.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://sayitvid.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://sayitvid.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:00.078Z",
+  "corsProbePath": "/api/v1/quota",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:54:55.791Z",
+  "corsMeasuredPath": "/api/v1/quota",
+  "corsScope": "documented_endpoint"
+}

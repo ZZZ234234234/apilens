@@ -1,0 +1,20 @@
+{
+  "name": "Bucketlist Dream of the Day",
+  "slug": "bucketlist-dream-of-the-day",
+  "category": "entertainment",
+  "description": "Daily travel and life-experience inspiration with canonical links and images",
+  "docsUrl": "https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag",
+  "host": "bucketlist.nl",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

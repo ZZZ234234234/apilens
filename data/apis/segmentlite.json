@@ -1,0 +1,20 @@
+{
+  "name": "SegmentLite",
+  "slug": "segmentlite",
+  "category": "development",
+  "description": "Lightweight event routing and webhook fan-out API alternative to Segment",
+  "docsUrl": "https://segmentlite-api-dfru.fly.dev",
+  "host": "segmentlite-api-dfru.fly.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "IndiaRestros",
+  "slug": "indiarestros",
+  "category": "food-and-drink",
+  "description": "Indian restaurants, menus with rupee prices, dish search and timings across 9,000+ cities",
+  "docsUrl": "https://indiarestros.com/api/docs",
+  "host": "indiarestros.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://indiarestros.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://indiarestros.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:19.587Z",
+  "corsProbePath": "/restaurants",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "StackRates",
+  "slug": "stackrates",
+  "category": "open-data",
+  "description": "VPS and cloud server prices from 46 providers, read daily from their own pricing pages and APIs",
+  "docsUrl": "https://stackrates.ai/ask/",
+  "host": "stackrates.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

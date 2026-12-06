@@ -1,0 +1,20 @@
+{
+  "name": "Duceus",
+  "slug": "duceus",
+  "category": "finance",
+  "description": "Insider (PDMR) trades and major shareholdings from EU, EEA and UK registers, in one schema",
+  "docsUrl": "https://duceusapi.com/docs",
+  "host": "duceusapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

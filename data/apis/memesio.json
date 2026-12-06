@@ -1,0 +1,20 @@
+{
+  "name": "Memesio",
+  "slug": "memesio",
+  "category": "entertainment",
+  "description": "Meme creation API with templates, editable captions and hosted share links",
+  "docsUrl": "https://memesio.com/developers/api",
+  "host": "memesio.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

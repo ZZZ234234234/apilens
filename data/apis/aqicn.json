@@ -1,0 +1,20 @@
+{
+  "name": "AQICN",
+  "slug": "aqicn",
+  "category": "weather",
+  "description": "Air Quality Index Data for over 1000 cities",
+  "docsUrl": "https://aqicn.org/api/",
+  "host": "aqicn.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

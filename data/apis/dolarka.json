@@ -1,0 +1,20 @@
+{
+  "name": "DolarKaç",
+  "slug": "dolarka",
+  "category": "currency-exchange",
+  "description": "Turkish lira exchange rates, gold and crypto prices from the Istanbul free market",
+  "docsUrl": "https://dolarkac.com/gelistirici-api",
+  "host": "dolarkac.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

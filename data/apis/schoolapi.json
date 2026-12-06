@@ -1,0 +1,20 @@
+{
+  "name": "SchoolAPI",
+  "slug": "schoolapi",
+  "category": "government",
+  "description": "Every US public, charter and private school and district, with search and enrollment history",
+  "docsUrl": "https://schoolapi.org/docs",
+  "host": "schoolapi.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

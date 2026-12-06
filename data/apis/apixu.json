@@ -1,0 +1,21 @@
+{
+  "name": "APIXU",
+  "slug": "apixu",
+  "category": "weather",
+  "description": "Current weather and three-day forecasts for cities worldwide.",
+  "docsUrl": "https://www.apixu.com/doc/request.aspx",
+  "host": "apixu.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

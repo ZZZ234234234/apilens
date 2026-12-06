@@ -1,0 +1,20 @@
+{
+  "name": "Audexum",
+  "slug": "audexum",
+  "category": "machine-learning",
+  "description": "Speech-to-text in 25 languages and text-to-speech with 43 voices in 32 languages",
+  "docsUrl": "https://audexum.com/docs",
+  "host": "audexum.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

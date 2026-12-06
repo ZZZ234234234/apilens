@@ -1,0 +1,20 @@
+{
+  "name": "Regulations.gov",
+  "slug": "regulations-gov",
+  "category": "government",
+  "description": "US federal rulemaking comments and dockets",
+  "docsUrl": "https://open.gsa.gov/api/regulationsgov/",
+  "host": "open.gsa.gov",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "VedIntel™ AstroAPI",
+  "slug": "vedintel-astroapi",
+  "category": "personality",
+  "description": "Vedic astrology computation — birth charts, dashas, panchang, AI narratives",
+  "docsUrl": "https://vedintelastroapi.com/docs",
+  "host": "vedintelastroapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "CDNJS",
+  "slug": "cdnjs",
+  "category": "development",
+  "description": "Library info on CDNJS",
+  "docsUrl": "https://api.cdnjs.com/libraries/jquery",
+  "host": "api.cdnjs.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.cdnjs.com",
+  "baseUrlSource": "derived"
+}

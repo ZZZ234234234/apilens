@@ -1,0 +1,20 @@
+{
+  "name": "VALR",
+  "slug": "valr",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrency Exchange based in South Africa",
+  "docsUrl": "https://docs.valr.com/",
+  "host": "docs.valr.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

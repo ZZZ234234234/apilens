@@ -1,0 +1,20 @@
+{
+  "name": "Tripadvisor",
+  "slug": "tripadvisor",
+  "category": "transportation",
+  "description": "Rating content for a hotel, restaurant, attraction or destination",
+  "docsUrl": "https://developer-tripadvisor.com/home/",
+  "host": "developer-tripadvisor.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

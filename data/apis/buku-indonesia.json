@@ -1,0 +1,20 @@
+{
+  "name": "Buku Indonesia",
+  "slug": "buku-indonesia",
+  "category": "books",
+  "description": "Open data for Indonesian books by ISBN, author, and category",
+  "docsUrl": "https://github.com/khrlanamm/buku-indonesia#api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

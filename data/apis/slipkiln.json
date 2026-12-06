@@ -1,0 +1,20 @@
+{
+  "name": "SlipKiln",
+  "slug": "slipkiln",
+  "category": "documents-and-productivity",
+  "description": "Render HTML or JSON templates (invoice, receipt, certificate) to PDF",
+  "docsUrl": "https://slipkiln.com/docs/",
+  "host": "slipkiln.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "FXNewsBias",
+  "slug": "fxnewsbias",
+  "category": "finance",
+  "description": "AI-scored news sentiment for the 8 major forex currencies, refreshed every 3 hours",
+  "docsUrl": "https://fxnewsbias.com/developers",
+  "host": "fxnewsbias.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://fxnewsbias.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://fxnewsbias.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:39.663Z",
+  "corsProbePath": "/api/v1/sentiment",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:48:32.798Z",
+  "corsMeasuredPath": "/api/v1/sentiment",
+  "corsScope": "documented_endpoint"
+}

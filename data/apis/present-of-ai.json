@@ -1,0 +1,27 @@
+{
+  "name": "Present of AI",
+  "slug": "present-of-ai",
+  "category": "jobs",
+  "description": "AI company profiles, open AI jobs and dated AI news, REST and MCP",
+  "docsUrl": "https://presentofai.com/developers",
+  "host": "presentofai.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://presentofai.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://presentofai.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:07:36.058Z",
+  "corsProbePath": "/companies",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

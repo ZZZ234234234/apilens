@@ -1,0 +1,24 @@
+{
+  "name": "oyyi",
+  "slug": "oyyi",
+  "category": "development",
+  "description": "API for Fake Data, image/video conversion, optimization, pdf optimization and thumbnail generation",
+  "docsUrl": "https://oyyi.xyz/docs/1.0",
+  "host": "oyyi.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.oyyi.xyz",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://oyyi.xyz/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:40:27.950Z"
+}

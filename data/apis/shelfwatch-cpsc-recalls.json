@@ -1,0 +1,20 @@
+{
+  "name": "ShelfWatch CPSC Recalls",
+  "slug": "shelfwatch-cpsc-recalls",
+  "category": "government",
+  "description": "US CPSC product recall notices, filterable by product category; no key required",
+  "docsUrl": "https://stxai.app/developers",
+  "host": "stxai.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

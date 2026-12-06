@@ -1,0 +1,31 @@
+{
+  "name": "Open Scholarships",
+  "slug": "open-scholarships",
+  "category": "open-data",
+  "description": "Free, openly-licensed directory of US scholarships and student aid from official sources",
+  "docsUrl": "https://scholarships.grudged.io",
+  "host": "scholarships.grudged.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://scholarships.grudged.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://scholarships.grudged.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:39:51.859Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:04.871Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/healthz",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

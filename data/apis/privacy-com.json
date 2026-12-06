@@ -1,0 +1,20 @@
+{
+  "name": "Privacy.com",
+  "slug": "privacy-com",
+  "category": "security",
+  "description": "Generate merchant-specific and one-time use credit card numbers that link back to your bank",
+  "docsUrl": "https://privacy.com/developer/docs",
+  "host": "privacy.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

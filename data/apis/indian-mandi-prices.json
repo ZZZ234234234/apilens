@@ -1,0 +1,20 @@
+{
+  "name": "Indian Mandi Prices",
+  "slug": "indian-mandi-prices",
+  "category": "government",
+  "description": "Free, keyless daily wholesale mandi prices for 5 Indian states, sourced from data.gov.in",
+  "docsUrl": "https://mandi-api.vercel.app/docs",
+  "host": "mandi-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

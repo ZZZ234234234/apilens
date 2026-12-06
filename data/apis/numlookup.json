@@ -1,0 +1,20 @@
+{
+  "name": "Numlookup",
+  "slug": "numlookup",
+  "category": "phone",
+  "description": "Phone number validation and carrier lookup API with global coverage",
+  "docsUrl": "https://numlookupapi.com",
+  "host": "numlookupapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "FraudCoins",
+  "slug": "fraudcoins",
+  "category": "cryptocurrency",
+  "description": "On-chain top-10 holder concentration and contract permissions for crypto tokens",
+  "docsUrl": "https://fraudcoins.com/data/",
+  "host": "fraudcoins.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

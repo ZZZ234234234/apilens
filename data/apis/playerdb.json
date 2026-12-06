@@ -1,0 +1,20 @@
+{
+  "name": "PlayerDB",
+  "slug": "playerdb",
+  "category": "games-and-comics",
+  "description": "Query Minecraft, Steam and XBox Accounts",
+  "docsUrl": "https://playerdb.co/",
+  "host": "playerdb.co",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Bidledger",
+  "slug": "bidledger",
+  "category": "government",
+  "description": "Every open public tender in the European Union, rebuilt daily from the official TED data",
+  "docsUrl": "https://jaydemks.github.io/bidledger/api.html",
+  "host": "jaydemks.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

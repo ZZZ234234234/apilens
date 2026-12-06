@@ -1,0 +1,32 @@
+{
+  "name": "Suumer",
+  "slug": "suumer",
+  "category": "events",
+  "description": "Local US events by town and date (trivia, live music, karaoke), each checked at its source",
+  "docsUrl": "https://suumer.com/api",
+  "host": "suumer.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://suumer.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://suumer.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:08.124Z",
+  "corsProbePath": "/api/v1/events",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:56:13.014Z",
+  "corsMeasuredPath": "/api/v1/events",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

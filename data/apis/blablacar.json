@@ -1,0 +1,20 @@
+{
+  "name": "BlaBlaCar",
+  "slug": "blablacar",
+  "category": "transportation",
+  "description": "Search car sharing trips",
+  "docsUrl": "https://dev.blablacar.com",
+  "host": "dev.blablacar.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

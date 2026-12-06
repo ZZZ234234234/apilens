@@ -1,0 +1,31 @@
+{
+  "name": "crates.io",
+  "slug": "crates-io",
+  "category": "development",
+  "description": "Rust crate versions, downloads and dependency metadata",
+  "docsUrl": "https://crates.io/data-access",
+  "host": "crates.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://crates.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://crates.io/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:49:41.540Z",
+  "corsProbePath": "/api/v1/site_metadata",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:29:07.702Z",
+  "corsMeasuredPath": "/api/v1/site_metadata",
+  "corsScope": "documented_endpoint"
+}

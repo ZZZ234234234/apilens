@@ -1,0 +1,31 @@
+{
+  "name": "Block Lottos",
+  "slug": "block-lottos",
+  "category": "cryptocurrency",
+  "description": "On-chain lottery, draw history, jackpot and advertising endpoints",
+  "docsUrl": "https://blocklottos.com/openapi.json",
+  "host": "blocklottos.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://blocklottos.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://blocklottos.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:48.856Z",
+  "corsProbePath": "/api/jackpot.php",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:44:29.460Z",
+  "corsMeasuredPath": "/api/jackpot.php",
+  "corsScope": "documented_endpoint"
+}

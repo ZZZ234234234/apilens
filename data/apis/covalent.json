@@ -1,0 +1,20 @@
+{
+  "name": "Covalent",
+  "slug": "covalent",
+  "category": "blockchain",
+  "description": "Multi-blockchain data aggregator platform",
+  "docsUrl": "https://www.covalenthq.com/docs/",
+  "host": "covalenthq.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

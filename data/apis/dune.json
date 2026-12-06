@@ -1,0 +1,20 @@
+{
+  "name": "Dune",
+  "slug": "dune",
+  "category": "video",
+  "description": "A simple API which provides you with book, character, movie and quotes JSON data",
+  "docsUrl": "https://github.com/ywalia01/dune-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

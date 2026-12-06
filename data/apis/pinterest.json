@@ -1,0 +1,20 @@
+{
+  "name": "Pinterest",
+  "slug": "pinterest",
+  "category": "social",
+  "description": "The world's catalog of ideas",
+  "docsUrl": "https://developers.pinterest.com/",
+  "host": "developers.pinterest.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

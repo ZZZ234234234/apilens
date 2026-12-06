@@ -1,0 +1,20 @@
+{
+  "name": "Deutscher Bundestag DIP",
+  "slug": "deutscher-bundestag-dip",
+  "category": "government",
+  "description": "This API provides read access to DIP entities (e.g. activities, persons, printed material)",
+  "docsUrl": "https://dip.bundestag.de/documents/informationsblatt_zur_dip_api_v01.pdf",
+  "host": "dip.bundestag.de",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

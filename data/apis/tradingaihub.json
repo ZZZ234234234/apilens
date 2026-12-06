@@ -1,0 +1,31 @@
+{
+  "name": "TradingAIHub",
+  "slug": "tradingaihub",
+  "category": "development",
+  "description": "Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly",
+  "docsUrl": "https://tradingaihub.com/developers/",
+  "host": "tradingaihub.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tradingaihub.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tradingaihub.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:13:46.367Z",
+  "corsProbePath": "/api/v1/tools",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:43:21.723Z",
+  "corsMeasuredPath": "/api/v1/tools",
+  "corsScope": "documented_endpoint"
+}

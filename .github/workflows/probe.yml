@@ -1,0 +1,88 @@
+name: Probe
+
+# Daily availability collection.
+#
+# This workflow is the reason the project can claim measured uptime at all: a
+# single manual run produces one observation, which is not an uptime rate. Uptime
+# only becomes meaningful as samples accumulate over days.
+#
+# It commits the results back to the repository, so every datapoint is auditable
+# in git history alongside the catalog.
+#
+# Notes:
+#   - Runs are deliberately bounded (--limit) to stay well inside the hour.
+#     The rotation in probe.mjs means successive runs cover different entries.
+#   - The reachability pre-check is refreshed weekly, since it is the slowest
+#     step and hosts rarely change networks.
+#   - Commits use [skip ci] to avoid a build running on every bot commit.
+
+on:
+  schedule:
+    # 04:15 UTC = 12:15 Asia/Shanghai. Pick a quiet hour for the target hosts.
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many entries to probe"
+        required: false
+        default: "250"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Need a token that can push, and the default token is read-only for
+          # workflows triggered by forks.
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Refresh reachability (weekly, or when missing)
+        run: |
+          if [ ! -f data/reachability.json ] || [ -n "$(find data/reachability.json -mtime +7 2>/dev/null)" ]; then
+            echo "Refreshing reachability map"
+            node scripts/reachability.mjs --all
+          else
+            echo "Reachability map is fresh; keeping it"
+          fi
+
+      - name: Reconcile reachability with probe evidence
+        run: node scripts/reconcile-reachability.mjs
+
+      - name: Probe
+        run: node scripts/probe.mjs --limit ${{ github.event.inputs.limit || 250 }}
+
+      - name: Coverage report
+        run: node scripts/coverage.mjs
+
+      - name: Commit results
+        run: |
+          git config user.name "apilens-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/probes.json data/reachability.json data/probe-history data/apis
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "data: daily probe run [skip ci]"
+            git push
+          fi

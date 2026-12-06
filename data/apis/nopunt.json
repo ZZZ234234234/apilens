@@ -1,0 +1,20 @@
+{
+  "name": "NoPunt",
+  "slug": "nopunt",
+  "category": "sports-and-fitness",
+  "description": "Weekly NFL game picks with model win probability, confidence tier and spread",
+  "docsUrl": "https://www.nopunt.com/api/picks.json",
+  "host": "nopunt.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

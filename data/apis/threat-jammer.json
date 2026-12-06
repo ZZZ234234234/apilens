@@ -1,0 +1,20 @@
+{
+  "name": "Threat Jammer",
+  "slug": "threat-jammer",
+  "category": "security",
+  "description": "Risk scoring service from curated threat intelligence data",
+  "docsUrl": "https://threatjammer.com/docs/index",
+  "host": "threatjammer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

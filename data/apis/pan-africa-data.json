@@ -1,0 +1,20 @@
+{
+  "name": "Pan Africa Data",
+  "slug": "pan-africa-data",
+  "category": "open-data",
+  "description": "Macroeconomic and subnational income distribution data for all 54 African countries",
+  "docsUrl": "https://panafricadata.com",
+  "host": "panafricadata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

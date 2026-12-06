@@ -1,0 +1,20 @@
+{
+  "name": "WeatherTotals",
+  "slug": "weathertotals",
+  "category": "weather",
+  "description": "Measured US snow, rain, hail and aurora totals by state and city",
+  "docsUrl": "https://weathertotals.com/api",
+  "host": "weathertotals.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

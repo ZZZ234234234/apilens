@@ -1,0 +1,31 @@
+{
+  "name": "TaxID",
+  "slug": "taxid",
+  "category": "currency-exchange",
+  "description": "EU VAT number validation with company name and address lookup across all 27 member states",
+  "docsUrl": "https://www.taxid.dev/docs",
+  "host": "taxid.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.taxid.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.taxid.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:14.578Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:54.158Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

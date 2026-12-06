@@ -1,0 +1,20 @@
+{
+  "name": "airportsapi",
+  "slug": "airportsapi",
+  "category": "transportation",
+  "description": "Get name and website-URL for airports by ICAO code",
+  "docsUrl": "https://airport-web.appspot.com/api/docs/",
+  "host": "airport-web.appspot.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

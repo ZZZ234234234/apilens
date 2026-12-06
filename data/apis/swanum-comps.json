@@ -1,0 +1,20 @@
+{
+  "name": "Swanum Comps",
+  "slug": "swanum-comps",
+  "category": "shopping",
+  "description": "Sold resale prices from Vinted (7 European countries) and eBay US, with median and price range",
+  "docsUrl": "https://swanum.com/comps/docs",
+  "host": "swanum.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

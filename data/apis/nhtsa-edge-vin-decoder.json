@@ -1,0 +1,31 @@
+{
+  "name": "NHTSA Edge VIN Decoder",
+  "slug": "nhtsa-edge-vin-decoder",
+  "category": "vehicle",
+  "description": "Decode US VINs offline from the NHTSA vPIC dataset, served from edge locations",
+  "docsUrl": "https://data.ai-kit.net",
+  "host": "data.ai-kit.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://data.ai-kit.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://data.ai-kit.net/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:54.462Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:59:45.513Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/makes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

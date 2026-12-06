@@ -1,0 +1,20 @@
+{
+  "name": "Vessel Class Finder",
+  "slug": "vessel-class-finder",
+  "category": "transportation",
+  "description": "IACS class society, class status and survey dates for ships by IMO number",
+  "docsUrl": "https://vesselclassfinder.com/blog/vessel-classification-api.html",
+  "host": "vesselclassfinder.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "EventCompletion",
+  "slug": "eventcompletion",
+  "category": "calendar",
+  "description": "Source-verified dates for sports events, festivals and French school holidays",
+  "docsUrl": "https://eventcompletion.com/agents",
+  "host": "eventcompletion.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://eventcompletion.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://eventcompletion.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:49.172Z",
+  "corsProbePath": "/api/events",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:48:00.003Z",
+  "corsMeasuredPath": "/api/events",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

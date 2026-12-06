@@ -1,0 +1,31 @@
+{
+  "name": "Screenshot Studio",
+  "slug": "screenshot-studio",
+  "category": "photography",
+  "description": "Capture web pages as images through a public HTTP API",
+  "docsUrl": "https://www.screenshot-studio.com/docs",
+  "host": "screenshot-studio.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.screenshot-studio.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.screenshot-studio.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:08.848Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T08:01:31.239Z",
+  "corsMeasuredPath": "/llms.txt",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/llms.txt",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

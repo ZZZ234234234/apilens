@@ -1,0 +1,20 @@
+{
+  "name": "AuraStream",
+  "slug": "aurastream",
+  "category": "finance",
+  "description": "Crypto, FX, macro, COT, SEC filings and alt data from 47 sources through one endpoint and one schema",
+  "docsUrl": "https://aurastream.unbiased-alpha.com/docs/",
+  "host": "aurastream.unbiased-alpha.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "World Bank",
+  "slug": "world-bank",
+  "category": "science-and-math",
+  "description": "World Data",
+  "docsUrl": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+  "host": "datahelpdesk.worldbank.org",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

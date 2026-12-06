@@ -1,0 +1,20 @@
+{
+  "name": "Open Notify",
+  "slug": "open-notify",
+  "category": "science-and-math",
+  "description": "ISS astronauts, current location, etc",
+  "docsUrl": "http://open-notify.org/Open-Notify-API/",
+  "host": "open-notify.org",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

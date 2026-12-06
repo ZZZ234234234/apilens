@@ -1,0 +1,20 @@
+{
+  "name": "KSoft.Si Lyrics",
+  "slug": "ksoft-si-lyrics",
+  "category": "music",
+  "description": "API to get lyrics for songs",
+  "docsUrl": "https://docs.ksoft.si/api/lyrics-api",
+  "host": "docs.ksoft.si",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

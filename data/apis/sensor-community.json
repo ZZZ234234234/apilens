@@ -1,0 +1,20 @@
+{
+  "name": "sensor.community",
+  "slug": "sensor-community",
+  "category": "environment",
+  "description": "Community air quality sensor network data worldwide",
+  "docsUrl": "https://github.com/opendata-stuttgart/meta/wiki/EN-APIs",
+  "host": "github.com",
+  "auth": "user-agent",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

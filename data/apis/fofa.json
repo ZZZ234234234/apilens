@@ -1,0 +1,20 @@
+{
+  "name": "FOFA",
+  "slug": "fofa",
+  "category": "security",
+  "description": "Search engine for Internet connected assets and devices",
+  "docsUrl": "https://en.fofa.info/api",
+  "host": "en.fofa.info",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

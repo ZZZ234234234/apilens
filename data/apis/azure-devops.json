@@ -1,0 +1,20 @@
+{
+  "name": "Azure DevOps",
+  "slug": "azure-devops",
+  "category": "development",
+  "description": "The Azure DevOps basic components of a REST API request/response pair",
+  "docsUrl": "https://docs.microsoft.com/en-us/rest/api/azure/devops",
+  "host": "docs.microsoft.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

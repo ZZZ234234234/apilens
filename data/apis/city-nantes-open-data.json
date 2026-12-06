@@ -1,0 +1,20 @@
+{
+  "name": "City, Nantes Open Data",
+  "slug": "city-nantes-open-data",
+  "category": "government",
+  "description": "Nantes(FR) City Open Data",
+  "docsUrl": "https://data.nantesmetropole.fr/pages/home/",
+  "host": "data.nantesmetropole.fr",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

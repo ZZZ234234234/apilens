@@ -1,0 +1,20 @@
+{
+  "name": "TCGdex",
+  "slug": "tcgdex",
+  "category": "games-and-comics",
+  "description": "Multi languages Pokémon TCG Information",
+  "docsUrl": "https://tcgdex.dev/",
+  "host": "tcgdex.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

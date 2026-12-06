@@ -1,0 +1,20 @@
+{
+  "name": "Stophy",
+  "slug": "stophy",
+  "category": "development",
+  "description": "One API to search the web, read what people say, and look up products, places, jobs and homes",
+  "docsUrl": "https://docs.stophy.dev",
+  "host": "docs.stophy.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

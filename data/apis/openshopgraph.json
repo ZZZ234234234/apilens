@@ -1,0 +1,20 @@
+{
+  "name": "OpenShopGraph",
+  "slug": "openshopgraph",
+  "category": "shopping",
+  "description": "Source-dated return, shipping and payment facts for online shops",
+  "docsUrl": "https://openshopgraph.com/en/developers/",
+  "host": "openshopgraph.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

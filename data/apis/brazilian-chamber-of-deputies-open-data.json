@@ -1,0 +1,20 @@
+{
+  "name": "Brazilian Chamber of Deputies Open Data",
+  "slug": "brazilian-chamber-of-deputies-open-data",
+  "category": "government",
+  "description": "Provides legislative information in Apis XML and JSON, as well as files in various formats",
+  "docsUrl": "https://dadosabertos.camara.leg.br/swagger/api.html",
+  "host": "dadosabertos.camara.leg.br",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

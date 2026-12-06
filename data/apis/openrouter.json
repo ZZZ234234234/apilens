@@ -1,0 +1,31 @@
+{
+  "name": "OpenRouter",
+  "slug": "openrouter",
+  "category": "machine-learning",
+  "description": "Unified API for 300+ LLMs from OpenAI, Anthropic, Meta, Mistral and more, with a free tier",
+  "docsUrl": "https://openrouter.ai/docs/quick-start",
+  "host": "openrouter.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://openrouter.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://openrouter.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:46.428Z",
+  "corsProbePath": "/analytics/meta",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:37:33.072Z",
+  "corsMeasuredPath": "/analytics/meta",
+  "corsScope": "documented_endpoint"
+}

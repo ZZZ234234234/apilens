@@ -1,0 +1,20 @@
+{
+  "name": "FastballAPI",
+  "slug": "fastballapi",
+  "category": "sports-and-fitness",
+  "description": "MLB since 2015 plus college baseball: pitches, plate appearances, box scores and sportsbook odds",
+  "docsUrl": "https://fastballapi.com/docs",
+  "host": "fastballapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

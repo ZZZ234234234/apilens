@@ -1,0 +1,20 @@
+{
+  "name": "Zen Quotes",
+  "slug": "zen-quotes",
+  "category": "personality",
+  "description": "Large collection of Zen quotes for inspiration",
+  "docsUrl": "https://zenquotes.io/",
+  "host": "zenquotes.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

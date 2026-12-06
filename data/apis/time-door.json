@@ -1,0 +1,20 @@
+{
+  "name": "Time Door",
+  "slug": "time-door",
+  "category": "machine-learning",
+  "description": "A time series analysis API",
+  "docsUrl": "https://timedoor.io",
+  "host": "timedoor.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "FinBridge",
+  "slug": "finbridge",
+  "category": "finance",
+  "description": "Official-source financials, segments, valuation, peers and prices for KR, US, JP, TW companies",
+  "docsUrl": "https://www.gronox.kr/docs",
+  "host": "gronox.kr",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

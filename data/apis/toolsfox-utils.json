@@ -1,0 +1,20 @@
+{
+  "name": "ToolsFox Utils",
+  "slug": "toolsfox-utils",
+  "category": "development",
+  "description": "Free developer utility API: UUID, timestamps, SHA-256, Base64, URL encode/decode, random strings",
+  "docsUrl": "https://cf-workers-demo.pianfox345.workers.dev",
+  "host": "cf-workers-demo.pianfox345.workers.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

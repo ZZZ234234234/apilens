@@ -1,0 +1,26 @@
+{
+  "name": "EPSS",
+  "slug": "epss",
+  "category": "security",
+  "description": "Exploit Prediction Scoring System scores for CVEs, published daily by FIRST",
+  "docsUrl": "https://api.first.org/epss/",
+  "host": "api.first.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.first.org",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:24.431Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

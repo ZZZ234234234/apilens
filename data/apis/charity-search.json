@@ -1,0 +1,20 @@
+{
+  "name": "Charity Search",
+  "slug": "charity-search",
+  "category": "business",
+  "description": "Non-profit charity data",
+  "docsUrl": "http://charityapi.orghunter.com/",
+  "host": "charityapi.orghunter.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

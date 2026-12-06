@@ -1,0 +1,32 @@
+{
+  "name": "Foreca",
+  "slug": "foreca",
+  "category": "weather",
+  "description": "Weather forecasts, observations and climatology data for any location.",
+  "docsUrl": "https://developer.foreca.com",
+  "host": "developer.foreca.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated",
+  "baseUrl": "https://weatherapi.foreca.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.foreca.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:23.135Z",
+  "corsProbePath": "/api/v1/capabilities",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:48:25.040Z",
+  "corsMeasuredPath": "/api/v1/capabilities",
+  "corsScope": "documented_endpoint"
+}

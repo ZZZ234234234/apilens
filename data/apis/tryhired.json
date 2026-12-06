@@ -1,0 +1,31 @@
+{
+  "name": "TryHired",
+  "slug": "tryhired",
+  "category": "jobs",
+  "description": "Read-only U.S. career data: pay, outlook, requirements and comparisons from BLS and O*NET",
+  "docsUrl": "https://tryhired.co/data/#api",
+  "host": "tryhired.co",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tryhired.co",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tryhired.co/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:14:36.565Z",
+  "corsProbePath": "/datasets/pay-range-within-jobs",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:43:34.543Z",
+  "corsMeasuredPath": "/datasets/pay-range-within-jobs",
+  "corsScope": "documented_endpoint"
+}

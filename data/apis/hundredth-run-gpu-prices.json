@@ -1,0 +1,20 @@
+{
+  "name": "Hundredth Run GPU Prices",
+  "slug": "hundredth-run-gpu-prices",
+  "category": "development",
+  "description": "GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0",
+  "docsUrl": "https://hundredthrun-compute-desk.pages.dev/open-data",
+  "host": "hundredthrun-compute-desk.pages.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

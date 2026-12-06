@@ -1,0 +1,20 @@
+{
+  "name": "KontragentPro",
+  "slug": "kontragentpro",
+  "category": "business",
+  "description": "Russian company data from state registers by INN or OGRN: profile, finances, timeline",
+  "docsUrl": "https://kontragentpro.ru/api/v2/docs",
+  "host": "kontragentpro.ru",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

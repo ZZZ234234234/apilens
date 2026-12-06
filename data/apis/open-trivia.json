@@ -1,0 +1,20 @@
+{
+  "name": "Open Trivia",
+  "slug": "open-trivia",
+  "category": "games-and-comics",
+  "description": "Trivia Questions",
+  "docsUrl": "https://opentdb.com/api_config.php",
+  "host": "opentdb.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

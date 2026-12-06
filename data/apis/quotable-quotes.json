@@ -1,0 +1,20 @@
+{
+  "name": "Quotable Quotes",
+  "slug": "quotable-quotes",
+  "category": "personality",
+  "description": "Quotable is a free, open source quotations API",
+  "docsUrl": "https://github.com/lukePeavey/quotable",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

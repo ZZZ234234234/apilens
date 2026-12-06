@@ -1,0 +1,20 @@
+{
+  "name": "Holidays",
+  "slug": "holidays",
+  "category": "calendar",
+  "description": "Historical data regarding holidays",
+  "docsUrl": "https://holidayapi.com/",
+  "host": "holidayapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

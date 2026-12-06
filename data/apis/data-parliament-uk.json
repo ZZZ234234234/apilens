@@ -1,0 +1,20 @@
+{
+  "name": "Data.parliament.uk",
+  "slug": "data-parliament-uk",
+  "category": "government",
+  "description": "Contains live datasets including information about petitions, bills, MP votes, attendance and more",
+  "docsUrl": "https://explore.data.parliament.uk/?learnmore=Members",
+  "host": "explore.data.parliament.uk",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

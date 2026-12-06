@@ -1,0 +1,20 @@
+{
+  "name": "KDP Intelligence",
+  "slug": "kdp-intelligence",
+  "category": "books",
+  "description": "KDP niche demand scores, competition analysis and revenue estimates",
+  "docsUrl": "https://kdp-intelligence-api.vercel.app/docs",
+  "host": "kdp-intelligence-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

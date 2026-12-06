@@ -1,0 +1,26 @@
+{
+  "name": "XLSX Inspector",
+  "slug": "xlsx-inspector",
+  "category": "development",
+  "description": "Inspect XLSX/XLSM structure: sheets, formulas, macros and external links",
+  "docsUrl": "https://api.lifestep.io",
+  "host": "api.lifestep.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.lifestep.io",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:15.513Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NuGet",
+  "slug": "nuget",
+  "category": "development",
+  "description": ".NET package versions, metadata and search",
+  "docsUrl": "https://learn.microsoft.com/en-us/nuget/api/overview",
+  "host": "learn.microsoft.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "CoinAPI",
+  "slug": "coinapi",
+  "category": "cryptocurrency",
+  "description": "All Currency Exchanges integrate under a single api",
+  "docsUrl": "https://docs.coinapi.io/",
+  "host": "docs.coinapi.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Wiktionary",
+  "slug": "wiktionary",
+  "category": "dictionaries",
+  "description": "Collaborative dictionary data",
+  "docsUrl": "https://en.wiktionary.org/w/api.php",
+  "host": "en.wiktionary.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

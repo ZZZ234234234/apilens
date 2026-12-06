@@ -1,0 +1,20 @@
+{
+  "name": "TransparentCars",
+  "slug": "transparentcars",
+  "category": "vehicle",
+  "description": "Fair-price valuation and yearly road tax (IUC) for used cars in Portugal",
+  "docsUrl": "https://transparent.pt/en/api",
+  "host": "transparent.pt",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

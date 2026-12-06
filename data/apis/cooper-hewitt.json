@@ -1,0 +1,20 @@
+{
+  "name": "Cooper Hewitt",
+  "slug": "cooper-hewitt",
+  "category": "art-and-design",
+  "description": "Smithsonian Design Museum",
+  "docsUrl": "https://collection.cooperhewitt.org/api",
+  "host": "collection.cooperhewitt.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

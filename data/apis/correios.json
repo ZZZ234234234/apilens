@@ -1,0 +1,20 @@
+{
+  "name": "Correios",
+  "slug": "correios",
+  "category": "tracking",
+  "description": "Integration to provide information and prepare shipments using Correio's services",
+  "docsUrl": "https://cws.correios.com.br/ajuda",
+  "host": "cws.correios.com.br",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

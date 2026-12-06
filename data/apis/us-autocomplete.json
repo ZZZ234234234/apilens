@@ -1,0 +1,20 @@
+{
+  "name": "US Autocomplete",
+  "slug": "us-autocomplete",
+  "category": "data-validation",
+  "description": "Enter address data quickly with real-time address suggestions",
+  "docsUrl": "https://www.smarty.com/docs/cloud/us-autocomplete-pro-api",
+  "host": "smarty.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "TheNews",
+  "slug": "thenews",
+  "category": "news",
+  "description": "Aggregated headlines, top story and live news JSON API",
+  "docsUrl": "https://www.thenewsapi.com/",
+  "host": "thenewsapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

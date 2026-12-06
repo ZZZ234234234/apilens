@@ -1,0 +1,24 @@
+{
+  "name": "MacVendorCheck",
+  "slug": "macvendorcheck",
+  "category": "development",
+  "description": "MAC address and OUI vendor lookup from the IEEE MA-L, MA-M and MA-S registries",
+  "docsUrl": "https://macvendorcheck.com/mac-address-lookup-api",
+  "host": "macvendorcheck.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://macvendorcheck.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://macvendorcheck.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:56.803Z"
+}

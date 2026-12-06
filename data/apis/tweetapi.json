@@ -1,0 +1,20 @@
+{
+  "name": "TweetAPI",
+  "slug": "tweetapi",
+  "category": "social",
+  "description": "Public Twitter data for posts, profiles, followers, search, lists and communities",
+  "docsUrl": "https://tweetapi.com/docs",
+  "host": "tweetapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

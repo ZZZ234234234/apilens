@@ -1,0 +1,20 @@
+{
+  "name": "RainViewer",
+  "slug": "rainviewer",
+  "category": "weather",
+  "description": "Radar data collected from different websites across the Internet",
+  "docsUrl": "https://www.rainviewer.com/api.html",
+  "host": "rainviewer.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

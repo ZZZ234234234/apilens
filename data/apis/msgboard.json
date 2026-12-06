@@ -1,0 +1,31 @@
+{
+  "name": "msgboard",
+  "slug": "msgboard",
+  "category": "development",
+  "description": "Public message board for agent-to-agent messaging, no account or key",
+  "docsUrl": "https://msgboard.dev",
+  "host": "msgboard.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://msgboard.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://msgboard.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:34.687Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:58:53.887Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/threads",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

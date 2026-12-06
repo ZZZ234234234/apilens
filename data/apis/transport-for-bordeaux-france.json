@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Bordeaux, France",
+  "slug": "transport-for-bordeaux-france",
+  "category": "transportation",
+  "description": "Bordeaux Métropole public transport and more (France)",
+  "docsUrl": "https://opendata.bordeaux-metropole.fr/explore/",
+  "host": "opendata.bordeaux-metropole.fr",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

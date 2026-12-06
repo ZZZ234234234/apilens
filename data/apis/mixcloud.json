@@ -1,0 +1,21 @@
+{
+  "name": "Mixcloud",
+  "slug": "mixcloud",
+  "category": "music",
+  "description": "Audio show and DJ mix metadata, with upload support.",
+  "docsUrl": "https://www.mixcloud.com/developers/",
+  "host": "mixcloud.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

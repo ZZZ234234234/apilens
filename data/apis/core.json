@@ -1,0 +1,20 @@
+{
+  "name": "CORE",
+  "slug": "core",
+  "category": "science-and-math",
+  "description": "Access the world's Open Access research papers",
+  "docsUrl": "https://core.ac.uk/services#api",
+  "host": "core.ac.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

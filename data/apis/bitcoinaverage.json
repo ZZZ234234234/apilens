@@ -1,0 +1,20 @@
+{
+  "name": "BitcoinAverage",
+  "slug": "bitcoinaverage",
+  "category": "cryptocurrency",
+  "description": "Digital Asset Price Data for the blockchain industry",
+  "docsUrl": "https://apiv2.bitcoinaverage.com/",
+  "host": "apiv2.bitcoinaverage.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

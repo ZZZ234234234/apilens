@@ -1,0 +1,26 @@
+{
+  "name": "Semantic Scholar",
+  "slug": "semantic-scholar",
+  "category": "science-and-math",
+  "description": "Academic search engine for papers, authors, and citations",
+  "docsUrl": "https://api.semanticscholar.org/",
+  "host": "api.semanticscholar.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.semanticscholar.org",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:02.012Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

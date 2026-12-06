@@ -1,0 +1,20 @@
+{
+  "name": "xAxios",
+  "slug": "xaxios",
+  "category": "cryptocurrency",
+  "description": "Live Solana and Robinhood Chain token prices, trades and launches over a public WebSocket",
+  "docsUrl": "https://xaxios.com/docs/stream",
+  "host": "xaxios.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

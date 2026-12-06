@@ -1,0 +1,20 @@
+{
+  "name": "Sirv",
+  "slug": "sirv",
+  "category": "photography",
+  "description": "Image management solutions like optimization, manipulation, hosting",
+  "docsUrl": "https://apidocs.sirv.com/",
+  "host": "apidocs.sirv.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

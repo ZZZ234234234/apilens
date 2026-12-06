@@ -1,0 +1,20 @@
+{
+  "name": "Pastebin",
+  "slug": "pastebin",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Plain Text Storage",
+  "docsUrl": "https://pastebin.com/doc_api",
+  "host": "pastebin.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Railway Transport for France",
+  "slug": "railway-transport-for-france",
+  "category": "transportation",
+  "description": "SNCF public API",
+  "docsUrl": "https://www.digital.sncf.com/startup/api",
+  "host": "digital.sncf.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,4647 @@
+{
+  "addressmock": {
+    "outcome": "no_candidate",
+    "from": "https://addressmock.com",
+    "attempts": [
+      {
+        "origin": "https://api.addressmock.com",
+        "status": null,
+        "ms": 46,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.addressmock.com",
+        "status": null,
+        "ms": 36,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.904Z"
+  },
+  "agent-nexus": {
+    "outcome": "no_candidate",
+    "from": "https://agentnexus.app",
+    "attempts": [
+      {
+        "origin": "https://api.agentnexus.app",
+        "status": null,
+        "ms": 11,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.agentnexus.app",
+        "status": null,
+        "ms": 41,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.911Z"
+  },
+  "agent-verifier": {
+    "outcome": "no_candidate",
+    "from": "https://fp.packet.guru",
+    "attempts": [
+      {
+        "origin": "https://api.packet.guru",
+        "status": null,
+        "ms": 15,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.packet.guru",
+        "status": null,
+        "ms": 44,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.918Z"
+  },
+  "ai-economics-tools": {
+    "outcome": "no_candidate",
+    "from": "https://piszczek.pl",
+    "attempts": [
+      {
+        "origin": "https://api.piszczek.pl",
+        "status": null,
+        "ms": 15,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.piszczek.pl",
+        "status": null,
+        "ms": 49,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.924Z"
+  },
+  "ai-rate-card": {
+    "outcome": "no_candidate",
+    "from": "https://airatecard.com",
+    "attempts": [
+      {
+        "origin": "https://api.airatecard.com",
+        "status": null,
+        "ms": 22,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.airatecard.com",
+        "status": null,
+        "ms": 47,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.930Z"
+  },
+  "alphagrowth": {
+    "outcome": "no_candidate",
+    "from": "https://alphagrowth.io",
+    "attempts": [
+      {
+        "origin": "https://api.alphagrowth.io",
+        "status": null,
+        "ms": 28,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.alphagrowth.io",
+        "status": null,
+        "ms": 46,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.937Z"
+  },
+  "anycrap": {
+    "outcome": "no_candidate",
+    "from": "https://anycrap.shop",
+    "attempts": [
+      {
+        "origin": "https://api.anycrap.shop",
+        "status": null,
+        "ms": 35,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.anycrap.shop",
+        "status": null,
+        "ms": 44,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.943Z"
+  },
+  "art-institute-of-chicago": {
+    "outcome": "no_candidate",
+    "from": "https://api.artic.edu",
+    "attempts": [
+      {
+        "origin": "https://apis.artic.edu",
+        "status": null,
+        "ms": 34,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.971Z"
+  },
+  "assinafy": {
+    "outcome": "no_candidate",
+    "from": "https://api.assinafy.com.br",
+    "attempts": [
+      {
+        "origin": "https://apis.assinafy.com.br",
+        "status": null,
+        "ms": 35,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.978Z"
+  },
+  "api-direct": {
+    "outcome": "no_candidate",
+    "from": "https://apidirect.io",
+    "attempts": [
+      {
+        "origin": "https://api.apidirect.io",
+        "status": null,
+        "ms": 46,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.apidirect.io",
+        "status": null,
+        "ms": 31,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.984Z"
+  },
+  "api-tool-calls": {
+    "outcome": "no_candidate",
+    "from": "https://apitoolcalls.com",
+    "attempts": [
+      {
+        "origin": "https://api.apitoolcalls.com",
+        "status": null,
+        "ms": 48,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.apitoolcalls.com",
+        "status": null,
+        "ms": 33,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.991Z"
+  },
+  "areacodecheck": {
+    "outcome": "no_candidate",
+    "from": "https://areacodecheck.com",
+    "attempts": [
+      {
+        "origin": "https://api.areacodecheck.com",
+        "status": null,
+        "ms": 36,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.areacodecheck.com",
+        "status": null,
+        "ms": 31,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:26.997Z"
+  },
+  "astroway": {
+    "outcome": "no_candidate",
+    "from": "https://api.astroway.info",
+    "attempts": [
+      {
+        "origin": "https://apis.astroway.info",
+        "status": null,
+        "ms": 33,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.004Z"
+  },
+  "attestwire": {
+    "outcome": "no_candidate",
+    "from": "https://api.attestwire.com",
+    "attempts": [
+      {
+        "origin": "https://apis.attestwire.com",
+        "status": null,
+        "ms": 27,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.010Z"
+  },
+  "bayan": {
+    "outcome": "no_candidate",
+    "from": "https://bayan.alwa7i.com",
+    "attempts": [
+      {
+        "origin": "https://api.alwa7i.com",
+        "status": null,
+        "ms": 21,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.alwa7i.com",
+        "status": null,
+        "ms": 22,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.040Z"
+  },
+  "birkinbagstock": {
+    "outcome": "no_candidate",
+    "from": "https://birkinbagstock.com",
+    "attempts": [
+      {
+        "origin": "https://api.birkinbagstock.com",
+        "status": null,
+        "ms": 22,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.birkinbagstock.com",
+        "status": null,
+        "ms": 20,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.046Z"
+  },
+  "block-lottos": {
+    "outcome": "no_candidate",
+    "from": "https://blocklottos.com",
+    "attempts": [
+      {
+        "origin": "https://api.blocklottos.com",
+        "status": null,
+        "ms": 22,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.blocklottos.com",
+        "status": null,
+        "ms": 20,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.052Z"
+  },
+  "btcnode-uk": {
+    "outcome": "no_candidate",
+    "from": "https://btcnode.uk",
+    "attempts": [
+      {
+        "origin": "https://api.btcnode.uk",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.btcnode.uk",
+        "status": null,
+        "ms": 13,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.072Z"
+  },
+  "btu-graph": {
+    "outcome": "no_candidate",
+    "from": "https://btugraph.com",
+    "attempts": [
+      {
+        "origin": "https://api.btugraph.com",
+        "status": null,
+        "ms": 14,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.btugraph.com",
+        "status": null,
+        "ms": 13,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.079Z"
+  },
+  "allratestoday": {
+    "outcome": "no_candidate",
+    "from": "https://allratestoday.com",
+    "attempts": [
+      {
+        "origin": "https://api.allratestoday.com",
+        "status": null,
+        "ms": 227,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.allratestoday.com",
+        "status": null,
+        "ms": 196,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.284Z"
+  },
+  "carbium": {
+    "outcome": "no_candidate",
+    "from": "https://carbium.sh",
+    "attempts": [
+      {
+        "origin": "https://api.carbium.sh",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.carbium.sh",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.300Z"
+  },
+  "cardbincheck": {
+    "outcome": "no_candidate",
+    "from": "https://cardbincheck.com",
+    "attempts": [
+      {
+        "origin": "https://api.cardbincheck.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.cardbincheck.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.317Z"
+  },
+  "carspecs": {
+    "outcome": "no_candidate",
+    "from": "https://carspecsapi.com",
+    "attempts": [
+      {
+        "origin": "https://api.carspecsapi.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.carspecsapi.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.330Z"
+  },
+  "apizone": {
+    "outcome": "refined",
+    "from": "https://apizone.io",
+    "baseUrl": "https://api.apizone.io",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.apizone.io",
+        "status": 404,
+        "ms": 452,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.377Z"
+  },
+  "citedby": {
+    "outcome": "no_candidate",
+    "from": "https://citedby.eu",
+    "attempts": [
+      {
+        "origin": "https://api.citedby.eu",
+        "status": null,
+        "ms": 139,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.citedby.eu",
+        "status": null,
+        "ms": 269,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:27.786Z"
+  },
+  "astroworld": {
+    "outcome": "no_candidate",
+    "from": "https://api.astroworldmc.com",
+    "attempts": [
+      {
+        "origin": "https://apis.astroworldmc.com",
+        "status": 502,
+        "ms": 1119,
+        "contentType": "application/json; charset=utf-8",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.097Z"
+  },
+  "checkwaitingtimes": {
+    "outcome": "no_candidate",
+    "from": "https://checkwaitingtimes.co.uk",
+    "attempts": [
+      {
+        "origin": "https://api.checkwaitingtimes.co.uk",
+        "status": null,
+        "ms": 447,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.checkwaitingtimes.co.uk",
+        "status": null,
+        "ms": 444,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.221Z"
+  },
+  "apis-guru": {
+    "outcome": "no_candidate",
+    "from": "https://apis.guru",
+    "attempts": [
+      {
+        "origin": "https://api.apis.guru",
+        "status": 404,
+        "ms": 886,
+        "contentType": "text/html",
+        "acao": "*",
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.apis.guru",
+        "status": null,
+        "ms": 429,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.235Z"
+  },
+  "claudecookie": {
+    "outcome": "no_candidate",
+    "from": "https://claudecookie.com",
+    "attempts": [
+      {
+        "origin": "https://api.claudecookie.com",
+        "status": null,
+        "ms": 443,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.claudecookie.com",
+        "status": null,
+        "ms": 26,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.255Z"
+  },
+  "close-knit": {
+    "outcome": "no_candidate",
+    "from": "https://getcloseknit.com",
+    "attempts": [
+      {
+        "origin": "https://api.getcloseknit.com",
+        "status": null,
+        "ms": 146,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.getcloseknit.com",
+        "status": null,
+        "ms": 24,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.267Z"
+  },
+  "coinlobster": {
+    "outcome": "no_candidate",
+    "from": "https://coinlobster.com",
+    "attempts": [
+      {
+        "origin": "https://api.coinlobster.com",
+        "status": null,
+        "ms": 28,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.coinlobster.com",
+        "status": null,
+        "ms": 24,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.273Z"
+  },
+  "collins": {
+    "outcome": "no_candidate",
+    "from": "https://api.collinsdictionary.com",
+    "attempts": [
+      {
+        "origin": "https://apis.collinsdictionary.com",
+        "status": null,
+        "ms": 216,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.471Z"
+  },
+  "coinxview": {
+    "outcome": "no_candidate",
+    "from": "https://coinxview.com",
+    "attempts": [
+      {
+        "origin": "https://api.coinxview.com",
+        "status": null,
+        "ms": 26,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.coinxview.com",
+        "status": null,
+        "ms": 215,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.477Z"
+  },
+  "covid-19-tracker-canada": {
+    "outcome": "no_candidate",
+    "from": "https://api.covid19tracker.ca",
+    "attempts": [
+      {
+        "origin": "https://apis.covid19tracker.ca",
+        "status": null,
+        "ms": 27,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.498Z"
+  },
+  "compressgif": {
+    "outcome": "no_candidate",
+    "from": "https://compressgif.net",
+    "attempts": [
+      {
+        "origin": "https://api.compressgif.net",
+        "status": null,
+        "ms": 216,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.compressgif.net",
+        "status": null,
+        "ms": 32,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.515Z"
+  },
+  "alchemy-ethereum": {
+    "outcome": "no_candidate",
+    "from": "https://www.alchemy.com",
+    "attempts": [
+      {
+        "origin": "https://alchemy.com",
+        "status": 200,
+        "ms": 1223,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.alchemy.com",
+        "status": null,
+        "ms": 173,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.alchemy.com",
+        "status": null,
+        "ms": 30,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.520Z"
+  },
+  "cryptodataapi": {
+    "outcome": "no_candidate",
+    "from": "https://cryptodataapi.com",
+    "attempts": [
+      {
+        "origin": "https://api.cryptodataapi.com",
+        "status": null,
+        "ms": 29,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.cryptodataapi.com",
+        "status": null,
+        "ms": 30,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.535Z"
+  },
+  "curatorsearch": {
+    "outcome": "no_candidate",
+    "from": "https://curatorsearch.com",
+    "attempts": [
+      {
+        "origin": "https://api.curatorsearch.com",
+        "status": null,
+        "ms": 30,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.curatorsearch.com",
+        "status": null,
+        "ms": 292,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.820Z"
+  },
+  "data-gov": {
+    "outcome": "no_candidate",
+    "from": "https://api.data.gov",
+    "attempts": [
+      {
+        "origin": "https://apis.data.gov",
+        "status": null,
+        "ms": 365,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.900Z"
+  },
+  "curlshot": {
+    "outcome": "no_candidate",
+    "from": "https://curlshot.com",
+    "attempts": [
+      {
+        "origin": "https://api.curlshot.com",
+        "status": null,
+        "ms": 292,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.curlshot.com",
+        "status": null,
+        "ms": 101,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.913Z"
+  },
+  "disban": {
+    "outcome": "no_candidate",
+    "from": "https://disban.io",
+    "attempts": [
+      {
+        "origin": "https://api.disban.io",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.disban.io",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.929Z"
+  },
+  "doughmatrix": {
+    "outcome": "no_candidate",
+    "from": "https://doughmatrix.com",
+    "attempts": [
+      {
+        "origin": "https://api.doughmatrix.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.doughmatrix.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.945Z"
+  },
+  "dynapictures": {
+    "outcome": "no_candidate",
+    "from": "https://api.dynapictures.com",
+    "attempts": [
+      {
+        "origin": "https://apis.dynapictures.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.953Z"
+  },
+  "egc-tracker": {
+    "outcome": "no_candidate",
+    "from": "https://egctracker.com",
+    "attempts": [
+      {
+        "origin": "https://api.egctracker.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.egctracker.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.969Z"
+  },
+  "enterno": {
+    "outcome": "no_candidate",
+    "from": "https://enterno.io",
+    "attempts": [
+      {
+        "origin": "https://api.enterno.io",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.enterno.io",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:28.985Z"
+  },
+  "bay-area-rapid-transit": {
+    "outcome": "no_candidate",
+    "from": "http://api.bart.gov",
+    "attempts": [
+      {
+        "origin": "https://api.bart.gov",
+        "status": 403,
+        "ms": 2035,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.bart.gov",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.035Z"
+  },
+  "eu-etf-check": {
+    "outcome": "no_candidate",
+    "from": "https://api.ucitsfinder.com",
+    "attempts": [
+      {
+        "origin": "https://apis.ucitsfinder.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.043Z"
+  },
+  "eva": {
+    "outcome": "no_candidate",
+    "from": "https://pingutil.com",
+    "attempts": [
+      {
+        "origin": "https://api.pingutil.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.pingutil.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.059Z"
+  },
+  "eventcompletion": {
+    "outcome": "no_candidate",
+    "from": "https://eventcompletion.com",
+    "attempts": [
+      {
+        "origin": "https://api.eventcompletion.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.eventcompletion.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.077Z"
+  },
+  "defencelevel-index": {
+    "outcome": "refined",
+    "from": "https://defencelevel.com",
+    "baseUrl": "https://api.defencelevel.com",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.defencelevel.com",
+        "status": 404,
+        "ms": 177,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.078Z"
+  },
+  "canada-service-map": {
+    "outcome": "no_candidate",
+    "from": "https://canadaservicemap.ca",
+    "attempts": [
+      {
+        "origin": "https://api.canadaservicemap.ca",
+        "status": null,
+        "ms": 432,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.canadaservicemap.ca",
+        "status": null,
+        "ms": 1629,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.140Z"
+  },
+  "findlocal": {
+    "outcome": "no_candidate",
+    "from": "https://findlocal.community",
+    "attempts": [
+      {
+        "origin": "https://api.findlocal.community",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.findlocal.community",
+        "status": null,
+        "ms": 65,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.149Z"
+  },
+  "funtranslations": {
+    "outcome": "no_candidate",
+    "from": "https://api.funtranslations.com",
+    "attempts": [
+      {
+        "origin": "https://apis.funtranslations.com",
+        "status": null,
+        "ms": 15,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.155Z"
+  },
+  "fxnewsbias": {
+    "outcome": "no_candidate",
+    "from": "https://fxnewsbias.com",
+    "attempts": [
+      {
+        "origin": "https://api.fxnewsbias.com",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.fxnewsbias.com",
+        "status": null,
+        "ms": 11,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.173Z"
+  },
+  "fxpeek": {
+    "outcome": "no_candidate",
+    "from": "https://fxpeek.com",
+    "attempts": [
+      {
+        "origin": "https://api.fxpeek.com",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.fxpeek.com",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.179Z"
+  },
+  "ganjoor": {
+    "outcome": "no_candidate",
+    "from": "https://api.ganjoor.net",
+    "attempts": [
+      {
+        "origin": "https://apis.ganjoor.net",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.191Z"
+  },
+  "galaxy-movies": {
+    "outcome": "no_candidate",
+    "from": "https://galaxymovies.app",
+    "attempts": [
+      {
+        "origin": "https://api.galaxymovies.app",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.galaxymovies.app",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.198Z"
+  },
+  "generadordni": {
+    "outcome": "no_candidate",
+    "from": "https://api.generadordni.es",
+    "attempts": [
+      {
+        "origin": "https://apis.generadordni.es",
+        "status": null,
+        "ms": 17,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.215Z"
+  },
+  "gankdat": {
+    "outcome": "no_candidate",
+    "from": "https://gankdat.com",
+    "attempts": [
+      {
+        "origin": "https://api.gankdat.com",
+        "status": null,
+        "ms": 17,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.gankdat.com",
+        "status": null,
+        "ms": 14,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.221Z"
+  },
+  "gitguardian": {
+    "outcome": "no_candidate",
+    "from": "https://api.gitguardian.com",
+    "attempts": [
+      {
+        "origin": "https://apis.gitguardian.com",
+        "status": null,
+        "ms": 16,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.231Z"
+  },
+  "green-screen-memes": {
+    "outcome": "no_candidate",
+    "from": "https://api.greenscreenmemes.app",
+    "attempts": [
+      {
+        "origin": "https://apis.greenscreenmemes.app",
+        "status": null,
+        "ms": 17,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.238Z"
+  },
+  "gstinapi": {
+    "outcome": "no_candidate",
+    "from": "https://gstinapi.in",
+    "attempts": [
+      {
+        "origin": "https://api.gstinapi.in",
+        "status": null,
+        "ms": 16,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.gstinapi.in",
+        "status": null,
+        "ms": 57,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.305Z"
+  },
+  "hackerone": {
+    "outcome": "no_candidate",
+    "from": "https://api.hackerone.com",
+    "attempts": [
+      {
+        "origin": "https://apis.hackerone.com",
+        "status": null,
+        "ms": 294,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.531Z"
+  },
+  "hackmyip": {
+    "outcome": "no_candidate",
+    "from": "https://hackmyip.com",
+    "attempts": [
+      {
+        "origin": "https://api.hackmyip.com",
+        "status": null,
+        "ms": 232,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.hackmyip.com",
+        "status": null,
+        "ms": 14,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.551Z"
+  },
+  "hailtrades": {
+    "outcome": "no_candidate",
+    "from": "https://hailtrades.com",
+    "attempts": [
+      {
+        "origin": "https://api.hailtrades.com",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.hailtrades.com",
+        "status": null,
+        "ms": 16,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.559Z"
+  },
+  "halal-terminal": {
+    "outcome": "no_candidate",
+    "from": "https://api.halalterminal.com",
+    "attempts": [
+      {
+        "origin": "https://apis.halalterminal.com",
+        "status": null,
+        "ms": 14,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.566Z"
+  },
+  "foreca": {
+    "outcome": "no_candidate",
+    "from": "https://weatherapi.foreca.net",
+    "attempts": [
+      {
+        "origin": "https://api.foreca.com",
+        "status": null,
+        "ms": 220,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.foreca.com",
+        "status": null,
+        "ms": 293,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.592Z"
+  },
+  "healthyfastfood": {
+    "outcome": "no_candidate",
+    "from": "https://healthyfastfood.org",
+    "attempts": [
+      {
+        "origin": "https://api.healthyfastfood.org",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.healthyfastfood.org",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.607Z"
+  },
+  "errata-air-alerts": {
+    "outcome": "refined",
+    "from": "https://api.errata.page",
+    "baseUrl": "https://apis.errata.page",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://apis.errata.page",
+        "status": 404,
+        "ms": 743,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.729Z"
+  },
+  "hunter": {
+    "outcome": "no_candidate",
+    "from": "https://api.hunter.io",
+    "attempts": [
+      {
+        "origin": "https://apis.hunter.io",
+        "status": null,
+        "ms": 202,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:29.931Z"
+  },
+  "brewpage": {
+    "outcome": "no_candidate",
+    "from": "https://brewpage.app",
+    "attempts": [
+      {
+        "origin": "https://api.brewpage.app",
+        "status": 404,
+        "ms": 974,
+        "contentType": "text/html;charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.brewpage.app",
+        "status": 404,
+        "ms": 2361,
+        "contentType": "text/html;charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:30.377Z"
+  },
+  "i6eal-open-ai-data": {
+    "outcome": "no_candidate",
+    "from": "https://i6eal.de",
+    "attempts": [
+      {
+        "origin": "https://api.i6eal.de",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.i6eal.de",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:30.391Z"
+  },
+  "calendrier-tempo": {
+    "outcome": "no_candidate",
+    "from": "https://www.calendrier-tempo.fr",
+    "attempts": [
+      {
+        "origin": "https://calendrier-tempo.fr",
+        "status": 200,
+        "ms": 3249,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.calendrier-tempo.fr",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.calendrier-tempo.fr",
+        "status": null,
+        "ms": 6,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:30.827Z"
+  },
+  "iban-analyzer": {
+    "outcome": "no_candidate",
+    "from": "https://iban-analyzer.com",
+    "attempts": [
+      {
+        "origin": "https://api.iban-analyzer.com",
+        "status": null,
+        "ms": 238,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.iban-analyzer.com",
+        "status": null,
+        "ms": 200,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:30.828Z"
+  },
+  "icon-horse": {
+    "outcome": "no_candidate",
+    "from": "https://icon.horse",
+    "attempts": [
+      {
+        "origin": "https://api.icon.horse",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.icon.horse",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:30.845Z"
+  },
+  "haveibeenpwned": {
+    "outcome": "no_candidate",
+    "from": "https://haveibeenpwned.com",
+    "attempts": [
+      {
+        "origin": "https://api.haveibeenpwned.com",
+        "status": 200,
+        "ms": 706,
+        "contentType": "text/html",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.haveibeenpwned.com",
+        "status": null,
+        "ms": 267,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.252Z"
+  },
+  "conversor-iae-cnae": {
+    "outcome": "no_candidate",
+    "from": "https://www.conversoriaecnae.es",
+    "attempts": [
+      {
+        "origin": "https://conversoriaecnae.es",
+        "status": 200,
+        "ms": 1698,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.conversoriaecnae.es",
+        "status": null,
+        "ms": 101,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.conversoriaecnae.es",
+        "status": null,
+        "ms": 11,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.270Z"
+  },
+  "infranode": {
+    "outcome": "no_candidate",
+    "from": "https://infranode.dev",
+    "attempts": [
+      {
+        "origin": "https://api.infranode.dev",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.infranode.dev",
+        "status": null,
+        "ms": 12,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.276Z"
+  },
+  "ip-api-io": {
+    "outcome": "no_candidate",
+    "from": "https://ip-api.io",
+    "attempts": [
+      {
+        "origin": "https://api.ip-api.io",
+        "status": null,
+        "ms": 6,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.ip-api.io",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.289Z"
+  },
+  "ip99": {
+    "outcome": "no_candidate",
+    "from": "https://ip99.com",
+    "attempts": [
+      {
+        "origin": "https://api.ip99.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.ip99.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.305Z"
+  },
+  "indiarestros": {
+    "outcome": "no_candidate",
+    "from": "https://indiarestros.com",
+    "attempts": [
+      {
+        "origin": "https://api.indiarestros.com",
+        "status": null,
+        "ms": 214,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.indiarestros.com",
+        "status": null,
+        "ms": 288,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.347Z"
+  },
+  "ipma": {
+    "outcome": "no_candidate",
+    "from": "https://api.ipma.pt",
+    "attempts": [
+      {
+        "origin": "https://apis.ipma.pt",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.355Z"
+  },
+  "ipsnapshot": {
+    "outcome": "no_candidate",
+    "from": "https://ipsnapshot.com",
+    "attempts": [
+      {
+        "origin": "https://api.ipsnapshot.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.ipsnapshot.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.371Z"
+  },
+  "ipwhois-net-blacklist": {
+    "outcome": "no_candidate",
+    "from": "https://ipwhois.net",
+    "attempts": [
+      {
+        "origin": "https://api.ipwhois.net",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.ipwhois.net",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.387Z"
+  },
+  "japan-places": {
+    "outcome": "no_candidate",
+    "from": "https://japan-places.local-connect-design.trade",
+    "attempts": [
+      {
+        "origin": "https://api.local-connect-design.trade",
+        "status": null,
+        "ms": 18,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.local-connect-design.trade",
+        "status": null,
+        "ms": 20,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.425Z"
+  },
+  "ipgeo": {
+    "outcome": "no_candidate",
+    "from": "https://api.techniknews.net",
+    "attempts": [
+      {
+        "origin": "https://apis.techniknews.net",
+        "status": null,
+        "ms": 202,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.507Z"
+  },
+  "kiprio-email-validate": {
+    "outcome": "no_candidate",
+    "from": "https://kiprio.com",
+    "attempts": [
+      {
+        "origin": "https://api.kiprio.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.kiprio.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.523Z"
+  },
+  "kiprio-translate": {
+    "outcome": "no_candidate",
+    "from": "https://kiprio.com",
+    "attempts": [
+      {
+        "origin": "https://api.kiprio.com",
+        "status": null,
+        "ms": 2,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.kiprio.com",
+        "status": null,
+        "ms": 1,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.525Z"
+  },
+  "kiprio-uk-postcode": {
+    "outcome": "no_candidate",
+    "from": "https://kiprio.com",
+    "attempts": [
+      {
+        "origin": "https://api.kiprio.com",
+        "status": null,
+        "ms": 1,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.kiprio.com",
+        "status": null,
+        "ms": 1,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.527Z"
+  },
+  "latest": {
+    "outcome": "no_candidate",
+    "from": "https://latestat.com",
+    "attempts": [
+      {
+        "origin": "https://api.latestat.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.latestat.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:31.543Z"
+  },
+  "cure-cancer-with-ai": {
+    "outcome": "no_candidate",
+    "from": "https://www.curecancerwithai.com",
+    "attempts": [
+      {
+        "origin": "https://curecancerwithai.com",
+        "status": 200,
+        "ms": 2927,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.curecancerwithai.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.curecancerwithai.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.183Z"
+  },
+  "leadgen-romania": {
+    "outcome": "refined",
+    "from": "https://leadgen-api.adrianhomelab.com",
+    "baseUrl": "https://api.adrianhomelab.com",
+    "status": 404,
+    "acao": "*",
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.adrianhomelab.com",
+        "status": 404,
+        "ms": 805,
+        "contentType": "application/json",
+        "acao": "*",
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.348Z"
+  },
+  "llmtr": {
+    "outcome": "no_candidate",
+    "from": "https://llmtr.com",
+    "attempts": [
+      {
+        "origin": "https://api.llmtr.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.llmtr.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.369Z"
+  },
+  "loupe": {
+    "outcome": "no_candidate",
+    "from": "https://loupe.legal",
+    "attempts": [
+      {
+        "origin": "https://api.loupe.legal",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.loupe.legal",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.385Z"
+  },
+  "lumify": {
+    "outcome": "no_candidate",
+    "from": "https://lumify.ai",
+    "attempts": [
+      {
+        "origin": "https://api.lumify.ai",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.lumify.ai",
+        "status": null,
+        "ms": 6,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.400Z"
+  },
+  "macvendorcheck": {
+    "outcome": "no_candidate",
+    "from": "https://macvendorcheck.com",
+    "attempts": [
+      {
+        "origin": "https://api.macvendorcheck.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.macvendorcheck.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.415Z"
+  },
+  "mailmint": {
+    "outcome": "no_candidate",
+    "from": "https://mailmint.app.mintapis.com",
+    "attempts": [
+      {
+        "origin": "https://api.mintapis.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.mintapis.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.433Z"
+  },
+  "mailsac": {
+    "outcome": "no_candidate",
+    "from": "https://mailsac.com",
+    "attempts": [
+      {
+        "origin": "https://api.mailsac.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.mailsac.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.449Z"
+  },
+  "mailtester-ninja": {
+    "outcome": "no_candidate",
+    "from": "https://happy.mailtester.ninja",
+    "attempts": [
+      {
+        "origin": "https://api.mailtester.ninja",
+        "status": null,
+        "ms": 11,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.mailtester.ninja",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.467Z"
+  },
+  "makespdf": {
+    "outcome": "no_candidate",
+    "from": "https://makespdf.com",
+    "attempts": [
+      {
+        "origin": "https://api.makespdf.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.makespdf.com",
+        "status": null,
+        "ms": 11,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.486Z"
+  },
+  "mangaupdates": {
+    "outcome": "no_candidate",
+    "from": "https://api.mangaupdates.com",
+    "attempts": [
+      {
+        "origin": "https://apis.mangaupdates.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.498Z"
+  },
+  "hirelayer": {
+    "outcome": "no_candidate",
+    "from": "https://hirelayer.co",
+    "attempts": [
+      {
+        "origin": "https://api.hirelayer.co",
+        "status": 503,
+        "ms": 708,
+        "contentType": "text/html",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.hirelayer.co",
+        "status": 503,
+        "ms": 1438,
+        "contentType": "text/html",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.645Z"
+  },
+  "mattermost": {
+    "outcome": "no_candidate",
+    "from": "https://api.mattermost.com",
+    "attempts": [
+      {
+        "origin": "https://apis.mattermost.com",
+        "status": null,
+        "ms": 109,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:32.754Z"
+  },
+  "maskbreak": {
+    "outcome": "no_candidate",
+    "from": "https://maskbreak.com",
+    "attempts": [
+      {
+        "origin": "https://api.maskbreak.com",
+        "status": null,
+        "ms": 246,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.maskbreak.com",
+        "status": null,
+        "ms": 282,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.025Z"
+  },
+  "miconvert": {
+    "outcome": "no_candidate",
+    "from": "https://miconvert.com",
+    "attempts": [
+      {
+        "origin": "https://api.miconvert.com",
+        "status": null,
+        "ms": 280,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.miconvert.com",
+        "status": null,
+        "ms": 192,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.225Z"
+  },
+  "deed": {
+    "outcome": "no_candidate",
+    "from": "https://deed.page",
+    "attempts": [
+      {
+        "origin": "https://api.deed.page",
+        "status": 404,
+        "ms": 1771,
+        "contentType": "text/html; charset=utf-8",
+        "acao": "*",
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.deed.page",
+        "status": 404,
+        "ms": 1973,
+        "contentType": "text/html; charset=utf-8",
+        "acao": "*",
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.436Z"
+  },
+  "minecraft-server-status": {
+    "outcome": "no_candidate",
+    "from": "https://api.mcsrvstat.us",
+    "attempts": [
+      {
+        "origin": "https://apis.mcsrvstat.us",
+        "status": null,
+        "ms": 420,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.445Z"
+  },
+  "mostexpensivewatches": {
+    "outcome": "no_candidate",
+    "from": "https://mostexpensivewatches.net",
+    "attempts": [
+      {
+        "origin": "https://api.mostexpensivewatches.net",
+        "status": null,
+        "ms": 227,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.mostexpensivewatches.net",
+        "status": null,
+        "ms": 20,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.472Z"
+  },
+  "liftradar": {
+    "outcome": "no_candidate",
+    "from": "https://liftradar.eu",
+    "attempts": [
+      {
+        "origin": "https://api.liftradar.eu",
+        "status": null,
+        "ms": 1034,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.liftradar.eu",
+        "status": null,
+        "ms": 257,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.475Z"
+  },
+  "namegender": {
+    "outcome": "no_candidate",
+    "from": "https://namegender.com",
+    "attempts": [
+      {
+        "origin": "https://api.namegender.com",
+        "status": null,
+        "ms": 27,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.namegender.com",
+        "status": null,
+        "ms": 16,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.479Z"
+  },
+  "newsdata": {
+    "outcome": "no_candidate",
+    "from": "https://newsdata.io",
+    "attempts": [
+      {
+        "origin": "https://api.newsdata.io",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.newsdata.io",
+        "status": null,
+        "ms": 14,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.494Z"
+  },
+  "north7-agent": {
+    "outcome": "no_candidate",
+    "from": "https://north7.ai",
+    "attempts": [
+      {
+        "origin": "https://api.north7.ai",
+        "status": null,
+        "ms": 11,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.north7.ai",
+        "status": null,
+        "ms": 16,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.501Z"
+  },
+  "notion": {
+    "outcome": "no_candidate",
+    "from": "https://api.notion.com",
+    "attempts": [
+      {
+        "origin": "https://apis.notion.com",
+        "status": null,
+        "ms": 196,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.675Z"
+  },
+  "obrasgov": {
+    "outcome": "no_candidate",
+    "from": "https://api-publica.obrasgov.gestao.gov.br",
+    "attempts": [
+      {
+        "origin": "https://api.gov.br",
+        "status": null,
+        "ms": 274,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.gov.br",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.785Z"
+  },
+  "kinopipe": {
+    "outcome": "no_candidate",
+    "from": "https://kinopipe.com",
+    "attempts": [
+      {
+        "origin": "https://api.kinopipe.com",
+        "status": null,
+        "ms": 1109,
+        "error": "ECONNRESET",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.kinopipe.com",
+        "status": null,
+        "ms": 1348,
+        "error": "ECONNRESET",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.883Z"
+  },
+  "amanah-sunnah": {
+    "outcome": "no_candidate",
+    "from": "https://sunnah.amanahagent.cloud",
+    "attempts": [
+      {
+        "origin": "https://api.amanahagent.cloud",
+        "status": null,
+        "ms": 7013,
+        "error": "This operation was aborted",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.amanahagent.cloud",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.883Z"
+  },
+  "openmercantil": {
+    "outcome": "no_candidate",
+    "from": "https://openmercantil.es",
+    "attempts": [
+      {
+        "origin": "https://api.openmercantil.es",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.openmercantil.es",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.901Z"
+  },
+  "intellibook": {
+    "outcome": "no_candidate",
+    "from": "https://www.intellibookai.com",
+    "attempts": [
+      {
+        "origin": "https://intellibookai.com",
+        "status": 200,
+        "ms": 2568,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.intellibookai.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.intellibookai.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.993Z"
+  },
+  "pdfmint": {
+    "outcome": "no_candidate",
+    "from": "https://pdf.mintapis.com",
+    "attempts": [
+      {
+        "origin": "https://api.mintapis.com",
+        "status": null,
+        "ms": 1,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.mintapis.com",
+        "status": null,
+        "ms": 1,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:33.995Z"
+  },
+  "postalcodecheck": {
+    "outcome": "no_candidate",
+    "from": "https://postalcodecheck.com",
+    "attempts": [
+      {
+        "origin": "https://api.postalcodecheck.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.postalcodecheck.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.011Z"
+  },
+  "postcodedata-nl": {
+    "outcome": "no_candidate",
+    "from": "http://api.postcodedata.nl",
+    "attempts": [
+      {
+        "origin": "https://api.postcodedata.nl",
+        "status": null,
+        "ms": 617,
+        "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.postcodedata.nl",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.637Z"
+  },
+  "open-government-new-south-wales": {
+    "outcome": "no_candidate",
+    "from": "https://api.nsw.gov.au",
+    "attempts": [
+      {
+        "origin": "https://api.gov.au",
+        "status": 200,
+        "ms": 845,
+        "contentType": "text/html; charset=utf-8",
+        "acao": "*",
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.gov.au",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.641Z"
+  },
+  "orizn-visa": {
+    "outcome": "refined",
+    "from": "https://visa.orizn.app",
+    "baseUrl": "https://api.orizn.app",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.orizn.app",
+        "status": 404,
+        "ms": 875,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.777Z"
+  },
+  "product-hunt": {
+    "outcome": "no_candidate",
+    "from": "https://api.producthunt.com",
+    "attempts": [
+      {
+        "origin": "https://apis.producthunt.com",
+        "status": null,
+        "ms": 203,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.840Z"
+  },
+  "rate-api": {
+    "outcome": "no_candidate",
+    "from": "https://rate-api.com",
+    "attempts": [
+      {
+        "origin": "https://api.rate-api.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.rate-api.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.857Z"
+  },
+  "regbase-japan-company-verification": {
+    "outcome": "no_candidate",
+    "from": "https://regbase.local-connect-design.trade",
+    "attempts": [
+      {
+        "origin": "https://api.local-connect-design.trade",
+        "status": null,
+        "ms": 1,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.local-connect-design.trade",
+        "status": null,
+        "ms": 1,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.859Z"
+  },
+  "reqres": {
+    "outcome": "no_candidate",
+    "from": "https://reqres.in",
+    "attempts": [
+      {
+        "origin": "https://api.reqres.in",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.reqres.in",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.878Z"
+  },
+  "road511": {
+    "outcome": "no_candidate",
+    "from": "https://api.road511.com",
+    "attempts": [
+      {
+        "origin": "https://apis.road511.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.885Z"
+  },
+  "salahtable": {
+    "outcome": "no_candidate",
+    "from": "https://salahtable.com",
+    "attempts": [
+      {
+        "origin": "https://api.salahtable.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.salahtable.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:34.901Z"
+  },
+  "odweather": {
+    "outcome": "no_candidate",
+    "from": "http://api.oceandrivers.com",
+    "attempts": [
+      {
+        "origin": "https://api.oceandrivers.com",
+        "status": 200,
+        "ms": 1380,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.oceandrivers.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.063Z"
+  },
+  "sealed-rose": {
+    "outcome": "no_candidate",
+    "from": "https://sealedrose.com",
+    "attempts": [
+      {
+        "origin": "https://api.sealedrose.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.sealedrose.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.081Z"
+  },
+  "security-startups": {
+    "outcome": "no_candidate",
+    "from": "https://securitystartups.com",
+    "attempts": [
+      {
+        "origin": "https://api.securitystartups.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.securitystartups.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.099Z"
+  },
+  "opencorporates": {
+    "outcome": "no_candidate",
+    "from": "http://api.opencorporates.com",
+    "attempts": [
+      {
+        "origin": "https://api.opencorporates.com",
+        "status": 200,
+        "ms": 968,
+        "contentType": "text/html;charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.opencorporates.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.118Z"
+  },
+  "shareglint": {
+    "outcome": "no_candidate",
+    "from": "https://shareglint.com",
+    "attempts": [
+      {
+        "origin": "https://api.shareglint.com",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.shareglint.com",
+        "status": null,
+        "ms": 18,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.127Z"
+  },
+  "sayitvid": {
+    "outcome": "no_candidate",
+    "from": "https://sayitvid.com",
+    "attempts": [
+      {
+        "origin": "https://api.sayitvid.com",
+        "status": null,
+        "ms": 253,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.sayitvid.com",
+        "status": null,
+        "ms": 482,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.636Z"
+  },
+  "shotkiln": {
+    "outcome": "no_candidate",
+    "from": "https://shotkiln.com",
+    "attempts": [
+      {
+        "origin": "https://api.shotkiln.com",
+        "status": null,
+        "ms": 251,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.shotkiln.com",
+        "status": null,
+        "ms": 486,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.856Z"
+  },
+  "soilpoint": {
+    "outcome": "no_candidate",
+    "from": "https://soilpoint.dev",
+    "attempts": [
+      {
+        "origin": "https://api.soilpoint.dev",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.soilpoint.dev",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.872Z"
+  },
+  "solar-system-opendata": {
+    "outcome": "no_candidate",
+    "from": "https://api.le-systeme-solaire.net",
+    "attempts": [
+      {
+        "origin": "https://apis.le-systeme-solaire.net",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.879Z"
+  },
+  "shotlane": {
+    "outcome": "no_candidate",
+    "from": "https://shotlane.dev",
+    "attempts": [
+      {
+        "origin": "https://api.shotlane.dev",
+        "status": null,
+        "ms": 484,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.shotlane.dev",
+        "status": null,
+        "ms": 274,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.885Z"
+  },
+  "soldstack": {
+    "outcome": "no_candidate",
+    "from": "https://soldstack.dev",
+    "attempts": [
+      {
+        "origin": "https://api.fly.dev",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.fly.dev",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.895Z"
+  },
+  "spatial-india": {
+    "outcome": "no_candidate",
+    "from": "https://api.spatialindia.com",
+    "attempts": [
+      {
+        "origin": "https://apis.spatialindia.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:35.903Z"
+  },
+  "imgbb": {
+    "outcome": "no_candidate",
+    "from": "https://api.imgbb.com",
+    "attempts": [
+      {
+        "origin": "https://apis.imgbb.com",
+        "status": 200,
+        "ms": 2837,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.083Z"
+  },
+  "national-bank-of-poland": {
+    "outcome": "no_candidate",
+    "from": "http://api.nbp.pl",
+    "attempts": [
+      {
+        "origin": "https://api.nbp.pl",
+        "status": 200,
+        "ms": 1621,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.nbp.pl",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.097Z"
+  },
+  "racion": {
+    "outcome": "no_candidate",
+    "from": "https://racion.app",
+    "attempts": [
+      {
+        "origin": "https://api.racion.app",
+        "status": null,
+        "ms": 580,
+        "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.racion.app",
+        "status": null,
+        "ms": 955,
+        "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.175Z"
+  },
+  "starport": {
+    "outcome": "no_candidate",
+    "from": "https://starport.im",
+    "attempts": [
+      {
+        "origin": "https://api.starport.im",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.starport.im",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.189Z"
+  },
+  "statistics-of-the-world": {
+    "outcome": "no_candidate",
+    "from": "https://statisticsoftheworld.com",
+    "attempts": [
+      {
+        "origin": "https://api.statisticsoftheworld.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.statisticsoftheworld.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.205Z"
+  },
+  "statlyte": {
+    "outcome": "no_candidate",
+    "from": "https://statlyte.com",
+    "attempts": [
+      {
+        "origin": "https://api.statlyte.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.statlyte.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.221Z"
+  },
+  "stream": {
+    "outcome": "no_candidate",
+    "from": "https://api.stream.cz",
+    "attempts": [
+      {
+        "origin": "https://apis.stream.cz",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.230Z"
+  },
+  "suprsonic": {
+    "outcome": "no_candidate",
+    "from": "https://suprsonic.ai",
+    "attempts": [
+      {
+        "origin": "https://api.suprsonic.ai",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.suprsonic.ai",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.247Z"
+  },
+  "suumer": {
+    "outcome": "no_candidate",
+    "from": "https://suumer.com",
+    "attempts": [
+      {
+        "origin": "https://api.suumer.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.suumer.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.264Z"
+  },
+  "hypixel": {
+    "outcome": "no_candidate",
+    "from": "https://api.hypixel.net",
+    "attempts": [
+      {
+        "origin": "https://apis.hypixel.net",
+        "status": null,
+        "ms": 7012,
+        "error": "This operation was aborted",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.943Z"
+  },
+  "teamsort": {
+    "outcome": "no_candidate",
+    "from": "https://teamsort.world",
+    "attempts": [
+      {
+        "origin": "https://api.teamsort.world",
+        "status": null,
+        "ms": 10,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.teamsort.world",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:36.963Z"
+  },
+  "stanza-vat-validator": {
+    "outcome": "refined",
+    "from": "https://stanzaapi.com",
+    "baseUrl": "https://api.stanzaapi.com",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.stanzaapi.com",
+        "status": 404,
+        "ms": 1057,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.155Z"
+  },
+  "toolalize": {
+    "outcome": "no_candidate",
+    "from": "https://toolalize.com",
+    "attempts": [
+      {
+        "origin": "https://api.toolalize.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.toolalize.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.171Z"
+  },
+  "transcriptyt": {
+    "outcome": "no_candidate",
+    "from": "https://transcript-yt.com",
+    "attempts": [
+      {
+        "origin": "https://api.transcript-yt.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.transcript-yt.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.187Z"
+  },
+  "tickerz": {
+    "outcome": "refined",
+    "from": "https://tickerz.com",
+    "baseUrl": "https://api.tickerz.com",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.tickerz.com",
+        "status": 404,
+        "ms": 275,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.238Z"
+  },
+  "uchecker": {
+    "outcome": "no_candidate",
+    "from": "https://api.uchecker.net",
+    "attempts": [
+      {
+        "origin": "https://apis.uchecker.net",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.247Z"
+  },
+  "urlpipe": {
+    "outcome": "no_candidate",
+    "from": "https://urlpipe.dev",
+    "attempts": [
+      {
+        "origin": "https://api.urlpipe.dev",
+        "status": null,
+        "ms": 16,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.urlpipe.dev",
+        "status": null,
+        "ms": 466,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.729Z"
+  },
+  "stanza-dscsa-verifier": {
+    "outcome": "refined",
+    "from": "https://stanzaapi.com",
+    "baseUrl": "https://api.stanzaapi.com",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.stanzaapi.com",
+        "status": 404,
+        "ms": 1911,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.815Z"
+  },
+  "utilorax": {
+    "outcome": "no_candidate",
+    "from": "https://utilorax.com",
+    "attempts": [
+      {
+        "origin": "https://api.utilorax.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.utilorax.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:37.831Z"
+  },
+  "haterpicks": {
+    "outcome": "no_candidate",
+    "from": "https://www.haterpicks.app",
+    "attempts": [
+      {
+        "origin": "https://haterpicks.app",
+        "status": 200,
+        "ms": 1679,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.haterpicks.app",
+        "status": null,
+        "ms": 7002,
+        "error": "This operation was aborted",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.haterpicks.app",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.539Z"
+  },
+  "veriroute-intel": {
+    "outcome": "no_candidate",
+    "from": "https://verirouteintel.com",
+    "attempts": [
+      {
+        "origin": "https://api.verirouteintel.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.verirouteintel.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.555Z"
+  },
+  "vibe-manufacturing": {
+    "outcome": "no_candidate",
+    "from": "https://vibe-manufacturing.com",
+    "attempts": [
+      {
+        "origin": "https://api.vibe-manufacturing.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.vibe-manufacturing.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.571Z"
+  },
+  "vidwords": {
+    "outcome": "no_candidate",
+    "from": "https://vidwords.com",
+    "attempts": [
+      {
+        "origin": "https://api.vidwords.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.vidwords.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.587Z"
+  },
+  "watchmode": {
+    "outcome": "no_candidate",
+    "from": "https://api.watchmode.com",
+    "attempts": [
+      {
+        "origin": "https://apis.watchmode.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.595Z"
+  },
+  "website-carbon": {
+    "outcome": "no_candidate",
+    "from": "https://api.websitecarbon.com",
+    "attempts": [
+      {
+        "origin": "https://apis.websitecarbon.com",
+        "status": null,
+        "ms": 6,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.601Z"
+  },
+  "tanod": {
+    "outcome": "no_candidate",
+    "from": "https://tanod.dev",
+    "attempts": [
+      {
+        "origin": "https://api.tanod.dev",
+        "status": 525,
+        "ms": 958,
+        "contentType": "application/json; charset=utf-8",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.tanod.dev",
+        "status": 525,
+        "ms": 1553,
+        "contentType": "application/json; charset=utf-8",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.777Z"
+  },
+  "wok": {
+    "outcome": "no_candidate",
+    "from": "https://woksteamapi.com",
+    "attempts": [
+      {
+        "origin": "https://api.woksteamapi.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.woksteamapi.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.793Z"
+  },
+  "vagalume": {
+    "outcome": "no_candidate",
+    "from": "https://api.vagalume.com.br",
+    "attempts": [
+      {
+        "origin": "https://apis.vagalume.com.br",
+        "status": 200,
+        "ms": 742,
+        "contentType": "text/html",
+        "acao": "*",
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.882Z"
+  },
+  "xoomar": {
+    "outcome": "no_candidate",
+    "from": "https://xoomar.com",
+    "attempts": [
+      {
+        "origin": "https://api.xoomar.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.xoomar.com",
+        "status": null,
+        "ms": 8,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.899Z"
+  },
+  "xrates": {
+    "outcome": "no_candidate",
+    "from": "https://xratesapi.com",
+    "attempts": [
+      {
+        "origin": "https://api.xratesapi.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.xratesapi.com",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.915Z"
+  },
+  "utah-agrc": {
+    "outcome": "no_candidate",
+    "from": "https://api.mapserv.utah.gov",
+    "attempts": [
+      {
+        "origin": "https://api.utah.gov",
+        "status": 404,
+        "ms": 1223,
+        "contentType": "",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.utah.gov",
+        "status": null,
+        "ms": 7,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:38.959Z"
+  },
+  "weinc": {
+    "outcome": "refined",
+    "from": "https://my.we.inc",
+    "baseUrl": "https://api.we.inc",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.we.inc",
+        "status": 404,
+        "ms": 733,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:39.335Z"
+  },
+  "stanza-udi-decoder": {
+    "outcome": "refined",
+    "from": "https://stanzaapi.com",
+    "baseUrl": "https://api.stanzaapi.com",
+    "status": 404,
+    "acao": null,
+    "emptyRoot": true,
+    "attempts": [
+      {
+        "origin": "https://api.stanzaapi.com",
+        "status": 404,
+        "ms": 2377,
+        "contentType": "application/json",
+        "acao": null,
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": true,
+        "conclusive": false,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:39.340Z"
+  },
+  "site-shot": {
+    "outcome": "no_candidate",
+    "from": "https://api.site-shot.com",
+    "attempts": [
+      {
+        "origin": "https://site-shot.com",
+        "status": 200,
+        "ms": 2927,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.site-shot.com",
+        "status": null,
+        "ms": 282,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:39.976Z"
+  },
+  "zenrows": {
+    "outcome": "no_candidate",
+    "from": "https://api.zenrows.com",
+    "attempts": [
+      {
+        "origin": "https://zenrows.com",
+        "status": 200,
+        "ms": 1227,
+        "contentType": "text/html",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.zenrows.com",
+        "status": null,
+        "ms": 286,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:40.682Z"
+  },
+  "tubetotranscript": {
+    "outcome": "no_candidate",
+    "from": "https://www.tubetotranscript.com",
+    "attempts": [
+      {
+        "origin": "https://tubetotranscript.com",
+        "status": 200,
+        "ms": 3673,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.tubetotranscript.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.tubetotranscript.com",
+        "status": null,
+        "ms": 9,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:41.184Z"
+  },
+  "songsterr": {
+    "outcome": "no_candidate",
+    "from": "https://www.songsterr.com",
+    "attempts": [
+      {
+        "origin": "https://songsterr.com",
+        "status": 200,
+        "ms": 3407,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.songsterr.com",
+        "status": null,
+        "ms": 57,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.songsterr.com",
+        "status": null,
+        "ms": 17,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:41.187Z"
+  },
+  "radar-cnpj": {
+    "outcome": "refined",
+    "from": "https://radar-cnpj.com",
+    "baseUrl": "https://api.radar-cnpj.com",
+    "status": 200,
+    "acao": "*",
+    "emptyRoot": false,
+    "attempts": [
+      {
+        "origin": "https://api.radar-cnpj.com",
+        "status": 200,
+        "ms": 4701,
+        "contentType": "application/json; charset=utf-8",
+        "acao": "*",
+        "looksHtml": false,
+        "looksJson": true,
+        "isEmptyApiRoot": false,
+        "conclusive": true,
+        "accepted": true
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:41.784Z"
+  },
+  "working-student-jobs": {
+    "outcome": "no_candidate",
+    "from": "https://www.workingstudentjobs.de",
+    "attempts": [
+      {
+        "origin": "https://workingstudentjobs.de",
+        "status": 403,
+        "ms": 3471,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://api.workingstudentjobs.de",
+        "status": null,
+        "ms": 234,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.workingstudentjobs.de",
+        "status": null,
+        "ms": 234,
+        "error": "ENOTFOUND",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:42.735Z"
+  },
+  "noun-project": {
+    "outcome": "no_candidate",
+    "from": "http://api.thenounproject.com",
+    "attempts": [
+      {
+        "origin": "https://api.thenounproject.com",
+        "status": 200,
+        "ms": 1531,
+        "contentType": "text/html; charset=utf-8",
+        "acao": null,
+        "looksHtml": true,
+        "looksJson": false,
+        "isEmptyApiRoot": false,
+        "conclusive": false,
+        "accepted": false
+      },
+      {
+        "origin": "https://apis.thenounproject.com",
+        "status": null,
+        "ms": 7011,
+        "error": "This operation was aborted",
+        "looksHtml": false,
+        "looksJson": false,
+        "conclusive": false,
+        "accepted": false
+      }
+    ],
+    "checkedAt": "2026-12-06T07:29:43.994Z"
+  }
+}

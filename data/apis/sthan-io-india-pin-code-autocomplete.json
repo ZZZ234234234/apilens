@@ -1,0 +1,20 @@
+{
+  "name": "sthan.io India PIN Code Autocomplete",
+  "slug": "sthan-io-india-pin-code-autocomplete",
+  "category": "geocoding",
+  "description": "Autocomplete Indian PIN codes as users type",
+  "docsUrl": "https://sthan.io/products/pincode-autocomplete-ind",
+  "host": "sthan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

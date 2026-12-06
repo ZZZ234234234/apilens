@@ -1,0 +1,20 @@
+{
+  "name": "Rappi",
+  "slug": "rappi",
+  "category": "shopping",
+  "description": "Manage orders from Rappi's app",
+  "docsUrl": "https://dev-portal.rappi.com/",
+  "host": "dev-portal.rappi.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

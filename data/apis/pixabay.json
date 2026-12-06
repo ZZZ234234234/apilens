@@ -1,0 +1,21 @@
+{
+  "name": "Pixabay",
+  "slug": "pixabay",
+  "category": "photography",
+  "description": "Free stock photos, illustrations and videos, searchable by keyword.",
+  "docsUrl": "https://pixabay.com/sk/service/about/api/",
+  "host": "pixabay.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

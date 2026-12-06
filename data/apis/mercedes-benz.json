@@ -1,0 +1,20 @@
+{
+  "name": "Mercedes-Benz",
+  "slug": "mercedes-benz",
+  "category": "vehicle",
+  "description": "Telematics data, remotely access vehicle functions, car configurator, locate service dealers",
+  "docsUrl": "https://developer.mercedes-benz.com/apis",
+  "host": "developer.mercedes-benz.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

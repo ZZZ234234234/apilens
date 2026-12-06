@@ -1,0 +1,22 @@
+{
+  "name": "MAC address vendor lookup",
+  "slug": "mac-address-vendor-lookup",
+  "category": "development",
+  "description": "Retrieve vendor details and other information regarding a given MAC address or an OUI",
+  "docsUrl": "https://macaddress.io/api",
+  "host": "macaddress.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:26:56.899Z"
+}

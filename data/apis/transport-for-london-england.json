@@ -1,0 +1,22 @@
+{
+  "name": "Transport for London, England",
+  "slug": "transport-for-london-england",
+  "category": "transportation",
+  "description": "TfL API",
+  "docsUrl": "https://api.tfl.gov.uk",
+  "host": "api.tfl.gov.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.tfl.gov.uk",
+  "baseUrlSource": "derived"
+}

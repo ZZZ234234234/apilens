@@ -1,0 +1,20 @@
+{
+  "name": "Lix.li",
+  "slug": "lix-li",
+  "category": "url-shorteners",
+  "description": "URL shortener with analytics, QR codes, UTM tags and custom domains",
+  "docsUrl": "https://lix.li/api",
+  "host": "lix.li",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

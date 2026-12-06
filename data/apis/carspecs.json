@@ -1,0 +1,27 @@
+{
+  "name": "CarSpecs",
+  "slug": "carspecs",
+  "category": "vehicle",
+  "description": "Car specs for 70,000+ trims since 1945 (make, model, generation, trim) and a VIN decoder",
+  "docsUrl": "https://carspecsapi.com/docs",
+  "host": "carspecsapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://carspecsapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://carspecsapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:14.029Z",
+  "corsProbePath": "/v2/cars/makes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

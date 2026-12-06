@@ -1,0 +1,20 @@
+{
+  "name": "Hugging Face",
+  "slug": "hugging-face",
+  "category": "machine-learning",
+  "description": "AI model hub with inference API for NLP, computer vision, and audio",
+  "docsUrl": "https://huggingface.co",
+  "host": "huggingface.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

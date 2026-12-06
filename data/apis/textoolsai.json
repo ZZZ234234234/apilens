@@ -1,0 +1,28 @@
+{
+  "name": "TexToolsAI",
+  "slug": "textoolsai",
+  "category": "documents-and-productivity",
+  "description": "Convert Markdown to sanitized HTML",
+  "docsUrl": "https://texttoolsai.org",
+  "host": "texttoolsai.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://texttoolsai.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://texttoolsai.org/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:28.757Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:43.651Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

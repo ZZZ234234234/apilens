@@ -1,0 +1,20 @@
+{
+  "name": "NHTSA",
+  "slug": "nhtsa",
+  "category": "vehicle",
+  "description": "NHTSA Product Information Catalog and Vehicle Listing",
+  "docsUrl": "https://vpic.nhtsa.dot.gov/api/",
+  "host": "vpic.nhtsa.dot.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

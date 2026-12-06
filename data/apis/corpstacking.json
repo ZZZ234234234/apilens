@@ -1,0 +1,31 @@
+{
+  "name": "CorpStacking",
+  "slug": "corpstacking",
+  "category": "cryptocurrency",
+  "description": "Corporate, government and ETF Bitcoin, Ethereum and Solana treasury disclosures",
+  "docsUrl": "https://www.corpstacking.com/feed.json",
+  "host": "corpstacking.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.corpstacking.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.corpstacking.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:49:32.116Z",
+  "corsProbePath": "/stats",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:28:59.999Z",
+  "corsMeasuredPath": "/stats",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Mailchimp",
+  "slug": "mailchimp",
+  "category": "business",
+  "description": "Send marketing campaigns and transactional mails",
+  "docsUrl": "https://mailchimp.com/developer/",
+  "host": "mailchimp.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

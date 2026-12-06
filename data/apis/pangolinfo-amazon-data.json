@@ -1,0 +1,20 @@
+{
+  "name": "Pangolinfo Amazon Data",
+  "slug": "pangolinfo-amazon-data",
+  "category": "shopping",
+  "description": "Amazon product, review, search and Best Sellers data across 20+ marketplaces",
+  "docsUrl": "https://docs.pangolinfo.com",
+  "host": "docs.pangolinfo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

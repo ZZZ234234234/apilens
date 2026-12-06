@@ -1,0 +1,20 @@
+{
+  "name": "ProblemsByVin",
+  "slug": "problemsbyvin",
+  "category": "vehicle",
+  "description": "Owner complaints, recalls and failure-mileage statistics by vehicle make, model and year",
+  "docsUrl": "https://problemsbyvin.com/data/",
+  "host": "problemsbyvin.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

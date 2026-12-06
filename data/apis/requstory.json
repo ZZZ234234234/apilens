@@ -1,0 +1,20 @@
+{
+  "name": "Requstory",
+  "slug": "requstory",
+  "category": "business",
+  "description": "How companies work: teams, processes, ease scores and AI-readiness from public websites",
+  "docsUrl": "https://requstory.com/developers/api/",
+  "host": "requstory.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

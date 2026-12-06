@@ -1,0 +1,20 @@
+{
+  "name": "Lexigram",
+  "slug": "lexigram",
+  "category": "health",
+  "description": "NLP that extracts mentions of clinical concepts from text, gives access to clinical ontology",
+  "docsUrl": "https://docs.lexigram.io/",
+  "host": "docs.lexigram.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

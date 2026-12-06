@@ -1,0 +1,20 @@
+{
+  "name": "MyTempMail",
+  "slug": "mytempmail",
+  "category": "email",
+  "description": "Disposable receive-only inboxes for testing signup and verification emails",
+  "docsUrl": "https://mytempmail.cc/developers/",
+  "host": "mytempmail.cc",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dagpi",
+  "slug": "dagpi",
+  "category": "photography",
+  "description": "Image manipulation and processing",
+  "docsUrl": "https://dagpi.xyz",
+  "host": "dagpi.xyz",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

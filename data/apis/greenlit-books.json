@@ -1,0 +1,31 @@
+{
+  "name": "Greenlit Books",
+  "slug": "greenlit-books",
+  "category": "books",
+  "description": "Catalog of practical AI books with search, series, glossary and a claim ledger",
+  "docsUrl": "https://greenlitbooks.com/developers",
+  "host": "greenlitbooks.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://greenlitbooks.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://greenlitbooks.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:56:17.365Z",
+  "corsProbePath": "/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:32:06.907Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

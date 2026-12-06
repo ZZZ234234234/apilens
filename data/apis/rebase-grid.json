@@ -1,0 +1,27 @@
+{
+  "name": "Rebase Grid",
+  "slug": "rebase-grid",
+  "category": "environment",
+  "description": "European electricity prices, load, generation, forecasts and cross-border flows",
+  "docsUrl": "https://grid.rebase.energy/docs/v1",
+  "host": "grid.rebase.energy",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://grid.rebase.energy",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://grid.rebase.energy/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:34.269Z",
+  "corsProbePath": "/v1/geo",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

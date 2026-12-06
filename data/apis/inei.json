@@ -1,0 +1,20 @@
+{
+  "name": "INEI",
+  "slug": "inei",
+  "category": "government",
+  "description": "Peruvian Statistical Government Open Data",
+  "docsUrl": "http://iinei.inei.gob.pe/microdatos/",
+  "host": "iinei.inei.gob.pe",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

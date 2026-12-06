@@ -1,0 +1,20 @@
+{
+  "name": "Toolcarton",
+  "slug": "toolcarton",
+  "category": "test-data",
+  "description": "Generate random testimonial data",
+  "docsUrl": "https://testimonialapi.toolcarton.com/",
+  "host": "testimonialapi.toolcarton.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

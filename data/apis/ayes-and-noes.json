@@ -1,0 +1,27 @@
+{
+  "name": "Ayes and Noes",
+  "slug": "ayes-and-noes",
+  "category": "government",
+  "description": "UK House of Commons MPs, parties and recorded votes",
+  "docsUrl": "https://ayesandnoes.co.uk/developers",
+  "host": "ayesandnoes.co.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://ayesandnoes.co.uk",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://ayesandnoes.co.uk/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:45:37.581Z",
+  "corsProbePath": "/mps",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NovaFortix Dev",
+  "slug": "novafortix-dev",
+  "category": "test-data",
+  "description": "Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes",
+  "docsUrl": "https://public-dev-apis.surge.sh",
+  "host": "public-dev-apis.surge.sh",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

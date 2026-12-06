@@ -1,0 +1,20 @@
+{
+  "name": "PlaceBear",
+  "slug": "placebear",
+  "category": "animals",
+  "description": "Placeholder bear pictures",
+  "docsUrl": "https://placebear.com/",
+  "host": "placebear.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

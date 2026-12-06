@@ -1,0 +1,20 @@
+{
+  "name": "Square",
+  "slug": "square",
+  "category": "business",
+  "description": "Easy way to take payments, manage refunds, and help customers checkout online",
+  "docsUrl": "https://developer.squareup.com/reference/square",
+  "host": "developer.squareup.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

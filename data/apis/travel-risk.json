@@ -1,0 +1,31 @@
+{
+  "name": "Travel Risk",
+  "slug": "travel-risk",
+  "category": "government",
+  "description": "Government travel advisories, disaster and conflict alerts and country risk scores",
+  "docsUrl": "https://travelriskapi.com/docs",
+  "host": "travelriskapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.travelriskapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://travelriskapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:20.101Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:17.643Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

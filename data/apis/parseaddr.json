@@ -1,0 +1,20 @@
+{
+  "name": "ParseAddr",
+  "slug": "parseaddr",
+  "category": "geocoding",
+  "description": "Split free-text postal addresses into structured fields",
+  "docsUrl": "https://parseaddr.com/docs",
+  "host": "parseaddr.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

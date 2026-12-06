@@ -1,0 +1,27 @@
+{
+  "name": "Open Science Framework",
+  "slug": "open-science-framework",
+  "category": "science-and-math",
+  "description": "Repository and archive for study designs, research materials, data, manuscripts, etc",
+  "docsUrl": "https://developer.osf.io",
+  "host": "developer.osf.io",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.test.osf.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.osf.io/swagger.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:23.705Z",
+  "corsProbePath": "/",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

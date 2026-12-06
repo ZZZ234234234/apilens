@@ -1,0 +1,20 @@
+{
+  "name": "FingerprintJS Pro",
+  "slug": "fingerprintjs-pro",
+  "category": "security",
+  "description": "Fraud detection API offering highly accurate browser fingerprinting",
+  "docsUrl": "https://dev.fingerprintjs.com/docs",
+  "host": "dev.fingerprintjs.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

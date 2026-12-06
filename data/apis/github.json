@@ -1,0 +1,55 @@
+{
+  "name": "GitHub",
+  "slug": "github",
+  "category": "development",
+  "description": "Make use of GitHub repositories, code and user info programmatically",
+  "docsUrl": "https://docs.github.com/en/free-pro-team@latest/rest",
+  "host": "docs.github.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "Free for public repos; paid per-seat for GitHub Enterprise."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.github.com",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/users/{username}",
+      "summary": "Fetch a user profile"
+    },
+    {
+      "method": "GET",
+      "path": "/repos/{owner}/{repo}",
+      "summary": "Repository metadata"
+    },
+    {
+      "method": "GET",
+      "path": "/repos/{owner}/{repo}/issues",
+      "summary": "List issues"
+    },
+    {
+      "method": "POST",
+      "path": "/repos/{owner}/{repo}/issues",
+      "summary": "Create an issue"
+    }
+  ],
+  "tags": [
+    "git",
+    "repositories",
+    "issues",
+    "ci"
+  ],
+  "featured": true,
+  "verifiedAt": "2026-12-02",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-02T14:28:19.576Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

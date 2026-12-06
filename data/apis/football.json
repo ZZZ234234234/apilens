@@ -1,0 +1,20 @@
+{
+  "name": "Football",
+  "slug": "football",
+  "category": "sports-and-fitness",
+  "description": "A simple Open Source Football API to get squads’ stats, best scorers and more",
+  "docsUrl": "https://rapidapi.com/GiulianoCrescimbeni/api/football98/",
+  "host": "rapidapi.com",
+  "auth": "x-mashape-key",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

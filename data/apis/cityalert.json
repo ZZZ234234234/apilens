@@ -1,0 +1,31 @@
+{
+  "name": "CityAlert",
+  "slug": "cityalert",
+  "category": "open-data",
+  "description": "Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds",
+  "docsUrl": "https://cityalert.live/developers",
+  "host": "cityalert.live",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cityalert.live",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cityalert.live/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:48:08.059Z",
+  "corsProbePath": "/api/incidents",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:47.816Z",
+  "corsMeasuredPath": "/api/incidents",
+  "corsScope": "documented_endpoint"
+}

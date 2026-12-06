@@ -1,0 +1,21 @@
+{
+  "name": "Jamendo",
+  "slug": "jamendo",
+  "category": "music",
+  "description": "Creative Commons music tracks, albums and radio streams.",
+  "docsUrl": "https://developer.jamendo.com/v3.0/docs",
+  "host": "developer.jamendo.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

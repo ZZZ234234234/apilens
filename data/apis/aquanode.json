@@ -1,0 +1,20 @@
+{
+  "name": "Aquanode",
+  "slug": "aquanode",
+  "category": "development",
+  "description": "Live GPU rental prices and availability across nine cloud providers",
+  "docsUrl": "https://docs.aquanode.io/docs/api/marketplace",
+  "host": "docs.aquanode.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

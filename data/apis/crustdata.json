@@ -1,0 +1,20 @@
+{
+  "name": "Crustdata",
+  "slug": "crustdata",
+  "category": "business",
+  "description": "People and company data covering profiles, headcount, funding and contacts",
+  "docsUrl": "https://docs.crustdata.com",
+  "host": "docs.crustdata.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

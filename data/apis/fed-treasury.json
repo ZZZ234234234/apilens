@@ -1,0 +1,20 @@
+{
+  "name": "Fed Treasury",
+  "slug": "fed-treasury",
+  "category": "finance",
+  "description": "U.S. Department of the Treasury Data",
+  "docsUrl": "https://fiscaldata.treasury.gov/api-documentation/",
+  "host": "fiscaldata.treasury.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

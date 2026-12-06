@@ -1,0 +1,20 @@
+{
+  "name": "LCBO",
+  "slug": "lcbo",
+  "category": "food-and-drink",
+  "description": "Product and inventory data for the Liquor Control Board of Ontario.",
+  "docsUrl": "https://lcboapi.com/",
+  "host": "lcboapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

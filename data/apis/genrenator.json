@@ -1,0 +1,20 @@
+{
+  "name": "Genrenator",
+  "slug": "genrenator",
+  "category": "music",
+  "description": "Music genre generator",
+  "docsUrl": "https://binaryjazz.us/genrenator-api/",
+  "host": "binaryjazz.us",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

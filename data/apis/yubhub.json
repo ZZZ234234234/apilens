@@ -1,0 +1,20 @@
+{
+  "name": "YubHub",
+  "slug": "yubhub",
+  "category": "jobs",
+  "description": "Job listings read from employers' careers pages, with salary, skills and hiring statistics",
+  "docsUrl": "https://yubhub.co/developers/api-reference/",
+  "host": "yubhub.co",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

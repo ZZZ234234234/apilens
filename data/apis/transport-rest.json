@@ -1,0 +1,20 @@
+{
+  "name": "transport.rest",
+  "slug": "transport-rest",
+  "category": "transportation",
+  "description": "Community maintained, developer-friendly public transport API",
+  "docsUrl": "https://transport.rest",
+  "host": "transport.rest",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "GolfCourse",
+  "slug": "golfcourse",
+  "category": "sports-and-fitness",
+  "description": "Data for 30,000+ golf courses: location, tee boxes, par, yardages, course rating and slope rating",
+  "docsUrl": "https://api.golfcourseapi.com/docs/api/",
+  "host": "api.golfcourseapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.golfcourseapi.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:50.712Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

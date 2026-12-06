@@ -1,0 +1,20 @@
+{
+  "name": "Enigma Public",
+  "slug": "enigma-public",
+  "category": "open-data",
+  "description": "Broadest collection of public data",
+  "docsUrl": "https://developers.enigma.com/docs",
+  "host": "developers.enigma.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

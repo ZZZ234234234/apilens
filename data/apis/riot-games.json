@@ -1,0 +1,20 @@
+{
+  "name": "Riot Games",
+  "slug": "riot-games",
+  "category": "games-and-comics",
+  "description": "League of Legends Game Information",
+  "docsUrl": "https://developer.riotgames.com/",
+  "host": "developer.riotgames.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

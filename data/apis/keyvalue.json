@@ -1,0 +1,20 @@
+{
+  "name": "Keyvalue",
+  "slug": "keyvalue",
+  "category": "development",
+  "description": "Simple key-value storage REST API for quick prototyping",
+  "docsUrl": "https://keyvalue.immanuel.co/",
+  "host": "keyvalue.immanuel.co",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

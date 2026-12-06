@@ -1,0 +1,32 @@
+{
+  "name": "Racion",
+  "slug": "racion",
+  "category": "food-and-drink",
+  "description": "Weekly meal plans with grocery prices and shopping lists, 22 countries",
+  "docsUrl": "https://racion.app/developers",
+  "host": "racion.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://racion.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://racion.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:27.101Z",
+  "corsProbePath": "/api/meta",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:54:32.060Z",
+  "corsMeasuredPath": "/api/meta",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

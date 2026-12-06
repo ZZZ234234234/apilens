@@ -1,0 +1,20 @@
+{
+  "name": "SmartAPI",
+  "slug": "smartapi",
+  "category": "finance",
+  "description": "Gain access to set of <SmartAPI> and create end-to-end broking services",
+  "docsUrl": "https://smartapi.angelbroking.com/",
+  "host": "smartapi.angelbroking.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

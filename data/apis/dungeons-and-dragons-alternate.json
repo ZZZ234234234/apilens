@@ -1,0 +1,20 @@
+{
+  "name": "Dungeons and Dragons (Alternate)",
+  "slug": "dungeons-and-dragons-alternate",
+  "category": "games-and-comics",
+  "description": "Includes all monsters and spells from the SRD (System Reference Document) as well as a search API",
+  "docsUrl": "https://open5e.com/",
+  "host": "open5e.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

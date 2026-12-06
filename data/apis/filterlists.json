@@ -1,0 +1,20 @@
+{
+  "name": "FilterLists",
+  "slug": "filterlists",
+  "category": "security",
+  "description": "Lists of filters for adblockers and firewalls",
+  "docsUrl": "https://filterlists.com",
+  "host": "filterlists.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

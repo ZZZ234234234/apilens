@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Berlin, Germany",
+  "slug": "transport-for-berlin-germany",
+  "category": "transportation",
+  "description": "Third-party VBB API",
+  "docsUrl": "https://github.com/derhuerst/vbb-rest/blob/3/docs/index.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

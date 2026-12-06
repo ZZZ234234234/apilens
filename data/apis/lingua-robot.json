@@ -1,0 +1,20 @@
+{
+  "name": "Lingua Robot",
+  "slug": "lingua-robot",
+  "category": "dictionaries",
+  "description": "Word definitions, pronunciations, synonyms, antonyms and others",
+  "docsUrl": "https://www.linguarobot.io",
+  "host": "linguarobot.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

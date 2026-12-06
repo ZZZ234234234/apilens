@@ -1,0 +1,20 @@
+{
+  "name": "Databricks",
+  "slug": "databricks",
+  "category": "development",
+  "description": "Service to manage your databricks account,clusters, notebooks, jobs and workspaces",
+  "docsUrl": "https://docs.databricks.com/dev-tools/api/latest/index.html",
+  "host": "docs.databricks.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

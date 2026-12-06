@@ -1,0 +1,22 @@
+{
+  "name": "api-mint",
+  "slug": "api-mint",
+  "category": "currency-exchange",
+  "description": "Free utility APIs: timezone, forex rates, crypto prices, page metadata",
+  "docsUrl": "https://api-mint.hoiwan.workers.dev",
+  "host": "api-mint.hoiwan.workers.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api-mint.hoiwan.workers.dev",
+  "baseUrlSource": "derived"
+}

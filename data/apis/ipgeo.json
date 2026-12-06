@@ -1,0 +1,26 @@
+{
+  "name": "IPGEO",
+  "slug": "ipgeo",
+  "category": "geocoding",
+  "description": "Unlimited free IP Address API with useful information",
+  "docsUrl": "https://api.techniknews.net/ipgeo/",
+  "host": "api.techniknews.net",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.techniknews.net",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:11.297Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

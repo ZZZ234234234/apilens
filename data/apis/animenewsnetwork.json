@@ -1,0 +1,20 @@
+{
+  "name": "AnimeNewsNetwork",
+  "slug": "animenewsnetwork",
+  "category": "anime",
+  "description": "Anime industry news",
+  "docsUrl": "https://www.animenewsnetwork.com/encyclopedia/api.php",
+  "host": "animenewsnetwork.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

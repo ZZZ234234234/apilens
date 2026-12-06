@@ -1,0 +1,20 @@
+{
+  "name": "CompliAPI",
+  "slug": "compliapi",
+  "category": "security",
+  "description": "Screen crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK sanctions lists",
+  "docsUrl": "https://docs.compliapi.com",
+  "host": "docs.compliapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

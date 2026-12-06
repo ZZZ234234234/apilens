@@ -1,0 +1,31 @@
+{
+  "name": "PropLine",
+  "slug": "propline",
+  "category": "sports-and-fitness",
+  "description": "Real-time player-props betting odds with graded prop resolution across 13 books",
+  "docsUrl": "https://prop-line.com",
+  "host": "prop-line.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.prop-line.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://prop-line.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:11.394Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:01:08.175Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/sports",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

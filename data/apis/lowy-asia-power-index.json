@@ -1,0 +1,20 @@
+{
+  "name": "Lowy Asia Power Index",
+  "slug": "lowy-asia-power-index",
+  "category": "open-data",
+  "description": "Get measure resources and influence to rank the relative power of states in Asia",
+  "docsUrl": "https://github.com/0x0is1/lowy-index-api-docs",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

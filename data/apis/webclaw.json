@@ -1,0 +1,20 @@
+{
+  "name": "Webclaw",
+  "slug": "webclaw",
+  "category": "development",
+  "description": "Web content extraction for LLMs with scrape, crawl, search, and summarize",
+  "docsUrl": "https://webclaw.io/docs/api",
+  "host": "webclaw.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

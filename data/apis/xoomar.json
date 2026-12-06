@@ -1,0 +1,31 @@
+{
+  "name": "XOOMAR",
+  "slug": "xoomar",
+  "category": "finance",
+  "description": "US market data from SEC, FINRA, CFTC and the Fed: filings, insiders, earnings dates, short interest",
+  "docsUrl": "https://xoomar.com/markets/api",
+  "host": "xoomar.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://xoomar.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://xoomar.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:57.764Z",
+  "corsProbePath": "/api/markets/short-interest",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:57:33.957Z",
+  "corsMeasuredPath": "/api/markets/short-interest",
+  "corsScope": "documented_endpoint"
+}

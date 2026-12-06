@@ -1,0 +1,31 @@
+{
+  "name": "Coinmico",
+  "slug": "coinmico",
+  "category": "cryptocurrency",
+  "description": "Crypto prices, volume and liquidity measured from real trades on 50+ exchanges and DEXs",
+  "docsUrl": "https://docs.coinmico.com",
+  "host": "docs.coinmico.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.coinmico.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://docs.coinmico.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:49:08.766Z",
+  "corsProbePath": "/v1/market-status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:28:19.119Z",
+  "corsMeasuredPath": "/v1/market-status",
+  "corsScope": "documented_endpoint"
+}

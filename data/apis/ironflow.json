@@ -1,0 +1,20 @@
+{
+  "name": "Ironflow",
+  "slug": "ironflow",
+  "category": "cryptocurrency",
+  "description": "Hyperliquid trades, liquidations, candles, funding and wallet data, plus SQL; no key to start",
+  "docsUrl": "https://docs.ironflow.sh",
+  "host": "docs.ironflow.sh",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

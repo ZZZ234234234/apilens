@@ -1,0 +1,20 @@
+{
+  "name": "eBay",
+  "slug": "ebay",
+  "category": "shopping",
+  "description": "Sell and Buy on eBay",
+  "docsUrl": "https://developer.ebay.com/",
+  "host": "developer.ebay.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

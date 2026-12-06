@@ -1,0 +1,20 @@
+{
+  "name": "Kutt",
+  "slug": "kutt",
+  "category": "url-shorteners",
+  "description": "Free Modern URL Shortener",
+  "docsUrl": "https://docs.kutt.it/",
+  "host": "docs.kutt.it",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

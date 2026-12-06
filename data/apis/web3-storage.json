@@ -1,0 +1,20 @@
+{
+  "name": "Web3 Storage",
+  "slug": "web3-storage",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "File Sharing and Storage for Free with 1TB Space",
+  "docsUrl": "https://web3.storage/",
+  "host": "web3.storage",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

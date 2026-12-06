@@ -1,0 +1,20 @@
+{
+  "name": "The Lord of the Rings",
+  "slug": "the-lord-of-the-rings",
+  "category": "video",
+  "description": "The Lord of the Rings API",
+  "docsUrl": "https://the-one-api.dev/",
+  "host": "the-one-api.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "HeroHunt People Search",
+  "slug": "herohunt-people-search",
+  "category": "jobs",
+  "description": "Search 1 billion people profiles across LinkedIn and GitHub for talent sourcing",
+  "docsUrl": "https://www.herohunt.ai/people-search-api",
+  "host": "herohunt.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Changelogs.md",
+  "slug": "changelogs-md",
+  "category": "development",
+  "description": "Structured changelog metadata from open source projects",
+  "docsUrl": "https://changelogs.md",
+  "host": "changelogs.md",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

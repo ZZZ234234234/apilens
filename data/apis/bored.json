@@ -1,0 +1,20 @@
+{
+  "name": "Bored",
+  "slug": "bored",
+  "category": "development",
+  "description": "Find random activities to fight boredom",
+  "docsUrl": "https://bored-api.appbrewery.com/",
+  "host": "bored-api.appbrewery.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

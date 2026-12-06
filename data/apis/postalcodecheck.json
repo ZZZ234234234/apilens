@@ -1,0 +1,32 @@
+{
+  "name": "PostalCodeCheck",
+  "slug": "postalcodecheck",
+  "category": "geocoding",
+  "description": "City, region and coordinates for 887,000+ postal codes across 95 countries",
+  "docsUrl": "https://postalcodecheck.com/postal-code-api",
+  "host": "postalcodecheck.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://postalcodecheck.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://postalcodecheck.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:01.341Z",
+  "corsProbePath": "/api/countries",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:54:14.045Z",
+  "corsMeasuredPath": "/api/countries",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

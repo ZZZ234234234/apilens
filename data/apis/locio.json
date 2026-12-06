@@ -1,0 +1,20 @@
+{
+  "name": "Locio",
+  "slug": "locio",
+  "category": "geocoding",
+  "description": "Australian address autocomplete, validation and geocoding from the G-NAF national register",
+  "docsUrl": "https://locio.com.au/docs/",
+  "host": "locio.com.au",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

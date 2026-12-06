@@ -1,0 +1,20 @@
+{
+  "name": "Timezones",
+  "slug": "timezones",
+  "category": "development",
+  "description": "Time now, conversions and DST changes for every IANA time zone, no key needed",
+  "docsUrl": "https://timezones.in/api",
+  "host": "timezones.in",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

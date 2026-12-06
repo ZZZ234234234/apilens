@@ -1,0 +1,27 @@
+{
+  "name": "Mailsac",
+  "slug": "mailsac",
+  "category": "test-data",
+  "description": "Disposable Email",
+  "docsUrl": "https://mailsac.com/docs/api",
+  "host": "mailsac.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://mailsac.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://mailsac.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:00.812Z",
+  "corsProbePath": "/addresses",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

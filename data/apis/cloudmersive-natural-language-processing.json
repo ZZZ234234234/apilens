@@ -1,0 +1,20 @@
+{
+  "name": "Cloudmersive Natural Language Processing",
+  "slug": "cloudmersive-natural-language-processing",
+  "category": "text-analysis",
+  "description": "Natural language processing and text analysis",
+  "docsUrl": "https://www.cloudmersive.com/nlp-api",
+  "host": "cloudmersive.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

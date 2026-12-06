@@ -1,0 +1,20 @@
+{
+  "name": "LibreTranslate",
+  "slug": "libretranslate",
+  "category": "text-analysis",
+  "description": "Translation tool with 17 available languages",
+  "docsUrl": "https://libretranslate.com/docs",
+  "host": "libretranslate.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

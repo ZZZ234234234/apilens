@@ -1,0 +1,20 @@
+{
+  "name": "SLF",
+  "slug": "slf",
+  "category": "geocoding",
+  "description": "German city, country, river, database",
+  "docsUrl": "https://github.com/slftool/slftool.github.io/blob/master/API.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

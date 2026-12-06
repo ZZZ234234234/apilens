@@ -1,0 +1,29 @@
+{
+  "name": "fixRAgent",
+  "slug": "fixragent",
+  "category": "machine-learning",
+  "description": "Triage a building maintenance photo: asset, urgency, trade to call and a line for the resident",
+  "docsUrl": "https://fixragent.com/docs",
+  "host": "fixragent.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://fixragent.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://fixragent.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:16.626Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T11:18:13.906Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsContentType": "text/html; charset=utf-8"
+}

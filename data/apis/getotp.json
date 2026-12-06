@@ -1,0 +1,20 @@
+{
+  "name": "GetOTP",
+  "slug": "getotp",
+  "category": "authentication-and-authorization",
+  "description": "Implement OTP flow quickly",
+  "docsUrl": "https://otp.dev/en/docs/",
+  "host": "otp.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

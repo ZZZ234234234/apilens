@@ -1,0 +1,27 @@
+{
+  "name": "Top 5 Stocks",
+  "slug": "top-5-stocks",
+  "category": "finance",
+  "description": "Daily AI-ranked stock and crypto watchlists",
+  "docsUrl": "https://top5stocks.netlify.app/developers",
+  "host": "top5stocks.netlify.app",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://top5stocks-api.top5stocks.workers.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://top5stocks.netlify.app/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:13:44.502Z",
+  "corsProbePath": "/api/v1/metadata.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

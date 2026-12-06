@@ -1,0 +1,32 @@
+{
+  "name": "TwitterAPIs",
+  "slug": "twitterapis",
+  "category": "social",
+  "description": "Twitter / X data API: search, profiles, timelines, followers, DMs, write actions",
+  "docsUrl": "https://www.twitterapis.com/",
+  "host": "twitterapis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.twitterapis.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.twitterapis.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:14:46.108Z",
+  "corsProbePath": "/twitter/user/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:43:40.837Z",
+  "corsMeasuredPath": "/twitter/user/status",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

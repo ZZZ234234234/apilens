@@ -1,0 +1,32 @@
+{
+  "name": "ExactCup",
+  "slug": "exactcup",
+  "category": "food-and-drink",
+  "description": "Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL",
+  "docsUrl": "https://exactcup.github.io/api/",
+  "host": "exactcup.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://exactcup.github.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://exactcup.github.io/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:52:30.313Z",
+  "corsProbePath": "/api/v1/index.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:31:17.381Z",
+  "corsMeasuredPath": "/api/v1/index.json",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

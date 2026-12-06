@@ -1,0 +1,34 @@
+{
+  "name": "Stanza DSCSA Verifier",
+  "slug": "stanza-dscsa-verifier",
+  "category": "health",
+  "description": "Verify FDA DSCSA and EU FMD pharmaceutical serialization barcodes",
+  "docsUrl": "https://stanzaapi.com/tools/pharma-dscsa",
+  "host": "stanzaapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.stanzaapi.com",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://stanzaapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:37.815Z",
+  "baseUrlRefinedFrom": "https://stanzaapi.com",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:55:54.607Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

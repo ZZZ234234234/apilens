@@ -1,0 +1,20 @@
+{
+  "name": "Shikimori",
+  "slug": "shikimori",
+  "category": "anime",
+  "description": "Anime discovery, tracking, forum, rates",
+  "docsUrl": "https://shikimori.one/api/doc",
+  "host": "shikimori.one",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

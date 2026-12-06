@@ -1,0 +1,20 @@
+{
+  "name": "OpenGraphr",
+  "slug": "opengraphr",
+  "category": "development",
+  "description": "Really simple API to retrieve Open Graph data from an URL",
+  "docsUrl": "https://opengraphr.com/docs/1.0/overview",
+  "host": "opengraphr.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

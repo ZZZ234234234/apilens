@@ -1,0 +1,20 @@
+{
+  "name": "Longdo Map",
+  "slug": "longdo-map",
+  "category": "geocoding",
+  "description": "Interactive map with detailed places and information portal in Thailand",
+  "docsUrl": "https://map.longdo.com/docs/",
+  "host": "map.longdo.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

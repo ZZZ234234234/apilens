@@ -1,0 +1,20 @@
+{
+  "name": "Unblock Master IP",
+  "slug": "unblock-master-ip",
+  "category": "geocoding",
+  "description": "IP geolocation plus datacenter and VPN detection for any IPv4 or IPv6 address",
+  "docsUrl": "https://www.unblockmaster.com/free-ip-api/",
+  "host": "unblockmaster.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "VPNDetection",
+  "slug": "vpndetection",
+  "category": "security",
+  "description": "Check whether an IPv4 or IPv6 address belongs to VPN infrastructure, no key needed",
+  "docsUrl": "https://docs.vpndetection.io/api",
+  "host": "docs.vpndetection.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

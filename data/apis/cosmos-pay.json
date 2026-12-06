@@ -1,0 +1,27 @@
+{
+  "name": "Cosmos Pay",
+  "slug": "cosmos-pay",
+  "category": "cryptocurrency",
+  "description": "Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad",
+  "docsUrl": "https://dev.cosmospay.lat/docs/api/",
+  "host": "dev.cosmospay.lat",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.cosmospay.lat",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://dev.cosmospay.lat/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:49:43.865Z",
+  "corsProbePath": "/v1/health/liveness",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

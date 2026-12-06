@@ -1,0 +1,20 @@
+{
+  "name": "Studio Ghibli",
+  "slug": "studio-ghibli",
+  "category": "anime",
+  "description": "Resources from Studio Ghibli films",
+  "docsUrl": "https://ghibliapi.vercel.app",
+  "host": "ghibliapi.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

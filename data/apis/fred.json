@@ -1,0 +1,20 @@
+{
+  "name": "FRED",
+  "slug": "fred",
+  "category": "finance",
+  "description": "Economic data from the Federal Reserve Bank of St. Louis",
+  "docsUrl": "https://fred.stlouisfed.org/docs/api/fred/",
+  "host": "fred.stlouisfed.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

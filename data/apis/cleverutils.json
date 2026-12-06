@@ -1,0 +1,31 @@
+{
+  "name": "CleverUtils",
+  "slug": "cleverutils",
+  "category": "documents-and-productivity",
+  "description": "Convert files between 200+ formats, free with no API key",
+  "docsUrl": "https://cleverutils.com/api",
+  "host": "cleverutils.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cleverutils.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cleverutils.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:48:20.018Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:27:49.913Z",
+  "corsMeasuredPath": "/api/v1/health",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "apilayer pdflayer",
+  "slug": "apilayer-pdflayer",
+  "category": "documents-and-productivity",
+  "description": "HTML/URL to PDF",
+  "docsUrl": "https://pdflayer.com",
+  "host": "pdflayer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

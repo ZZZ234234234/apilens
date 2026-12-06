@@ -1,0 +1,20 @@
+{
+  "name": "Bitcoin Halving",
+  "slug": "bitcoin-halving",
+  "category": "cryptocurrency",
+  "description": "Halving era, block reward, and schedule arithmetic for any Bitcoin block height",
+  "docsUrl": "https://why21million.com/halving-api/",
+  "host": "why21million.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

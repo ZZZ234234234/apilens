@@ -1,0 +1,32 @@
+{
+  "name": "DoughMatrix",
+  "slug": "doughmatrix",
+  "category": "food-and-drink",
+  "description": "Sourdough and pizza dough formula calculators: true hydration, DDT, fermentation windows",
+  "docsUrl": "https://doughmatrix.com",
+  "host": "doughmatrix.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://doughmatrix.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://doughmatrix.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:17.550Z",
+  "corsProbePath": "/api/sourdough/calculate",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:47:30.161Z",
+  "corsMeasuredPath": "/api/sourdough/calculate",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

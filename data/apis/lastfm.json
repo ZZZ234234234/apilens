@@ -1,0 +1,21 @@
+{
+  "name": "LastFm",
+  "slug": "lastfm",
+  "category": "music",
+  "description": "Scrobbling, artist metadata, similar tracks and listening statistics.",
+  "docsUrl": "https://www.last.fm/api",
+  "host": "last.fm",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

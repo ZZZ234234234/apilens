@@ -1,0 +1,20 @@
+{
+  "name": "Deep Blue Alpha",
+  "slug": "deep-blue-alpha",
+  "category": "cryptocurrency",
+  "description": "Real-time Ethereum whale wallet tracking, DEX trades, net flow, and conviction scoring",
+  "docsUrl": "https://deepbluealpha.io/whale-api",
+  "host": "deepbluealpha.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

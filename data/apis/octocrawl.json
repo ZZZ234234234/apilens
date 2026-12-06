@@ -1,0 +1,22 @@
+{
+  "name": "Octocrawl",
+  "slug": "octocrawl",
+  "category": "development",
+  "description": "Web pages as Markdown or JSON with an Evidence Record: final URL, HTTP status, robots.txt, hashes",
+  "docsUrl": "https://octocrawl.dev/docs/reference/",
+  "host": "octocrawl.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:35:41.895Z"
+}

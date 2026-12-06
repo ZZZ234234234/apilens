@@ -1,0 +1,20 @@
+{
+  "name": "Short Link",
+  "slug": "short-link",
+  "category": "url-shorteners",
+  "description": "Short URLs support so many domains",
+  "docsUrl": "https://github.com/FayasNoushad/Short-Link-API",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

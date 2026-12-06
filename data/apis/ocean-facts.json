@@ -1,0 +1,20 @@
+{
+  "name": "Ocean Facts",
+  "slug": "ocean-facts",
+  "category": "science-and-math",
+  "description": "Facts pertaining to the physical science of Oceanography",
+  "docsUrl": "https://oceanfacts.herokuapp.com/",
+  "host": "oceanfacts.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

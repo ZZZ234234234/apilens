@@ -1,0 +1,20 @@
+{
+  "name": "SAWO Labs",
+  "slug": "sawo-labs",
+  "category": "authentication-and-authorization",
+  "description": "Simplify login and improve user experience by integrating passwordless authentication in your app",
+  "docsUrl": "https://sawolabs.com",
+  "host": "sawolabs.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tenders in Romania",
+  "slug": "tenders-in-romania",
+  "category": "business",
+  "description": "Get data for procurements in Romania in JSON format",
+  "docsUrl": "https://tenders.guru/ro/api",
+  "host": "tenders.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

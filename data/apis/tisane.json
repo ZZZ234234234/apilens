@@ -1,0 +1,20 @@
+{
+  "name": "Tisane",
+  "slug": "tisane",
+  "category": "text-analysis",
+  "description": "Text Analytics with focus on detection of abusive content and law enforcement applications",
+  "docsUrl": "https://tisane.ai/",
+  "host": "tisane.ai",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "EmailJS",
+  "slug": "emailjs",
+  "category": "email",
+  "description": "Send emails directly from client-side JavaScript without a backend server",
+  "docsUrl": "https://www.emailjs.com/docs/",
+  "host": "emailjs.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "MalDatabase",
+  "slug": "maldatabase",
+  "category": "anti-malware",
+  "description": "Provide malware datasets and threat intelligence feeds",
+  "docsUrl": "https://maldatabase.com/api-doc.html",
+  "host": "maldatabase.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

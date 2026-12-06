@@ -1,0 +1,20 @@
+{
+  "name": "Pixel Encounter",
+  "slug": "pixel-encounter",
+  "category": "art-and-design",
+  "description": "SVG Icon Generator",
+  "docsUrl": "https://pixelencounter.com/api",
+  "host": "pixelencounter.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

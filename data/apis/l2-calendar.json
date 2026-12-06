@@ -1,0 +1,20 @@
+{
+  "name": "L2 Calendar",
+  "slug": "l2-calendar",
+  "category": "games-and-comics",
+  "description": "Lineage 2 private servers list with names, websites, chronicles, rates and opening dates",
+  "docsUrl": "https://l2calendar.com/api/servers",
+  "host": "l2calendar.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "anon.li",
+  "slug": "anon-li",
+  "category": "email",
+  "description": "Create and manage anonymous email aliases, forwarding recipients and custom domains",
+  "docsUrl": "https://anon.li/docs/api",
+  "host": "anon.li",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Fitbit",
+  "slug": "fitbit",
+  "category": "sports-and-fitness",
+  "description": "Fitbit Information",
+  "docsUrl": "https://dev.fitbit.com/",
+  "host": "dev.fitbit.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

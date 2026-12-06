@@ -1,0 +1,20 @@
+{
+  "name": "Twitch",
+  "slug": "twitch",
+  "category": "social",
+  "description": "Game Streaming API",
+  "docsUrl": "https://dev.twitch.tv/docs",
+  "host": "dev.twitch.tv",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

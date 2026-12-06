@@ -1,0 +1,33 @@
+{
+  "name": "Tickerz",
+  "slug": "tickerz",
+  "category": "open-data",
+  "description": "Daily indexes of real-world activity from public data, each reading timestamped in Bitcoin",
+  "docsUrl": "https://tickerz.com/docs",
+  "host": "tickerz.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.tickerz.com",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://tickerz.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:37.238Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:53.111Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "baseUrlRefinedFrom": "https://tickerz.com",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

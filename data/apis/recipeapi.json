@@ -1,0 +1,20 @@
+{
+  "name": "RecipeAPI",
+  "slug": "recipeapi",
+  "category": "food-and-drink",
+  "description": "Recipes, ingredients, nutrition data and cooking instructions",
+  "docsUrl": "https://recipeapi.io",
+  "host": "recipeapi.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

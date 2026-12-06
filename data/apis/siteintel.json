@@ -1,0 +1,20 @@
+{
+  "name": "SiteIntel",
+  "slug": "siteintel",
+  "category": "development",
+  "description": "Extract metadata, tech stack, emails, and screenshots from any URL",
+  "docsUrl": "https://siteintel.duckdns.org",
+  "host": "siteintel.duckdns.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Manchester, England",
+  "slug": "transport-for-manchester-england",
+  "category": "transportation",
+  "description": "TfGM transport network data",
+  "docsUrl": "https://developer.tfgm.com/",
+  "host": "developer.tfgm.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

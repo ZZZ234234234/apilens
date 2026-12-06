@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Portugal",
+  "slug": "open-government-portugal",
+  "category": "government",
+  "description": "Portugal Government Open Data",
+  "docsUrl": "https://dados.gov.pt/en/recursos/desenvolvimento/referencia-api",
+  "host": "dados.gov.pt",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

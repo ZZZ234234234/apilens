@@ -1,0 +1,20 @@
+{
+  "name": "News",
+  "slug": "news",
+  "category": "news",
+  "description": "Headlines currently published on a range of news sources and blogs",
+  "docsUrl": "https://newsapi.org/",
+  "host": "newsapi.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

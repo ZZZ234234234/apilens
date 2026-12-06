@@ -1,0 +1,31 @@
+{
+  "name": "Postcodes.io",
+  "slug": "postcodes-io",
+  "category": "geocoding",
+  "description": "Postcode lookup & Geolocation for the UK",
+  "docsUrl": "https://postcodes.io",
+  "host": "postcodes.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.postcodes.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://postcodes.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:02.031Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:56.887Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/postcodes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Hirak FaceAPI",
+  "slug": "hirak-faceapi",
+  "category": "machine-learning",
+  "description": "Face detection, face recognition with age estimation/gender estimation, accurate, no quota limits",
+  "docsUrl": "https://faceapi.hirak.site/",
+  "host": "faceapi.hirak.site",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

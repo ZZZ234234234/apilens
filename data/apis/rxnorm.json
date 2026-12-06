@@ -1,0 +1,20 @@
+{
+  "name": "RxNorm",
+  "slug": "rxnorm",
+  "category": "health",
+  "description": "Normalized drug names, RxCUIs and NDC codes",
+  "docsUrl": "https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html",
+  "host": "lhncbc.nlm.nih.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

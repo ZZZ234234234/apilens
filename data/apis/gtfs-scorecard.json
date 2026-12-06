@@ -1,0 +1,20 @@
+{
+  "name": "GTFS Scorecard",
+  "slug": "gtfs-scorecard",
+  "category": "transportation",
+  "description": "Data-quality grades and prioritized fixes for 2,400+ public transit GTFS feed records",
+  "docsUrl": "https://github.com/ChelseaKR/gtfs-scorecard/blob/main/docs/api.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

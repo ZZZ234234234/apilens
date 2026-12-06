@@ -1,0 +1,20 @@
+{
+  "name": "Jokes One",
+  "slug": "jokes-one",
+  "category": "games-and-comics",
+  "description": "Joke of the day and large category of jokes accessible via REST API",
+  "docsUrl": "https://jokes.one/api/joke/",
+  "host": "jokes.one",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

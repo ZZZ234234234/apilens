@@ -1,0 +1,32 @@
+{
+  "name": "PlayScan",
+  "slug": "playscan",
+  "category": "music",
+  "description": "Sheet music photos, scans and PDFs to MusicXML, MXL and MIDI (OMR)",
+  "docsUrl": "https://developer.playscan.app/docs",
+  "host": "developer.playscan.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.playscan.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://developer.playscan.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:07:06.830Z",
+  "corsProbePath": "/v1/balance",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:38:52.888Z",
+  "corsMeasuredPath": "/v1/balance",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

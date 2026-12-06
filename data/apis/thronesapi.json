@@ -1,0 +1,20 @@
+{
+  "name": "ThronesApi",
+  "slug": "thronesapi",
+  "category": "video",
+  "description": "Game Of Thrones Characters Data with imagery",
+  "docsUrl": "https://thronesapi.com/",
+  "host": "thronesapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

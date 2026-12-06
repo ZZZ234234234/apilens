@@ -1,0 +1,20 @@
+{
+  "name": "LAPIS",
+  "slug": "lapis",
+  "category": "health",
+  "description": "SARS-CoV-2 genomic sequences from public sources",
+  "docsUrl": "https://cov-spectrum.ethz.ch/public",
+  "host": "cov-spectrum.ethz.ch",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

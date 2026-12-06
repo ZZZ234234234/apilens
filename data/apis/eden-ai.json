@@ -1,0 +1,20 @@
+{
+  "name": "Eden AI",
+  "slug": "eden-ai",
+  "category": "machine-learning",
+  "description": "Unified API for 500+ LLMs and expert models for OCR, speech and translation",
+  "docsUrl": "https://www.edenai.co/docs/v3/quickstart/first-llm-call",
+  "host": "edenai.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

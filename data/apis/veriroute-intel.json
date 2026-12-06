@@ -1,0 +1,32 @@
+{
+  "name": "VeriRoute Intel",
+  "slug": "veriroute-intel",
+  "category": "phone",
+  "description": "CNAM caller ID, carrier/LRN lookup and spam scoring for North American phone numbers",
+  "docsUrl": "https://verirouteintel.com",
+  "host": "verirouteintel.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://verirouteintel.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://verirouteintel.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:07.008Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:57:13.559Z",
+  "corsMeasuredPath": "/api/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

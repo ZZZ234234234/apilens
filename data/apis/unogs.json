@@ -1,0 +1,20 @@
+{
+  "name": "uNoGS",
+  "slug": "unogs",
+  "category": "video",
+  "description": "Unofficial Netflix Online Global Search, Search all netflix regions in one place",
+  "docsUrl": "https://rapidapi.com/unogs/api/unogsng",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

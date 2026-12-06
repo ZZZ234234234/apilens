@@ -1,0 +1,32 @@
+{
+  "name": "AgentiSend",
+  "slug": "agentisend",
+  "category": "email",
+  "description": "Transactional email API for apps, with per-key send budgets and a kill switch for AI agents",
+  "docsUrl": "https://agentisend.com/docs",
+  "host": "agentisend.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.agentisend.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://agentisend.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:17.496Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:28.757Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

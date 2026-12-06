@@ -1,0 +1,20 @@
+{
+  "name": "GETPing",
+  "slug": "getping",
+  "category": "development",
+  "description": "Trigger an email notification with a simple GET request",
+  "docsUrl": "https://www.getping.info",
+  "host": "getping.info",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

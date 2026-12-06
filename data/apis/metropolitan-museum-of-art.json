@@ -1,0 +1,20 @@
+{
+  "name": "Metropolitan Museum of Art",
+  "slug": "metropolitan-museum-of-art",
+  "category": "art-and-design",
+  "description": "Met Museum of Art",
+  "docsUrl": "https://metmuseum.github.io/",
+  "host": "metmuseum.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

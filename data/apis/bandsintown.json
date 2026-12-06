@@ -1,0 +1,20 @@
+{
+  "name": "Bandsintown",
+  "slug": "bandsintown",
+  "category": "music",
+  "description": "Music Events",
+  "docsUrl": "https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0",
+  "host": "app.swaggerhub.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

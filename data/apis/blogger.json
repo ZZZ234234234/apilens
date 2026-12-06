@@ -1,0 +1,20 @@
+{
+  "name": "Blogger",
+  "slug": "blogger",
+  "category": "social",
+  "description": "The Blogger APIs allows client applications to view and update Blogger content",
+  "docsUrl": "https://developers.google.com/blogger/",
+  "host": "developers.google.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

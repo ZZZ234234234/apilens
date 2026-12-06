@@ -1,0 +1,31 @@
+{
+  "name": "Tallytopia",
+  "slug": "tallytopia",
+  "category": "science-and-math",
+  "description": "Calculators for finance, health, math, space and sports with step-by-step results",
+  "docsUrl": "https://tallytopia.com/api-docs",
+  "host": "tallytopia.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tallytopia.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tallytopia.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:12:10.984Z",
+  "corsProbePath": "/api/v1/calculators",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:42:39.744Z",
+  "corsMeasuredPath": "/api/v1/calculators",
+  "corsScope": "documented_endpoint"
+}

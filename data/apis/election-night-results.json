@@ -1,0 +1,20 @@
+{
+  "name": "Election Night Results",
+  "slug": "election-night-results",
+  "category": "government",
+  "description": "Live US election results from official state feeds, statewide and by county; free tier",
+  "docsUrl": "https://pushbuild.com/apis/election-night-results.html",
+  "host": "pushbuild.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "TokenRoute",
+  "slug": "tokenroute",
+  "category": "machine-learning",
+  "description": "One OpenAI-compatible endpoint for hundreds of LLMs, with a free tier and per-token pricing",
+  "docsUrl": "https://tokenroute.app/docs/quickstart",
+  "host": "tokenroute.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

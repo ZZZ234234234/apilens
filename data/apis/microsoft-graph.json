@@ -1,0 +1,20 @@
+{
+  "name": "Microsoft Graph",
+  "slug": "microsoft-graph",
+  "category": "social",
+  "description": "Access the data and intelligence in Microsoft 365, Windows 10, and Enterprise Mobility",
+  "docsUrl": "https://docs.microsoft.com/en-us/graph/api/overview",
+  "host": "docs.microsoft.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ApiFlash",
+  "slug": "apiflash",
+  "category": "development",
+  "description": "Chrome based screenshot API for developers",
+  "docsUrl": "https://apiflash.com/",
+  "host": "apiflash.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Rebrandly",
+  "slug": "rebrandly",
+  "category": "url-shorteners",
+  "description": "Custom URL shortener for sharing branded links",
+  "docsUrl": "https://developers.rebrandly.com/v1/docs",
+  "host": "developers.rebrandly.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

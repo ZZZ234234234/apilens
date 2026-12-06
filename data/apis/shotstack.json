@@ -1,0 +1,20 @@
+{
+  "name": "Shotstack",
+  "slug": "shotstack",
+  "category": "video",
+  "description": "Cloud video editing API to create and render videos programmatically",
+  "docsUrl": "https://shotstack.io/",
+  "host": "shotstack.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

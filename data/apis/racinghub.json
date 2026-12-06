@@ -1,0 +1,27 @@
+{
+  "name": "RacingHub",
+  "slug": "racinghub",
+  "category": "sports-and-fitness",
+  "description": "Formula 1 historical data and statistics",
+  "docsUrl": "https://racinghub.net/api/v1/docs#/",
+  "host": "racinghub.net",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://racinghub.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://racinghub.net/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:15.957Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

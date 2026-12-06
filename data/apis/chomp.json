@@ -1,0 +1,20 @@
+{
+  "name": "Chomp",
+  "slug": "chomp",
+  "category": "food-and-drink",
+  "description": "Data about various grocery products and foods",
+  "docsUrl": "https://chompthis.com/api/",
+  "host": "chompthis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Katalis",
+  "slug": "katalis",
+  "category": "business",
+  "description": "UK company checks: payment practices, contracts won, registers, filed accounts, change feed",
+  "docsUrl": "https://meetkatalis.com/apis",
+  "host": "meetkatalis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

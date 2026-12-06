@@ -1,0 +1,20 @@
+{
+  "name": "FullHunt",
+  "slug": "fullhunt",
+  "category": "security",
+  "description": "Searchable attack surface database of the entire internet",
+  "docsUrl": "https://api-docs.fullhunt.io/#introduction",
+  "host": "api-docs.fullhunt.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

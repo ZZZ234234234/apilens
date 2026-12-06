@@ -1,0 +1,20 @@
+{
+  "name": "PageCDN",
+  "slug": "pagecdn",
+  "category": "development",
+  "description": "Public API for javascript, css and font libraries on PageCDN",
+  "docsUrl": "https://pagecdn.com/docs/public-api",
+  "host": "pagecdn.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

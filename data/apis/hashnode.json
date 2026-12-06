@@ -1,0 +1,20 @@
+{
+  "name": "Hashnode",
+  "slug": "hashnode",
+  "category": "social",
+  "description": "A blogging platform built for developers",
+  "docsUrl": "https://hashnode.com",
+  "host": "hashnode.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

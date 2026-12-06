@@ -1,0 +1,20 @@
+{
+  "name": "VATComply.com",
+  "slug": "vatcomply-com",
+  "category": "currency-exchange",
+  "description": "Exchange rates, geolocation and VAT number validation",
+  "docsUrl": "https://www.vatcomply.com/documentation",
+  "host": "vatcomply.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

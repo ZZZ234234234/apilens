@@ -1,0 +1,20 @@
+{
+  "name": "ClickMeter",
+  "slug": "clickmeter",
+  "category": "url-shorteners",
+  "description": "Monitor, compare and optimize your marketing links",
+  "docsUrl": "https://support.clickmeter.com/hc/en-us/categories/201474986",
+  "host": "support.clickmeter.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Luxembourg",
+  "slug": "open-government-luxembourg",
+  "category": "government",
+  "description": "Luxembourgish Government Open Data",
+  "docsUrl": "https://data.public.lu",
+  "host": "data.public.lu",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Minecraft Server Status",
+  "slug": "minecraft-server-status",
+  "category": "games-and-comics",
+  "description": "API to get Information about a Minecraft Server",
+  "docsUrl": "https://api.mcsrvstat.us",
+  "host": "api.mcsrvstat.us",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mcsrvstat.us",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:16.275Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

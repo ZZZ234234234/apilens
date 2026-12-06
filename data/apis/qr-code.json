@@ -1,0 +1,20 @@
+{
+  "name": "QR code",
+  "slug": "qr-code",
+  "category": "development",
+  "description": "Create an easy to read QR code and URL shortener",
+  "docsUrl": "https://www.qrtag.net/api/",
+  "host": "qrtag.net",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

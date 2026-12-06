@@ -1,0 +1,20 @@
+{
+  "name": "Helium",
+  "slug": "helium",
+  "category": "blockchain",
+  "description": "Helium is a global, distributed network of Hotspots that create public, long-range wireless coverage",
+  "docsUrl": "https://docs.helium.com/api/blockchain/introduction/",
+  "host": "docs.helium.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

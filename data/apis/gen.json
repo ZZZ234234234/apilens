@@ -1,0 +1,20 @@
+{
+  "name": "GEN",
+  "slug": "gen",
+  "category": "machine-learning",
+  "description": "Creative AI video engineer for ads, AI UGC and microdramas; free editor and social publishing",
+  "docsUrl": "https://gen.pro/docs#ai-agents",
+  "host": "gen.pro",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

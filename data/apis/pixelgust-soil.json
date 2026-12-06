@@ -1,0 +1,24 @@
+{
+  "name": "PixelGust Soil",
+  "slug": "pixelgust-soil",
+  "category": "environment",
+  "description": "Soil properties at 6 depths for any point (SoilGrids 2.0, 250 m), ISRIC-compatible",
+  "docsUrl": "https://pixelgust.com/docs#soil",
+  "host": "pixelgust.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://pixelgust.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://pixelgust.com/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:07:14.944Z"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "GrünstromIndex",
+  "slug": "gr-nstromindex",
+  "category": "environment",
+  "description": "Green Power Index for Germany (Grünstromindex/GSI)",
+  "docsUrl": "https://gruenstromindex.de/",
+  "host": "gruenstromindex.de",
+  "auth": "none",
+  "https": false,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

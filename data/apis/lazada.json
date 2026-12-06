@@ -1,0 +1,20 @@
+{
+  "name": "Lazada",
+  "slug": "lazada",
+  "category": "shopping",
+  "description": "Retrieve product ratings and seller performance metrics",
+  "docsUrl": "https://open.lazada.com/doc/doc.htm",
+  "host": "open.lazada.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

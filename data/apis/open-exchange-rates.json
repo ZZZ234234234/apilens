@@ -1,0 +1,20 @@
+{
+  "name": "Open Exchange Rates",
+  "slug": "open-exchange-rates",
+  "category": "currency-exchange",
+  "description": "Live and historical exchange rates for 200+ currencies with free tier",
+  "docsUrl": "https://docs.openexchangerates.org/",
+  "host": "docs.openexchangerates.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

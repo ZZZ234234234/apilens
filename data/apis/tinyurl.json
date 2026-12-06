@@ -1,0 +1,20 @@
+{
+  "name": "TinyURL",
+  "slug": "tinyurl",
+  "category": "url-shorteners",
+  "description": "Shorten long URLs",
+  "docsUrl": "https://tinyurl.com/app/dev",
+  "host": "tinyurl.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

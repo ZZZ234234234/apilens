@@ -1,0 +1,20 @@
+{
+  "name": "KEGG",
+  "slug": "kegg",
+  "category": "science-and-math",
+  "description": "Genes, pathways, compounds and reactions",
+  "docsUrl": "https://www.kegg.jp/kegg/rest/keggapi.html",
+  "host": "kegg.jp",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

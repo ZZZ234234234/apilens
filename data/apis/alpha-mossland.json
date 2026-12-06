@@ -1,0 +1,20 @@
+{
+  "name": "Alpha (Mossland)",
+  "slug": "alpha-mossland",
+  "category": "cryptocurrency",
+  "description": "Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store",
+  "docsUrl": "https://alpha.moss.land/developers",
+  "host": "alpha.moss.land",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

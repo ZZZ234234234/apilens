@@ -1,0 +1,20 @@
+{
+  "name": "IMDb-API",
+  "slug": "imdb-api",
+  "category": "video",
+  "description": "API for receiving movie, serial and cast information",
+  "docsUrl": "https://imdb-api.com/",
+  "host": "imdb-api.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

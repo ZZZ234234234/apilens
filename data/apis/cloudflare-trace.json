@@ -1,0 +1,20 @@
+{
+  "name": "Cloudflare Trace",
+  "slug": "cloudflare-trace",
+  "category": "development",
+  "description": "Get IP Address, Timestamp, User Agent, Country Code, IATA, HTTP Version, TLS/SSL Version & More",
+  "docsUrl": "https://github.com/fawazahmed0/cloudflare-trace-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

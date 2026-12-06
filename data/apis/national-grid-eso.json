@@ -1,0 +1,20 @@
+{
+  "name": "National Grid ESO",
+  "slug": "national-grid-eso",
+  "category": "environment",
+  "description": "Open data from Great Britain’s Electricity System Operator",
+  "docsUrl": "https://data.nationalgrideso.com/",
+  "host": "data.nationalgrideso.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

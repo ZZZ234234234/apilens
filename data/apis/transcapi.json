@@ -1,0 +1,20 @@
+{
+  "name": "TransCAPI",
+  "slug": "transcapi",
+  "category": "transportation",
+  "description": "Live bus and rail departures, vehicles, disruptions and journey planning for Great Britain",
+  "docsUrl": "https://www.transcapi.com/docs",
+  "host": "transcapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

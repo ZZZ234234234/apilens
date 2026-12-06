@@ -1,0 +1,20 @@
+{
+  "name": "Icons8",
+  "slug": "icons8",
+  "category": "art-and-design",
+  "description": "Icons (find \"search icon\" hyperlink in page)",
+  "docsUrl": "https://img.icons8.com/",
+  "host": "img.icons8.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

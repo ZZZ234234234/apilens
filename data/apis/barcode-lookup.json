@@ -1,0 +1,20 @@
+{
+  "name": "Barcode Lookup",
+  "slug": "barcode-lookup",
+  "category": "shopping",
+  "description": "Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes",
+  "docsUrl": "https://dataandapis.com/apis/barcode-lookup",
+  "host": "dataandapis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

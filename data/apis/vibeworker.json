@@ -1,0 +1,20 @@
+{
+  "name": "Vibeworker",
+  "slug": "vibeworker",
+  "category": "jobs",
+  "description": "Upwork job listings with client data and AI fit scores, plus webhooks and RSS",
+  "docsUrl": "https://tryvibeworker.com/docs",
+  "host": "tryvibeworker.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

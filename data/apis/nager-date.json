@@ -1,0 +1,20 @@
+{
+  "name": "Nager.Date",
+  "slug": "nager-date",
+  "category": "calendar",
+  "description": "Public holidays for more than 90 countries",
+  "docsUrl": "https://date.nager.at",
+  "host": "date.nager.at",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Intrinio",
+  "slug": "intrinio",
+  "category": "finance",
+  "description": "A wide selection of financial data feeds",
+  "docsUrl": "https://intrinio.com/",
+  "host": "intrinio.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

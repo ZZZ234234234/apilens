@@ -1,0 +1,20 @@
+{
+  "name": "VakayMood",
+  "slug": "vakaymood",
+  "category": "transportation",
+  "description": "Live timeshare resort rental inventory: stay dates, nightly rates, resort fees and booking URLs",
+  "docsUrl": "https://vakaymood.com/developers",
+  "host": "vakaymood.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

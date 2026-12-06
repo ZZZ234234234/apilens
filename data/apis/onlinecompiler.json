@@ -1,0 +1,20 @@
+{
+  "name": "OnlineCompiler",
+  "slug": "onlinecompiler",
+  "category": "programming",
+  "description": "Compile and run code in 46 languages, with test-case judging and a Judge0-compatible endpoint",
+  "docsUrl": "https://onlinecompiler.io/docs?utm_source=public-apis",
+  "host": "onlinecompiler.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

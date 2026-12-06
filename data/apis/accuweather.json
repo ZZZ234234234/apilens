@@ -1,0 +1,20 @@
+{
+  "name": "AccuWeather",
+  "slug": "accuweather",
+  "category": "weather",
+  "description": "Weather and forecast data",
+  "docsUrl": "https://developer.accuweather.com/apis",
+  "host": "developer.accuweather.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

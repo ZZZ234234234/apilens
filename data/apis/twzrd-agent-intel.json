@@ -1,0 +1,31 @@
+{
+  "name": "TWZRD Agent Intel",
+  "slug": "twzrd-agent-intel",
+  "category": "blockchain",
+  "description": "Solana on-chain agent trust scoring via MCP; 4 free tools to score, resolve and verify AI agent wallets",
+  "docsUrl": "https://intel.twzrd.xyz",
+  "host": "intel.twzrd.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://intel.twzrd.xyz",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://intel.twzrd.xyz/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:44:32.648Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:05:26.609Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

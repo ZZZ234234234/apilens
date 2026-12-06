@@ -1,0 +1,20 @@
+{
+  "name": "Codeberg",
+  "slug": "codeberg",
+  "category": "development",
+  "description": "Git hosting, repos and issues via Gitea API",
+  "docsUrl": "https://codeberg.org/api/swagger",
+  "host": "codeberg.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

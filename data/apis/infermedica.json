@@ -1,0 +1,20 @@
+{
+  "name": "Infermedica",
+  "slug": "infermedica",
+  "category": "health",
+  "description": "NLP based symptom checker and patient triage API for health diagnosis from text",
+  "docsUrl": "https://developer.infermedica.com/docs/",
+  "host": "developer.infermedica.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

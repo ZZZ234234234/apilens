@@ -1,0 +1,20 @@
+{
+  "name": "FishWatch",
+  "slug": "fishwatch",
+  "category": "animals",
+  "description": "Information and pictures about individual fish species",
+  "docsUrl": "https://www.fishwatch.gov/developers",
+  "host": "fishwatch.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Noctua",
+  "slug": "noctua",
+  "category": "science-and-math",
+  "description": "REST API used to access NoctuaSky features",
+  "docsUrl": "https://api.noctuasky.com/api/v1/swaggerdoc/",
+  "host": "api.noctuasky.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.noctuasky.com",
+  "baseUrlSource": "derived"
+}

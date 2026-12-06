@@ -1,0 +1,20 @@
+{
+  "name": "HTTP2.Pro",
+  "slug": "http2-pro",
+  "category": "development",
+  "description": "Test endpoints for client and server HTTP/2 protocol support",
+  "docsUrl": "https://http2.pro/doc/api",
+  "host": "http2.pro",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

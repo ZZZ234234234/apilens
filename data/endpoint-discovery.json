@@ -1,0 +1,3416 @@
+{
+  "10ml-fragrance-index": {
+    "outcome": "found",
+    "path": "/api/v1/perfumes",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://mcp.10ml.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:19.355Z"
+  },
+  "5dollarfootball": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://5dollarfootballapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:21.512Z"
+  },
+  "addressmock": {
+    "outcome": "found",
+    "path": "/api/addresses",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://addressmock.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:22.215Z"
+  },
+  "aether-bridge": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://a-to-mind.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:23.510Z"
+  },
+  "africa-compliance-data": {
+    "outcome": "found",
+    "path": "/v1/account",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://africacompliancedata.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:25.491Z"
+  },
+  "agent-nexus": {
+    "outcome": "found",
+    "path": "/api/public/status",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://agentnexus.app/openapi.json",
+    "checkedAt": "2026-12-06T07:31:27.973Z"
+  },
+  "agent-verifier": {
+    "outcome": "found",
+    "path": "/api/v1/connection",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://packet.guru/openapi.json",
+    "checkedAt": "2026-12-06T07:31:29.989Z"
+  },
+  "agentisend": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://agentisend.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:31.945Z"
+  },
+  "ai-economics-tools": {
+    "outcome": "found",
+    "path": "/tools/api",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://piszczek.pl/openapi.json",
+    "checkedAt": "2026-12-06T07:31:32.981Z"
+  },
+  "ai-form": {
+    "outcome": "found",
+    "path": "/v1/forms",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://aiformapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:33.764Z"
+  },
+  "ai-rate-card": {
+    "outcome": "found",
+    "path": "/v1/meta",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://airatecard.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:34.866Z"
+  },
+  "ai-trainer-work": {
+    "outcome": "found",
+    "path": "/api/jobs.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://aitrainer.work/openapi.json",
+    "checkedAt": "2026-12-06T07:31:37.688Z"
+  },
+  "alchemy-ethereum": {
+    "outcome": "found",
+    "path": "/index.md",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.alchemy.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:38.267Z"
+  },
+  "allratestoday": {
+    "outcome": "found",
+    "path": "/api/v1/rates",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://allratestoday.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:39.416Z"
+  },
+  "alphagrowth": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://alphagrowth.io/openapi.json",
+    "checkedAt": "2026-12-06T07:31:41.774Z"
+  },
+  "amanah-sunnah": {
+    "outcome": "found",
+    "path": "/nawawi",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://sunnah.amanahagent.cloud/openapi.json",
+    "checkedAt": "2026-12-06T07:31:43.216Z"
+  },
+  "amazonscraperapi": {
+    "outcome": "found",
+    "path": "/api/v1/usage",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://amazonscraperapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:44.012Z"
+  },
+  "ampost": {
+    "outcome": "found",
+    "path": "/api/platforms",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://ampost.io/openapi.json",
+    "checkedAt": "2026-12-06T07:31:44.694Z"
+  },
+  "answerline": {
+    "outcome": "found",
+    "path": "/v1/async/status",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://answerline.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:31:51.128Z"
+  },
+  "anycrap": {
+    "outcome": "found",
+    "path": "/products",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://anycrap.shop/openapi.json",
+    "checkedAt": "2026-12-06T07:31:53.770Z"
+  },
+  "api-direct": {
+    "outcome": "found",
+    "path": "/v1/time",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://apidirect.io/openapi.json",
+    "checkedAt": "2026-12-06T07:31:56.018Z"
+  },
+  "api-tool-calls": {
+    "outcome": "found",
+    "path": "/api/basement-water",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://apitoolcalls.com/openapi.json",
+    "checkedAt": "2026-12-06T07:31:58.119Z"
+  },
+  "apillow": {
+    "outcome": "found",
+    "path": "/v1/usage",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://apillow.co/openapi.json",
+    "checkedAt": "2026-12-06T07:31:59.767Z"
+  },
+  "apizone": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:32:07.777Z"
+  },
+  "apogeoapi": {
+    "outcome": "found",
+    "path": "/v1/countries",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://apogeoapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:09.918Z"
+  },
+  "appgoat": {
+    "outcome": "found",
+    "path": "/charts",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://docs.appgoat.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:32:11.894Z"
+  },
+  "arc": {
+    "outcome": "found",
+    "path": "/data/versions.json",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://www.arcreport.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:32:13.569Z"
+  },
+  "areacodecheck": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://areacodecheck.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:15.172Z"
+  },
+  "arkleon": {
+    "outcome": "found",
+    "path": "/v1/filings",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://arkleon.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:16.432Z"
+  },
+  "astro-agents": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://astro-agent.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:32:16.740Z"
+  },
+  "babydata": {
+    "outcome": "found",
+    "path": "/api/pregnancy-weeks",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://babydata.co.uk/openapi.json",
+    "checkedAt": "2026-12-06T07:32:17.636Z"
+  },
+  "ball-ranks": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://ballranks.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:18.839Z"
+  },
+  "battle-net": {
+    "outcome": "found",
+    "path": "/",
+    "method": "GET",
+    "score": 30,
+    "specUrl": "https://develop.battle.net/v3/api-docs",
+    "checkedAt": "2026-12-06T07:32:21.369Z"
+  },
+  "bayan": {
+    "outcome": "found",
+    "path": "/api/articles",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://bayan.alwa7i.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:22.309Z"
+  },
+  "birkinbagstock": {
+    "outcome": "found",
+    "path": "/data/dataset-metadata.json",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://birkinbagstock.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:22.894Z"
+  },
+  "black-history-facts": {
+    "outcome": "found",
+    "path": "/metadata/all",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://www.blackhistoryapi.io/swagger.json",
+    "checkedAt": "2026-12-06T07:32:23.230Z"
+  },
+  "block-lottos": {
+    "outcome": "found",
+    "path": "/api/jackpot.php",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://blocklottos.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:27.832Z"
+  },
+  "brewpage": {
+    "outcome": "found",
+    "path": "/galleries",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://brewpage.app/v3/api-docs",
+    "checkedAt": "2026-12-06T07:32:29.743Z"
+  },
+  "btcnode-uk": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://btcnode.uk/openapi.json",
+    "checkedAt": "2026-12-06T07:32:32.536Z"
+  },
+  "btu-graph": {
+    "outcome": "found",
+    "path": "/graph.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://btugraph.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:34.556Z"
+  },
+  "bulktranscripts": {
+    "outcome": "found",
+    "path": "/api/v1/account",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://bulktranscripts.co/openapi.json",
+    "checkedAt": "2026-12-06T07:32:37.410Z"
+  },
+  "buywhere": {
+    "outcome": "found",
+    "path": "/featured",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://buywhere.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:32:43.305Z"
+  },
+  "calendrier-tempo": {
+    "outcome": "found",
+    "path": "/api/today",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://www.calendrier-tempo.fr/openapi.json",
+    "checkedAt": "2026-12-06T07:32:44.355Z"
+  },
+  "can-i-enter": {
+    "outcome": "found",
+    "path": "/healthz",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://canienter.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:45.743Z"
+  },
+  "canada-service-map": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://canadaservicemap.ca/openapi.json",
+    "checkedAt": "2026-12-06T07:32:47.032Z"
+  },
+  "carbium": {
+    "outcome": "found",
+    "path": "/v1/keys",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://carbium.sh/openapi.json",
+    "checkedAt": "2026-12-06T07:32:49.003Z"
+  },
+  "cardbincheck": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://cardbincheck.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:50.411Z"
+  },
+  "carspecs": {
+    "outcome": "found",
+    "path": "/v2/cars/makes",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://carspecsapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:53.119Z"
+  },
+  "checkwaitingtimes": {
+    "outcome": "found",
+    "path": "/api/ambulance.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://checkwaitingtimes.co.uk/openapi.json",
+    "checkedAt": "2026-12-06T07:32:54.137Z"
+  },
+  "circleci": {
+    "outcome": "found",
+    "path": "/llms.txt",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://circleci.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:55.054Z"
+  },
+  "citedby": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://citedby.eu/openapi.json",
+    "checkedAt": "2026-12-06T07:32:57.270Z"
+  },
+  "cito-ufc-api": {
+    "outcome": "found",
+    "path": "/ufc/rankings/meta",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://citoapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:57.513Z"
+  },
+  "claudecookie": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://claudecookie.com/openapi.json",
+    "checkedAt": "2026-12-06T07:32:59.851Z"
+  },
+  "close-knit": {
+    "outcome": "found",
+    "path": "/api/v1/reach/meta",
+    "method": "GET",
+    "score": 29,
+    "specUrl": "https://getcloseknit.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:01.448Z"
+  },
+  "coinlib": {
+    "outcome": "found",
+    "path": "/api/v1/analysis",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://coinlib.io/openapi.json",
+    "checkedAt": "2026-12-06T07:33:02.209Z"
+  },
+  "coinlobster": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://coinlobster.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:06.379Z"
+  },
+  "coinxview": {
+    "outcome": "found",
+    "path": "/coins",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://coinxview.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:08.738Z"
+  },
+  "collegecalcai": {
+    "outcome": "found",
+    "path": "/api/v1/score-range",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://collegecalcai.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:10.912Z"
+  },
+  "compliance-assessment-tool": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://banks.complianceassessmenttool.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:18.095Z"
+  },
+  "compressgif": {
+    "outcome": "found",
+    "path": "/api/v1/usage",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://compressgif.net/openapi.json",
+    "checkedAt": "2026-12-06T07:33:19.479Z"
+  },
+  "compsapi": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://compsapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:20.683Z"
+  },
+  "compute-comparison": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://computecomparison.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:22.451Z"
+  },
+  "congressinvests": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://congressinvests.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:23.193Z"
+  },
+  "conversor-iae-cnae": {
+    "outcome": "found",
+    "path": "/usage",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.conversoriaecnae.es/openapi.json",
+    "checkedAt": "2026-12-06T07:33:24.200Z"
+  },
+  "cosmyday-astrology": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://cosmyday.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:25.206Z"
+  },
+  "coworkingview": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://coworkingview.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:27.940Z"
+  },
+  "cpfhub": {
+    "outcome": "found",
+    "path": "/quota",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://cpfhub.io/openapi.json",
+    "checkedAt": "2026-12-06T07:33:29.596Z"
+  },
+  "crime-data": {
+    "outcome": "found",
+    "path": "/v1/incidents",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://crimedata.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:33:29.877Z"
+  },
+  "cryptodataapi": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://cryptodataapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:35.059Z"
+  },
+  "cubeyay": {
+    "outcome": "found",
+    "path": "/api/solve",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://cubeyay.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:36.437Z"
+  },
+  "curatorsearch": {
+    "outcome": "found",
+    "path": "/api/jobs",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://curatorsearch.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:38.322Z"
+  },
+  "cure-cancer-with-ai": {
+    "outcome": "found",
+    "path": "/api/v1/news",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://www.curecancerwithai.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:39.701Z"
+  },
+  "curlshot": {
+    "outcome": "found",
+    "path": "/api/v1/screenshot",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://curlshot.com/openapi.json",
+    "checkedAt": "2026-12-06T07:33:41.077Z"
+  },
+  "daydream": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:33:49.081Z"
+  },
+  "deed": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://deed.page/openapi.json",
+    "checkedAt": "2026-12-06T07:33:50.174Z"
+  },
+  "deepchamp-for-agents": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:33:58.183Z"
+  },
+  "deepdna": {
+    "outcome": "found",
+    "path": "/",
+    "method": "GET",
+    "score": 30,
+    "specUrl": "https://deepdna.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:33:59.367Z"
+  },
+  "defencelevel-index": {
+    "outcome": "found",
+    "path": "/api/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://defencelevel.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:00.310Z"
+  },
+  "degenscan-intel": {
+    "outcome": "found",
+    "path": "/v1/carry/oracle-health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://intel.degenscan.io/openapi.json",
+    "checkedAt": "2026-12-06T07:34:02.089Z"
+  },
+  "degenscan-intel-macro": {
+    "outcome": "found",
+    "path": "/v1/carry/oracle-health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://intel.degenscan.io/openapi.json",
+    "checkedAt": "2026-12-06T07:34:02.772Z"
+  },
+  "disban": {
+    "outcome": "found",
+    "path": "/api/features",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://disban.io/openapi.json",
+    "checkedAt": "2026-12-06T07:34:04.215Z"
+  },
+  "discgolf": {
+    "outcome": "found",
+    "path": "/courses",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://discgolfapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:05.188Z"
+  },
+  "doughmatrix": {
+    "outcome": "found",
+    "path": "/api/sourdough/calculate",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://doughmatrix.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:07.193Z"
+  },
+  "drillr": {
+    "outcome": "found",
+    "path": "/api/v2/tickers",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://drillr.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:34:08.840Z"
+  },
+  "dummyjson": {
+    "outcome": "found",
+    "path": "/products",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://dummyjson.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:10.188Z"
+  },
+  "dynapictures": {
+    "outcome": "found",
+    "path": "/generated-images",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://dynapictures.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:11.873Z"
+  },
+  "egc-tracker": {
+    "outcome": "found",
+    "path": "/version",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://egctracker.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:14.055Z"
+  },
+  "emboss": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://getemboss.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:34:15.350Z"
+  },
+  "enterno": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://enterno.io/openapi.json",
+    "checkedAt": "2026-12-06T07:34:19.024Z"
+  },
+  "eosl": {
+    "outcome": "found",
+    "path": "/data/lookup.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://eosl.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:34:20.830Z"
+  },
+  "eva": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://eva.pingutil.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:23.940Z"
+  },
+  "eventcompletion": {
+    "outcome": "found",
+    "path": "/api/events",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://eventcompletion.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:25.503Z"
+  },
+  "face-shape-guide-lookup": {
+    "outcome": "found",
+    "path": "/api/agent/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://myfaceshapechart.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:26.718Z"
+  },
+  "fast-data-job-search": {
+    "outcome": "found",
+    "path": "/v2/browser-info",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://apify.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:28.364Z"
+  },
+  "fax-for-agents": {
+    "outcome": "found",
+    "path": "/v1/service-status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://faxforagents.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:31.073Z"
+  },
+  "findlocal": {
+    "outcome": "found",
+    "path": "/events",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://findlocal.community/openapi.json",
+    "checkedAt": "2026-12-06T07:34:32.179Z"
+  },
+  "firmsapi": {
+    "outcome": "found",
+    "path": "/nearby",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://docs.firmsapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:32.728Z"
+  },
+  "fixragent": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:34:40.743Z"
+  },
+  "football-leagues": {
+    "outcome": "found",
+    "path": "/competitions",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://football-api.yuvron.online/openapi.json",
+    "checkedAt": "2026-12-06T07:34:42.081Z"
+  },
+  "foreca": {
+    "outcome": "found",
+    "path": "/api/v1/capabilities",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://developer.foreca.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:45.047Z"
+  },
+  "fxnewsbias": {
+    "outcome": "found",
+    "path": "/api/v1/sentiment",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://fxnewsbias.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:48.777Z"
+  },
+  "fxpeek": {
+    "outcome": "found",
+    "path": "/api/mcp",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://fxpeek.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:50.873Z"
+  },
+  "galaxy-movies": {
+    "outcome": "found",
+    "path": "/api/ext/where",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://galaxymovies.app/openapi.json",
+    "checkedAt": "2026-12-06T07:34:51.926Z"
+  },
+  "gankdat": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://gankdat.com/openapi.json",
+    "checkedAt": "2026-12-06T07:34:53.297Z"
+  },
+  "goldbean": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://goldbean-api.xyz/openapi.json",
+    "checkedAt": "2026-12-06T07:34:54.675Z"
+  },
+  "goldprice-dev": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://goldprice.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:34:57.578Z"
+  },
+  "gridhub": {
+    "outcome": "found",
+    "path": "/v1/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://grid-hub.app/openapi.json",
+    "checkedAt": "2026-12-06T07:34:59.350Z"
+  },
+  "gstinapi": {
+    "outcome": "found",
+    "path": "/v1/watchlists",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://www.gstinapi.in/openapi.json",
+    "checkedAt": "2026-12-06T07:35:02.646Z"
+  },
+  "hackmyip": {
+    "outcome": "found",
+    "path": "/api/ip",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://hackmyip.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:03.748Z"
+  },
+  "hailtrades": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://hailtrades.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:06.848Z"
+  },
+  "haterpicks": {
+    "outcome": "found",
+    "path": "/api/v1",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://www.haterpicks.app/openapi.json",
+    "checkedAt": "2026-12-06T07:35:08.916Z"
+  },
+  "haveibeenpwned": {
+    "outcome": "found",
+    "path": "/subscription/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://haveibeenpwned.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:10.189Z"
+  },
+  "healthyfastfood": {
+    "outcome": "found",
+    "path": "/api/v1/restaurants",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://healthyfastfood.org/openapi.json",
+    "checkedAt": "2026-12-06T07:35:11.566Z"
+  },
+  "hirelayer": {
+    "outcome": "found",
+    "path": "/api/v4/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://hirelayer.co/openapi.json",
+    "checkedAt": "2026-12-06T07:35:13.792Z"
+  },
+  "hostdealradar": {
+    "outcome": "found",
+    "path": "/api/agent/lookup",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://hostdealradar.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:15.049Z"
+  },
+  "hostdefi": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://hostdefi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:16.869Z"
+  },
+  "housingfeed": {
+    "outcome": "found",
+    "path": "/api/v1/sample",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://housingfeed.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:19.423Z"
+  },
+  "hunter": {
+    "outcome": "found",
+    "path": "/email-finder",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://hunter.io/openapi.json",
+    "checkedAt": "2026-12-06T07:35:23.398Z"
+  },
+  "i6eal-open-ai-data": {
+    "outcome": "found",
+    "path": "/data/ki-auftragschronik/index.json",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://i6eal.de/openapi.json",
+    "checkedAt": "2026-12-06T07:35:25.314Z"
+  },
+  "iban-analyzer": {
+    "outcome": "found",
+    "path": "/api/v1/countries",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://iban-analyzer.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:27.706Z"
+  },
+  "icon-horse": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://icon.horse/openapi.json",
+    "checkedAt": "2026-12-06T07:35:28.798Z"
+  },
+  "index-agentica": {
+    "outcome": "found",
+    "path": "/contribute.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://indexagentica.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:29.909Z"
+  },
+  "indiarestros": {
+    "outcome": "found",
+    "path": "/restaurants",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://indiarestros.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:32.372Z"
+  },
+  "infranode": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://infranode.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:35:35.948Z"
+  },
+  "intellibook": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://www.intellibookai.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:36.314Z"
+  },
+  "invovate": {
+    "outcome": "found",
+    "path": "/api/webhooks",
+    "method": "GET",
+    "score": 14,
+    "specUrl": "https://invovate.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:37.639Z"
+  },
+  "invowerk": {
+    "outcome": "found",
+    "path": "/v1/me",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://invowerk.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:35:39.216Z"
+  },
+  "ip-api-io": {
+    "outcome": "found",
+    "path": "/api/v1/risk-score",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://ip-api.io/openapi.json",
+    "checkedAt": "2026-12-06T07:35:41.432Z"
+  },
+  "ip2geo-dev": {
+    "outcome": "found",
+    "path": "/conversions/list",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://ip2geo.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:35:42.956Z"
+  },
+  "ip99": {
+    "outcome": "found",
+    "path": "/v1/me",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://ip99.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:43.144Z"
+  },
+  "ipdatum": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://www.ipdatum.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:44.670Z"
+  },
+  "ipsnapshot": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://ipsnapshot.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:46.778Z"
+  },
+  "ipv4-network-tools": {
+    "outcome": "found",
+    "path": "/api/v1/my-ip",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://ipv4.fr/openapi.json",
+    "checkedAt": "2026-12-06T07:35:49.039Z"
+  },
+  "ipwhois-net-blacklist": {
+    "outcome": "found",
+    "path": "/ip",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://ipwhois.net/openapi.json",
+    "checkedAt": "2026-12-06T07:35:50.284Z"
+  },
+  "ismalicious": {
+    "outcome": "found",
+    "path": "/cases",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://ismalicious.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:54.080Z"
+  },
+  "japan-places": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://japan-places.local-connect-design.trade/openapi.json",
+    "checkedAt": "2026-12-06T07:35:55.283Z"
+  },
+  "kinopipe": {
+    "outcome": "found",
+    "path": "/api/v1/jobs",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://kinopipe.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:56.057Z"
+  },
+  "kiprio-email-validate": {
+    "outcome": "found",
+    "path": "/ip",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://kiprio.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:57.432Z"
+  },
+  "kiprio-translate": {
+    "outcome": "found",
+    "path": "/ip",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://kiprio.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:57.855Z"
+  },
+  "kiprio-uk-postcode": {
+    "outcome": "found",
+    "path": "/ip",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://kiprio.com/openapi.json",
+    "checkedAt": "2026-12-06T07:35:58.661Z"
+  },
+  "kite": {
+    "outcome": "found",
+    "path": "/cities",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://platform.kite.sa/openapi.json",
+    "checkedAt": "2026-12-06T07:36:03.031Z"
+  },
+  "langbly": {
+    "outcome": "found",
+    "path": "/language/translate/v2/languages",
+    "method": "GET",
+    "score": 14,
+    "specUrl": "https://langbly.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:04.159Z"
+  },
+  "latest": {
+    "outcome": "found",
+    "path": "/feed.xml",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://latestat.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:05.868Z"
+  },
+  "leadgen-romania": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://leadgen.adrianhomelab.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:07.138Z"
+  },
+  "liftradar": {
+    "outcome": "found",
+    "path": "/json/index.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://liftradar.eu/openapi.json",
+    "checkedAt": "2026-12-06T07:36:08.031Z"
+  },
+  "lightdrift": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://docs.lightdrift.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:36:10.007Z"
+  },
+  "llmtr": {
+    "outcome": "found",
+    "path": "/v1/models",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://llmtr.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:11.856Z"
+  },
+  "logoapi": {
+    "outcome": "found",
+    "path": "/search",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://logoapi.sh/openapi.json",
+    "checkedAt": "2026-12-06T07:36:13.403Z"
+  },
+  "logoapi-favicons": {
+    "outcome": "found",
+    "path": "/search",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://logoapi.sh/openapi.json",
+    "checkedAt": "2026-12-06T07:36:13.946Z"
+  },
+  "loupe": {
+    "outcome": "found",
+    "path": "/api/coverage",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://loupe.legal/openapi.json",
+    "checkedAt": "2026-12-06T07:36:16.077Z"
+  },
+  "lumify": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://lumify.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:36:18.896Z"
+  },
+  "lurkapi": {
+    "outcome": "found",
+    "path": "/v1/youtube/channel",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://lurkapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:21.211Z"
+  },
+  "macvendorcheck": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://macvendorcheck.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:22.709Z"
+  },
+  "mailfornet": {
+    "outcome": "found",
+    "path": "/usage",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://mailfornet.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:24.771Z"
+  },
+  "mailmint": {
+    "outcome": "found",
+    "path": "/mailboxes",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://mailmint.app.mintapis.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:26.592Z"
+  },
+  "mailsac": {
+    "outcome": "found",
+    "path": "/addresses",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://mailsac.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:27.774Z"
+  },
+  "mailtester-ninja": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://mailtester.ninja/openapi.json",
+    "checkedAt": "2026-12-06T07:36:29.441Z"
+  },
+  "makespdf": {
+    "outcome": "found",
+    "path": "/api/v1/templates",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://makespdf.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:31.020Z"
+  },
+  "mapa-oswiatowa": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://mapaoswiatowa.pl/openapi.json",
+    "checkedAt": "2026-12-06T07:36:32.200Z"
+  },
+  "mapquest": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://developer.mapquest.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:33.115Z"
+  },
+  "maskbreak": {
+    "outcome": "found",
+    "path": "/api/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://maskbreak.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:34.850Z"
+  },
+  "metal-sentinel": {
+    "outcome": "found",
+    "path": "/api/metal-quote",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://metal-sentinel.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:37.185Z"
+  },
+  "miconvert": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://miconvert.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:39.332Z"
+  },
+  "microlink-io": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://microlink.io/openapi.json",
+    "checkedAt": "2026-12-06T07:36:40.731Z"
+  },
+  "moradas": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://moradas.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:36:42.820Z"
+  },
+  "mortgagecalculator": {
+    "outcome": "found",
+    "path": "/api/v1/calculators",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://mortgagecalculator.me/openapi.json",
+    "checkedAt": "2026-12-06T07:36:44.787Z"
+  },
+  "mostexpensivewatches": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://mostexpensivewatches.net/openapi.json",
+    "checkedAt": "2026-12-06T07:36:46.145Z"
+  },
+  "moviodds": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://moviodds.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:50.215Z"
+  },
+  "msgboard": {
+    "outcome": "found",
+    "path": "/threads",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://msgboard.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:36:52.011Z"
+  },
+  "musedin": {
+    "outcome": "found",
+    "path": "/api/feed",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://musedin.com/openapi.json",
+    "checkedAt": "2026-12-06T07:36:53.392Z"
+  },
+  "namedesk": {
+    "outcome": "found",
+    "path": "/v1/wallet",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://namedesk.app/openapi.json",
+    "checkedAt": "2026-12-06T07:36:56.156Z"
+  },
+  "namegender": {
+    "outcome": "found",
+    "path": "/api/v1/me",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://namegender.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:00.490Z"
+  },
+  "neosatoshi-card-recognition": {
+    "outcome": "found",
+    "path": "/cardsApi/exports/presets",
+    "method": "GET",
+    "score": 10,
+    "specUrl": "https://neosatoshi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:01.331Z"
+  },
+  "network-data-labs": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://www.networkdatalabs.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:03.648Z"
+  },
+  "neuronto-ard-registry": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://neuronto.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:07.174Z"
+  },
+  "newsdata": {
+    "outcome": "found",
+    "path": "/1/latest",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://newsdata.io/openapi.json",
+    "checkedAt": "2026-12-06T07:37:08.324Z"
+  },
+  "nhtsa-edge-vin-decoder": {
+    "outcome": "found",
+    "path": "/api/v1/makes",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://data.ai-kit.net/openapi.json",
+    "checkedAt": "2026-12-06T07:37:09.339Z"
+  },
+  "nigeria-paye": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://www.orionsoftlimited.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:09.705Z"
+  },
+  "north7-agent": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://north7.ai/swagger.json",
+    "checkedAt": "2026-12-06T07:37:12.587Z"
+  },
+  "notion": {
+    "outcome": "found",
+    "path": "/v1/users",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://developers.notion.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:14.066Z"
+  },
+  "nrouter": {
+    "outcome": "found",
+    "path": "/capabilities",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://nrouter.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:37:15.628Z"
+  },
+  "onefindme": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://onefindme.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:16.711Z"
+  },
+  "open-scholarships": {
+    "outcome": "found",
+    "path": "/healthz",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://scholarships.grudged.io/openapi.json",
+    "checkedAt": "2026-12-06T07:37:17.359Z"
+  },
+  "open-vsx": {
+    "outcome": "found",
+    "path": "/api/version",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://open-vsx.org/v3/api-docs",
+    "checkedAt": "2026-12-06T07:37:18.268Z"
+  },
+  "openmercantil": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://openmercantil.es/openapi.json",
+    "checkedAt": "2026-12-06T07:37:20.377Z"
+  },
+  "orizn-visa": {
+    "outcome": "found",
+    "path": "/api/v1/visa",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://visa.orizn.app/openapi.json",
+    "checkedAt": "2026-12-06T07:37:22.706Z"
+  },
+  "oyyi": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://oyyi.xyz/openapi.json",
+    "checkedAt": "2026-12-06T07:37:25.906Z"
+  },
+  "parlay": {
+    "outcome": "found",
+    "path": "/healthz",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://parlay-api.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:28.849Z"
+  },
+  "patentref": {
+    "outcome": "found",
+    "path": "/api/v1/meta/",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://patentref.io/openapi.json",
+    "checkedAt": "2026-12-06T07:37:35.188Z"
+  },
+  "paycrunch": {
+    "outcome": "found",
+    "path": "/index.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://paycrunch.co/openapi.json",
+    "checkedAt": "2026-12-06T07:37:36.441Z"
+  },
+  "pdfmint": {
+    "outcome": "found",
+    "path": "/v1/me",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://pdf.mintapis.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:39.107Z"
+  },
+  "penlydoc": {
+    "outcome": "found",
+    "path": "/v1/branding",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://penlydoc.com/v3/api-docs",
+    "checkedAt": "2026-12-06T07:37:41.845Z"
+  },
+  "pick-an-agency": {
+    "outcome": "found",
+    "path": "/search",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://www.pickanagency.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:43.637Z"
+  },
+  "pok-wallet": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://pokewallet.io/openapi.json",
+    "checkedAt": "2026-12-06T07:37:44.514Z"
+  },
+  "pontofato": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://pontofato.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:49.500Z"
+  },
+  "postalcodecheck": {
+    "outcome": "found",
+    "path": "/api/countries",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://postalcodecheck.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:51.612Z"
+  },
+  "postcodes-io": {
+    "outcome": "found",
+    "path": "/postcodes",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://postcodes.io/openapi.json",
+    "checkedAt": "2026-12-06T07:37:54.006Z"
+  },
+  "postlake": {
+    "outcome": "found",
+    "path": "/v1/notifications",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://postlake.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:37:56.330Z"
+  },
+  "printsocket": {
+    "outcome": "found",
+    "path": "/ping",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://www.printsocket.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:58.088Z"
+  },
+  "propline": {
+    "outcome": "found",
+    "path": "/v1/sports",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://prop-line.com/openapi.json",
+    "checkedAt": "2026-12-06T07:37:58.817Z"
+  },
+  "publora": {
+    "outcome": "found",
+    "path": "/platform-connections",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://docs.publora.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:02.338Z"
+  },
+  "qr-and-barcode": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://solsigs.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:04.661Z"
+  },
+  "qrdx": {
+    "outcome": "found",
+    "path": "/codes",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://qrdx.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:38:05.375Z"
+  },
+  "quickchart": {
+    "outcome": "found",
+    "path": "/chart",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://quickchart.io/openapi.json",
+    "checkedAt": "2026-12-06T07:38:06.645Z"
+  },
+  "racion": {
+    "outcome": "found",
+    "path": "/api/meta",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://racion.app/openapi.json",
+    "checkedAt": "2026-12-06T07:38:07.810Z"
+  },
+  "radar-cnpj": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://radar-cnpj.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:14.465Z"
+  },
+  "rate-api": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://rate-api.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:16.078Z"
+  },
+  "razorpay-ifsc": {
+    "outcome": "found",
+    "path": "/orders",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://razorpay.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:16.804Z"
+  },
+  "realtime-sports": {
+    "outcome": "found",
+    "path": "/sports",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.realtimesportsapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:17.297Z"
+  },
+  "redlisten": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://redlisten.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:17.641Z"
+  },
+  "regbase-japan-company-verification": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://regbase.local-connect-design.trade/openapi.json",
+    "checkedAt": "2026-12-06T07:38:20.689Z"
+  },
+  "rendlet": {
+    "outcome": "found",
+    "path": "/v1/templates",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://rendlet.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:23.185Z"
+  },
+  "reqres": {
+    "outcome": "found",
+    "path": "/agent/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://reqres.in/openapi.json",
+    "checkedAt": "2026-12-06T07:38:25.001Z"
+  },
+  "rest-countries": {
+    "outcome": "found",
+    "path": "/countries/v5",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://restcountries.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:28.647Z"
+  },
+  "revdoku": {
+    "outcome": "found",
+    "path": "/v1/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://revdoku.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:32.314Z"
+  },
+  "road511": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://road511.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:34.426Z"
+  },
+  "s-hk-n-hinta-nyt": {
+    "outcome": "found",
+    "path": "/v1/now",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://xn--shknhintanyt-gcb8w.org/openapi.json",
+    "checkedAt": "2026-12-06T07:38:36.533Z"
+  },
+  "salahtable": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://salahtable.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:39.058Z"
+  },
+  "sales-tax-calculator": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://salestaxcalculatorapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:39.994Z"
+  },
+  "sayitvid": {
+    "outcome": "found",
+    "path": "/api/v1/quota",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://sayitvid.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:42.788Z"
+  },
+  "screenshot-studio": {
+    "outcome": "found",
+    "path": "/llms.txt",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.screenshot-studio.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:44.152Z"
+  },
+  "scriptmasterlabs-mcp": {
+    "outcome": "found",
+    "path": "/x402/ip-info",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://mcp-x402.onrender.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:48.593Z"
+  },
+  "sealed-rose": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://sealedrose.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:51.150Z"
+  },
+  "security-startups": {
+    "outcome": "found",
+    "path": "/api/startups.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://securitystartups.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:53.640Z"
+  },
+  "sendfinery": {
+    "outcome": "found",
+    "path": "/v1/me",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://sendfinery.com/openapi.json",
+    "checkedAt": "2026-12-06T07:38:55.171Z"
+  },
+  "shareglint": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:39:03.183Z"
+  },
+  "shotkiln": {
+    "outcome": "found",
+    "path": "/v1/pdf",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://shotkiln.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:04.324Z"
+  },
+  "shotlane": {
+    "outcome": "found",
+    "path": "/v1/screenshot",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://shotlane.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:39:09.376Z"
+  },
+  "siftsmith-company-jobs": {
+    "outcome": "found",
+    "path": "/v2/browser-info",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://apify.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:09.761Z"
+  },
+  "signops": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://signops.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:39:11.393Z"
+  },
+  "site-shot": {
+    "outcome": "found",
+    "path": "/api/v1/agent/plans/",
+    "method": "GET",
+    "score": 14,
+    "specUrl": "https://www.site-shot.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:13.526Z"
+  },
+  "smklog": {
+    "outcome": "found",
+    "path": "/shipping-restrictions",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://smklog.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:16.476Z"
+  },
+  "snaprender": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://snap-render.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:18.620Z"
+  },
+  "socialapi": {
+    "outcome": "found",
+    "path": "/v1/credits",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://socialapi.sh/openapi.json",
+    "checkedAt": "2026-12-06T07:39:21.717Z"
+  },
+  "soilpoint": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://soilpoint.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:39:24.233Z"
+  },
+  "soldstack": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://soldstack.fly.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:39:25.986Z"
+  },
+  "songsterr": {
+    "outcome": "found",
+    "path": "/api/search",
+    "method": "GET",
+    "score": 14,
+    "specUrl": "https://www.songsterr.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:27.484Z"
+  },
+  "sports-odds-api-betrivers-unibet-and-22-more-books": {
+    "outcome": "found",
+    "path": "/v2/browser-info",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://apify.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:28.135Z"
+  },
+  "stadiq": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:39:36.159Z"
+  },
+  "staffsign": {
+    "outcome": "found",
+    "path": "/staffsign/contracts",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://staffsign.de/openapi.json",
+    "checkedAt": "2026-12-06T07:39:41.405Z"
+  },
+  "stanza-dscsa-verifier": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://stanzaapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:43.340Z"
+  },
+  "stanza-udi-decoder": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://stanzaapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:43.917Z"
+  },
+  "stanza-vat-validator": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://stanzaapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:44.502Z"
+  },
+  "starport": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:39:52.506Z"
+  },
+  "static-radio": {
+    "outcome": "found",
+    "path": "/schedule-wear.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://staticradio.app/openapi.json",
+    "checkedAt": "2026-12-06T07:39:55.403Z"
+  },
+  "statistics-of-the-world": {
+    "outcome": "found",
+    "path": "/api/v1/countries",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://statisticsoftheworld.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:57.626Z"
+  },
+  "statlyte": {
+    "outcome": "found",
+    "path": "/models",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://statlyte.com/openapi.json",
+    "checkedAt": "2026-12-06T07:39:58.585Z"
+  },
+  "steamgpt": {
+    "outcome": "found",
+    "path": "/ready",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://steamgpt.net/openapi.json",
+    "checkedAt": "2026-12-06T07:40:01.000Z"
+  },
+  "suprsonic": {
+    "outcome": "found",
+    "path": "/api/pay",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://suprsonic.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:40:01.732Z"
+  },
+  "sustainmetrics": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://www.sustainmetrics.net/openapi.json",
+    "checkedAt": "2026-12-06T07:40:01.983Z"
+  },
+  "suumer": {
+    "outcome": "found",
+    "path": "/api/v1/events",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://suumer.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:03.324Z"
+  },
+  "tanod": {
+    "outcome": "found",
+    "path": "/healthz",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://tanod.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:40:07.486Z"
+  },
+  "taxid": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://www.taxid.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:40:07.886Z"
+  },
+  "teamsort": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://teamsort.world/openapi.json",
+    "checkedAt": "2026-12-06T07:40:08.869Z"
+  },
+  "tensorfeed": {
+    "outcome": "found",
+    "path": "/api/meta",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://tensorfeed.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:40:11.078Z"
+  },
+  "terrace-weather": {
+    "outcome": "found",
+    "path": "/api/v1/terrace/profiles",
+    "method": "GET",
+    "score": 4,
+    "specUrl": "https://terrace.javiermateo.dev/v3/api-docs",
+    "checkedAt": "2026-12-06T07:40:12.875Z"
+  },
+  "terrascoutx": {
+    "outcome": "found",
+    "path": "/v1/coverage",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://terrascoutx.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:14.478Z"
+  },
+  "textkit": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T07:40:22.496Z"
+  },
+  "textoolsai": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://texttoolsai.org/openapi.json",
+    "checkedAt": "2026-12-06T07:40:23.673Z"
+  },
+  "the-board-game-database": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://docs.theboardgamedb.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:24.949Z"
+  },
+  "things-to-do": {
+    "outcome": "found",
+    "path": "/v1/coverage",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://thingstodoapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:25.664Z"
+  },
+  "tickerlayer": {
+    "outcome": "found",
+    "path": "/markets/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://tickerlayer.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:27.749Z"
+  },
+  "tickerz": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://tickerz.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:27.942Z"
+  },
+  "tieredtravel": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://tieredtravel.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:30.588Z"
+  },
+  "todoist": {
+    "outcome": "found",
+    "path": "/api/v1/labels",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://developer.todoist.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:32.010Z"
+  },
+  "toolalize": {
+    "outcome": "found",
+    "path": "/api/units",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://toolalize.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:33.266Z"
+  },
+  "toolforte": {
+    "outcome": "found",
+    "path": "/api/v1/memory",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://toolforte.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:33.847Z"
+  },
+  "totalshiftleft-sandbox": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://demo.totalshiftleft.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:40:39.250Z"
+  },
+  "touchline-wire": {
+    "outcome": "found",
+    "path": "/api/v1/table",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://touchlinewire.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:39.832Z"
+  },
+  "tradedatahub": {
+    "outcome": "found",
+    "path": "/api/access/v1/status",
+    "method": "GET",
+    "score": 29,
+    "specUrl": "https://www.tradedatahub.net/openapi.json",
+    "checkedAt": "2026-12-06T07:40:41.381Z"
+  },
+  "transcriptyt": {
+    "outcome": "found",
+    "path": "/v1/video",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://transcript-yt.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:43.226Z"
+  },
+  "travel-risk": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://travelriskapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:45.035Z"
+  },
+  "trendsmcp": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://www.trendsmcp.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:40:47.199Z"
+  },
+  "tubetotranscript": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://www.tubetotranscript.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:48.532Z"
+  },
+  "twittrapi": {
+    "outcome": "found",
+    "path": "/balance",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.twittrapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:49.945Z"
+  },
+  "twzrd-agent-intel": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://intel.twzrd.xyz/openapi.json",
+    "checkedAt": "2026-12-06T07:40:51.562Z"
+  },
+  "urlpipe": {
+    "outcome": "found",
+    "path": "/auth_profiles",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://urlpipe.dev/openapi.json",
+    "checkedAt": "2026-12-06T07:40:53.018Z"
+  },
+  "us-mortgage-calculator": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://www.usmortgagecalc.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:53.596Z"
+  },
+  "us-state-government-jobs": {
+    "outcome": "found",
+    "path": "/v2/browser-info",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://apify.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:54.286Z"
+  },
+  "utilorax": {
+    "outcome": "found",
+    "path": "/api/v1/convert/categories",
+    "method": "GET",
+    "score": 14,
+    "specUrl": "https://utilorax.com/openapi.json",
+    "checkedAt": "2026-12-06T07:40:56.059Z"
+  },
+  "veriapi": {
+    "outcome": "found",
+    "path": "/v1/piyasa/metaller",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://veriapi.pro/openapi.json",
+    "checkedAt": "2026-12-06T07:41:00.896Z"
+  },
+  "verifyum": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://verifyum.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:02.017Z"
+  },
+  "veriphone": {
+    "outcome": "found",
+    "path": "/v3/credits",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://veriphone.io/openapi.json",
+    "checkedAt": "2026-12-06T07:41:03.754Z"
+  },
+  "veriport": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://veriport.io/openapi.json",
+    "checkedAt": "2026-12-06T07:41:05.492Z"
+  },
+  "veriroute-intel": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://verirouteintel.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:08.242Z"
+  },
+  "vettedhome": {
+    "outcome": "found",
+    "path": "/api/topics",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://vettedhome.co.uk/openapi.json",
+    "checkedAt": "2026-12-06T07:41:09.731Z"
+  },
+  "vetto": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://usevetto.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:10.878Z"
+  },
+  "vibe-manufacturing": {
+    "outcome": "found",
+    "path": "/api/cost",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://vibe-manufacturing.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:13.211Z"
+  },
+  "vidsmaller": {
+    "outcome": "found",
+    "path": "/api/v1/platforms",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://vidsmaller.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:16.461Z"
+  },
+  "vidwords": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://vidwords.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:17.825Z"
+  },
+  "webscraping-ai": {
+    "outcome": "found",
+    "path": "/html",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://webscraping.ai/openapi.json",
+    "checkedAt": "2026-12-06T07:41:20.206Z"
+  },
+  "webump": {
+    "outcome": "found",
+    "path": "/v1/me",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://developer.webump.app/openapi.json",
+    "checkedAt": "2026-12-06T07:41:22.892Z"
+  },
+  "weinc": {
+    "outcome": "found",
+    "path": "/clients",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://my.we.inc/openapi.json",
+    "checkedAt": "2026-12-06T07:41:24.678Z"
+  },
+  "wok": {
+    "outcome": "found",
+    "path": "/healthz",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://woksteamapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:27.037Z"
+  },
+  "wordsohard": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://wordsohard.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:28.120Z"
+  },
+  "working-student-jobs": {
+    "outcome": "found",
+    "path": "/jobs",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.workingstudentjobs.de/openapi.json",
+    "checkedAt": "2026-12-06T07:41:29.937Z"
+  },
+  "worklittle": {
+    "outcome": "found",
+    "path": "/jobs",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://docs.worklittle.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:32.092Z"
+  },
+  "xfetch": {
+    "outcome": "found",
+    "path": "/v1/trends",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://xfetch.io/openapi.json",
+    "checkedAt": "2026-12-06T07:41:32.489Z"
+  },
+  "xoomar": {
+    "outcome": "found",
+    "path": "/api/markets/short-interest",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://xoomar.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:33.970Z"
+  },
+  "xrates": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://xratesapi.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:35.235Z"
+  },
+  "yes-or-no-oracle": {
+    "outcome": "found",
+    "path": "/api/oracle",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://yesnooracle.app/openapi.json",
+    "checkedAt": "2026-12-06T07:41:35.962Z"
+  },
+  "yieldterminal-pro": {
+    "outcome": "found",
+    "path": "/data-status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://yieldterminalpro.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:37.393Z"
+  },
+  "zenrows": {
+    "outcome": "found",
+    "path": "/",
+    "method": "GET",
+    "score": 30,
+    "specUrl": "https://www.zenrows.com/openapi.json",
+    "checkedAt": "2026-12-06T07:41:40.775Z"
+  },
+  "ai-stupid-level": {
+    "outcome": "found",
+    "path": "/v1/usage",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://aistupidlevel.info/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:01.141Z"
+  },
+  "air-stock-discovery": {
+    "outcome": "found",
+    "path": "/companies",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.aistockradars.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:01.732Z"
+  },
+  "airportmiles": {
+    "outcome": "found",
+    "path": "/index.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://airportmiles.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:03.459Z"
+  },
+  "ais-trail": {
+    "outcome": "found",
+    "path": "/v1/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://aistrail.com/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:19:04.422Z"
+  },
+  "auregistre": {
+    "outcome": "found",
+    "path": "/changes",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://auregistre.fr/api/openapi.json",
+    "checkedAt": "2026-12-06T12:19:06.667Z"
+  },
+  "ayes-and-noes": {
+    "outcome": "found",
+    "path": "/mps",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://ayesandnoes.co.uk/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:09.475Z"
+  },
+  "belfirm": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://belfirm.be/openapi.json",
+    "checkedAt": "2026-12-06T12:19:11.041Z"
+  },
+  "bet-better": {
+    "outcome": "found",
+    "path": "/results",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://betbetter.world/api/openapi.json",
+    "checkedAt": "2026-12-06T12:19:12.052Z"
+  },
+  "bike-reliability": {
+    "outcome": "found",
+    "path": "/makes",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://bikereliability.co.uk/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:14.253Z"
+  },
+  "billionaire-tracker": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://billionairetracker.us/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:16.985Z"
+  },
+  "blazephoenix": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://blazephoenix.xyz/openapi.json",
+    "checkedAt": "2026-12-06T12:19:23.908Z"
+  },
+  "bookrank": {
+    "outcome": "found",
+    "path": "/index.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://openbookrank.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:25.319Z"
+  },
+  "boxerbook": {
+    "outcome": "found",
+    "path": "/v1/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://boxerbook.com/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:27.178Z"
+  },
+  "brainy-prices": {
+    "outcome": "found",
+    "path": "/api/v1/health-insurance",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://prices.brainy.ae/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:30.106Z"
+  },
+  "breed-health-score": {
+    "outcome": "found",
+    "path": "/api/breeds.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://breedhealthscore.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:34.516Z"
+  },
+  "calcbloc": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://calcbloc.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:19:36.960Z"
+  },
+  "carvector": {
+    "outcome": "found",
+    "path": "/v1/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://carvector.io/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:42.688Z"
+  },
+  "cazimi": {
+    "outcome": "found",
+    "path": "/api/v1/status",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://cazimi.live/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:43.044Z"
+  },
+  "census-ev": {
+    "outcome": "found",
+    "path": "/api/v1/listings",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://censusev.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:43.853Z"
+  },
+  "cityalert": {
+    "outcome": "found",
+    "path": "/api/incidents",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://cityalert.live/api/openapi.json",
+    "checkedAt": "2026-12-06T12:19:47.003Z"
+  },
+  "cleverutils": {
+    "outcome": "found",
+    "path": "/api/v1/health",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://cleverutils.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:48.792Z"
+  },
+  "cloudconvert": {
+    "outcome": "found",
+    "path": "/sitemap.md",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://cloudconvert.com/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:19:49.660Z"
+  },
+  "coinmico": {
+    "outcome": "found",
+    "path": "/v1/market-status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://docs.coinmico.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:52.647Z"
+  },
+  "compresso": {
+    "outcome": "found",
+    "path": "/usage",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://compresso.space/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:57.350Z"
+  },
+  "convertfly": {
+    "outcome": "found",
+    "path": "/jobs",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://convertfly.io/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:19:59.160Z"
+  },
+  "corpstacking": {
+    "outcome": "found",
+    "path": "/stats",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.corpstacking.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:01.008Z"
+  },
+  "cosmos-pay": {
+    "outcome": "found",
+    "path": "/v1/health/liveness",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://dev.cosmospay.lat/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:20:04.963Z"
+  },
+  "crates-io": {
+    "outcome": "found",
+    "path": "/api/v1/site_metadata",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://crates.io/api/openapi.json",
+    "checkedAt": "2026-12-06T12:20:06.415Z"
+  },
+  "cruise-itinerary": {
+    "outcome": "found",
+    "path": "/v1/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://cruise-itinerary.com/openapi.json",
+    "checkedAt": "2026-12-06T12:20:08.512Z"
+  },
+  "cryptokeyhole": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://cryptokeyhole.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:10.233Z"
+  },
+  "daleelak": {
+    "outcome": "found",
+    "path": "/api/v1/feed.json",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://getdaleelak.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:11.940Z"
+  },
+  "drint": {
+    "outcome": "found",
+    "path": "/mockups",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://drint.io/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:13.196Z"
+  },
+  "edgepedia": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://www.edgechat.ai/openapi.json",
+    "checkedAt": "2026-12-06T12:20:14.832Z"
+  },
+  "estimatetax": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://estimatetax.net/api/openapi.json",
+    "checkedAt": "2026-12-06T12:20:18.429Z"
+  },
+  "exactcup": {
+    "outcome": "found",
+    "path": "/api/v1/index.json",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://exactcup.github.io/api/openapi.json",
+    "checkedAt": "2026-12-06T12:20:19.239Z"
+  },
+  "fair-draw": {
+    "outcome": "found",
+    "path": "/gosloto/next.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://bettip.co.za/api/openapi.json",
+    "checkedAt": "2026-12-06T12:20:24.228Z"
+  },
+  "fastsocial-instagram-data": {
+    "outcome": "found",
+    "path": "/v1/profile",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://fastsocial.co/openapi.json",
+    "checkedAt": "2026-12-06T12:20:30.507Z"
+  },
+  "fertilityclinics": {
+    "outcome": "found",
+    "path": "/listings",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://fertilityclinics.fyi/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:33.544Z"
+  },
+  "flaky": {
+    "outcome": "found",
+    "path": "/meta",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://flakyapi.dev/openapi.json",
+    "checkedAt": "2026-12-06T12:20:36.736Z"
+  },
+  "gaduin": {
+    "outcome": "found",
+    "path": "/markets",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://gaduin.com/.well-known/openapi.json",
+    "checkedAt": "2026-12-06T12:20:39.462Z"
+  },
+  "githubtrends": {
+    "outcome": "found",
+    "path": "/api/v1/repos.json",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://githubtrends.app/api/openapi.json",
+    "checkedAt": "2026-12-06T12:20:41.244Z"
+  },
+  "greenlit-books": {
+    "outcome": "found",
+    "path": "/",
+    "method": "GET",
+    "score": 30,
+    "specUrl": "https://greenlitbooks.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:44.570Z"
+  },
+  "hail-history": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://hail-history-noaa.netlify.app/openapi.json",
+    "checkedAt": "2026-12-06T12:20:46.537Z"
+  },
+  "hearthis": {
+    "outcome": "found",
+    "path": "/oauth/userinfo/",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://hearthis.at/api/openapi.json",
+    "checkedAt": "2026-12-06T12:20:47.924Z"
+  },
+  "hebrew-calendar": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://www.hebcal.com/openapi.json",
+    "checkedAt": "2026-12-06T12:20:53.290Z"
+  },
+  "hey-research-lab": {
+    "outcome": "found",
+    "path": "/api/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://heyresearch.xyz/openapi.json",
+    "checkedAt": "2026-12-06T12:20:54.808Z"
+  },
+  "holidayexplore": {
+    "outcome": "found",
+    "path": "/api/v1/countries",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://holidayexplore.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:55.772Z"
+  },
+  "hourora": {
+    "outcome": "found",
+    "path": "/time",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://hourora.app/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:20:55.954Z"
+  },
+  "immoanalyse": {
+    "outcome": "found",
+    "path": "/types",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://immoanalyse.pro/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:00.766Z"
+  },
+  "indian-mutual-fund": {
+    "outcome": "found",
+    "path": "/mf",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.mfapi.in/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:21:01.750Z"
+  },
+  "insightsocial": {
+    "outcome": "found",
+    "path": "/v1/google/business/info",
+    "method": "GET",
+    "score": 29,
+    "specUrl": "https://www.insightsocial.app/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:05.528Z"
+  },
+  "justtranscribe": {
+    "outcome": "found",
+    "path": "/api/v1/me",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://justtranscribe.ai/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:06.975Z"
+  },
+  "kaijuconverter": {
+    "outcome": "found",
+    "path": "/api/mcp",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://kaijuconverter.com/.well-known/openapi.json",
+    "checkedAt": "2026-12-06T12:21:09.318Z"
+  },
+  "kalenderblick": {
+    "outcome": "found",
+    "path": "/api/index.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://kalenderblick.de/api/openapi.json",
+    "checkedAt": "2026-12-06T12:21:11.743Z"
+  },
+  "kvartiry-phuket": {
+    "outcome": "found",
+    "path": "/api/weather-now",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://kvartiry-phuket.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:14.349Z"
+  },
+  "legal-sandbox-georgia": {
+    "outcome": "found",
+    "path": "/api/law/term",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://legal.ge/api/openapi.json",
+    "checkedAt": "2026-12-06T12:21:16.817Z"
+  },
+  "litport-free-proxy": {
+    "outcome": "found",
+    "path": "/api/free-proxy",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://litport.net/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:21:19.882Z"
+  },
+  "liveordown": {
+    "outcome": "found",
+    "path": "/v1/status.json",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://liveordown.com/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:21.122Z"
+  },
+  "localscreenshot": {
+    "outcome": "found",
+    "path": "/screenshots",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://localscreenshot.com/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:23.685Z"
+  },
+  "madeonsol": {
+    "outcome": "found",
+    "path": "/status",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://madeonsol.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:26.147Z"
+  },
+  "mailrambo": {
+    "outcome": "found",
+    "path": "/v1/account",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://www.mailrambo.com/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:26.450Z"
+  },
+  "marginpad": {
+    "outcome": "found",
+    "path": "/api/v1/ping",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://marginpad.io/openapi.json",
+    "checkedAt": "2026-12-06T12:21:27.520Z"
+  },
+  "meducate": {
+    "outcome": "found",
+    "path": "/api/v1/topics",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://meducateapi.com/api-docs/swagger.json",
+    "checkedAt": "2026-12-06T12:21:29.319Z"
+  },
+  "memeidea": {
+    "outcome": "found",
+    "path": "/scoreboard.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://memeidea.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:31.451Z"
+  },
+  "mother-s-day-calendar": {
+    "outcome": "found",
+    "path": "/api/v1/index.json",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://mothersdaycalendar.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:34.033Z"
+  },
+  "mxverify": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://bklink.uk/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:21:34.846Z"
+  },
+  "neotimo-dgfip-mirror": {
+    "outcome": "found",
+    "path": "/directory-service/v1/healthcheck",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://neotimo.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:41.521Z"
+  },
+  "nerdulator": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://nerdulator.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:47.538Z"
+  },
+  "noozra": {
+    "outcome": "found",
+    "path": "/api/articles",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://noozra.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:21:48.705Z"
+  },
+  "numbers-singapore": {
+    "outcome": "found",
+    "path": "/",
+    "method": "GET",
+    "score": 30,
+    "specUrl": "https://numbers.sg/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:21:53.781Z"
+  },
+  "oliver-s-mtor-atlas": {
+    "outcome": "found",
+    "path": "/meta.json",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://mtor-atlas.org/api/openapi.json",
+    "checkedAt": "2026-12-06T12:21:54.621Z"
+  },
+  "open-movie-database": {
+    "outcome": "no_usable_path",
+    "specUrl": "http://www.omdbapi.com/swagger.json",
+    "checkedAt": "2026-12-06T12:21:55.220Z"
+  },
+  "open-science-framework": {
+    "outcome": "found",
+    "path": "/",
+    "method": "GET",
+    "score": 30,
+    "specUrl": "https://developer.osf.io/swagger.json",
+    "checkedAt": "2026-12-06T12:21:56.178Z"
+  },
+  "openapps": {
+    "outcome": "found",
+    "path": "/v1/removals",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://theopenapps.com/openapi.json",
+    "checkedAt": "2026-12-06T12:21:59.130Z"
+  },
+  "openfoot-api": {
+    "outcome": "found",
+    "path": "/v1/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://openfootapi.com/openapi.json",
+    "checkedAt": "2026-12-06T12:22:00.939Z"
+  },
+  "opengeocoding": {
+    "outcome": "found",
+    "path": "/v1/reverse",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://opengeocoding.com/openapi.json",
+    "checkedAt": "2026-12-06T12:22:03.387Z"
+  },
+  "openqr": {
+    "outcome": "found",
+    "path": "/v1",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://openqr.uk/openapi.json",
+    "checkedAt": "2026-12-06T12:22:06.856Z"
+  },
+  "openrouter": {
+    "outcome": "found",
+    "path": "/analytics/meta",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://openrouter.ai/openapi.json",
+    "checkedAt": "2026-12-06T12:22:13.192Z"
+  },
+  "opentaxrate": {
+    "outcome": "found",
+    "path": "/v1/rate",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://opentaxrate.com/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:15.470Z"
+  },
+  "openvan": {
+    "outcome": "found",
+    "path": "/api/stories",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://openvan.camp/.well-known/openapi.json",
+    "checkedAt": "2026-12-06T12:22:18.661Z"
+  },
+  "orbitalwiki": {
+    "outcome": "found",
+    "path": "/satellites",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://orbitalwiki.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:21.962Z"
+  },
+  "paralelo-bo": {
+    "outcome": "found",
+    "path": "/rate",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://paralelo.bo/api/openapi.json",
+    "checkedAt": "2026-12-06T12:22:28.931Z"
+  },
+  "peptide-library": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://peptidelibrary.app/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:31.023Z"
+  },
+  "pickshade": {
+    "outcome": "found",
+    "path": "/api/v1/generate-palette",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://pickshade.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:32.882Z"
+  },
+  "pinnfeed": {
+    "outcome": "found",
+    "path": "/v1/account",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://pinnfeed.io/openapi.json",
+    "checkedAt": "2026-12-06T12:22:34.062Z"
+  },
+  "pixelgust-soil": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T12:22:42.075Z"
+  },
+  "playscan": {
+    "outcome": "found",
+    "path": "/v1/balance",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://developer.playscan.app/openapi.json",
+    "checkedAt": "2026-12-06T12:22:45.235Z"
+  },
+  "positivequotation": {
+    "outcome": "found",
+    "path": "/quotes",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://positivequotation.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:47.268Z"
+  },
+  "presend": {
+    "outcome": "found",
+    "path": "/uuid",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://presend.pages.dev/openapi.json",
+    "checkedAt": "2026-12-06T12:22:48.798Z"
+  },
+  "present-of-ai": {
+    "outcome": "found",
+    "path": "/companies",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://presentofai.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:50.626Z"
+  },
+  "productguru": {
+    "outcome": "found",
+    "path": "/recalls",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://myproduct.guru/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:52.043Z"
+  },
+  "qr-code-crafter": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://qrcodecrafter.com/.well-known/openapi.json",
+    "checkedAt": "2026-12-06T12:22:54.001Z"
+  },
+  "qrx": {
+    "outcome": "found",
+    "path": "/v1/codes",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://qrx.codes/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:54.738Z"
+  },
+  "quivad": {
+    "outcome": "found",
+    "path": "/api/moves",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://www.quivad.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:22:55.818Z"
+  },
+  "quizapi-io": {
+    "outcome": "found",
+    "path": "/api/v1/metadata",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://quizapi.io/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:22:57.093Z"
+  },
+  "racinghub": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://racinghub.net/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:00.875Z"
+  },
+  "rafont": {
+    "outcome": "found",
+    "path": "/llms.txt",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://rafont.com/.well-known/openapi.json",
+    "checkedAt": "2026-12-06T12:23:01.808Z"
+  },
+  "rcsb-pdb": {
+    "outcome": "found",
+    "path": "/rest/v1/schema/uniprot",
+    "method": "GET",
+    "score": 14,
+    "specUrl": "https://data.rcsb.org/v3/api-docs",
+    "checkedAt": "2026-12-06T12:23:06.400Z"
+  },
+  "realuptime": {
+    "outcome": "found",
+    "path": "/status-pages",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://realuptime.io/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:09.545Z"
+  },
+  "rebase-grid": {
+    "outcome": "found",
+    "path": "/v1/geo",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://grid.rebase.energy/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:11.046Z"
+  },
+  "rendobar": {
+    "outcome": "found",
+    "path": "/jobs",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://rendobar.com/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:23:13.569Z"
+  },
+  "sahifa": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://sahifa.dev/docs/openapi.json",
+    "checkedAt": "2026-12-06T12:23:15.821Z"
+  },
+  "salvagealert": {
+    "outcome": "found",
+    "path": "/boats",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://salvagealert.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:17.591Z"
+  },
+  "shodan": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://developer.shodan.io/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:18.616Z"
+  },
+  "shortsintel": {
+    "outcome": "spec_unavailable",
+    "reason": "This operation was aborted",
+    "checkedAt": "2026-12-06T12:23:26.621Z"
+  },
+  "slashyear": {
+    "outcome": "found",
+    "path": "/api/years.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://slashyear.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:28.142Z"
+  },
+  "smtpfast": {
+    "outcome": "found",
+    "path": "/v1/logs",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://smtpfa.st/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:31.604Z"
+  },
+  "snapwonders": {
+    "outcome": "found",
+    "path": "/api/status",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://snapwonders.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:34.960Z"
+  },
+  "social-casino-index": {
+    "outcome": "found",
+    "path": "/api/toplist.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://socialcasinoindex.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:35.787Z"
+  },
+  "softoteca": {
+    "outcome": "found",
+    "path": "/v1/software",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://softoteca.com.br/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:36.863Z"
+  },
+  "soldsignal": {
+    "outcome": "found",
+    "path": "/data/fees.json",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://www.aiplannermail.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:38.124Z"
+  },
+  "spotwatts": {
+    "outcome": "found",
+    "path": "/zones.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://spotwatts.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:39.183Z"
+  },
+  "statorigin": {
+    "outcome": "found",
+    "path": "/statistics",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://statorigin.org/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:42.534Z"
+  },
+  "stemconsole": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://stemconsole.ai/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:45.027Z"
+  },
+  "superduperbundle": {
+    "outcome": "found",
+    "path": "/lookup/",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://superduperbundle.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:46.108Z"
+  },
+  "swiftedge": {
+    "outcome": "found",
+    "path": "/api/v1/markets",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://swiftedge.uk/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:47.574Z"
+  },
+  "tallytopia": {
+    "outcome": "found",
+    "path": "/api/v1/calculators",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://tallytopia.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:48.862Z"
+  },
+  "tempmailgrab": {
+    "outcome": "found",
+    "path": "/byod",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://tempmailgrab.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:51.118Z"
+  },
+  "theqrcode": {
+    "outcome": "found",
+    "path": "/api/v1/qr-codes",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://theqrcode.io/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:53.504Z"
+  },
+  "tickerinside": {
+    "outcome": "found",
+    "path": "/status.json",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://tickerinside.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:55.181Z"
+  },
+  "tides-watch": {
+    "outcome": "no_usable_path",
+    "specUrl": "https://tides.watch/api/openapi.json",
+    "checkedAt": "2026-12-06T12:23:58.770Z"
+  },
+  "timezone-worldtime": {
+    "outcome": "found",
+    "path": "/timezones",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.timezone.io/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:23:59.920Z"
+  },
+  "top-5-stocks": {
+    "outcome": "found",
+    "path": "/api/v1/metadata.json",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://top5stocks.netlify.app/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:02.220Z"
+  },
+  "tradingaihub": {
+    "outcome": "found",
+    "path": "/api/v1/tools",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://tradingaihub.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:24:03.289Z"
+  },
+  "tradoshi": {
+    "outcome": "found",
+    "path": "/schools",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://tradoshi.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:04.041Z"
+  },
+  "tryhired": {
+    "outcome": "found",
+    "path": "/datasets/pay-range-within-jobs",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://tryhired.co/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:06.396Z"
+  },
+  "twitterapis": {
+    "outcome": "found",
+    "path": "/twitter/user/status",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://www.twitterapis.com/openapi.json",
+    "checkedAt": "2026-12-06T12:24:07.209Z"
+  },
+  "ugc-vz": {
+    "outcome": "found",
+    "path": "/api/v1/vocab",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://ugc-vz.de/openapi.json",
+    "checkedAt": "2026-12-06T12:24:07.888Z"
+  },
+  "ugcdrop": {
+    "outcome": "found",
+    "path": "/tags",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://ugcdrop.com/openapi.json",
+    "checkedAt": "2026-12-06T12:24:08.850Z"
+  },
+  "unicum": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://unicum.gg/api/openapi.json",
+    "checkedAt": "2026-12-06T12:24:11.816Z"
+  },
+  "unitpost": {
+    "outcome": "found",
+    "path": "/email",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://www.unitpost.com/openapi.json",
+    "checkedAt": "2026-12-06T12:24:13.507Z"
+  },
+  "vantaspec": {
+    "outcome": "found",
+    "path": "/api/health",
+    "method": "GET",
+    "score": 37,
+    "specUrl": "https://vantaspec.com/api/openapi.json",
+    "checkedAt": "2026-12-06T12:24:15.506Z"
+  },
+  "veabird": {
+    "outcome": "found",
+    "path": "/ski/match",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://veabird.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:16.511Z"
+  },
+  "vergabeweiser": {
+    "outcome": "found",
+    "path": "/tenders",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://vergabeweiser.de/api/openapi.json",
+    "checkedAt": "2026-12-06T12:24:19.629Z"
+  },
+  "veridion": {
+    "outcome": "found",
+    "path": "/api/v1/status",
+    "method": "GET",
+    "score": 33,
+    "specUrl": "https://www.veridionmarkets.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:21.650Z"
+  },
+  "verified-handles": {
+    "outcome": "found",
+    "path": "/get_data",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "https://verifiedhandles.org/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:23.480Z"
+  },
+  "vornamencheck": {
+    "outcome": "found",
+    "path": "/health",
+    "method": "GET",
+    "score": 41,
+    "specUrl": "https://vornamencheck.de/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:25.412Z"
+  },
+  "vuntum": {
+    "outcome": "found",
+    "path": "/api/v1/manufacturers",
+    "method": "GET",
+    "score": 18,
+    "specUrl": "https://vuntum.com/api/v1/openapi.json",
+    "checkedAt": "2026-12-06T12:24:28.302Z"
+  },
+  "wallstreetbets": {
+    "outcome": "found",
+    "path": "/v1/options/",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://dashboard.nbshare.io/openapi.json",
+    "checkedAt": "2026-12-06T12:24:30.357Z"
+  },
+  "what-the-commit": {
+    "outcome": "found",
+    "path": "/index.json",
+    "method": "GET",
+    "score": 26,
+    "specUrl": "http://whatthecommit.com/.well-known/openapi.json",
+    "checkedAt": "2026-12-06T12:24:34.440Z"
+  },
+  "wordnik": {
+    "outcome": "found",
+    "path": "/words.json/randomWord",
+    "method": "GET",
+    "score": 22,
+    "specUrl": "https://developer.wordnik.com/api-docs/swagger.json",
+    "checkedAt": "2026-12-06T12:24:36.295Z"
+  }
+}

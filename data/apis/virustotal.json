@@ -1,0 +1,20 @@
+{
+  "name": "VirusTotal",
+  "slug": "virustotal",
+  "category": "anti-malware",
+  "description": "VirusTotal File/URL Analysis",
+  "docsUrl": "https://docs.virustotal.com/reference/overview",
+  "host": "docs.virustotal.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

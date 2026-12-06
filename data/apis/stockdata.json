@@ -1,0 +1,20 @@
+{
+  "name": "StockData",
+  "slug": "stockdata",
+  "category": "finance",
+  "description": "Real-Time, Intraday & Historical Market Data, News and Sentiment API",
+  "docsUrl": "https://www.StockData.org",
+  "host": "stockdata.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

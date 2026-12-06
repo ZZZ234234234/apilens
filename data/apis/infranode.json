@@ -1,0 +1,32 @@
+{
+  "name": "InfraNode",
+  "slug": "infranode",
+  "category": "open-data",
+  "description": "Unified German city open data: weather, air quality, EV chargers, transit, demographics",
+  "docsUrl": "https://infranode.dev",
+  "host": "infranode.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://infranode.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://infranode.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:22.559Z",
+  "corsProbePath": "/api/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:40.507Z",
+  "corsMeasuredPath": "/api/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "text/plain; charset=utf-8"
+}

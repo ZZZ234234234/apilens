@@ -1,0 +1,20 @@
+{
+  "name": "Spanish random names",
+  "slug": "spanish-random-names",
+  "category": "test-data",
+  "description": "Generate spanish names (with gender) randomly",
+  "docsUrl": "https://random-names-api.herokuapp.com/public",
+  "host": "random-names-api.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

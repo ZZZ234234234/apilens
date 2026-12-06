@@ -1,0 +1,20 @@
+{
+  "name": "SpaceTradersAPI",
+  "slug": "spacetradersapi",
+  "category": "games-and-comics",
+  "description": "A playable inter-galactic space trading MMOAPI",
+  "docsUrl": "https://spacetraders.io?rel=pub-apis",
+  "host": "spacetraders.io",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Green Screen Memes",
+  "slug": "green-screen-memes",
+  "category": "entertainment",
+  "description": "Search 2,000+ green screen meme video clips, most with sound, new clips daily",
+  "docsUrl": "https://api.greenscreenmemes.app/docs",
+  "host": "api.greenscreenmemes.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.greenscreenmemes.app",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:54.465Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "dead-drop",
+  "slug": "dead-drop",
+  "category": "security",
+  "description": "Ephemeral zero-knowledge encrypted data sharing",
+  "docsUrl": "https://api.dead-drop.xyz/api/v1/docs",
+  "host": "api.dead-drop.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.dead-drop.xyz",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:10.733Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

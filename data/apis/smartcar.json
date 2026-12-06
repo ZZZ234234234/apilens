@@ -1,0 +1,20 @@
+{
+  "name": "Smartcar",
+  "slug": "smartcar",
+  "category": "vehicle",
+  "description": "Lock and unlock vehicles and get data like odometer reading and location. Works on most new cars",
+  "docsUrl": "https://smartcar.com/docs/",
+  "host": "smartcar.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

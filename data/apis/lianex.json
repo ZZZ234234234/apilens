@@ -1,0 +1,20 @@
+{
+  "name": "Lianex",
+  "slug": "lianex",
+  "category": "shopping",
+  "description": "Australian product prices compared across eBay, Amazon, JB Hi-Fi and more, as read-only JSON",
+  "docsUrl": "https://lianex.ai/developers",
+  "host": "lianex.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "CircleCI",
+  "slug": "circleci",
+  "category": "continuous-integration",
+  "description": "Automate the software development process using continuous integration and continuous delivery",
+  "docsUrl": "https://circleci.com/docs/api/",
+  "host": "circleci.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://circleci.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://circleci.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:24.468Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:59:12.439Z",
+  "corsMeasuredPath": "/llms.txt",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/llms.txt",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsContentType": "text/plain; charset=utf-8"
+}

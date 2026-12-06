@@ -1,0 +1,20 @@
+{
+  "name": "weather-api",
+  "slug": "weather-api",
+  "category": "weather",
+  "description": "A RESTful free API to check the weather",
+  "docsUrl": "https://github.com/robertoduessmann/weather-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

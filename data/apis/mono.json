@@ -1,0 +1,20 @@
+{
+  "name": "Mono",
+  "slug": "mono",
+  "category": "finance",
+  "description": "Connect with users’ bank accounts and access transaction data in Africa",
+  "docsUrl": "https://mono.co/",
+  "host": "mono.co",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

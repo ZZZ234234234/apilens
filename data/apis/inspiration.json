@@ -1,0 +1,20 @@
+{
+  "name": "Inspiration",
+  "slug": "inspiration",
+  "category": "personality",
+  "description": "Motivational and Inspirational quotes",
+  "docsUrl": "https://inspiration.goprogram.ai/docs/",
+  "host": "inspiration.goprogram.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

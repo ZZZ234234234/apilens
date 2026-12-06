@@ -1,0 +1,20 @@
+{
+  "name": "Compare Flight Prices",
+  "slug": "compare-flight-prices",
+  "category": "transportation",
+  "description": "API for comparing flight prices across platforms",
+  "docsUrl": "https://rapidapi.com/obryan-software-obryan-software-default/api/compare-flight-prices/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

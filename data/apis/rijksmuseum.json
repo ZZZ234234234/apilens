@@ -1,0 +1,20 @@
+{
+  "name": "Rijksmuseum",
+  "slug": "rijksmuseum",
+  "category": "art-and-design",
+  "description": "RijksMuseum Data",
+  "docsUrl": "https://data.rijksmuseum.nl/",
+  "host": "data.rijksmuseum.nl",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

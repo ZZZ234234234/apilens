@@ -1,0 +1,20 @@
+{
+  "name": "Word Cloud",
+  "slug": "word-cloud",
+  "category": "art-and-design",
+  "description": "Easily create word clouds",
+  "docsUrl": "https://wordcloudapi.com/",
+  "host": "wordcloudapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

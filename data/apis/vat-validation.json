@@ -1,0 +1,20 @@
+{
+  "name": "VAT Validation",
+  "slug": "vat-validation",
+  "category": "finance",
+  "description": "Validate VAT numbers and calculate VAT rates",
+  "docsUrl": "https://www.abstractapi.com/vat-validation-rates-api",
+  "host": "abstractapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

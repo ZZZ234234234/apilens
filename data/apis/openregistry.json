@@ -1,0 +1,20 @@
+{
+  "name": "OpenRegistry",
+  "slug": "openregistry",
+  "category": "government",
+  "description": "Real-time queries to 80+ national company registries (UK, FR, DE, IT, ES, KR and more)",
+  "docsUrl": "https://openregistry.sophymarine.com",
+  "host": "openregistry.sophymarine.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

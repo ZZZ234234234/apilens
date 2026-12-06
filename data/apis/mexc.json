@@ -1,0 +1,20 @@
+{
+  "name": "Mexc",
+  "slug": "mexc",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrency info, place order",
+  "docsUrl": "https://www.mexc.com/api-docs",
+  "host": "mexc.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

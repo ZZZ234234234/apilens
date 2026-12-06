@@ -1,0 +1,20 @@
+{
+  "name": "RSS feed to JSON",
+  "slug": "rss-feed-to-json",
+  "category": "development",
+  "description": "Returns RSS feed in JSON format using feed URL",
+  "docsUrl": "https://rss-to-json-serverless-api.vercel.app",
+  "host": "rss-to-json-serverless-api.vercel.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

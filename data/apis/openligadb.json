@@ -1,0 +1,20 @@
+{
+  "name": "OpenLigaDB",
+  "slug": "openligadb",
+  "category": "sports-and-fitness",
+  "description": "Crowd sourced sports league results",
+  "docsUrl": "https://www.openligadb.de",
+  "host": "openligadb.de",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

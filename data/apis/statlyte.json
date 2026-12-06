@@ -1,0 +1,27 @@
+{
+  "name": "Statlyte",
+  "slug": "statlyte",
+  "category": "machine-learning",
+  "description": "Live pricing, context windows and model ids for major LLM APIs",
+  "docsUrl": "https://statlyte.com/api",
+  "host": "statlyte.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://statlyte.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://statlyte.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:58.250Z",
+  "corsProbePath": "/models",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

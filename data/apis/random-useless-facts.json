@@ -1,0 +1,20 @@
+{
+  "name": "Random Useless Facts",
+  "slug": "random-useless-facts",
+  "category": "entertainment",
+  "description": "Get useless, but true facts",
+  "docsUrl": "https://uselessfacts.jsph.pl/",
+  "host": "uselessfacts.jsph.pl",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Google Firebase",
+  "slug": "google-firebase",
+  "category": "development",
+  "description": "Google's mobile application development platform that helps build, improve, and grow app",
+  "docsUrl": "https://firebase.google.com/docs",
+  "host": "firebase.google.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

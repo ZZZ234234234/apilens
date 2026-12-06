@@ -1,0 +1,20 @@
+{
+  "name": "Blockchain",
+  "slug": "blockchain",
+  "category": "cryptocurrency",
+  "description": "Bitcoin Payment, Wallet & Transaction Data",
+  "docsUrl": "https://www.blockchain.com/api",
+  "host": "blockchain.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

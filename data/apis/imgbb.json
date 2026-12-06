@@ -1,0 +1,26 @@
+{
+  "name": "Imgbb",
+  "slug": "imgbb",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Simple and quick private image sharing",
+  "docsUrl": "https://api.imgbb.com/",
+  "host": "api.imgbb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.imgbb.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:08.995Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

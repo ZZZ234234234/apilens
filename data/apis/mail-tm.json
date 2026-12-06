@@ -1,0 +1,20 @@
+{
+  "name": "mail.tm",
+  "slug": "mail-tm",
+  "category": "email",
+  "description": "Temporary Email Service",
+  "docsUrl": "https://docs.mail.tm",
+  "host": "docs.mail.tm",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

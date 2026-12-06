@@ -1,0 +1,20 @@
+{
+  "name": "Disqus",
+  "slug": "disqus",
+  "category": "social",
+  "description": "Communicate with Disqus data",
+  "docsUrl": "https://disqus.com/api/docs/auth/",
+  "host": "disqus.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

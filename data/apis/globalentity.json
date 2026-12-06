@@ -1,0 +1,20 @@
+{
+  "name": "GlobalEntity",
+  "slug": "globalentity",
+  "category": "business",
+  "description": "Official company data from 56 European business registers as normalized JSON",
+  "docsUrl": "https://www.globalentityapi.com/docs",
+  "host": "globalentityapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

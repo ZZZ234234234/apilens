@@ -1,0 +1,20 @@
+{
+  "name": "Catch The Show",
+  "slug": "catch-the-show",
+  "category": "video",
+  "description": "REST API for next-episode.net",
+  "docsUrl": "https://catchtheshow.herokuapp.com/api/documentation",
+  "host": "catchtheshow.herokuapp.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

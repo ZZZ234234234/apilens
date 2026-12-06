@@ -1,0 +1,20 @@
+{
+  "name": "City, Gdynia",
+  "slug": "city-gdynia",
+  "category": "government",
+  "description": "Gdynia (PL) City Open Data",
+  "docsUrl": "http://otwartedane.gdynia.pl/en/api_doc.html",
+  "host": "otwartedane.gdynia.pl",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

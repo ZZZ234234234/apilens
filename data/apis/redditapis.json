@@ -1,0 +1,20 @@
+{
+  "name": "RedditAPIs",
+  "slug": "redditapis",
+  "category": "social",
+  "description": "Reddit data API: subreddit listings, post/comment/community/user search, comment trees, top posts",
+  "docsUrl": "https://www.redditapis.com/",
+  "host": "redditapis.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

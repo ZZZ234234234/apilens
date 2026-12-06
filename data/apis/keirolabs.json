@@ -1,0 +1,20 @@
+{
+  "name": "Keirolabs",
+  "slug": "keirolabs",
+  "category": "development",
+  "description": "Web search, Google results, page extraction to Markdown and cited answers for AI agents",
+  "docsUrl": "https://docs.keirolabs.cloud",
+  "host": "docs.keirolabs.cloud",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Village",
+  "slug": "village",
+  "category": "business",
+  "description": "Person and company enrichment plus warm introduction paths through your network",
+  "docsUrl": "https://docs.village.ai",
+  "host": "docs.village.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

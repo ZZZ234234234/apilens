@@ -1,0 +1,20 @@
+{
+  "name": "Flowdash",
+  "slug": "flowdash",
+  "category": "documents-and-productivity",
+  "description": "Automate business workflows",
+  "docsUrl": "https://docs.flowdash.com/docs/api-introduction",
+  "host": "docs.flowdash.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

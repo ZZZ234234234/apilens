@@ -1,0 +1,27 @@
+{
+  "name": "Kiprio Translate",
+  "slug": "kiprio-translate",
+  "category": "text-analysis",
+  "description": "Free text translation with language detection, supports 50+ languages",
+  "docsUrl": "https://kiprio.com/v1/translate",
+  "host": "kiprio.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://kiprio.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://kiprio.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:06.182Z",
+  "corsProbePath": "/ip",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

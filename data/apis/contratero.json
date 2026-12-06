@@ -1,0 +1,20 @@
+{
+  "name": "Contratero",
+  "slug": "contratero",
+  "category": "government",
+  "description": "Spanish public tenders and awards from the official PLACSP platform, updated hourly",
+  "docsUrl": "https://contratero.es/docs",
+  "host": "contratero.es",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Weatherbit",
+  "slug": "weatherbit",
+  "category": "weather",
+  "description": "Current conditions, forecasts and historical weather for thousands of stations.",
+  "docsUrl": "https://www.weatherbit.io/api",
+  "host": "weatherbit.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

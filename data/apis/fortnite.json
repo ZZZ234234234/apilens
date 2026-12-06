@@ -1,0 +1,20 @@
+{
+  "name": "Fortnite",
+  "slug": "fortnite",
+  "category": "games-and-comics",
+  "description": "Fortnite Stats",
+  "docsUrl": "https://fortnitetracker.com/site-api",
+  "host": "fortnitetracker.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

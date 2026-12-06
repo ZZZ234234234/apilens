@@ -1,0 +1,20 @@
+{
+  "name": "The Subtitle Database",
+  "slug": "the-subtitle-database",
+  "category": "video",
+  "description": "Subtitles for movies and TV episodes by IMDb or TMDB id",
+  "docsUrl": "https://thesubtitledb.org/developer/api",
+  "host": "thesubtitledb.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

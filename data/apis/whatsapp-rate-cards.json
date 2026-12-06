@@ -1,0 +1,20 @@
+{
+  "name": "WhatsApp Rate Cards",
+  "slug": "whatsapp-rate-cards",
+  "category": "open-data",
+  "description": "Meta's WhatsApp Business API per-message rates per country in 16 currencies, checked weekly",
+  "docsUrl": "https://github.com/tobachat/whatsapp-api-rates#json",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

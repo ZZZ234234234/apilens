@@ -1,0 +1,20 @@
+{
+  "name": "SatNOGS",
+  "slug": "satnogs",
+  "category": "science-and-math",
+  "description": "Satellite observations from open ground stations",
+  "docsUrl": "https://docs.satnogs.org/projects/satnogs-network/en/stable/api.html",
+  "host": "docs.satnogs.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

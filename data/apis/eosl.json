@@ -1,0 +1,31 @@
+{
+  "name": "EOSL",
+  "slug": "eosl",
+  "category": "open-data",
+  "description": "Hardware end-of-sale and end-of-service-life dates by part number, source-linked",
+  "docsUrl": "https://eosl.ai/api/",
+  "host": "eosl.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://eosl.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://eosl.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:33:37.586Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:54:27.330Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/data/lookup.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

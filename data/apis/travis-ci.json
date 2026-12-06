@@ -1,0 +1,20 @@
+{
+  "name": "Travis CI",
+  "slug": "travis-ci",
+  "category": "continuous-integration",
+  "description": "Sync your GitHub projects with Travis CI to test your code in minutes",
+  "docsUrl": "https://docs.travis-ci.com/api/",
+  "host": "docs.travis-ci.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

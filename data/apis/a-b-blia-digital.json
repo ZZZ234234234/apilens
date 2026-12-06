@@ -1,0 +1,20 @@
+{
+  "name": "A Bíblia Digital",
+  "slug": "a-b-blia-digital",
+  "category": "books",
+  "description": "Do not worry about managing the multiple versions of the Bible",
+  "docsUrl": "https://www.abibliadigital.com.br/en",
+  "host": "abibliadigital.com.br",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

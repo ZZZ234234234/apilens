@@ -1,0 +1,20 @@
+{
+  "name": "TrustLookup",
+  "slug": "trustlookup",
+  "category": "email",
+  "description": "Verify email syntax, MX and live mailbox; detect disposable, role and catch-all addresses",
+  "docsUrl": "https://trustlookup.io/docs",
+  "host": "trustlookup.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

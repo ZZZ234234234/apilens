@@ -1,0 +1,20 @@
+{
+  "name": "Healthcare.gov",
+  "slug": "healthcare-gov",
+  "category": "health",
+  "description": "Educational content about the US Health Insurance Marketplace",
+  "docsUrl": "https://www.healthcare.gov/developers/",
+  "host": "healthcare.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

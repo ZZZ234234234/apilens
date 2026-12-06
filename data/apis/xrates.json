@@ -1,0 +1,27 @@
+{
+  "name": "XRates",
+  "slug": "xrates",
+  "category": "currency-exchange",
+  "description": "Latest and historical exchange rates aggregated from ECB, CBR and open data feeds, 300+ currencies",
+  "docsUrl": "https://xratesapi.com/docs",
+  "host": "xratesapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://xratesapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://xratesapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:45:55.697Z",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

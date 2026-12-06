@@ -1,0 +1,20 @@
+{
+  "name": "OpenSubtitles",
+  "slug": "opensubtitles",
+  "category": "video",
+  "description": "Search and download subtitles for movies and TV shows",
+  "docsUrl": "https://www.opensubtitles.com/",
+  "host": "opensubtitles.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

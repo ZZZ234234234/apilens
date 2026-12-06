@@ -1,0 +1,20 @@
+{
+  "name": "Harvard Art Museums",
+  "slug": "harvard-art-museums",
+  "category": "art-and-design",
+  "description": "Records and images from the Harvard Art Museums collections.",
+  "docsUrl": "https://github.com/harvardartmuseums/api-docs",
+  "host": "github.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

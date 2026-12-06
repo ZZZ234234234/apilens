@@ -1,0 +1,28 @@
+{
+  "name": "Microlink.io",
+  "slug": "microlink-io",
+  "category": "open-data",
+  "description": "Extract structured data from any website",
+  "docsUrl": "https://microlink.io",
+  "host": "microlink.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.microlink.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://microlink.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:27.678Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:58:29.058Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

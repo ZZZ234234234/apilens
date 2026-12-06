@@ -1,0 +1,31 @@
+{
+  "name": "Degenscan Intel Macro",
+  "slug": "degenscan-intel-macro",
+  "category": "finance",
+  "description": "U.S. Treasury auctions, stablecoin supply, Brazil crypto-dollar premium vs BCB PTAX; free trial key",
+  "docsUrl": "https://intel.degenscan.io/docs",
+  "host": "intel.degenscan.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://intel.degenscan.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://intel.degenscan.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:46.118Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:53:52.038Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/carry/oracle-health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

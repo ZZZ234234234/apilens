@@ -1,0 +1,20 @@
+{
+  "name": "SSL Domain Health Check",
+  "slug": "ssl-domain-health-check",
+  "category": "security",
+  "description": "SSL certificate validity, domain WHOIS status, and DNS record checks for any domain",
+  "docsUrl": "https://rapidapi.com/goktugbk/api/ssl-domain-health-check",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

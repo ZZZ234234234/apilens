@@ -1,0 +1,31 @@
+{
+  "name": "BabyData",
+  "slug": "babydata",
+  "category": "health",
+  "description": "UK pregnancy due date, ovulation and Statutory Maternity Pay calculators",
+  "docsUrl": "https://babydata.co.uk/api/",
+  "host": "babydata.co.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://babydata.co.uk",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://babydata.co.uk/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:17.772Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:25.659Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/pregnancy-weeks",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

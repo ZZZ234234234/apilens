@@ -1,0 +1,20 @@
+{
+  "name": "Clico",
+  "slug": "clico",
+  "category": "url-shorteners",
+  "description": "URL shortener service",
+  "docsUrl": "https://cli.com/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config",
+  "host": "cli.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "SoldSignal",
+  "slug": "soldsignal",
+  "category": "shopping",
+  "description": "Weekly resale prices for sneakers, consoles and watches with sample size and fees",
+  "docsUrl": "https://www.aiplannermail.com/free-resale-price-api/",
+  "host": "aiplannermail.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.aiplannermail.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.aiplannermail.com/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:10:58.132Z",
+  "corsProbePath": "/data/fees.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:41:32.065Z",
+  "corsMeasuredPath": "/data/fees.json",
+  "corsScope": "documented_endpoint"
+}

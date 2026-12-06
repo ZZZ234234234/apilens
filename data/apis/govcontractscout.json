@@ -1,0 +1,20 @@
+{
+  "name": "GovContractScout",
+  "slug": "govcontractscout",
+  "category": "government",
+  "description": "US state & local government contracts: search, details, NAICS lookup and AI match scoring",
+  "docsUrl": "https://scout.govbidportals.com",
+  "host": "scout.govbidportals.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

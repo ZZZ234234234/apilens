@@ -1,0 +1,20 @@
+{
+  "name": "PUBG",
+  "slug": "pubg",
+  "category": "games-and-comics",
+  "description": "Access in-game PUBG data",
+  "docsUrl": "https://developer.pubg.com/",
+  "host": "developer.pubg.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

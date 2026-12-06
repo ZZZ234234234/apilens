@@ -1,0 +1,26 @@
+{
+  "name": "MangaDex",
+  "slug": "mangadex",
+  "category": "anime",
+  "description": "Manga Database and Community",
+  "docsUrl": "https://api.mangadex.org/docs/",
+  "host": "api.mangadex.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.mangadex.org",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:52.657Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

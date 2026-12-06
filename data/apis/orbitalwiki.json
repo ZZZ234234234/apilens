@@ -1,0 +1,27 @@
+{
+  "name": "OrbitalWiki",
+  "slug": "orbitalwiki",
+  "category": "science-and-math",
+  "description": "Catalog of 16,000+ satellites merging CelesTrak, GCAT, Wikidata; free tier included",
+  "docsUrl": "https://orbitalwiki.com/developers",
+  "host": "orbitalwiki.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.orbitalwiki.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://orbitalwiki.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:06:11.229Z",
+  "corsProbePath": "/satellites",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

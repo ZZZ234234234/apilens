@@ -1,0 +1,20 @@
+{
+  "name": "Bank of Russia",
+  "slug": "bank-of-russia",
+  "category": "currency-exchange",
+  "description": "Exchange rates and currency conversion",
+  "docsUrl": "https://www.cbr.ru/development/SXML/",
+  "host": "cbr.ru",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

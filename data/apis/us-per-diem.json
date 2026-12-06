@@ -1,0 +1,20 @@
+{
+  "name": "US Per Diem",
+  "slug": "us-per-diem",
+  "category": "government",
+  "description": "GSA lodging and M&IE per diem rates for US cities by ZIP, state and fiscal year",
+  "docsUrl": "https://us-per-diem-api.narwhalapis.workers.dev",
+  "host": "us-per-diem-api.narwhalapis.workers.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

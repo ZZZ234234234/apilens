@@ -1,0 +1,28 @@
+{
+  "name": "TextKit",
+  "slug": "textkit",
+  "category": "phone",
+  "description": "Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox",
+  "docsUrl": "https://jointextkit.com/docs",
+  "host": "jointextkit.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.jointextkit.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://jointextkit.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:27.129Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:42.045Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

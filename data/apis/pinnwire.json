@@ -1,0 +1,20 @@
+{
+  "name": "PinnWire",
+  "slug": "pinnwire",
+  "category": "sports-and-fitness",
+  "description": "Real-time Pinnacle odds for 13 sports — live and prematch over REST, WebSocket and SSE drop alerts",
+  "docsUrl": "https://pinnwire.com/docs.html",
+  "host": "pinnwire.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

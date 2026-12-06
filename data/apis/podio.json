@@ -1,0 +1,20 @@
+{
+  "name": "Podio",
+  "slug": "podio",
+  "category": "documents-and-productivity",
+  "description": "File sharing and productivity",
+  "docsUrl": "https://developers.podio.com",
+  "host": "developers.podio.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

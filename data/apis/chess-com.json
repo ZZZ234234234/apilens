@@ -1,0 +1,20 @@
+{
+  "name": "Chess.com",
+  "slug": "chess-com",
+  "category": "games-and-comics",
+  "description": "Chess.com read-only REST API",
+  "docsUrl": "https://www.chess.com/news/view/published-data-api",
+  "host": "chess.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

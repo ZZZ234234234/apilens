@@ -1,0 +1,28 @@
+{
+  "name": "Stadiq",
+  "slug": "stadiq",
+  "category": "transportation",
+  "description": "Road works, transit disruptions and air quality for Antwerp and Flanders",
+  "docsUrl": "https://stadiq.app/developers",
+  "host": "stadiq.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://stadiq.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://stadiq.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:52.031Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:17:38.750Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

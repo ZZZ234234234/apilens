@@ -1,0 +1,20 @@
+{
+  "name": "GcrawlAI",
+  "slug": "gcrawlai",
+  "category": "development",
+  "description": "Web scraping, SERP API, screenshots, URL to Markdown and prebuilt extractors",
+  "docsUrl": "https://gcrawlai.com",
+  "host": "gcrawlai.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

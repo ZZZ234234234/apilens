@@ -1,0 +1,20 @@
+{
+  "name": "Sport Vision",
+  "slug": "sport-vision",
+  "category": "sports-and-fitness",
+  "description": "Identify sport, brands and gear in an image. Also does image sports captioning",
+  "docsUrl": "https://developers.decathlon.com/products/sport-vision",
+  "host": "developers.decathlon.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "PeopleSearch",
+  "slug": "peoplesearch",
+  "category": "business",
+  "description": "People and company search in plain English, with verified work emails and email verification",
+  "docsUrl": "https://peoplesearch.im/developers",
+  "host": "peoplesearch.im",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

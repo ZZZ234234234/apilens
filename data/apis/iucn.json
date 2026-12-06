@@ -1,0 +1,20 @@
+{
+  "name": "IUCN",
+  "slug": "iucn",
+  "category": "animals",
+  "description": "IUCN Red List of Threatened Species",
+  "docsUrl": "https://www.iucnredlist.org/en",
+  "host": "iucnredlist.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

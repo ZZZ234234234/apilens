@@ -1,0 +1,20 @@
+{
+  "name": "quoteclear",
+  "slug": "quoteclear",
+  "category": "personality",
+  "description": "Ever-growing list of James Clear quotes from the 3-2-1 Newsletter",
+  "docsUrl": "https://quoteclear.web.app/",
+  "host": "quoteclear.web.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ipapi.com",
+  "slug": "ipapi-com",
+  "category": "geocoding",
+  "description": "Real-time Geolocation & Reverse IP Lookup REST API",
+  "docsUrl": "https://ipapi.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+  "host": "ipapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

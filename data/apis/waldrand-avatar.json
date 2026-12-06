@@ -1,0 +1,20 @@
+{
+  "name": "Waldrand Avatar",
+  "slug": "waldrand-avatar",
+  "category": "test-data",
+  "description": "Deterministic SVG/PNG/WebP avatars from any string, four styles",
+  "docsUrl": "https://avatar.waldrand.dev",
+  "host": "avatar.waldrand.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

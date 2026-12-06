@@ -1,0 +1,20 @@
+{
+  "name": "Renderly",
+  "slug": "renderly",
+  "category": "documents-and-productivity",
+  "description": "HTML to PDF conversion API built on Chromium",
+  "docsUrl": "https://renderlyapi.com",
+  "host": "renderlyapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

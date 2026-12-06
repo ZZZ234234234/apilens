@@ -1,0 +1,20 @@
+{
+  "name": "BC Ferries",
+  "slug": "bc-ferries",
+  "category": "transportation",
+  "description": "Sailing times and capacities for BC Ferries",
+  "docsUrl": "https://www.bcferriesapi.ca",
+  "host": "bcferriesapi.ca",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

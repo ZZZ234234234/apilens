@@ -1,0 +1,20 @@
+{
+  "name": "The Bible",
+  "slug": "the-bible",
+  "category": "books",
+  "description": "Everything you need from the Bible in one discoverable place",
+  "docsUrl": "https://docs.api.bible",
+  "host": "docs.api.bible",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

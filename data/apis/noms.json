@@ -1,0 +1,22 @@
+{
+  "name": "Noms",
+  "slug": "noms",
+  "category": "food-and-drink",
+  "description": "Nutrition data for 3.7M foods and 298K brands across 230 countries, with barcodes and images",
+  "docsUrl": "https://noms.sh/docs",
+  "host": "noms.sh",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:34:29.709Z"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Docker Hub",
+  "slug": "docker-hub",
+  "category": "development",
+  "description": "Interact with Docker Hub",
+  "docsUrl": "https://docs.docker.com/docker-hub/api/latest/",
+  "host": "docs.docker.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

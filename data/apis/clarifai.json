@@ -1,0 +1,20 @@
+{
+  "name": "Clarifai",
+  "slug": "clarifai",
+  "category": "machine-learning",
+  "description": "Computer Vision",
+  "docsUrl": "https://docs.clarifai.com/api-guide/api-overview",
+  "host": "docs.clarifai.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

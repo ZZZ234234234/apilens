@@ -1,0 +1,20 @@
+{
+  "name": "Dictum",
+  "slug": "dictum",
+  "category": "personality",
+  "description": "API to get access to the collection of the most inspiring expressions of mankind",
+  "docsUrl": "https://github.com/fisenkodv/dictum",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

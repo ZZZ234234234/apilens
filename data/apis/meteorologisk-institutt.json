@@ -1,0 +1,26 @@
+{
+  "name": "Meteorologisk Institutt",
+  "slug": "meteorologisk-institutt",
+  "category": "weather",
+  "description": "Weather and climate data",
+  "docsUrl": "https://api.met.no/weatherapi/documentation",
+  "host": "api.met.no",
+  "auth": "user-agent",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.met.no",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:46:14.313Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

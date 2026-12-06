@@ -1,0 +1,31 @@
+{
+  "name": "ARC",
+  "slug": "arc",
+  "category": "shopping",
+  "description": "Open data on whether AI shopping agents can reach checkout at specific online stores",
+  "docsUrl": "https://www.arcreport.ai/developers",
+  "host": "arcreport.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.arcreport.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.arcreport.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:30:11.028Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:19.383Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/data/versions.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

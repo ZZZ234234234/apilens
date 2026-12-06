@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Slovenia",
+  "slug": "open-government-slovenia",
+  "category": "government",
+  "description": "Slovenia Government Open Data",
+  "docsUrl": "https://podatki.gov.si/",
+  "host": "podatki.gov.si",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

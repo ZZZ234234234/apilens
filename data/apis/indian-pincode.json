@@ -1,0 +1,20 @@
+{
+  "name": "Indian Pincode",
+  "slug": "indian-pincode",
+  "category": "government",
+  "description": "Free India PIN code lookup with GPS coordinates, 165k+ post offices, state & district data",
+  "docsUrl": "https://indianpincode.com/",
+  "host": "indianpincode.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

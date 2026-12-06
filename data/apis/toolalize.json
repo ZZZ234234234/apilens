@@ -1,0 +1,31 @@
+{
+  "name": "Toolalize",
+  "slug": "toolalize",
+  "category": "science-and-math",
+  "description": "Unit and live currency conversion with NIST SI factors, no key needed",
+  "docsUrl": "https://toolalize.com/openapi.json",
+  "host": "toolalize.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://toolalize.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://toolalize.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:53.206Z",
+  "corsProbePath": "/api/units",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:56:27.610Z",
+  "corsMeasuredPath": "/api/units",
+  "corsScope": "documented_endpoint"
+}

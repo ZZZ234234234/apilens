@@ -1,0 +1,20 @@
+{
+  "name": "mod.io",
+  "slug": "mod-io",
+  "category": "games-and-comics",
+  "description": "Cross Platform Mod API",
+  "docsUrl": "https://docs.mod.io",
+  "host": "docs.mod.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

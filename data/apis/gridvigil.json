@@ -1,0 +1,20 @@
+{
+  "name": "GridVigil",
+  "slug": "gridvigil",
+  "category": "environment",
+  "description": "Pressure scores, demand, generation mix and alerts for the 10 major U.S. power grids",
+  "docsUrl": "https://gridvigil.com/developers",
+  "host": "gridvigil.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

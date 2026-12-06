@@ -1,0 +1,20 @@
+{
+  "name": "Reed",
+  "slug": "reed",
+  "category": "jobs",
+  "description": "Job board aggregator",
+  "docsUrl": "https://www.reed.co.uk/developers",
+  "host": "reed.co.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

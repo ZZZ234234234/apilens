@@ -1,0 +1,20 @@
+{
+  "name": "Opper",
+  "slug": "opper",
+  "category": "machine-learning",
+  "description": "EU-hosted OpenAI-compatible gateway to 700+ models from 50+ providers, with free models",
+  "docsUrl": "https://docs.opper.ai/build/gateway/drop-in-sdks",
+  "host": "docs.opper.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

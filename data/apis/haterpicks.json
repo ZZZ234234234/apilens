@@ -1,0 +1,31 @@
+{
+  "name": "HaterPicks",
+  "slug": "haterpicks",
+  "category": "sports-and-fitness",
+  "description": "Australian sports odds and player props from every major Australian bookmaker, free tier",
+  "docsUrl": "https://www.haterpicks.app/api",
+  "host": "haterpicks.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.haterpicks.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.haterpicks.app/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:42.252Z",
+  "corsProbePath": "/api/v1",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:12.715Z",
+  "corsMeasuredPath": "/api/v1",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Iconify",
+  "slug": "iconify",
+  "category": "art-and-design",
+  "description": "Search and fetch SVG icons from 200+ open source icon sets",
+  "docsUrl": "https://iconify.design/docs/api/",
+  "host": "iconify.design",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

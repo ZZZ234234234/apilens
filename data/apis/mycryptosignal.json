@@ -1,0 +1,20 @@
+{
+  "name": "MyCryptoSignal",
+  "slug": "mycryptosignal",
+  "category": "cryptocurrency",
+  "description": "Crypto market data: daily direction signals, prices, on-chain and news snapshots",
+  "docsUrl": "https://mycryptosignal.com/api/",
+  "host": "mycryptosignal.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Greece",
+  "slug": "open-government-greece",
+  "category": "government",
+  "description": "Greece Government Open Data",
+  "docsUrl": "https://data.gov.gr/",
+  "host": "data.gov.gr",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

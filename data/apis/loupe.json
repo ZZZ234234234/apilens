@@ -1,0 +1,31 @@
+{
+  "name": "Loupe",
+  "slug": "loupe",
+  "category": "government",
+  "description": "US case citations: does one exist, which case does it name, is the pin cite inside the opinion",
+  "docsUrl": "https://loupe.legal/data#agents",
+  "host": "loupe.legal",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://loupe.legal",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://loupe.legal/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:37:54.067Z",
+  "corsProbePath": "/api/coverage",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:50:46.055Z",
+  "corsMeasuredPath": "/api/coverage",
+  "corsScope": "documented_endpoint"
+}

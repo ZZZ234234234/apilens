@@ -1,0 +1,20 @@
+{
+  "name": "Czech Television",
+  "slug": "czech-television",
+  "category": "video",
+  "description": "TV programme of Czech TV",
+  "docsUrl": "http://www.ceskatelevize.cz/xml/tv-program/",
+  "host": "ceskatelevize.cz",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

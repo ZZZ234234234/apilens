@@ -1,0 +1,20 @@
+{
+  "name": "Breaking Bad Quotes",
+  "slug": "breaking-bad-quotes",
+  "category": "video",
+  "description": "Some Breaking Bad quotes",
+  "docsUrl": "https://github.com/shevabam/breaking-bad-quotes",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

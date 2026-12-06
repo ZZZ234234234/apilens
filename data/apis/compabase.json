@@ -1,0 +1,20 @@
+{
+  "name": "Compabase",
+  "slug": "compabase",
+  "category": "business",
+  "description": "Polish company data: 3M+ KRS and CEIDG entities with financial statements, people and rankings",
+  "docsUrl": "https://compabase.com/docs/",
+  "host": "compabase.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

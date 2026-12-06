@@ -1,0 +1,20 @@
+{
+  "name": "CoinStats",
+  "slug": "coinstats",
+  "category": "cryptocurrency",
+  "description": "Crypto prices, market data, wallet balances and news",
+  "docsUrl": "https://coinstats.app/api-docs",
+  "host": "coinstats.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Open Page Rank",
+  "slug": "open-page-rank",
+  "category": "development",
+  "description": "API for calculating and comparing metrics of different websites using Page Rank algorithm",
+  "docsUrl": "https://www.domcop.com/openpagerank/",
+  "host": "domcop.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

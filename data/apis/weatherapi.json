@@ -1,0 +1,20 @@
+{
+  "name": "WeatherAPI",
+  "slug": "weatherapi",
+  "category": "weather",
+  "description": "Weather API with other stuff like Astronomy and Geolocation API",
+  "docsUrl": "https://www.weatherapi.com/",
+  "host": "weatherapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

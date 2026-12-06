@@ -1,0 +1,31 @@
+{
+  "name": "TickerLayer",
+  "slug": "tickerlayer",
+  "category": "finance",
+  "description": "Real-time and historical market data for stocks, forex, crypto and more",
+  "docsUrl": "https://tickerlayer.com",
+  "host": "tickerlayer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.tickerlayer.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tickerlayer.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:43.585Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:52.401Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/markets/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

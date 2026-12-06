@@ -1,0 +1,20 @@
+{
+  "name": "DigitalOcean Status",
+  "slug": "digitalocean-status",
+  "category": "development",
+  "description": "Status of all DigitalOcean services",
+  "docsUrl": "https://status.digitalocean.com/api",
+  "host": "status.digitalocean.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

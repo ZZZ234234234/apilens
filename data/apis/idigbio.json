@@ -1,0 +1,20 @@
+{
+  "name": "iDigBio",
+  "slug": "idigbio",
+  "category": "science-and-math",
+  "description": "Access millions of museum specimens from organizations around the world",
+  "docsUrl": "https://github.com/idigbio/idigbio-search-api/wiki",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

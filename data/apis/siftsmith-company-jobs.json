@@ -1,0 +1,31 @@
+{
+  "name": "Siftsmith Company Jobs",
+  "slug": "siftsmith-company-jobs",
+  "category": "jobs",
+  "description": "Open jobs from company career pages on Greenhouse, Lever, Ashby, Workday and more, as JSON or XML",
+  "docsUrl": "https://apify.com/siftsmith/company-jobs/api",
+  "host": "apify.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.apify.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://apify.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:25.658Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:02:54.872Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v2/browser-info",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

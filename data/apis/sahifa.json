@@ -1,0 +1,32 @@
+{
+  "name": "Sahifa",
+  "slug": "sahifa",
+  "category": "documents-and-productivity",
+  "description": "HTML/URL to PDF and screenshots with Arabic and right-to-left support; free tier",
+  "docsUrl": "https://sahifa.dev/en/docs",
+  "host": "sahifa.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.sahifa.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://sahifa.dev/docs/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:09:38.887Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:40:20.358Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

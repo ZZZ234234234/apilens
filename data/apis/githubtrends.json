@@ -1,0 +1,31 @@
+{
+  "name": "GithubTrends",
+  "slug": "githubtrends",
+  "category": "development",
+  "description": "GitHub Trending repositories with star history and open-source alternatives to paid tools",
+  "docsUrl": "https://githubtrends.app/api/",
+  "host": "githubtrends.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://githubtrends.app",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://githubtrends.app/api/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:54:52.368Z",
+  "corsProbePath": "/api/v1/repos.json",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:31:57.652Z",
+  "corsMeasuredPath": "/api/v1/repos.json",
+  "corsScope": "documented_endpoint"
+}

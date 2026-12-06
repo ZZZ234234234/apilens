@@ -1,0 +1,32 @@
+{
+  "name": "Japan Places",
+  "slug": "japan-places",
+  "category": "geocoding",
+  "description": "Japan POI datasets and derived signals: municipality census, station catchments, chains, grants",
+  "docsUrl": "https://japan-places.local-connect-design.trade/",
+  "host": "japan-places.local-connect-design.trade",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://japan-places.local-connect-design.trade",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://japan-places.local-connect-design.trade/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:46.831Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:56.897Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

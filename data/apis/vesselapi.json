@@ -1,0 +1,20 @@
+{
+  "name": "VesselAPI",
+  "slug": "vesselapi",
+  "category": "transportation",
+  "description": "Vessel positions, vessel search, port events, port lookup and EU MRV emissions by IMO or MMSI",
+  "docsUrl": "https://vesselapi.com/docs",
+  "host": "vesselapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

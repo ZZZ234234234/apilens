@@ -1,0 +1,20 @@
+{
+  "name": "Meetup.com",
+  "slug": "meetup-com",
+  "category": "social",
+  "description": "Data about Meetups from Meetup.com",
+  "docsUrl": "https://www.meetup.com/api/guide",
+  "host": "meetup.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

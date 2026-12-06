@@ -1,0 +1,20 @@
+{
+  "name": "Non-Working Days",
+  "slug": "non-working-days",
+  "category": "calendar",
+  "description": "Database of ICS files for non working days",
+  "docsUrl": "https://github.com/gadael/icsdb",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

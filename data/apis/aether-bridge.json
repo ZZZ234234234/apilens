@@ -1,0 +1,31 @@
+{
+  "name": "Aether Bridge",
+  "slug": "aether-bridge",
+  "category": "development",
+  "description": "Autonomous agent team management and API workflow orchestration",
+  "docsUrl": "https://a-to-mind.com",
+  "host": "a-to-mind.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://a-to-mind.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://a-to-mind.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:14.177Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:58:38.322Z",
+  "corsMeasuredPath": "/api/health",
+  "corsScope": "documented_endpoint",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

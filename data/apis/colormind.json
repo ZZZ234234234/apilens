@@ -1,0 +1,20 @@
+{
+  "name": "Colormind",
+  "slug": "colormind",
+  "category": "art-and-design",
+  "description": "Color scheme generator",
+  "docsUrl": "http://colormind.io/api-access/",
+  "host": "colormind.io",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

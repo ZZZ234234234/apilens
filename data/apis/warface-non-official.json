@@ -1,0 +1,22 @@
+{
+  "name": "Warface (non-official)",
+  "slug": "warface-non-official",
+  "category": "games-and-comics",
+  "description": "Official API proxy with better data structure and more features",
+  "docsUrl": "https://api.wfstats.cf",
+  "host": "api.wfstats.cf",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.wfstats.cf",
+  "baseUrlSource": "derived"
+}

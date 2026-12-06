@@ -1,0 +1,20 @@
+{
+  "name": "Homebrew Formulae",
+  "slug": "homebrew-formulae",
+  "category": "development",
+  "description": "Package and cask data for the Homebrew package manager",
+  "docsUrl": "https://formulae.brew.sh/api/",
+  "host": "formulae.brew.sh",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

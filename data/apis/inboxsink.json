@@ -1,0 +1,20 @@
+{
+  "name": "inboxsink",
+  "slug": "inboxsink",
+  "category": "email",
+  "description": "Disposable inboxes for end-to-end tests that wait for the email and extract OTP codes",
+  "docsUrl": "https://inboxsink.com/docs",
+  "host": "inboxsink.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

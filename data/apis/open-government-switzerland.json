@@ -1,0 +1,20 @@
+{
+  "name": "Open Government, Switzerland",
+  "slug": "open-government-switzerland",
+  "category": "government",
+  "description": "Switzerland Government Open Data",
+  "docsUrl": "https://handbook.opendata.swiss/de/content/nutzen/api-nutzen.html",
+  "host": "handbook.opendata.swiss",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

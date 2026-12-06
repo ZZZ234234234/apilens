@@ -1,0 +1,31 @@
+{
+  "name": "CurlShot",
+  "slug": "curlshot",
+  "category": "development",
+  "description": "Screenshots, PDFs and scrolling videos of any URL, HTML or Markdown; free tier",
+  "docsUrl": "https://curlshot.com/docs",
+  "host": "curlshot.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://curlshot.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://curlshot.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:29.299Z",
+  "corsProbePath": "/api/v1/screenshot",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:46:45.813Z",
+  "corsMeasuredPath": "/api/v1/screenshot",
+  "corsScope": "documented_endpoint"
+}

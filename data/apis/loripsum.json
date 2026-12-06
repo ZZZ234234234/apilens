@@ -1,0 +1,20 @@
+{
+  "name": "Loripsum",
+  "slug": "loripsum",
+  "category": "test-data",
+  "description": "The \"lorem ipsum\" generator that doesn't suck",
+  "docsUrl": "http://loripsum.net/",
+  "host": "loripsum.net",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

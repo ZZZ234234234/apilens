@@ -1,0 +1,20 @@
+{
+  "name": "Pantry",
+  "slug": "pantry",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Free JSON storage for small projects",
+  "docsUrl": "https://getpantry.cloud/",
+  "host": "getpantry.cloud",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

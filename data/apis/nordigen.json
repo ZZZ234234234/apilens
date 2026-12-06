@@ -1,0 +1,20 @@
+{
+  "name": "Nordigen",
+  "slug": "nordigen",
+  "category": "finance",
+  "description": "Connect to bank accounts using official bank APIs and get raw transaction data",
+  "docsUrl": "https://nordigen.com/en/account_information_documenation/integration/quickstart_guide/",
+  "host": "nordigen.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

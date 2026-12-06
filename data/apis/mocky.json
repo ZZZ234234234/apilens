@@ -1,0 +1,20 @@
+{
+  "name": "Mocky",
+  "slug": "mocky",
+  "category": "development",
+  "description": "Mock user defined test JSON for REST API endpoints",
+  "docsUrl": "https://designer.mocky.io/",
+  "host": "designer.mocky.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

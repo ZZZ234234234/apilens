@@ -1,0 +1,20 @@
+{
+  "name": "WhiskyHunter",
+  "slug": "whiskyhunter",
+  "category": "food-and-drink",
+  "description": "Past online whisky auctions statistical data",
+  "docsUrl": "https://whiskyhunter.net/api/",
+  "host": "whiskyhunter.net",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

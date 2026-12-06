@@ -1,0 +1,20 @@
+{
+  "name": "JSONbin.io",
+  "slug": "jsonbin-io",
+  "category": "development",
+  "description": "Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps",
+  "docsUrl": "https://jsonbin.io",
+  "host": "jsonbin.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

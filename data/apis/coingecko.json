@@ -1,0 +1,45 @@
+{
+  "name": "CoinGecko",
+  "slug": "coingecko",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrency Price, Market, and Developer/Social Data",
+  "docsUrl": "http://www.coingecko.com/api",
+  "host": "coingecko.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "Demo tier: 30 calls/min, no key. Pro from ~$129/mo."
+  },
+  "status": "active",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.coingecko.com/api/v3",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/simple/price",
+      "summary": "Spot prices for several coins"
+    },
+    {
+      "method": "GET",
+      "path": "/coins/markets",
+      "summary": "Market data with market cap and volume"
+    },
+    {
+      "method": "GET",
+      "path": "/coins/{id}",
+      "summary": "Full metadata for one coin"
+    }
+  ],
+  "tags": [
+    "crypto",
+    "prices",
+    "market-data"
+  ],
+  "featured": true,
+  "verifiedAt": "2026-12-02"
+}

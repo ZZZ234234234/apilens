@@ -1,0 +1,20 @@
+{
+  "name": "GoTiny",
+  "slug": "gotiny",
+  "category": "url-shorteners",
+  "description": "A lightweight URL shortener, focused on ease-of-use for the developer and end-user",
+  "docsUrl": "https://github.com/robvanbakel/gotiny-api",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

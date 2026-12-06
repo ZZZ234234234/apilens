@@ -1,0 +1,20 @@
+{
+  "name": "VerifNow",
+  "slug": "verifnow",
+  "category": "data-validation",
+  "description": "Validates email, phone, IBAN, EU VAT against VIES, and Canadian, Spanish and US national IDs",
+  "docsUrl": "https://docs.verifnow.io",
+  "host": "docs.verifnow.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

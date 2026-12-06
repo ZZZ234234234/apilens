@@ -1,0 +1,20 @@
+{
+  "name": "GoFile",
+  "slug": "gofile",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Unlimited size file uploads for free",
+  "docsUrl": "https://gofile.io/api",
+  "host": "gofile.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

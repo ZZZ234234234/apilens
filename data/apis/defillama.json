@@ -1,0 +1,20 @@
+{
+  "name": "DefiLlama",
+  "slug": "defillama",
+  "category": "cryptocurrency",
+  "description": "Open and transparent DeFi data, TVL, coin prices, volumes, and yields",
+  "docsUrl": "https://defillama.com/docs/api",
+  "host": "defillama.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

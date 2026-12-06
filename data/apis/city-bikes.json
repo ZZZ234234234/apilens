@@ -1,0 +1,26 @@
+{
+  "name": "City Bikes",
+  "slug": "city-bikes",
+  "category": "sports-and-fitness",
+  "description": "City Bikes around the world",
+  "docsUrl": "https://api.citybik.es/v2/",
+  "host": "api.citybik.es",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.citybik.es",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:58.335Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

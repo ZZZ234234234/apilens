@@ -1,0 +1,31 @@
+{
+  "name": "NewsData",
+  "slug": "newsdata",
+  "category": "news",
+  "description": "News data API for live-breaking news and headlines from reputed news sources",
+  "docsUrl": "https://newsdata.io/docs",
+  "host": "newsdata.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://newsdata.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://newsdata.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:54.436Z",
+  "corsProbePath": "/1/latest",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:52:39.517Z",
+  "corsMeasuredPath": "/1/latest",
+  "corsScope": "documented_endpoint"
+}

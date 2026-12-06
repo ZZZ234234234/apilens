@@ -1,0 +1,20 @@
+{
+  "name": "Oxford",
+  "slug": "oxford",
+  "category": "dictionaries",
+  "description": "Dictionary Data",
+  "docsUrl": "https://developer.oxforddictionaries.com/",
+  "host": "developer.oxforddictionaries.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

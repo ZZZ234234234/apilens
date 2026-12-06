@@ -1,0 +1,20 @@
+{
+  "name": "BinaryEdge",
+  "slug": "binaryedge",
+  "category": "security",
+  "description": "Provide access to BinaryEdge 40fy scanning platform",
+  "docsUrl": "https://docs.binaryedge.io/api-v2.html",
+  "host": "docs.binaryedge.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

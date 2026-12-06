@@ -1,0 +1,20 @@
+{
+  "name": "TVDB",
+  "slug": "tvdb",
+  "category": "video",
+  "description": "Television data",
+  "docsUrl": "https://thetvdb.com/api-information",
+  "host": "thetvdb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

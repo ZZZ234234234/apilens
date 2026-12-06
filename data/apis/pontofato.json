@@ -1,0 +1,31 @@
+{
+  "name": "PontoFato",
+  "slug": "pontofato",
+  "category": "geocoding",
+  "description": "Brazilian postal codes (CEP) with IBGE coordinates, addresses and the companies registered there",
+  "docsUrl": "https://pontofato.com/api/",
+  "host": "pontofato.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://pontofato.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://pontofato.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:03.150Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:00:52.359Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Goldprice.dev",
+  "slug": "goldprice-dev",
+  "category": "finance",
+  "description": "Cross-validated gold, silver & copper spot, futures & 30-year history in 13 currencies",
+  "docsUrl": "https://goldprice.dev/docs",
+  "host": "goldprice.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.goldprice.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://goldprice.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:35:06.921Z",
+  "corsProbePath": "/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:48:53.031Z",
+  "corsMeasuredPath": "/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json"
+}

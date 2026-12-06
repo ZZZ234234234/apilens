@@ -1,0 +1,26 @@
+{
+  "name": "Astroworld",
+  "slug": "astroworld",
+  "category": "games-and-comics",
+  "description": "Free Minecraft data: mobs, biomes, items, enchantments, structures, commands, versions, achievements, trades",
+  "docsUrl": "https://api.astroworldmc.com",
+  "host": "api.astroworldmc.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.astroworldmc.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:17.444Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

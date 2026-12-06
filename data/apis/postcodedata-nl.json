@@ -1,0 +1,26 @@
+{
+  "name": "PostcodeData.nl",
+  "slug": "postcodedata-nl",
+  "category": "geocoding",
+  "description": "Provide geolocation data based on postcode for Dutch addresses",
+  "docsUrl": "http://api.postcodedata.nl/v1/postcode/?postcode=1211EP&streetnumber=60&ref=domeinnaam.nl&type=json",
+  "host": "api.postcodedata.nl",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.postcodedata.nl",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:47:55.684Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

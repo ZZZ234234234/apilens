@@ -1,0 +1,20 @@
+{
+  "name": "Domain Intelligence",
+  "slug": "domain-intelligence",
+  "category": "security",
+  "description": "DNS, WHOIS/RDAP, SSL, subdomain enumeration, and email security in one parallel call",
+  "docsUrl": "https://oti-labs.com/domain-intelligence-api",
+  "host": "oti-labs.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

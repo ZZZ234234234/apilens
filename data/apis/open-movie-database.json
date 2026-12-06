@@ -1,0 +1,29 @@
+{
+  "name": "Open Movie Database",
+  "slug": "open-movie-database",
+  "category": "video",
+  "description": "Movie information",
+  "docsUrl": "http://www.omdbapi.com/",
+  "host": "omdbapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://omdbapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "http://www.omdbapi.com/swagger.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:17.763Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:37:13.131Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsContentType": "text/html; charset=utf-8"
+}

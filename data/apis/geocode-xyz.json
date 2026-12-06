@@ -1,0 +1,20 @@
+{
+  "name": "Geocode.xyz",
+  "slug": "geocode-xyz",
+  "category": "geocoding",
+  "description": "Provides worldwide forward/reverse geocoding, batch geocoding and geoparsing",
+  "docsUrl": "https://geocode.xyz/api",
+  "host": "geocode.xyz",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

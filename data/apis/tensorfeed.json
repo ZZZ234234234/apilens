@@ -1,0 +1,31 @@
+{
+  "name": "TensorFeed",
+  "slug": "tensorfeed",
+  "category": "machine-learning",
+  "description": "Real-time AI news, model pricing, service status, and agent activity feeds",
+  "docsUrl": "https://tensorfeed.ai/developers",
+  "host": "tensorfeed.ai",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://tensorfeed.ai",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://tensorfeed.ai/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:43:26.689Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:04:35.569Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/meta",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

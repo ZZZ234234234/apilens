@@ -1,0 +1,20 @@
+{
+  "name": "Boletín Oficial del Estado (BOE)",
+  "slug": "bolet-n-oficial-del-estado-boe",
+  "category": "government",
+  "description": "Official Spanish State Gazette open data: laws, summaries and XML/JSON APIs",
+  "docsUrl": "https://www.boe.es/datosabiertos/",
+  "host": "boe.es",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

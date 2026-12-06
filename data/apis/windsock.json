@@ -1,0 +1,20 @@
+{
+  "name": "Windsock",
+  "slug": "windsock",
+  "category": "transportation",
+  "description": "Aircraft valuations, FAA registry lookups, cost of ownership and aviation market data",
+  "docsUrl": "https://windsock.ai/app/docs",
+  "host": "windsock.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

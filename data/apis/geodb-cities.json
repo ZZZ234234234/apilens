@@ -1,0 +1,20 @@
+{
+  "name": "GeoDB Cities",
+  "slug": "geodb-cities",
+  "category": "geocoding",
+  "description": "Get global city, region, and country data",
+  "docsUrl": "http://geodb-cities-api.wirefreethought.com/",
+  "host": "geodb-cities-api.wirefreethought.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

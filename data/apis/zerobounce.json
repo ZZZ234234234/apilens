@@ -1,0 +1,20 @@
+{
+  "name": "ZeroBounce",
+  "slug": "zerobounce",
+  "category": "email",
+  "description": "Validate and score email addresses, find business emails and check recent inbox activity",
+  "docsUrl": "https://www.zerobounce.net/docs/",
+  "host": "zerobounce.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

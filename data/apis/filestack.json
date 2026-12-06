@@ -1,0 +1,20 @@
+{
+  "name": "Filestack",
+  "slug": "filestack",
+  "category": "cloud-storage-and-file-sharing",
+  "description": "Filestack File Uploader & File Upload API",
+  "docsUrl": "https://www.filestack.com",
+  "host": "filestack.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Evil Insult Generator",
+  "slug": "evil-insult-generator",
+  "category": "open-source-projects",
+  "description": "Evil Insults",
+  "docsUrl": "https://evilinsult.com/api",
+  "host": "evilinsult.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

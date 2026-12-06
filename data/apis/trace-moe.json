@@ -1,0 +1,20 @@
+{
+  "name": "Trace Moe",
+  "slug": "trace-moe",
+  "category": "anime",
+  "description": "A useful tool to get the exact scene of an anime from a screenshot",
+  "docsUrl": "https://soruly.github.io/trace.moe-api/#/",
+  "host": "soruly.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

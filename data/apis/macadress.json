@@ -1,0 +1,20 @@
+{
+  "name": "macadress",
+  "slug": "macadress",
+  "category": "development",
+  "description": "MAC address and OUI vendor lookup synced from IEEE, with randomized-MAC detection",
+  "docsUrl": "https://macadress.com/mac-address-api",
+  "host": "macadress.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

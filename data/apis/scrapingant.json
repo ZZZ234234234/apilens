@@ -1,0 +1,20 @@
+{
+  "name": "ScrapingAnt",
+  "slug": "scrapingant",
+  "category": "development",
+  "description": "Headless Chrome scraping with a simple API",
+  "docsUrl": "https://scrapingant.com",
+  "host": "scrapingant.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

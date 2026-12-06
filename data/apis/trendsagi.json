@@ -1,0 +1,20 @@
+{
+  "name": "TrendsAGI",
+  "slug": "trendsagi",
+  "category": "business",
+  "description": "Trending topic volume, velocity and growth with AI insights; free plan of 100 calls/day",
+  "docsUrl": "https://trendsagi.com/api-docs",
+  "host": "trendsagi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

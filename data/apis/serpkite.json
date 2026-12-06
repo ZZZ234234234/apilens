@@ -1,0 +1,20 @@
+{
+  "name": "SerpKite",
+  "slug": "serpkite",
+  "category": "development",
+  "description": "Google Search, News, Maps, Images, Scholar and Patents results as JSON or Markdown for AI agents",
+  "docsUrl": "https://serpkite.com/docs",
+  "host": "serpkite.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

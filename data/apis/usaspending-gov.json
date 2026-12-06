@@ -1,0 +1,26 @@
+{
+  "name": "USAspending.gov",
+  "slug": "usaspending-gov",
+  "category": "government",
+  "description": "US federal spending data",
+  "docsUrl": "https://api.usaspending.gov/",
+  "host": "api.usaspending.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.usaspending.gov",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:57.177Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Census.gov",
+  "slug": "census-gov",
+  "category": "government",
+  "description": "The US Census Bureau provides various APIs and data sets on demographics and businesses",
+  "docsUrl": "https://www.census.gov/data/developers/data-sets.html",
+  "host": "census.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

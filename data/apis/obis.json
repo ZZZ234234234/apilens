@@ -1,0 +1,20 @@
+{
+  "name": "OBIS",
+  "slug": "obis",
+  "category": "science-and-math",
+  "description": "Global marine species occurrence and distribution data",
+  "docsUrl": "https://manual.obis.org/access",
+  "host": "manual.obis.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

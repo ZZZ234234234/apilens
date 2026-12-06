@@ -1,0 +1,20 @@
+{
+  "name": "COVID-ID",
+  "slug": "covid-id",
+  "category": "health",
+  "description": "Indonesian government Covid data per province",
+  "docsUrl": "https://data.covid19.go.id/public/api/prov.json",
+  "host": "data.covid19.go.id",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

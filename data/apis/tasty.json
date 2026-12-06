@@ -1,0 +1,20 @@
+{
+  "name": "Tasty",
+  "slug": "tasty",
+  "category": "food-and-drink",
+  "description": "API to query data about recipe, plan, ingredients",
+  "docsUrl": "https://rapidapi.com/apidojo/api/tasty/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

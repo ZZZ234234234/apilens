@@ -1,0 +1,20 @@
+{
+  "name": "Numbers",
+  "slug": "numbers",
+  "category": "science-and-math",
+  "description": "Number of the day, random number, number facts and anything else you want to do with numbers",
+  "docsUrl": "https://math.tools/api/numbers/",
+  "host": "math.tools",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

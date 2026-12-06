@@ -1,0 +1,26 @@
+{
+  "name": "Hypixel",
+  "slug": "hypixel",
+  "category": "games-and-comics",
+  "description": "Hypixel player stats",
+  "docsUrl": "https://api.hypixel.net/",
+  "host": "api.hypixel.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.hypixel.net",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:02.589Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

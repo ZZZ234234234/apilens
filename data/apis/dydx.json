@@ -1,0 +1,20 @@
+{
+  "name": "dYdX",
+  "slug": "dydx",
+  "category": "cryptocurrency",
+  "description": "Decentralized cryptocurrency exchange",
+  "docsUrl": "https://docs.dydx.exchange/",
+  "host": "docs.dydx.exchange",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

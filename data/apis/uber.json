@@ -1,0 +1,20 @@
+{
+  "name": "Uber",
+  "slug": "uber",
+  "category": "transportation",
+  "description": "Uber ride requests and price estimation",
+  "docsUrl": "https://developer.uber.com/products",
+  "host": "developer.uber.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

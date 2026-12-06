@@ -1,0 +1,20 @@
+{
+  "name": "PolyDoc",
+  "slug": "polydoc",
+  "category": "documents-and-productivity",
+  "description": "HTML/URL to PDF and screenshots, plus Factur-X/ZUGFeRD e-invoices; free tier",
+  "docsUrl": "https://polydoc.tech",
+  "host": "polydoc.tech",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

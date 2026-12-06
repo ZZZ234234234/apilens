@@ -1,0 +1,20 @@
+{
+  "name": "TVMaze",
+  "slug": "tvmaze",
+  "category": "video",
+  "description": "TV Show Data",
+  "docsUrl": "http://www.tvmaze.com/api",
+  "host": "tvmaze.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

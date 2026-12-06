@@ -1,0 +1,20 @@
+{
+  "name": "MailChannels",
+  "slug": "mailchannels",
+  "category": "email",
+  "description": "Send transactional email over HTTPS with official JavaScript, Python and PHP SDKs",
+  "docsUrl": "https://www.mailchannels.com/email-api/",
+  "host": "mailchannels.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

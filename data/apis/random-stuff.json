@@ -1,0 +1,20 @@
+{
+  "name": "Random Stuff",
+  "slug": "random-stuff",
+  "category": "development",
+  "description": "Can be used to get AI Response, jokes, memes, and much more at lightning-fast speed",
+  "docsUrl": "https://api-docs.pgamerx.com/",
+  "host": "api-docs.pgamerx.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

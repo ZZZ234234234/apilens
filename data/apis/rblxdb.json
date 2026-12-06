@@ -1,0 +1,20 @@
+{
+  "name": "Rblxdb",
+  "slug": "rblxdb",
+  "category": "games-and-comics",
+  "description": "Verified Roblox music codes and decal IDs with live working status",
+  "docsUrl": "https://rblxdb.com/developers",
+  "host": "rblxdb.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

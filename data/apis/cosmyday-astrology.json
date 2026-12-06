@@ -1,0 +1,31 @@
+{
+  "name": "CosmyDay Astrology",
+  "slug": "cosmyday-astrology",
+  "category": "entertainment",
+  "description": "Natal charts and sky events computed from Swiss Ephemeris",
+  "docsUrl": "https://cosmyday.com/api-docs",
+  "host": "cosmyday.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.cosmyday.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cosmyday.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:05.726Z",
+  "corsProbePath": "/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:46:18.965Z",
+  "corsMeasuredPath": "/health",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "APIzone",
+  "slug": "apizone",
+  "category": "development",
+  "description": "Independent uptime & status monitoring for 200+ popular APIs",
+  "docsUrl": "https://apizone.io/api-docs",
+  "host": "apizone.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.apizone.io",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://apizone.io/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:27.377Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:49:13.729Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "baseUrlRefinedFrom": "https://apizone.io",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/api/v1/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

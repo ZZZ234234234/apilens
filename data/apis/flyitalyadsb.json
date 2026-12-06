@@ -1,0 +1,20 @@
+{
+  "name": "FlyItalyADSB",
+  "slug": "flyitalyadsb",
+  "category": "transportation",
+  "description": "Live and historical ADS-B and MLAT aircraft positions worldwide, from a community receiver network",
+  "docsUrl": "https://flyitalyadsb.com/en/data/api/docs/",
+  "host": "flyitalyadsb.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

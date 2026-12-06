@@ -1,0 +1,22 @@
+{
+  "name": "Joshua Project",
+  "slug": "joshua-project",
+  "category": "open-data",
+  "description": "People groups of the world with the fewest followers of Christ",
+  "docsUrl": "https://api.joshuaproject.net/",
+  "host": "api.joshuaproject.net",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.joshuaproject.net",
+  "baseUrlSource": "derived"
+}

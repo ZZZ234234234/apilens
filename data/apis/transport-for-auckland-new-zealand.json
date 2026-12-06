@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Auckland, New Zealand",
+  "slug": "transport-for-auckland-new-zealand",
+  "category": "transportation",
+  "description": "Auckland Transport",
+  "docsUrl": "https://dev-portal.at.govt.nz/",
+  "host": "dev-portal.at.govt.nz",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Drupal.org",
+  "slug": "drupal-org",
+  "category": "open-source-projects",
+  "description": "Project, release and issue data from Drupal.org.",
+  "docsUrl": "https://www.drupal.org/drupalorg/docs/api",
+  "host": "drupal.org",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

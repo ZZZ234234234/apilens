@@ -1,0 +1,20 @@
+{
+  "name": "PokéSprite",
+  "slug": "pok-sprite",
+  "category": "games-and-comics",
+  "description": "Database of Pokémon sprites and icons",
+  "docsUrl": "https://msikma.github.io/pokesprite/",
+  "host": "msikma.github.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Ciprand",
+  "slug": "ciprand",
+  "category": "development",
+  "description": "Secure random string generator",
+  "docsUrl": "https://github.com/polarspetroll/ciprand",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

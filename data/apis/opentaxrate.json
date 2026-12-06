@@ -1,0 +1,27 @@
+{
+  "name": "OpenTaxRate",
+  "slug": "opentaxrate",
+  "category": "finance",
+  "description": "US sales tax rates by street address, from the states' own published data",
+  "docsUrl": "https://opentaxrate.com",
+  "host": "opentaxrate.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.opentaxrate.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://opentaxrate.com/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:50.019Z",
+  "corsProbePath": "/v1/rate",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

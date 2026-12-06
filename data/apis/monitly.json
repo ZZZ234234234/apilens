@@ -1,0 +1,20 @@
+{
+  "name": "Monitly",
+  "slug": "monitly",
+  "category": "open-data",
+  "description": "Official statistics from Eurostat, World Bank, OECD, IMF and WHO for 150+ countries",
+  "docsUrl": "https://monit.ly/api-docs",
+  "host": "monit.ly",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

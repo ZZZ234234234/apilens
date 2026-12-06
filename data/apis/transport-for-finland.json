@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Finland",
+  "slug": "transport-for-finland",
+  "category": "transportation",
+  "description": "Finnish transport API",
+  "docsUrl": "https://digitransit.fi/en/developers/",
+  "host": "digitransit.fi",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

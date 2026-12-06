@@ -1,0 +1,20 @@
+{
+  "name": "openshield",
+  "slug": "openshield",
+  "category": "security",
+  "description": "Image and text moderation, plus fraud scoring for sign-ups, logins and payments",
+  "docsUrl": "https://www.openshield.dev/docs",
+  "host": "openshield.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

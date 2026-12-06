@@ -1,0 +1,31 @@
+{
+  "name": "TheQRCode",
+  "slug": "theqrcode",
+  "category": "development",
+  "description": "Generate QR codes for URLs, WiFi, contact cards, email and text, with custom colors and styling",
+  "docsUrl": "https://theqrcode.io/qr-code-api",
+  "host": "theqrcode.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://theqrcode.io",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://theqrcode.io/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:13:13.456Z",
+  "corsProbePath": "/api/v1/qr-codes",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:42:50.419Z",
+  "corsMeasuredPath": "/api/v1/qr-codes",
+  "corsScope": "documented_endpoint"
+}

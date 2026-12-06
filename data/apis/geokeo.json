@@ -1,0 +1,20 @@
+{
+  "name": "Geokeo",
+  "slug": "geokeo",
+  "category": "geocoding",
+  "description": "Geokeo geocoding service- with 2500 free api requests daily",
+  "docsUrl": "https://geokeo.com",
+  "host": "geokeo.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

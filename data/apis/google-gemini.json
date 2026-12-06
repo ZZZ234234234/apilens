@@ -1,0 +1,20 @@
+{
+  "name": "Google Gemini",
+  "slug": "google-gemini",
+  "category": "machine-learning",
+  "description": "Multimodal generative AI for text, vision, and code generation",
+  "docsUrl": "https://ai.google.dev/gemini-api/docs",
+  "host": "ai.google.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

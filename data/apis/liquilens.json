@@ -1,0 +1,20 @@
+{
+  "name": "LiquiLens",
+  "slug": "liquilens",
+  "category": "finance",
+  "description": "Public-record bank and lender failure-risk evidence",
+  "docsUrl": "https://liquilens.in/developers/",
+  "host": "liquilens.in",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "SoloLuck",
+  "slug": "sololuck",
+  "category": "cryptocurrency",
+  "description": "Bitcoin solo mining pool stats, per-address miner stats and an open dataset of solo-mined blocks",
+  "docsUrl": "https://sololuck.io/api",
+  "host": "sololuck.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

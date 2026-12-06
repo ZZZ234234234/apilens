@@ -1,0 +1,27 @@
+{
+  "name": "AIR Stock Discovery",
+  "slug": "air-stock-discovery",
+  "category": "finance",
+  "description": "AI-scored SEC filing events for small and mid-cap US companies",
+  "docsUrl": "https://www.aistockradars.com/developers",
+  "host": "aistockradars.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.aistockradars.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.aistockradars.com/api/v1/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T11:44:33.518Z",
+  "corsProbePath": "/companies",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

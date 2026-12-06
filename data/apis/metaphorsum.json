@@ -1,0 +1,22 @@
+{
+  "name": "Metaphorsum",
+  "slug": "metaphorsum",
+  "category": "test-data",
+  "description": "Generate demo paragraphs giving number of words and sentences",
+  "docsUrl": "http://metaphorpsum.com/",
+  "host": "metaphorpsum.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T06:29:53.364Z"
+}

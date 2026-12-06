@@ -1,0 +1,20 @@
+{
+  "name": "Scanii",
+  "slug": "scanii",
+  "category": "anti-malware",
+  "description": "Simple REST API that can scan submitted documents/files for the presence of threats",
+  "docsUrl": "https://docs.scanii.com/",
+  "host": "docs.scanii.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

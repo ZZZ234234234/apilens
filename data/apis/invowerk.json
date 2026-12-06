@@ -1,0 +1,31 @@
+{
+  "name": "invowerk",
+  "slug": "invowerk",
+  "category": "data-validation",
+  "description": "Validate e-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol BIS) and get a validation report",
+  "docsUrl": "https://invowerk.dev/docs",
+  "host": "invowerk.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.invowerk.dev",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://invowerk.dev/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:29.805Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:56:32.743Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v1/me",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

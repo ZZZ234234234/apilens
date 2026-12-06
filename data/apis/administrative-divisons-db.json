@@ -1,0 +1,20 @@
+{
+  "name": "administrative-divisons-db",
+  "slug": "administrative-divisons-db",
+  "category": "geocoding",
+  "description": "Get all administrative divisions of a country",
+  "docsUrl": "https://github.com/kamikazechaser/administrative-divisions-db",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Actinia Grass GIS",
+  "slug": "actinia-grass-gis",
+  "category": "geocoding",
+  "description": "Actinia is an open source REST API for geographical data that uses GRASS GIS",
+  "docsUrl": "https://actinia.mundialis.de/api_docs/",
+  "host": "actinia.mundialis.de",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Clutch",
+  "slug": "clutch",
+  "category": "sports-and-fitness",
+  "description": "Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV",
+  "docsUrl": "https://clutchledger.com/data/",
+  "host": "clutchledger.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

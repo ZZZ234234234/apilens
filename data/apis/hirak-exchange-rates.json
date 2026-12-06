@@ -1,0 +1,20 @@
+{
+  "name": "Hirak Exchange Rates",
+  "slug": "hirak-exchange-rates",
+  "category": "cryptocurrency",
+  "description": "Exchange rates between 162 currency & 300 crypto currency update each 5 min, accurate, no limits",
+  "docsUrl": "https://rates.hirak.site/",
+  "host": "rates.hirak.site",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

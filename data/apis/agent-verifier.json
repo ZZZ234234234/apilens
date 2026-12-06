@@ -1,0 +1,31 @@
+{
+  "name": "Agent Verifier",
+  "slug": "agent-verifier",
+  "category": "security",
+  "description": "Self-check for AI agents: verifies Web Bot Auth signatures and shows how a request looks",
+  "docsUrl": "https://packet.guru/agents/reference",
+  "host": "packet.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://fp.packet.guru",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://packet.guru/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:29:17.699Z",
+  "corsProbePath": "/api/v1/connection",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:42:26.876Z",
+  "corsMeasuredPath": "/api/v1/connection",
+  "corsScope": "documented_endpoint"
+}

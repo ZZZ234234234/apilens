@@ -1,0 +1,20 @@
+{
+  "name": "NASA POWER",
+  "slug": "nasa-power",
+  "category": "weather",
+  "description": "Global solar and weather data for energy and agriculture",
+  "docsUrl": "https://power.larc.nasa.gov/docs/",
+  "host": "power.larc.nasa.gov",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

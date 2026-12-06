@@ -1,0 +1,20 @@
+{
+  "name": "SoChain",
+  "slug": "sochain",
+  "category": "cryptocurrency",
+  "description": "Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees",
+  "docsUrl": "https://sochain.com/docs",
+  "host": "sochain.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

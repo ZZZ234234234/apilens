@@ -1,0 +1,20 @@
+{
+  "name": "Global law",
+  "slug": "global-law",
+  "category": "government",
+  "description": "Legislation of 200+ countries as a dated history: find by citation, read as of a date, search",
+  "docsUrl": "https://lexifina.com/api/global-law",
+  "host": "lexifina.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

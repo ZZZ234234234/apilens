@@ -1,0 +1,20 @@
+{
+  "name": "Domain Info by LifeStep",
+  "slug": "domain-info-by-lifestep",
+  "category": "development",
+  "description": "DNS records, SPF/DMARC detection and TLS certificate expiry",
+  "docsUrl": "https://dns.lifestep.io",
+  "host": "dns.lifestep.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

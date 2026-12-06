@@ -1,0 +1,26 @@
+{
+  "name": "Sports Jedi",
+  "slug": "sports-jedi",
+  "category": "sports-and-fitness",
+  "description": "Model picks, confidence scores, win probabilities and parlay scoring for NFL, NCAAF, NBA and MLB",
+  "docsUrl": "https://api.sportsjedi.com/v1/docs",
+  "host": "api.sportsjedi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.sportsjedi.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:23.747Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

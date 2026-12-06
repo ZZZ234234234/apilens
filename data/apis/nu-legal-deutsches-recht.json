@@ -1,0 +1,20 @@
+{
+  "name": "nu:legal Deutsches Recht",
+  "slug": "nu-legal-deutsches-recht",
+  "category": "government",
+  "description": "German federal and state statutes and 640,000 court decisions as JSON, with citation links",
+  "docsUrl": "https://recht.nulegal.eu/developers",
+  "host": "recht.nulegal.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

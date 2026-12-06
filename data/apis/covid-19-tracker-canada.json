@@ -1,0 +1,26 @@
+{
+  "name": "COVID-19 Tracker Canada",
+  "slug": "covid-19-tracker-canada",
+  "category": "health",
+  "description": "Details on Covid-19 cases across Canada",
+  "docsUrl": "https://api.covid19tracker.ca/docs/1.0/overview",
+  "host": "api.covid19tracker.ca",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.covid19tracker.ca",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:43:37.394Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

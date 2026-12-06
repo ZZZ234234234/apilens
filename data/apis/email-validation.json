@@ -1,0 +1,20 @@
+{
+  "name": "Email Validation",
+  "slug": "email-validation",
+  "category": "email",
+  "description": "Validate email addresses for deliverability and spam",
+  "docsUrl": "https://www.abstractapi.com/email-verification-validation-api",
+  "host": "abstractapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

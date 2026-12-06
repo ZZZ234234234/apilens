@@ -1,0 +1,20 @@
+{
+  "name": "Songlink / Odesli",
+  "slug": "songlink-odesli",
+  "category": "music",
+  "description": "Get all the services on which a song is available",
+  "docsUrl": "https://www.notion.so/API-d0ebe08a5e304a55928405eb682f6741",
+  "host": "notion.so",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

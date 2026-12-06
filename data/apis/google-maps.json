@@ -1,0 +1,20 @@
+{
+  "name": "Google Maps",
+  "slug": "google-maps",
+  "category": "geocoding",
+  "description": "Create/customize digital maps based on Google Maps data",
+  "docsUrl": "https://developers.google.com/maps/",
+  "host": "developers.google.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

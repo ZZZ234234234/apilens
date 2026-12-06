@@ -1,0 +1,20 @@
+{
+  "name": "FreeForexAPI",
+  "slug": "freeforexapi",
+  "category": "currency-exchange",
+  "description": "Real-time foreign exchange rates for major currency pairs",
+  "docsUrl": "https://freeforexapi.com/Home/Api",
+  "host": "freeforexapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

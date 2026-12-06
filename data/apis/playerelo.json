@@ -1,0 +1,20 @@
+{
+  "name": "PlayerElo",
+  "slug": "playerelo",
+  "category": "sports-and-fitness",
+  "description": "Player-level Elo ratings, predictions and history for 176 football leagues",
+  "docsUrl": "https://playerelo.football/api-access",
+  "host": "playerelo.football",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

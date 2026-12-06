@@ -1,0 +1,20 @@
+{
+  "name": "DevLifeCheck",
+  "slug": "devlifecheck",
+  "category": "open-data",
+  "description": "Security-update end dates, recalls and evidence for 1,300+ phones, tablets, Chromebooks and routers",
+  "docsUrl": "https://devlifecheck.com/developers",
+  "host": "devlifecheck.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

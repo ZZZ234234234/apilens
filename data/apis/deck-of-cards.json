@@ -1,0 +1,21 @@
+{
+  "name": "Deck of Cards",
+  "slug": "deck-of-cards",
+  "category": "games-and-comics",
+  "description": "Generate shuffled decks of cards and draw individual cards.",
+  "docsUrl": "http://deckofcardsapi.com/",
+  "host": "deckofcardsapi.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

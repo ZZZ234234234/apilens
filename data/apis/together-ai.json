@@ -1,0 +1,20 @@
+{
+  "name": "Together AI",
+  "slug": "together-ai",
+  "category": "machine-learning",
+  "description": "Fast inference API for open-source LLMs including Llama, Qwen, DeepSeek with a free tier",
+  "docsUrl": "https://docs.together.ai/docs/quickstart",
+  "host": "docs.together.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

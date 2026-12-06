@@ -1,0 +1,26 @@
+{
+  "name": "Ganjoor",
+  "slug": "ganjoor",
+  "category": "books",
+  "description": "Classic Persian poetry works including access to related manuscripts, recitations and music tracks",
+  "docsUrl": "https://api.ganjoor.net",
+  "host": "api.ganjoor.net",
+  "auth": "oauth",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.ganjoor.net",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:44:43.589Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

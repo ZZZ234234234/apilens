@@ -1,0 +1,20 @@
+{
+  "name": "Tenders in Poland",
+  "slug": "tenders-in-poland",
+  "category": "business",
+  "description": "Get data for procurements in Poland in JSON format",
+  "docsUrl": "https://tenders.guru/pl/api",
+  "host": "tenders.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

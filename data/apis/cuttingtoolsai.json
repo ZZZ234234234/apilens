@@ -1,0 +1,20 @@
+{
+  "name": "CuttingToolsAI",
+  "slug": "cuttingtoolsai",
+  "category": "open-data",
+  "description": "Cross-brand carbide insert grade equivalents by ISO application class",
+  "docsUrl": "https://cuttingtoolsai.eu/api",
+  "host": "cuttingtoolsai.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

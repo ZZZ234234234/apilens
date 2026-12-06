@@ -1,0 +1,20 @@
+{
+  "name": "NHTSA Vehicle Recalls",
+  "slug": "nhtsa-vehicle-recalls",
+  "category": "vehicle",
+  "description": "NHTSA safety recalls by model year, make and model with component, consequence and remedy",
+  "docsUrl": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-nhtsa-vehicle-recalls",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

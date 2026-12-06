@@ -1,0 +1,20 @@
+{
+  "name": "Quotes on Design",
+  "slug": "quotes-on-design",
+  "category": "personality",
+  "description": "Inspirational Quotes",
+  "docsUrl": "https://quotesondesign.com/api/",
+  "host": "quotesondesign.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

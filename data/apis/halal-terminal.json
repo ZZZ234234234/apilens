@@ -1,0 +1,26 @@
+{
+  "name": "Halal Terminal",
+  "slug": "halal-terminal",
+  "category": "finance",
+  "description": "Shariah-compliant stock and ETF screening across 5 methodologies, zakat and purification",
+  "docsUrl": "https://api.halalterminal.com/docs",
+  "host": "api.halalterminal.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.halalterminal.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:00.875Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

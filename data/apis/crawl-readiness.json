@@ -1,0 +1,20 @@
+{
+  "name": "Crawl Readiness",
+  "slug": "crawl-readiness",
+  "category": "development",
+  "description": "Check what 50+ AI crawlers can read on a website and whether a page permits an AI use",
+  "docsUrl": "https://www.crawlreadiness.com",
+  "host": "crawlreadiness.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

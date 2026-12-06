@@ -1,0 +1,20 @@
+{
+  "name": "WoRMS",
+  "slug": "worms",
+  "category": "science-and-math",
+  "description": "Marine species taxonomy, synonyms and distributions",
+  "docsUrl": "https://www.marinespecies.org/rest/",
+  "host": "marinespecies.org",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Maskbreak",
+  "slug": "maskbreak",
+  "category": "security",
+  "description": "Detect VPNs, proxies, Tor, bots and antidetect browsers at signup, login and checkout",
+  "docsUrl": "https://maskbreak.com/api",
+  "host": "maskbreak.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://maskbreak.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://maskbreak.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:04.891Z",
+  "corsProbePath": "/api/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:51:15.069Z",
+  "corsMeasuredPath": "/api/status",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

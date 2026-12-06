@@ -1,0 +1,20 @@
+{
+  "name": "Gorest",
+  "slug": "gorest",
+  "category": "development",
+  "description": "Online REST API for Testing and Prototyping",
+  "docsUrl": "https://gorest.co.in/",
+  "host": "gorest.co.in",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Techmap",
+  "slug": "techmap",
+  "category": "jobs",
+  "description": "Job postings from 185 sources in 250 countries and territories, with an archive since 2020",
+  "docsUrl": "https://api.techmap.io/jobs-api",
+  "host": "api.techmap.io",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.techmap.io",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:48:33.252Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

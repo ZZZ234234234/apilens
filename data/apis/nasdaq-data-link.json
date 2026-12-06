@@ -1,0 +1,20 @@
+{
+  "name": "Nasdaq Data Link",
+  "slug": "nasdaq-data-link",
+  "category": "open-data",
+  "description": "Stock market data",
+  "docsUrl": "https://data.nasdaq.com/",
+  "host": "data.nasdaq.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

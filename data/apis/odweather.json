@@ -1,0 +1,26 @@
+{
+  "name": "ODWeather",
+  "slug": "odweather",
+  "category": "weather",
+  "description": "Weather and weather webcams",
+  "docsUrl": "http://api.oceandrivers.com/static/docs.html",
+  "host": "api.oceandrivers.com",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "http://api.oceandrivers.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:47:06.872Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

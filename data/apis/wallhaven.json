@@ -1,0 +1,20 @@
+{
+  "name": "Wallhaven",
+  "slug": "wallhaven",
+  "category": "photography",
+  "description": "Wallpapers",
+  "docsUrl": "https://wallhaven.cc/help/api",
+  "host": "wallhaven.cc",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

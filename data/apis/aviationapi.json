@@ -1,0 +1,20 @@
+{
+  "name": "AviationAPI",
+  "slug": "aviationapi",
+  "category": "transportation",
+  "description": "FAA Aeronautical Charts and Publications, Airport Information, and Airport Weather",
+  "docsUrl": "https://docs.aviationapi.com",
+  "host": "docs.aviationapi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "QRlanza",
+  "slug": "qrlanza",
+  "category": "development",
+  "description": "Static QR codes as SVG or PNG from one GET request, with size, colors and error correction",
+  "docsUrl": "https://qrlanza.com/free-qr-code-api",
+  "host": "qrlanza.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

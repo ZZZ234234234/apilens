@@ -1,0 +1,29 @@
+{
+  "name": "DefenceLevel Index",
+  "slug": "defencelevel-index",
+  "category": "security",
+  "description": "Daily cyber threat level (DEFCON 5 to 1) with open method, history in JSON/CSV and a badge",
+  "docsUrl": "https://defencelevel.com/index/api",
+  "host": "defencelevel.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.defencelevel.com",
+  "baseUrlSource": "refined",
+  "baseUrlSourceUrl": "https://defencelevel.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T07:29:29.078Z",
+  "baseUrlRefinedFrom": "https://defencelevel.com",
+  "baseUrlEmptyRoot": true,
+  "corsProbePath": "/api/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

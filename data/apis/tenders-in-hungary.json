@@ -1,0 +1,20 @@
+{
+  "name": "Tenders in Hungary",
+  "slug": "tenders-in-hungary",
+  "category": "business",
+  "description": "Get data for procurements in Hungary in JSON format",
+  "docsUrl": "https://tenders.guru/hu/api",
+  "host": "tenders.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

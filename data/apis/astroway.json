@@ -1,0 +1,26 @@
+{
+  "name": "AstroWay",
+  "slug": "astroway",
+  "category": "personality",
+  "description": "Astrology, natal charts, Human Design, Vedic and horoscopes on the Swiss Ephemeris",
+  "docsUrl": "https://api.astroway.info/docs/",
+  "host": "api.astroway.info",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.astroway.info",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:42:14.526Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

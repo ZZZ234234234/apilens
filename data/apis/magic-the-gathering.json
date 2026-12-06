@@ -1,0 +1,20 @@
+{
+  "name": "Magic The Gathering",
+  "slug": "magic-the-gathering",
+  "category": "games-and-comics",
+  "description": "Magic The Gathering Game Information",
+  "docsUrl": "http://magicthegathering.io/",
+  "host": "magicthegathering.io",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

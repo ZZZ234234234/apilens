@@ -1,0 +1,20 @@
+{
+  "name": "SpotWave",
+  "slug": "spotwave",
+  "category": "environment",
+  "description": "Day-ahead electricity prices for 40+ European market zones, incl. taxes and VAT",
+  "docsUrl": "https://spotwave.eu/api-docs",
+  "host": "spotwave.eu",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

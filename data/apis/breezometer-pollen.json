@@ -1,0 +1,20 @@
+{
+  "name": "BreezoMeter Pollen",
+  "slug": "breezometer-pollen",
+  "category": "environment",
+  "description": "Daily Forecast pollen conditions data for a specific location",
+  "docsUrl": "https://docs.breezometer.com/api-documentation/pollen-api/v2/",
+  "host": "docs.breezometer.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

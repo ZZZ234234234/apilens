@@ -1,0 +1,20 @@
+{
+  "name": "Telegram Bot",
+  "slug": "telegram-bot",
+  "category": "social",
+  "description": "Simplified HTTP version of the MTProto API for bots",
+  "docsUrl": "https://core.telegram.org/bots/api",
+  "host": "core.telegram.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

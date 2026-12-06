@@ -1,0 +1,31 @@
+{
+  "name": "OpenQR",
+  "slug": "openqr",
+  "category": "development",
+  "description": "Generate QR codes and manage dynamic (editable) QR codes with scan analytics",
+  "docsUrl": "https://openqr.uk/api",
+  "host": "openqr.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://openqr.uk",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://openqr.uk/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:05:43.381Z",
+  "corsProbePath": "/v1",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:37:31.879Z",
+  "corsMeasuredPath": "/v1",
+  "corsScope": "documented_endpoint"
+}

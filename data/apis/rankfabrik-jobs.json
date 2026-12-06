@@ -1,0 +1,20 @@
+{
+  "name": "RankFabrik Jobs",
+  "slug": "rankfabrik-jobs",
+  "category": "jobs",
+  "description": "Aggregated job postings search, deduplicated on identifier, with coverage per segment",
+  "docsUrl": "https://rankfabrik.com/produits/emplois",
+  "host": "rankfabrik.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

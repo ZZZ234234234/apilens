@@ -1,0 +1,20 @@
+{
+  "name": "Izi",
+  "slug": "izi",
+  "category": "transportation",
+  "description": "Audio guide for travellers",
+  "docsUrl": "http://api-docs.izi.travel/",
+  "host": "api-docs.izi.travel",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

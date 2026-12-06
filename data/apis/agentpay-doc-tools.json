@@ -1,0 +1,20 @@
+{
+  "name": "AgentPay Doc Tools",
+  "slug": "agentpay-doc-tools",
+  "category": "documents-and-productivity",
+  "description": "PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402",
+  "docsUrl": "https://agentpay-tools.agentpay-apis.workers.dev",
+  "host": "agentpay-tools.agentpay-apis.workers.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

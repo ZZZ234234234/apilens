@@ -1,0 +1,20 @@
+{
+  "name": "Unpaywall",
+  "slug": "unpaywall",
+  "category": "science-and-math",
+  "description": "Open-access status and legal full-text links for scholarly articles",
+  "docsUrl": "https://unpaywall.org/products/api",
+  "host": "unpaywall.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

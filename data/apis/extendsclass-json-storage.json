@@ -1,0 +1,20 @@
+{
+  "name": "ExtendsClass JSON Storage",
+  "slug": "extendsclass-json-storage",
+  "category": "development",
+  "description": "A simple JSON store API",
+  "docsUrl": "https://extendsclass.com/json-storage.html",
+  "host": "extendsclass.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

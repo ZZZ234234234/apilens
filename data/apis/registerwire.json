@@ -1,0 +1,20 @@
+{
+  "name": "RegisterWire",
+  "slug": "registerwire",
+  "category": "business",
+  "description": "Real-time alerts on UK company register changes",
+  "docsUrl": "https://www.registerwire.uk/docs/index.html",
+  "host": "registerwire.uk",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

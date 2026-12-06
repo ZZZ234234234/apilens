@@ -1,0 +1,20 @@
+{
+  "name": "UK Police",
+  "slug": "uk-police",
+  "category": "security",
+  "description": "Street-level crime data and police force information for England and Wales.",
+  "docsUrl": "https://data.police.uk/docs/",
+  "host": "data.police.uk",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

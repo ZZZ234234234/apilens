@@ -1,0 +1,20 @@
+{
+  "name": "Postali",
+  "slug": "postali",
+  "category": "geocoding",
+  "description": "Mexico Zip Codes API",
+  "docsUrl": "https://postali.app/api",
+  "host": "postali.app",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

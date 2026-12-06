@@ -1,0 +1,20 @@
+{
+  "name": "Malwagon",
+  "slug": "malwagon",
+  "category": "anti-malware",
+  "description": "Detonates files and URLs in instrumented VMs and returns behaviour, IOCs and ATT&CK",
+  "docsUrl": "https://malwagon.com/docs/api",
+  "host": "malwagon.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

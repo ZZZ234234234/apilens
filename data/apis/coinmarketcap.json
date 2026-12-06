@@ -1,0 +1,20 @@
+{
+  "name": "CoinMarketCap",
+  "slug": "coinmarketcap",
+  "category": "cryptocurrency",
+  "description": "Cryptocurrencies Prices",
+  "docsUrl": "https://coinmarketcap.com/api/",
+  "host": "coinmarketcap.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

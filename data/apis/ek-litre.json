@@ -1,0 +1,20 @@
+{
+  "name": "ek litre",
+  "slug": "ek-litre",
+  "category": "open-data",
+  "description": "Pakistan's petrol, diesel and kerosene prices since 2006, with OGRA's line-by-line price build-up",
+  "docsUrl": "https://eklitre.pk/data/",
+  "host": "eklitre.pk",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

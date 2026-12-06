@@ -1,0 +1,20 @@
+{
+  "name": "IPKit",
+  "slug": "ipkit",
+  "category": "geocoding",
+  "description": "IP lookup with location, ASN/ISP and VPN/proxy/Tor signals",
+  "docsUrl": "https://ipkit.dev/docs",
+  "host": "ipkit.dev",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

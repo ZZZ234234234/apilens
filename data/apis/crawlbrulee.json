@@ -1,0 +1,20 @@
+{
+  "name": "crawlbrulee",
+  "slug": "crawlbrulee",
+  "category": "development",
+  "description": "EU-native web scraping for AI agents & developers: turn any page into markdown, screenshots and more",
+  "docsUrl": "https://crawlbrulee.com/docs",
+  "host": "crawlbrulee.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

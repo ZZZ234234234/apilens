@@ -1,0 +1,20 @@
+{
+  "name": "npm Registry",
+  "slug": "npm-registry",
+  "category": "development",
+  "description": "Query information about your favorite Node.js libraries programatically",
+  "docsUrl": "https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

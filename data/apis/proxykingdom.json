@@ -1,0 +1,20 @@
+{
+  "name": "ProxyKingdom",
+  "slug": "proxykingdom",
+  "category": "development",
+  "description": "Rotating Proxy API that produces a working proxy on every request",
+  "docsUrl": "https://proxykingdom.com",
+  "host": "proxykingdom.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

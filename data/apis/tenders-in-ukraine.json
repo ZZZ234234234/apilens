@@ -1,0 +1,20 @@
+{
+  "name": "Tenders in Ukraine",
+  "slug": "tenders-in-ukraine",
+  "category": "business",
+  "description": "Get data for procurements in Ukraine in JSON format",
+  "docsUrl": "https://tenders.guru/ua/api",
+  "host": "tenders.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

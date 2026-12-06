@@ -1,0 +1,20 @@
+{
+  "name": "Disify",
+  "slug": "disify",
+  "category": "email",
+  "description": "Validate and detect disposable and temporary email addresses",
+  "docsUrl": "https://www.disify.com/",
+  "host": "disify.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

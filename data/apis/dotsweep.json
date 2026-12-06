@@ -1,0 +1,20 @@
+{
+  "name": "dotsweep",
+  "slug": "dotsweep",
+  "category": "development",
+  "description": "Domain availability across 1200+ TLDs with registration and renewal prices",
+  "docsUrl": "https://dotsweep.com/docs",
+  "host": "dotsweep.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

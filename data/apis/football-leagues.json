@@ -1,0 +1,31 @@
+{
+  "name": "Football Leagues",
+  "slug": "football-leagues",
+  "category": "sports-and-fitness",
+  "description": "Standings, fixtures, live scores, lineups and player stats for 11 European football competitions",
+  "docsUrl": "https://football-api.yuvron.online/reference",
+  "host": "football-api.yuvron.online",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://football-leagues1.p.rapidapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://football-api.yuvron.online/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:23.324Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:55:03.994Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/competitions",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

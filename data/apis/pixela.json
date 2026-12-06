@@ -1,0 +1,20 @@
+{
+  "name": "Pixela",
+  "slug": "pixela",
+  "category": "tracking",
+  "description": "API for recording and tracking habits or effort, routines",
+  "docsUrl": "https://pixe.la",
+  "host": "pixe.la",
+  "auth": "x-mashape-key",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

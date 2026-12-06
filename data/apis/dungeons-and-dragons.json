@@ -1,0 +1,20 @@
+{
+  "name": "Dungeons and Dragons",
+  "slug": "dungeons-and-dragons",
+  "category": "games-and-comics",
+  "description": "Reference for 5th edition spells, classes, monsters, and more",
+  "docsUrl": "https://www.dnd5eapi.co/docs/",
+  "host": "dnd5eapi.co",
+  "auth": "none",
+  "https": false,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

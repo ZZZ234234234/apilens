@@ -1,0 +1,20 @@
+{
+  "name": "Lecto Translation",
+  "slug": "lecto-translation",
+  "category": "text-analysis",
+  "description": "Translation API with free tier and reasonable prices",
+  "docsUrl": "https://rapidapi.com/lecto-lecto-default/api/lecto-translation/",
+  "host": "rapidapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Words",
+  "slug": "words",
+  "category": "dictionaries",
+  "description": "Definitions and synonyms for more than 150,000 words",
+  "docsUrl": "https://www.wordsapi.com/docs/",
+  "host": "wordsapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

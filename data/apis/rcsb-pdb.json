@@ -1,0 +1,31 @@
+{
+  "name": "RCSB PDB",
+  "slug": "rcsb-pdb",
+  "category": "science-and-math",
+  "description": "3D structures of proteins and nucleic acids",
+  "docsUrl": "https://data.rcsb.org/",
+  "host": "data.rcsb.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://data.rcsb.org",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://data.rcsb.org/v3/api-docs",
+  "baseUrlCheckedAt": "2026-12-06T12:08:32.870Z",
+  "corsProbePath": "/rest/v1/schema/uniprot",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T12:39:51.142Z",
+  "corsMeasuredPath": "/rest/v1/schema/uniprot",
+  "corsScope": "documented_endpoint"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "ReqRes",
+  "slug": "reqres",
+  "category": "development",
+  "description": "A hosted REST-API ready to respond to your AJAX requests",
+  "docsUrl": "https://reqres.in/",
+  "host": "reqres.in",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://reqres.in",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://reqres.in/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:41:47.556Z",
+  "corsProbePath": "/agent/v1/health",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:54:47.404Z",
+  "corsMeasuredPath": "/agent/v1/health",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

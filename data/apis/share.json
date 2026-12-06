@@ -1,0 +1,20 @@
+{
+  "name": "SHARE",
+  "slug": "share",
+  "category": "science-and-math",
+  "description": "A free, open, dataset about research and scholarly activities",
+  "docsUrl": "https://share.osf.io/api/v2/",
+  "host": "share.osf.io",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

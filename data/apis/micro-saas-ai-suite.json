@@ -1,0 +1,20 @@
+{
+  "name": "Micro-SaaS AI Suite",
+  "slug": "micro-saas-ai-suite",
+  "category": "development",
+  "description": "8 serverless AI APIs for sentiment analysis, copy generation, email verification, & OCR",
+  "docsUrl": "https://microsaas-agent-api.vercel.app/openapi.json",
+  "host": "microsaas-agent-api.vercel.app",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

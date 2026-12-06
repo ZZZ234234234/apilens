@@ -1,0 +1,31 @@
+{
+  "name": "Cubeyay",
+  "slug": "cubeyay",
+  "category": "games-and-comics",
+  "description": "Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words",
+  "docsUrl": "https://cubeyay.com/cube-solver-api/",
+  "host": "cubeyay.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://cubeyay.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://cubeyay.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:32:26.454Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:52:59.588Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/api/solve",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

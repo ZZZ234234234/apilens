@@ -1,0 +1,20 @@
+{
+  "name": "HTTP Cat",
+  "slug": "http-cat",
+  "category": "animals",
+  "description": "Cat for every HTTP Status",
+  "docsUrl": "https://http.cat/",
+  "host": "http.cat",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "URLhaus",
+  "slug": "urlhaus",
+  "category": "anti-malware",
+  "description": "Bulk queries and Download Malware Samples",
+  "docsUrl": "https://urlhaus-api.abuse.ch/",
+  "host": "urlhaus-api.abuse.ch",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

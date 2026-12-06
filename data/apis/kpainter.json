@@ -1,0 +1,26 @@
+{
+  "name": "KPainter",
+  "slug": "kpainter",
+  "category": "video",
+  "description": "Create video, image, and interactive app outputs from prompts or source files",
+  "docsUrl": "https://api.kpainter.ai/openapi/v1/docs",
+  "host": "api.kpainter.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.kpainter.ai",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:45:51.507Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

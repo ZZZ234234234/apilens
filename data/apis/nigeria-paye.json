@@ -1,0 +1,28 @@
+{
+  "name": "Nigeria PAYE",
+  "slug": "nigeria-paye",
+  "category": "finance",
+  "description": "Nigerian income tax (PAYE) and take-home pay under the Nigeria Tax Act 2025",
+  "docsUrl": "https://www.orionsoftlimited.com/developers",
+  "host": "orionsoftlimited.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://www.orionsoftlimited.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://www.orionsoftlimited.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:54.600Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:59:46.129Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

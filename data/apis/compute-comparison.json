@@ -1,0 +1,31 @@
+{
+  "name": "Compute Comparison",
+  "slug": "compute-comparison",
+  "category": "development",
+  "description": "GPU rental prices, providers, models and price history across cloud providers",
+  "docsUrl": "https://computecomparison.com/api-docs",
+  "host": "computecomparison.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://computecomparison.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://computecomparison.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:31:59.911Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:52:07.079Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/status",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

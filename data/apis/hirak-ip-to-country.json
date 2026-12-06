@@ -1,0 +1,20 @@
+{
+  "name": "Hirak IP to Country",
+  "slug": "hirak-ip-to-country",
+  "category": "geocoding",
+  "description": "Ip to location with country code, currency code & currency name, fast response, unlimited requests",
+  "docsUrl": "https://iplocation.hirak.site/",
+  "host": "iplocation.hirak.site",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

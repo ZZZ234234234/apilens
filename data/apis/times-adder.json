@@ -1,0 +1,20 @@
+{
+  "name": "Times Adder",
+  "slug": "times-adder",
+  "category": "science-and-math",
+  "description": "With this API you can add each of the times introduced in the array sended",
+  "docsUrl": "https://github.com/FranP-code/API-Times-Adder",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

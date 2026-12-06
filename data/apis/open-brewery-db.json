@@ -1,0 +1,20 @@
+{
+  "name": "Open Brewery DB",
+  "slug": "open-brewery-db",
+  "category": "food-and-drink",
+  "description": "Breweries, Cideries and Craft Beer Bottle Shops",
+  "docsUrl": "https://www.openbrewerydb.org",
+  "host": "openbrewerydb.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "NeoSatoshi Card Recognition",
+  "slug": "neosatoshi-card-recognition",
+  "category": "games-and-comics",
+  "description": "Recognize Pokémon, One Piece, Lorcana, Yu-Gi-Oh! and Magic cards from photos",
+  "docsUrl": "https://neosatoshi.com/developers/detection-api",
+  "host": "neosatoshi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://europe-west1-neosatoshi.cloudfunctions.net",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://neosatoshi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:38:50.780Z",
+  "corsProbePath": "/cardsApi/exports/presets",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

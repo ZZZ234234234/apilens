@@ -1,0 +1,20 @@
+{
+  "name": "SuperHeroes",
+  "slug": "superheroes",
+  "category": "games-and-comics",
+  "description": "All SuperHeroes and Villains data from all universes under a single API",
+  "docsUrl": "https://superheroapi.com",
+  "host": "superheroapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

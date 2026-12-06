@@ -1,0 +1,20 @@
+{
+  "name": "Transport for Denver, US",
+  "slug": "transport-for-denver-us",
+  "category": "transportation",
+  "description": "RTD",
+  "docsUrl": "http://www.rtd-denver.com/gtfs-developer-guide.shtml",
+  "host": "rtd-denver.com",
+  "auth": "none",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "QR Code Crafter",
+  "slug": "qr-code-crafter",
+  "category": "development",
+  "description": "Generate static QR codes in SVG, PNG, JPG, WebP, PDF, or EPS",
+  "docsUrl": "https://qrcodecrafter.com/qr-code-api",
+  "host": "qrcodecrafter.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://qrcodecrafter.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://qrcodecrafter.com/.well-known/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T12:08:04.052Z"
+}

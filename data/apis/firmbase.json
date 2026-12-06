@@ -1,0 +1,20 @@
+{
+  "name": "Firmbase",
+  "slug": "firmbase",
+  "category": "business",
+  "description": "Belgian company register (KBO/CBE), Official Gazette notices and VAT validation",
+  "docsUrl": "https://firmbase.be/en/api/docs",
+  "host": "firmbase.be",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

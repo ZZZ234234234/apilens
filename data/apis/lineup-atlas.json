@@ -1,0 +1,20 @@
+{
+  "name": "Lineup Atlas",
+  "slug": "lineup-atlas",
+  "category": "events",
+  "description": "Club nights, festivals and artist tour dates worldwide",
+  "docsUrl": "https://lineupatlas.com/en/data-partners",
+  "host": "lineupatlas.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

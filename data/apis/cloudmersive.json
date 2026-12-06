@@ -1,0 +1,20 @@
+{
+  "name": "Cloudmersive",
+  "slug": "cloudmersive",
+  "category": "machine-learning",
+  "description": "Image captioning, face recognition, NSFW classification",
+  "docsUrl": "https://www.cloudmersive.com/image-recognition-and-processing-api",
+  "host": "cloudmersive.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

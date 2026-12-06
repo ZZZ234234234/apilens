@@ -1,0 +1,20 @@
+{
+  "name": "YiminShuju Visa Bulletin",
+  "slug": "yiminshuju-visa-bulletin",
+  "category": "government",
+  "description": "US Department of State Visa Bulletin cutoff dates (EB/F charts) as open JSON (/paiqi.json)",
+  "docsUrl": "https://yiminshuju.com/cite/",
+  "host": "yiminshuju.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

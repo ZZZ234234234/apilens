@@ -1,0 +1,20 @@
+{
+  "name": "Impala Hotel Bookings",
+  "slug": "impala-hotel-bookings",
+  "category": "transportation",
+  "description": "Hotel content, rates and room bookings",
+  "docsUrl": "https://docs.impala.travel/docs/booking-api/",
+  "host": "docs.impala.travel",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

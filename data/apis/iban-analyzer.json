@@ -1,0 +1,32 @@
+{
+  "name": "IBAN Analyzer",
+  "slug": "iban-analyzer",
+  "category": "finance",
+  "description": "Resolve an IBAN to its bank name, BIC, city and address for 60+ countries",
+  "docsUrl": "https://iban-analyzer.com/free-iban-api",
+  "host": "iban-analyzer.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://iban-analyzer.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://iban-analyzer.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:36:02.168Z",
+  "corsProbePath": "/api/v1/countries",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T07:49:31.128Z",
+  "corsMeasuredPath": "/api/v1/countries",
+  "corsScope": "documented_endpoint",
+  "corsContentType": "application/json; charset=utf-8"
+}

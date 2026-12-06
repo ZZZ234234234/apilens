@@ -1,0 +1,20 @@
+{
+  "name": "TrailerAddict",
+  "slug": "traileraddict",
+  "category": "video",
+  "description": "Easily embed trailers from TrailerAddict",
+  "docsUrl": "https://www.traileraddict.com/trailerapi",
+  "host": "traileraddict.com",
+  "auth": "apikey",
+  "https": false,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

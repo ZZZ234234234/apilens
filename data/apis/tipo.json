@@ -1,0 +1,20 @@
+{
+  "name": "TIPO",
+  "slug": "tipo",
+  "category": "patent",
+  "description": "Taiwan patent search system api",
+  "docsUrl": "https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00",
+  "host": "tiponet.tipo.gov.tw",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

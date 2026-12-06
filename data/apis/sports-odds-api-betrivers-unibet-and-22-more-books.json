@@ -1,0 +1,31 @@
+{
+  "name": "Sports Odds API (BetRivers, Unibet & 22 more books)",
+  "slug": "sports-odds-api-betrivers-unibet-and-22-more-books",
+  "category": "sports-and-fitness",
+  "description": "Live odds from 24 Kambi-powered sportsbooks incl. BetRivers & Unibet, best price per outcome",
+  "docsUrl": "https://apify.com/publicrecords/sports-odds-api",
+  "host": "apify.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.apify.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://apify.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:42:47.212Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T05:03:17.286Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/v2/browser-info",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Nuvinty",
+  "slug": "nuvinty",
+  "category": "shopping",
+  "description": "UK luxury list prices, price history, increases and partner pre-owned asking prices",
+  "docsUrl": "https://nuvinty.com/api-docs",
+  "host": "nuvinty.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

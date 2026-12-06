@@ -1,0 +1,20 @@
+{
+  "name": "Postproxy",
+  "slug": "postproxy",
+  "category": "social",
+  "description": "Publish posts, comments, DMs, and more",
+  "docsUrl": "https://postproxy.dev/getting-started/quickstart/",
+  "host": "postproxy.dev",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

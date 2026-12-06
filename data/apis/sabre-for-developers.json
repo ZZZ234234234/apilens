@@ -1,0 +1,20 @@
+{
+  "name": "Sabre for Developers",
+  "slug": "sabre-for-developers",
+  "category": "transportation",
+  "description": "Travel Search - Limited usage",
+  "docsUrl": "https://developer.sabre.com/",
+  "host": "developer.sabre.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

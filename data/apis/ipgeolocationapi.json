@@ -1,0 +1,22 @@
+{
+  "name": "ipgeolocationapi",
+  "slug": "ipgeolocationapi",
+  "category": "geocoding",
+  "description": "IP geolocation with ASN, timezone, currency and threat data, 5,000 keyless calls a day",
+  "docsUrl": "https://ipgeolocationapi.io/docs",
+  "host": "ipgeolocationapi.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "down",
+  "sources": [
+    "public-apis"
+  ],
+  "statusReason": "3 consecutive conclusive failures",
+  "statusChangedAt": "2026-12-06T05:37:33.278Z"
+}

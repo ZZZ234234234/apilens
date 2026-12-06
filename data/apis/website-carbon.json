@@ -1,0 +1,26 @@
+{
+  "name": "Website Carbon",
+  "slug": "website-carbon",
+  "category": "environment",
+  "description": "API to estimate the carbon footprint of loading web pages",
+  "docsUrl": "https://api.websitecarbon.com/",
+  "host": "api.websitecarbon.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.websitecarbon.com",
+  "baseUrlSource": "derived",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-03T03:49:13.663Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root"
+}

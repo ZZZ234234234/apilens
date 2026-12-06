@@ -1,0 +1,20 @@
+{
+  "name": "Europe PMC",
+  "slug": "europe-pmc",
+  "category": "science-and-math",
+  "description": "Life-science literature search with abstracts, citations and full-text links",
+  "docsUrl": "https://europepmc.org/RestfulWebService",
+  "host": "europepmc.org",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

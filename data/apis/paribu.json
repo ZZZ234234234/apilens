@@ -1,0 +1,20 @@
+{
+  "name": "Paribu",
+  "slug": "paribu",
+  "category": "cryptocurrency",
+  "description": "Turkish cryptocurrency exchange with real-time market data, trading and WebSocket streams",
+  "docsUrl": "https://docs.paribu.com/api",
+  "host": "docs.paribu.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

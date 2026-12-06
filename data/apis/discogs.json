@@ -1,0 +1,21 @@
+{
+  "name": "Discogs",
+  "slug": "discogs",
+  "category": "music",
+  "description": "Music release, artist and label metadata from the Discogs database.",
+  "docsUrl": "https://www.discogs.com/developers/",
+  "host": "discogs.com",
+  "auth": "oauth",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "descriptionSource": "curated"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Genderize.io",
+  "slug": "genderize-io",
+  "category": "development",
+  "description": "Estimates a gender from a first name",
+  "docsUrl": "https://genderize.io",
+  "host": "genderize.io",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

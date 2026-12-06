@@ -1,0 +1,20 @@
+{
+  "name": "AnimeChan",
+  "slug": "animechan",
+  "category": "anime",
+  "description": "Anime quotes (over 10k+)",
+  "docsUrl": "https://github.com/RocktimSaikia/anime-chan",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

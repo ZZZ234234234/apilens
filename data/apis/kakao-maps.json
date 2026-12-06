@@ -1,0 +1,22 @@
+{
+  "name": "Kakao Maps",
+  "slug": "kakao-maps",
+  "category": "geocoding",
+  "description": "Kakao Maps provide multiple APIs for Korean maps",
+  "docsUrl": "https://apis.map.kakao.com",
+  "host": "apis.map.kakao.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://apis.map.kakao.com",
+  "baseUrlSource": "derived"
+}

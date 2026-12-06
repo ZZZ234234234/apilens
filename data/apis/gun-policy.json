@@ -1,0 +1,20 @@
+{
+  "name": "Gun Policy",
+  "slug": "gun-policy",
+  "category": "government",
+  "description": "International firearm injury prevention and policy",
+  "docsUrl": "https://www.gunpolicy.org/api",
+  "host": "gunpolicy.org",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

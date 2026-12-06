@@ -1,0 +1,20 @@
+{
+  "name": "OptimistFi Perps",
+  "slug": "optimistfi-perps",
+  "category": "cryptocurrency",
+  "description": "Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema",
+  "docsUrl": "https://optimistfi.com/perps/data",
+  "host": "optimistfi.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

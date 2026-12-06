@@ -1,0 +1,20 @@
+{
+  "name": "Tenders in Spain",
+  "slug": "tenders-in-spain",
+  "category": "business",
+  "description": "Get data for procurements in Spain in JSON format",
+  "docsUrl": "https://tenders.guru/es/api",
+  "host": "tenders.guru",
+  "auth": "none",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

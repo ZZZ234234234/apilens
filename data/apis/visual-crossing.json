@@ -1,0 +1,20 @@
+{
+  "name": "Visual Crossing",
+  "slug": "visual-crossing",
+  "category": "weather",
+  "description": "Global historical and weather forecast data",
+  "docsUrl": "https://www.visualcrossing.com/weather-api",
+  "host": "visualcrossing.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

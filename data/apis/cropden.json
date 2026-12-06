@@ -1,0 +1,20 @@
+{
+  "name": "CropDen",
+  "slug": "cropden",
+  "category": "photography",
+  "description": "Image sizes, safe zones and upload limits for 14 social platforms and passport photos",
+  "docsUrl": "https://github.com/geektao1024/social-media-image-sizes#json-over-http",
+  "host": "github.com",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

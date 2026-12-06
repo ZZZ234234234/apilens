@@ -1,0 +1,31 @@
+{
+  "name": "FIRMSapi",
+  "slug": "firmsapi",
+  "category": "government",
+  "description": "Look up, search and validate US CBP FIRMS facility codes for ports, warehouses and FTZs",
+  "docsUrl": "https://docs.firmsapi.com/",
+  "host": "docs.firmsapi.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ],
+  "baseUrl": "https://api.firmsapi.com",
+  "baseUrlSource": "openapi",
+  "baseUrlSourceUrl": "https://docs.firmsapi.com/openapi.json",
+  "baseUrlCheckedAt": "2026-12-06T04:34:15.265Z",
+  "corsSource": "measured",
+  "corsCheckedAt": "2026-12-06T04:54:46.687Z",
+  "corsMeasuredPath": "/",
+  "corsScope": "api_root",
+  "corsProbePath": "/nearby",
+  "corsProbeMethod": "GET",
+  "corsProbePathSource": "openapi"
+}

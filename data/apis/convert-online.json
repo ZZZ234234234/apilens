@@ -1,0 +1,20 @@
+{
+  "name": "Convert Online",
+  "slug": "convert-online",
+  "category": "documents-and-productivity",
+  "description": "Online file converter for image, video, audio, document, ebook, font, archive and CAD formats",
+  "docsUrl": "https://convert.online/api-docs",
+  "host": "convert.online",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

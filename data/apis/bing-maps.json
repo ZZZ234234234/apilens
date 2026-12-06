@@ -1,0 +1,20 @@
+{
+  "name": "Bing Maps",
+  "slug": "bing-maps",
+  "category": "geocoding",
+  "description": "Create/customize digital maps based on Bing Maps data",
+  "docsUrl": "https://www.microsoft.com/maps/",
+  "host": "microsoft.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}

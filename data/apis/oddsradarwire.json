@@ -1,0 +1,20 @@
+{
+  "name": "OddsRadarWire",
+  "slug": "oddsradarwire",
+  "category": "sports-and-fitness",
+  "description": "Live and prematch Betradar odds with raw no-vig probabilities, REST and SSE",
+  "docsUrl": "https://oddsradarwire.com/docs.html",
+  "host": "oddsradarwire.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "no",
+  "pricing": {
+    "model": "unknown",
+    "freeTier": null,
+    "notes": null
+  },
+  "status": "unknown",
+  "sources": [
+    "public-apis"
+  ]
+}
