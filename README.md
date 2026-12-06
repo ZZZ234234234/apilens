@@ -17,7 +17,7 @@ availability and CORS, so every number on the site came from a real request.
 ## Quick start
 
 ```bash
-git clone <your-fork-url> apilens
+git clone https://github.com/ZZZ234234234/apilens.git
 cd apilens
 pnpm install
 pnpm dev
@@ -344,7 +344,7 @@ The worker sends one `GET` to each entry's documentation URL, with a ten second
 timeout and an identifying User-Agent:
 
 ```
-APILensBot/0.1 (+https://github.com/apilens/apilens; catalog health check)
+APILensBot/0.1 (+https://github.com/ZZZ234234234/apilens; catalog health check)
 ```
 
 It records status code and time-to-first-byte, appends the sample to

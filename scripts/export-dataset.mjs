@@ -30,7 +30,7 @@ const bundle = {
   name: "APILens catalog",
   version: "1",
   license: "CC BY 4.0",
-  homepage: "https://github.com/apilens/apilens",
+  homepage: "https://github.com/ZZZ234234234/apilens",
   generatedAt: new Date().toISOString(),
   counts: { apis: apis.length, categories: categories.length },
   categories,

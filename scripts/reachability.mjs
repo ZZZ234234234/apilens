@@ -8,7 +8,7 @@
  *
  * METHOD
  * ------
- * The obvious implementation — resolve the name, then open a TCP socket — is not
+ * The obvious implementation --resolve the name, then open a TCP socket --is not
  * good enough. It produced false negatives in practice: docs.github.com,
  * api.nasa.gov and unsplash.com were all recorded as dns_fail while answering
  * HTTP 200 moments later in the probe.
@@ -22,10 +22,10 @@
  * decided by whether the host answered over HTTP.
  *
  * OUTCOMES
- *   reachable    — an HTTP request completed (any status code)
- *   dns_fail     — DNS failed AND the HTTP attempt failed with a name error
- *   connect_fail — DNS resolved but no HTTP response could be obtained
- *   invalid_url  — the entry has no parseable docs URL
+ *   reachable    --an HTTP request completed (any status code)
+ *   dns_fail     --DNS failed AND the HTTP attempt failed with a name error
+ *   connect_fail --DNS resolved but no HTTP response could be obtained
+ *   invalid_url  --the entry has no parseable docs URL
  *
  * A failure outcome is never treated as evidence the service is down.
  *
@@ -51,7 +51,7 @@ const DNS_TIMEOUT_MS = 3500;
 const CONNECT_TIMEOUT_MS = 4000;
 const HTTP_TIMEOUT_MS = 9000;
 
-const USER_AGENT = "APILensBot/0.1 (+https://github.com/apilens/apilens; reachability check)";
+const USER_AGENT = "APILensBot/0.1 (+https://github.com/ZZZ234234234/apilens; reachability check)";
 
 function readJsonSafe(path) {
   return JSON.parse(readFileSync(path, "utf8").replace(/^\uFEFF/, ""));

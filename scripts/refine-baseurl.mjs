@@ -11,7 +11,7 @@
  *
  * THE APPROACH
  * ------------
- * Do not guess — test. For each affected entry, take the registrable domain and
+ * Do not guess --test. For each affected entry, take the registrable domain and
  * try a small, ordered list of conventional API hosts. A candidate is accepted
  * only when it answers with a non-HTML payload. That is a measurement, not an
  * inference: we are asking "does this host behave like an API?" and letting the
@@ -46,7 +46,7 @@ const apisDir = resolve(root, "data/apis");
 const corsChecksPath = resolve(root, "data/cors-checks.json");
 const outPath = resolve(root, "data/baseurl-refine.json");
 
-const USER_AGENT = "APILensBot/0.1 (+https://github.com/apilens/apilens)";
+const USER_AGENT = "APILensBot/0.1 (+https://github.com/ZZZ234234234/apilens)";
 const TIMEOUT_MS = 7000;
 const TEST_ORIGIN = "https://apilens.dev";
 
@@ -100,8 +100,7 @@ function loadCorsChecks() {
  * This is a heuristic and it knows it: without the public suffix list we cannot
  * handle every case (example.co.uk, example.com.au). We keep the last two labels,
  * which is correct for .com/.net/.org/.io/.dev and wrong for two-part suffixes.
- * A wrong apex produces candidates that simply fail, which is a harmless outcome —
- * the failure is recorded and nothing is written.
+ * A wrong apex produces candidates that simply fail, which is a harmless outcome -- * the failure is recorded and nothing is written.
  */
 function registrableDomain(hostname) {
   const host = hostname.toLowerCase();

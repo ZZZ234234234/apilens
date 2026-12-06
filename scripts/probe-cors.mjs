@@ -11,9 +11,9 @@
  *   3. If that is inconclusive, send a GET with Origin and read the response.
  *
  * Result values:
- *   yes      — ACAO present and matches our origin or is "*"
- *   no       — the host answered and did not send ACAO
- *   unknown  — we could not get a conclusive answer (timeout, blocked, 5xx)
+ *   yes      --ACAO present and matches our origin or is "*"
+ *   no       --the host answered and did not send ACAO
+ *   unknown  --we could not get a conclusive answer (timeout, blocked, 5xx)
  *
  * Important: "unknown" is a real outcome, not a failure. A timeout says nothing
  * about the server's CORS policy.
@@ -33,7 +33,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const apisDir = resolve(root, "data/apis");
 const outPath = resolve(root, "data/cors-checks.json");
 
-const USER_AGENT = "APILensBot/0.1 (+https://github.com/apilens/apilens)";
+const USER_AGENT = "APILensBot/0.1 (+https://github.com/ZZZ234234234/apilens)";
 const TIMEOUT_MS = 8000;
 const DELAY_MS = 300;
 const TEST_ORIGIN = "https://apilens.dev";
@@ -116,13 +116,13 @@ function probeTarget(entry) {
 /**
  * Which status codes give us a meaningful answer about CORS policy?
  *
- *   2xx — the endpoint exists and answered. Missing ACAO means "no CORS".
- *   401/403 — plausible for a real API surface: it wants a key. Missing ACAO is
+ *   2xx --the endpoint exists and answered. Missing ACAO means "no CORS".
+ *   401/403 --plausible for a real API surface: it wants a key. Missing ACAO is
  *             meaningful only if we actually reached the API, not a CDN edge.
- *   404/405 — the path or method does not exist. A 404 page has no CORS policy
+ *   404/405 --the path or method does not exist. A 404 page has no CORS policy
  *             to measure. Treating "no ACAO on a 404" as "CORS disabled" is how
  *             directories end up with confidently wrong data.
- *   5xx — broken or overloaded. Says nothing.
+ *   5xx --broken or overloaded. Says nothing.
  *
  * So we only trust 2xx and the auth-ish 4xx codes, and we require the same
  * evidence from at least one pass.
@@ -147,7 +147,7 @@ function classify(headers, origin) {
  *
  * A route named in the vendor's OpenAPI document is the best evidence we can get
  * without credentials: it exists, the vendor says so, and it is the thing users
- * call. The host root is weaker — many APIs mount nothing there.
+ * call. The host root is weaker --many APIs mount nothing there.
  */
 function tagPath(result, path) {
   const documented = path && path !== "/";
@@ -344,7 +344,7 @@ async function main() {
 
     if (skipped > 0) {
       console.log(
-        `${skipped} entries have no baseUrl and cannot be measured — skipping them.\n` +
+        `${skipped} entries have no baseUrl and cannot be measured -skipping them.\n` +
           `Add a "baseUrl" to an entry to make it measurable.`,
       );
     }
@@ -367,7 +367,7 @@ async function main() {
   let done = 0;
   for (const entry of entries) {
     if (opts.dryRun) {
-      console.log(`  would check ${entry.slug} -> ${probeTarget(entry) ?? "(no url)"}`);
+      console.log(`  would check ${entry.slug} -> ${probeTarget(entry)?.url ?? "(no url)"}`);
       continue;
     }
 
@@ -382,7 +382,7 @@ async function main() {
     const agrees = result.cors === previous;
     if (agrees) tally.same++;
 
-    // Record provenance whenever we got a conclusive measurement — even one that
+    // Record provenance whenever we got a conclusive measurement -even one that
     // agrees. "Measured yes" and "copied yes from upstream" are different claims
     // and the UI must be able to tell them apart.
     if (result.cors !== "unknown") {
@@ -407,9 +407,9 @@ async function main() {
       }
     }
 
-    const mark = agrees ? " " : "→";
+    const mark = agrees ? " " : "->";
     console.log(
-      `  ${mark} ${entry.slug.padEnd(34)} ${String(previous).padEnd(8)} ${mark} ${result.cors.padEnd(8)} ${String(result.status ?? "—").padStart(4)}  ${result.reason ?? ""}`,
+      `  ${mark} ${entry.slug.padEnd(34)} ${String(previous).padEnd(8)} ${mark} ${result.cors.padEnd(8)} ${String(result.status ?? "-").padStart(4)}  ${result.reason ?? ""}`,
     );
 
     done++;

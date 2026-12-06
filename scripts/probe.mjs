@@ -23,7 +23,7 @@ const apisDir = resolve(root, "data/apis");
 const probesPath = resolve(root, "data/probes.json");
 const historyDir = resolve(root, "data/probe-history");
 
-const USER_AGENT = "APILensBot/0.1 (+https://github.com/apilens/apilens; catalog health check)";
+const USER_AGENT = "APILensBot/0.1 (+https://github.com/ZZZ234234234/apilens; catalog health check)";
 const TIMEOUT_MS = 10_000;
 const DELAY_MS = 400;
 const HISTORY_DAYS = 90;

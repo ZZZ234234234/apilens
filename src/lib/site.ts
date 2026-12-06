@@ -14,7 +14,7 @@ export const site = {
   description:
     "APILens is an open-source catalog of public APIs. Browse entries by category, compare options side by side, and see measured availability and CORS support rather than stale badges.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  repo: process.env.NEXT_PUBLIC_REPO ?? "https://github.com/apilens/apilens",
+  repo: process.env.NEXT_PUBLIC_REPO ?? "https://github.com/ZZZ234234234/apilens",
   license: "MIT",
   dataLicense: "CC BY 4.0",
   locale: "en_US",

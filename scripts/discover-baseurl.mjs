@@ -12,7 +12,7 @@
  *
  * An OpenAPI document is different. If a host serves a spec, that spec states the
  * server URL in machine-readable form. Reading `servers[0].url` out of it is not
- * an inference — it is the vendor telling us where the API lives.
+ * an inference --it is the vendor telling us where the API lives.
  *
  * If no spec is found, the entry is left alone. There is no fallback, because
  * every fallback we tried manufactured false data.
@@ -31,8 +31,8 @@
  *   node scripts/discover-baseurl.mjs --concurrency 20
  *
  * Output:
- *   data/baseurl-discovery.json  — evidence for every attempt
- *   data/apis/<slug>.json        — baseUrl + baseUrlSource: "openapi"
+ *   data/baseurl-discovery.json  --evidence for every attempt
+ *   data/apis/<slug>.json        --baseUrl + baseUrlSource: "openapi"
  */
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
@@ -42,7 +42,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const apisDir = resolve(root, "data/apis");
 const outPath = resolve(root, "data/baseurl-discovery.json");
 
-const USER_AGENT = "APILensBot/0.1 (+https://github.com/apilens/apilens; openapi discovery)";
+const USER_AGENT = "APILensBot/0.1 (+https://github.com/ZZZ234234234/apilens; openapi discovery)";
 const TIMEOUT_MS = 6000;
 
 const CANDIDATE_PATHS = [

@@ -38,7 +38,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const apisDir = resolve(root, "data/apis");
 const outPath = resolve(root, "data/endpoint-discovery.json");
 
-const USER_AGENT = "APILensBot/0.1 (+https://github.com/apilens/apilens; endpoint discovery)";
+const USER_AGENT = "APILensBot/0.1 (+https://github.com/ZZZ234234234/apilens; endpoint discovery)";
 const TIMEOUT_MS = 8000;
 const MAX_SPEC_BYTES = 6_000_000;
 
