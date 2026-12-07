@@ -7,7 +7,7 @@ import { CopyButton } from "@/components/copy-button";
 
 export const metadata: Metadata = {
   title: "Dataset & JSON API",
-  description: "Download the APILens catalog as JSON or CSV, or query it over HTTP. CC BY 4.0.",
+  description: "Download the APILens catalog as JSON or CSV, or query it over HTTP.",
   alternates: { canonical: "/data" },
 };
 
@@ -115,15 +115,31 @@ export default function DataPage() {
 
       <section className="mt-12">
         <h2 className="text-lg font-semibold tracking-tight">Licensing</h2>
-        <div className="mt-3 max-w-2xl space-y-2 text-sm text-muted">
-          <p>
-            Code is {site.license} licensed. The catalog data is licensed{" "}
-            <strong className="text-ink">CC BY 4.0</strong> — use it, remix it, ship it, just
-            attribute APILens and link back.
+        <div className="mt-3 max-w-2xl space-y-3 text-sm text-muted">
+          <p className="rounded-md border border-warn/40 bg-warn/8 px-3 py-2">
+            <strong className="font-semibold">For study and technical exchange only.</strong>{" "}
+            Commercial use is not permitted.{" "}
+            <Link href="/license" className="text-brand hover:underline">
+              Full terms
+            </Link>
           </p>
           <p>
-            Descriptions are derived from upstream sources (public-apis and contributor
-            submissions). Always verify against the official documentation before integrating.
+            You may read, copy, modify, run and share this project. You may not use it in a paid
+            product or service, as part of client work, or otherwise commercially.
+          </p>
+          <p>
+            Upstream catalog fields come from{" "}
+            <a
+              href="https://github.com/public-apis/public-apis"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand hover:underline"
+            >
+              public-apis
+            </a>
+            , which is MIT licensed. Those fields stay under MIT and their attribution must be
+            kept. What this project added — rewritten descriptions, derived base URLs, measured
+            availability and CORS values — falls under the non-commercial terms.
           </p>
         </div>
       </section>

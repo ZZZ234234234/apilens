@@ -10,13 +10,16 @@
 
 export const site = {
   name: process.env.NEXT_PUBLIC_SITE_NAME ?? "APILens",
-  tagline: "An open API directory, with availability data you can trust.",
+  tagline: "An API directory, with availability data you can check.",
   description:
-    "APILens is an open-source catalog of public APIs. Browse entries by category, compare options side by side, and see measured availability and CORS support rather than stale badges.",
+    "APILens is a catalog of public APIs. Browse entries by category, compare options side by side, and see measured availability and CORS support rather than stale badges.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   repo: process.env.NEXT_PUBLIC_REPO ?? "https://github.com/ZZZ234234234/apilens",
-  license: "MIT",
-  dataLicense: "CC BY 4.0",
+  // A custom non-commercial licence, not an SPDX identifier. Keep the label short
+  // in the UI; the full text lives in LICENSE.
+  license: "Non-Commercial",
+  licenseUrl: "/license",
+  dataLicense: "Non-Commercial (upstream fields remain MIT)",
   locale: "en_US",
 } as const;
 

@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Open-source API directory with live docs availability monitoring. Self-hostable, dataset included, MIT licensed.",
-  "license": "MIT",
+  "description": "An API directory with measured availability and CORS. Self-hostable, dataset in git. Non-commercial licence; see LICENSE.",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

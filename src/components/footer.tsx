@@ -9,7 +9,10 @@ export function Footer() {
           <div className="text-sm font-semibold">{site.name}</div>
           <p className="mt-2 max-w-xs text-sm text-muted">{site.tagline}</p>
           <p className="mt-4 text-xs text-muted">
-            Data under CC BY 4.0. Code under {site.license}.
+            For study and technical exchange only. No commercial use.{" "}
+            <Link href="/license" className="hover:text-ink hover:underline">
+              License
+            </Link>
           </p>
         </div>
 
@@ -47,6 +50,11 @@ export function Footer() {
             <li>
               <Link href="/contribute" className="text-muted transition-colors hover:text-ink">
                 Contribute
+              </Link>
+            </li>
+            <li>
+              <Link href="/license" className="text-muted transition-colors hover:text-ink">
+                License
               </Link>
             </li>
           </ul>
