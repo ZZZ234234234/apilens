@@ -9,7 +9,7 @@ export function Footer() {
           <div className="text-sm font-semibold">{site.name}</div>
           <p className="mt-2 max-w-xs text-sm text-muted">{site.tagline}</p>
           <p className="mt-4 text-xs text-muted">
-            For study and technical exchange only. No commercial use.{" "}
+            {site.license} licensed. Use it, modify it, ship it.{" "}
             <Link href="/license" className="hover:text-ink hover:underline">
               License
             </Link>

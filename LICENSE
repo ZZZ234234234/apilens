@@ -1,113 +1,21 @@
-# APILens 非商业许可协议 / Non-Commercial License
+MIT License
 
-版权所有 (c) 2026 ZZZ234234234。保留所有权利。
-Copyright (c) 2026 ZZZ234234234. All rights reserved.
+Copyright (c) 2026 ZZZ234234234
 
----
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-## 中文
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-### 1. 许可范围
-
-在遵守本协议全部条款的前提下，任何人可以免费：
-
-- **使用**本项目，包括在本地运行、部署到你自己的设备或服务器
-- **复制**本项目的源代码与数据
-- **修改**本项目，并创作衍生作品
-- **分发**本项目的原始副本或你的修改版本
-
-### 2. 限制
-
-**禁止商业使用。** 不得将本项目（无论原始版还是修改版）用于任何商业目的。商业目的包括但不限于：
-
-- 作为付费产品或付费服务的一部分提供
-- 用于推广、销售任何商品或服务
-- 作为承接商业项目、交付客户工作的基础
-- 作为商业培训、商业咨询的交付内容
-- 在含广告或订阅收入的网站、应用中使用
-
-**禁止销售。** 不得销售、转售、出租本项目或其衍生作品，也不得就其提供收费的技术支持。
-
-**必须保留声明。** 任何复制、分发、修改或衍生作品都必须保留本协议全文，以及原作者署名与项目链接。
-
-**必须保留上游署名。** 本项目的初始目录数据部分来自 `public-apis` 项目（MIT 许可），其署名与许可声明见 `THIRD-PARTY-NOTICES.md`，不得移除。
-
-### 3. 数据与准确性
-
-本项目收录的 API 信息来自公开渠道，由自动化脚本探测与整理。
-
-- 不对数据的准确性、完整性、时效性作任何担保。
-- 标注 `unknown` 的字段表示未经核实。
-- 可用性与 CORS 数据来自单一网络观测点，仅代表该观测点的测量结果。
-- 所有 API 的商标与著作权归各自权利人所有。本项目仅为信息索引，与服务商无隶属或背书关系。
-
-### 4. 免责
-
-本项目按“现状”提供，不附带任何明示或暗示的担保，包括但不限于适销性、特定用途适用性、非侵权性的担保。
-
-因使用本项目或其信息而产生的任何直接或间接损失，作者不承担责任。
-
----
-
-## English
-
-### 1. Grant
-
-Subject to full compliance with this license, anyone may, free of charge:
-
-- **Use** the Project, including running it locally or deploying it to your own
-  devices or servers
-- **Copy** the source code and data
-- **Modify** the Project and create derivative works
-- **Distribute** verbatim copies or your modified version
-
-### 2. Conditions
-
-**No commercial use.** You may not use the Project, in original or modified form,
-for any commercial purpose. This includes, without limitation:
-
-- offering it as part of a paid product or paid service
-- using it to promote or sell any goods or services
-- using it as the basis for client work or a paid engagement
-- delivering it as commercial training or consulting material
-- using it on a website or application that carries advertising or subscription revenue
-
-**No resale.** You may not sell, resell, rent, or charge for support of the Project
-or any derivative work.
-
-**Keep this notice.** Any copy, distribution, modification or derivative work must
-retain this license in full, along with attribution to the original author and a
-link to the project.
-
-**Keep upstream attribution.** The initial catalog was seeded from the
-`public-apis` project, which is MIT licensed. Its attribution and license text are
-in `THIRD-PARTY-NOTICES.md` and must not be removed.
-
-### 3. Data and accuracy
-
-The API information here comes from public sources and is assembled by automated
-probes.
-
-- No warranty is given as to accuracy, completeness or currency.
-- Fields marked `unknown` are unverified.
-- Availability and CORS figures come from a single network vantage point and
-  describe only what that vantage point observed.
-- All trademarks and copyrights in the referenced APIs belong to their owners.
-  This Project is an index and has no affiliation with, or endorsement by, any
-  vendor.
-
-### 4. Disclaimer
-
-The Project is provided "as is", without warranty of any kind, express or implied,
-including but not limited to the warranties of merchantability, fitness for a
-particular purpose and non-infringement.
-
-The author accepts no liability for any direct or indirect loss arising from use
-of the Project or the information in it.
-
----
-
-## 联系方式 / Contact
-
-商业授权请先联系作者取得书面许可。
-For commercial licensing, contact the author for prior written permission.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -116,16 +116,16 @@ export default function DataPage() {
       <section className="mt-12">
         <h2 className="text-lg font-semibold tracking-tight">Licensing</h2>
         <div className="mt-3 max-w-2xl space-y-3 text-sm text-muted">
-          <p className="rounded-md border border-warn/40 bg-warn/8 px-3 py-2">
-            <strong className="font-semibold">For study and technical exchange only.</strong>{" "}
-            Commercial use is not permitted.{" "}
+          <p className="rounded-md border border-ok/40 bg-ok/8 px-3 py-2">
+            <strong className="font-semibold">MIT.</strong> Use it, modify it, ship it, sell it —
+            just keep the copyright notice.{" "}
             <Link href="/license" className="text-brand hover:underline">
               Full terms
             </Link>
           </p>
           <p>
-            You may read, copy, modify, run and share this project. You may not use it in a paid
-            product or service, as part of client work, or otherwise commercially.
+            The catalog can be redistributed, including commercially. A dataset is more useful when
+            people can build on it without asking first.
           </p>
           <p>
             Upstream catalog fields come from{" "}
@@ -137,9 +137,7 @@ export default function DataPage() {
             >
               public-apis
             </a>
-            , which is MIT licensed. Those fields stay under MIT and their attribution must be
-            kept. What this project added — rewritten descriptions, derived base URLs, measured
-            availability and CORS values — falls under the non-commercial terms.
+            , which is also MIT licensed, so the two are compatible.
           </p>
         </div>
       </section>

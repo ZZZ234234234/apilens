@@ -1,9 +1,6 @@
 # APILens
 
-> **For study and technical exchange only. Commercial use is not permitted.**
-> See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-
-A self-hostable directory of public APIs, for learning how one is built.
+A self-hostable directory of public APIs where the numbers are measured.
 
 Most API directories are link farms: the links rot, the auth column is wrong, and
 nobody notices because nothing is measured. APILens keeps the catalog in the
@@ -15,7 +12,7 @@ availability and CORS, so every number on the site came from a real request.
 - **429 with a measured CORS value**, 205 of them on a route the vendor documents
 - **No database** — the catalog is files in git
 - **JSON and CSV export** built in
-- **Non-commercial licence** — upstream `public-apis` fields remain MIT
+- **MIT licensed** — use it, fork it, ship it, sell it
 
 ## Quick start
 
@@ -410,14 +407,8 @@ MIT; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## License
 
-**Non-commercial.** This project is provided for study and technical exchange
-only. You may read, copy, modify, run and share it. You may not use it in a paid
-product or service, as part of client work, or otherwise commercially, and you may
-not sell it. The full terms are in [LICENSE](LICENSE).
+MIT. Use it, modify it, ship it, sell it — keep the copyright notice and you are
+done. Full text in [LICENSE](LICENSE).
 
-One wrinkle worth understanding before you reuse anything here: the upstream
-`public-apis` data is MIT, which permits commercial use of *those raw fields*.
-What this project added — rewritten descriptions, derived base URLs, measured
-availability and CORS values, endpoint lists — is covered by the non-commercial
-terms. In practice, someone who wants the raw list for commercial work can take it
-from `public-apis` directly; they cannot take this project's additions with it.
+The upstream `public-apis` data is also MIT, so the two are compatible and there is
+no licensing arithmetic to work through before you can build on this.
