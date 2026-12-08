@@ -2,6 +2,8 @@
 
 A self-hostable directory of public APIs where the numbers are measured.
 
+![APILens homepage](docs/screenshots/home.png)
+
 Most API directories are link farms: the links rot, the auth column is wrong, and
 nobody notices because nothing is measured. APILens keeps the catalog in the
 repository as one JSON file per entry, and runs probe workers that measure
@@ -13,6 +15,24 @@ availability and CORS, so every number on the site came from a real request.
 - **No database** — the catalog is files in git
 - **JSON and CSV export** built in
 - **MIT licensed** — use it, fork it, ship it, sell it
+
+## What the data looks like
+
+Every field records where it came from. `measured` means a probe produced it;
+`unknown` means nobody has verified it, and the site says so rather than carrying a
+guess.
+
+![Entry detail page](docs/screenshots/detail.png)
+
+The status report sorts by uptime and shows how many samples each figure rests on,
+because a percentage computed from one request is not an uptime rate.
+
+![Availability report](docs/screenshots/status.png)
+
+Per-entry latency history is drawn as inline SVG — no charting dependency, and
+inconclusive samples are plotted as gaps rather than as slow responses.
+
+![Latency history](docs/screenshots/latency.png)
 
 ## Quick start
 
