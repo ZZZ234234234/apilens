@@ -13,10 +13,10 @@
     "freeTier": null,
     "notes": null
   },
-  "status": "down",
+  "status": "active",
   "sources": [
     "public-apis"
   ],
-  "statusReason": "3 consecutive conclusive failures",
-  "statusChangedAt": "2026-12-06T06:29:53.364Z"
+  "statusReason": null,
+  "statusChangedAt": "2026-12-11T20:53:00.980Z"
 }
