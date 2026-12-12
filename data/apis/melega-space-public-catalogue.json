@@ -1,0 +1,16 @@
+{
+  "name": "Melega Space Public Catalogue (Beta)",
+  "slug": "melega-space-public-catalogue",
+  "category": "cryptocurrency",
+  "description": "A public beta catalogue describing read endpoints for project and market discovery on Melega Space.",
+  "docsUrl": "https://melega.space/developers",
+  "host": "melega.space",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": "Public catalogue read",
+    "notes": "Attribute Melega Space with a source link. Public access is intended for reasonable, non-commercial polling. No numeric quota is published."
+  }
+}
