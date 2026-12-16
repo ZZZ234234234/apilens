@@ -4,9 +4,9 @@
     "uptime30d": 100,
     "p50ms": 1218,
     "p95ms": 1621,
-    "lastCheckedAt": "2026-12-08T15:32:28.489Z",
+    "lastCheckedAt": "2026-12-16T15:25:11.885Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "github": {
     "uptime7d": 100,
@@ -40,9 +40,9 @@
     "uptime30d": 100,
     "p50ms": 848,
     "p95ms": 2534,
-    "lastCheckedAt": "2026-12-08T15:32:20.139Z",
+    "lastCheckedAt": "2026-12-16T15:25:02.386Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "nasa": {
     "uptime7d": 100,
@@ -76,9 +76,9 @@
     "uptime30d": 100,
     "p50ms": 626,
     "p95ms": 1557,
-    "lastCheckedAt": "2026-12-08T15:32:20.672Z",
+    "lastCheckedAt": "2026-12-16T15:25:02.862Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "coingecko": {
     "uptime7d": null,
@@ -101,83 +101,83 @@
   "0x": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2642,
+    "p50ms": 2433,
     "p95ms": 3703,
-    "lastCheckedAt": "2026-12-08T15:32:21.802Z",
+    "lastCheckedAt": "2026-12-16T15:25:03.839Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "10ml-fragrance-index": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1339,
+    "p50ms": 1195,
     "p95ms": 2115,
-    "lastCheckedAt": "2026-12-08T15:32:22.713Z",
+    "lastCheckedAt": "2026-12-16T15:25:04.530Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "12happy": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1410,
+    "p50ms": 1373,
     "p95ms": 2420,
-    "lastCheckedAt": "2026-12-08T15:32:23.727Z",
+    "lastCheckedAt": "2026-12-16T15:25:05.778Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "17nas": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1486,
+    "p50ms": 1448,
     "p95ms": 1897,
-    "lastCheckedAt": "2026-12-08T15:32:24.318Z",
+    "lastCheckedAt": "2026-12-16T15:25:06.335Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "1forge": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2965,
+    "p50ms": 2948,
     "p95ms": 5612,
-    "lastCheckedAt": "2026-12-08T15:32:25.736Z",
+    "lastCheckedAt": "2026-12-16T15:25:07.790Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "1inch": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 994,
+    "p50ms": 926,
     "p95ms": 2202,
-    "lastCheckedAt": "2026-12-08T15:32:26.369Z",
+    "lastCheckedAt": "2026-12-16T15:25:08.294Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "1pt": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1227,
-    "p95ms": 1310,
-    "lastCheckedAt": "2026-12-08T15:32:27.399Z",
+    "p95ms": 2196,
+    "lastCheckedAt": "2026-12-16T15:25:10.890Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "24-pull-requests": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1142,
+    "p50ms": 1135,
     "p95ms": 2034,
-    "lastCheckedAt": "2026-12-08T15:32:29.151Z",
+    "lastCheckedAt": "2026-12-16T15:25:12.484Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "3dtexel": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1341,
+    "p50ms": 1286,
     "p95ms": 1688,
-    "lastCheckedAt": "2026-12-08T15:32:29.931Z",
+    "lastCheckedAt": "2026-12-16T15:25:13.237Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "49-gallery-historical-data": {
     "uptime7d": null,
@@ -192,37 +192,37 @@
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1203,
-    "p95ms": 1300,
-    "lastCheckedAt": "2026-12-08T15:32:30.748Z",
+    "p95ms": 2281,
+    "lastCheckedAt": "2026-12-16T15:25:15.918Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "5dollarfootball": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1853,
+    "p50ms": 1685,
     "p95ms": 4389,
-    "lastCheckedAt": "2026-12-08T15:32:31.720Z",
+    "lastCheckedAt": "2026-12-16T15:25:16.623Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "7digital": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 3127,
+    "p50ms": 2666,
     "p95ms": 3890,
-    "lastCheckedAt": "2026-12-08T15:32:33.243Z",
+    "lastCheckedAt": "2026-12-16T15:25:17.442Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "7timer": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 513,
+    "p50ms": 492,
     "p95ms": 812,
-    "lastCheckedAt": "2026-12-08T15:32:34.093Z",
+    "lastCheckedAt": "2026-12-16T15:25:18.264Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "a-b-blia-digital": {
     "uptime7d": null,
@@ -236,110 +236,110 @@
   "abuseipdb": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 850,
+    "p50ms": 809,
     "p95ms": 1637,
-    "lastCheckedAt": "2026-12-08T15:32:34.658Z",
+    "lastCheckedAt": "2026-12-16T15:25:18.845Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "accuweather": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:32:35.208Z",
+    "lastCheckedAt": "2026-12-16T15:25:19.306Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "acesapi": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 610,
+    "p50ms": 418,
     "p95ms": 779,
-    "lastCheckedAt": "2026-12-08T15:32:35.896Z",
+    "lastCheckedAt": "2026-12-16T15:25:19.955Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "acrelens": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1982,
+    "p50ms": 1793,
     "p95ms": 2067,
-    "lastCheckedAt": "2026-12-08T15:32:36.619Z",
+    "lastCheckedAt": "2026-12-16T15:25:20.556Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "actinia-grass-gis": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2361,
+    "p50ms": 2313,
     "p95ms": 4778,
-    "lastCheckedAt": "2026-12-08T15:32:38.100Z",
+    "lastCheckedAt": "2026-12-16T15:25:21.920Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "adapterspot": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1447,
+    "p50ms": 1414,
     "p95ms": 2012,
-    "lastCheckedAt": "2026-12-08T15:32:39.048Z",
+    "lastCheckedAt": "2026-12-16T15:25:22.761Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "addressmock": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1157,
+    "p50ms": 1098,
     "p95ms": 3025,
-    "lastCheckedAt": "2026-12-08T15:32:39.687Z",
+    "lastCheckedAt": "2026-12-16T15:25:23.416Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "administrative-divisons-db": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1608,
+    "p50ms": 1478,
     "p95ms": 2094,
-    "lastCheckedAt": "2026-12-08T15:32:40.576Z",
+    "lastCheckedAt": "2026-12-16T15:25:25.295Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "adresse-data-gouv-fr": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1366,
+    "p50ms": 1093,
     "p95ms": 2310,
-    "lastCheckedAt": "2026-12-08T15:32:41.448Z",
+    "lastCheckedAt": "2026-12-16T15:25:26.068Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ads-b-exchange": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2487,
+    "p50ms": 2358,
     "p95ms": 3240,
-    "lastCheckedAt": "2026-12-08T15:32:42.966Z",
+    "lastCheckedAt": "2026-12-16T15:25:27.499Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "advice-slip": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1896,
+    "p50ms": 1889,
     "p95ms": 2723,
-    "lastCheckedAt": "2026-12-08T15:32:44.066Z",
+    "lastCheckedAt": "2026-12-16T15:25:28.529Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "adzuna": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2024,
+    "p50ms": 1858,
     "p95ms": 5734,
-    "lastCheckedAt": "2026-12-08T15:32:44.886Z",
+    "lastCheckedAt": "2026-12-16T15:25:29.205Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aemet": {
     "uptime7d": null,
@@ -353,20 +353,20 @@
   "aether-bridge": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1125,
+    "p50ms": 999,
     "p95ms": 1864,
-    "lastCheckedAt": "2026-12-08T15:32:45.762Z",
+    "lastCheckedAt": "2026-12-16T15:25:30.279Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aether-x-port-congestion-oracle": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 949,
+    "p50ms": 940,
     "p95ms": 3200,
-    "lastCheckedAt": "2026-12-08T15:32:46.349Z",
+    "lastCheckedAt": "2026-12-16T15:25:30.799Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aether-x-port-congestion": {
     "uptime7d": null,
@@ -380,56 +380,56 @@
   "africa-compliance-data": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 875,
+    "p50ms": 580,
     "p95ms": 1639,
-    "lastCheckedAt": "2026-12-08T15:32:46.955Z",
+    "lastCheckedAt": "2026-12-16T15:25:31.447Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aftership": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-09T17:54:24.213Z",
+    "lastCheckedAt": "2026-12-16T15:25:31.981Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "agent-data-hub": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 6313,
     "p95ms": 7610,
-    "lastCheckedAt": "2026-12-09T17:54:34.616Z",
-    "lastStatus": "unknown",
-    "sampleCount": 7
+    "lastCheckedAt": "2026-12-16T15:25:32.903Z",
+    "lastStatus": "up",
+    "sampleCount": 8
   },
   "agent-nexus": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 3205,
+    "p50ms": 2946,
     "p95ms": 6649,
-    "lastCheckedAt": "2026-12-09T17:54:37.438Z",
+    "lastCheckedAt": "2026-12-16T15:25:34.359Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "agent-verifier": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2016,
+    "p50ms": 1888,
     "p95ms": 2675,
-    "lastCheckedAt": "2026-12-09T17:54:38.922Z",
+    "lastCheckedAt": "2026-12-16T15:25:35.311Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "agentisend": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1204,
+    "p50ms": 1180,
     "p95ms": 1826,
-    "lastCheckedAt": "2026-12-09T17:54:39.497Z",
+    "lastCheckedAt": "2026-12-16T15:25:35.922Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "agentpay-doc-tools": {
     "uptime7d": null,
@@ -452,11 +452,11 @@
   "agify-io": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1839,
+    "p50ms": 1711,
     "p95ms": 3079,
-    "lastCheckedAt": "2026-12-09T17:54:40.432Z",
+    "lastCheckedAt": "2026-12-16T15:25:36.684Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "agpc-domain-check": {
     "uptime7d": null,
@@ -470,128 +470,128 @@
   "ai-dev-jobs": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1208,
+    "p50ms": 947,
     "p95ms": 3023,
-    "lastCheckedAt": "2026-12-09T17:54:40.966Z",
+    "lastCheckedAt": "2026-12-16T15:25:37.453Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-economics-tools": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1457,
+    "p50ms": 1422,
     "p95ms": 2948,
-    "lastCheckedAt": "2026-12-09T17:54:41.823Z",
+    "lastCheckedAt": "2026-12-16T15:25:38.135Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-for-thai": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1440,
+    "p50ms": 1417,
     "p95ms": 3469,
-    "lastCheckedAt": "2026-12-09T17:54:43.135Z",
+    "lastCheckedAt": "2026-12-16T15:25:39.497Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-form": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 626,
+    "p50ms": 482,
     "p95ms": 1087,
-    "lastCheckedAt": "2026-12-09T17:54:44.018Z",
+    "lastCheckedAt": "2026-12-16T15:25:40.066Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-gif-maker": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 739,
+    "p50ms": 730,
     "p95ms": 1364,
-    "lastCheckedAt": "2026-12-09T17:54:44.732Z",
+    "lastCheckedAt": "2026-12-16T15:25:40.529Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-law-tracker": {
-    "uptime7d": 100,
-    "uptime30d": 100,
-    "p50ms": 185,
+    "uptime7d": 50,
+    "uptime30d": 50,
+    "p50ms": 162,
     "p95ms": 185,
-    "lastCheckedAt": "2026-12-09T17:54:45.320Z",
-    "lastStatus": "up",
-    "sampleCount": 7
+    "lastCheckedAt": "2026-12-16T15:25:41.095Z",
+    "lastStatus": "down",
+    "sampleCount": 8
   },
   "ai-mastering": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 986,
+    "p50ms": 985,
     "p95ms": 2183,
-    "lastCheckedAt": "2026-12-09T17:54:45.953Z",
+    "lastCheckedAt": "2026-12-16T15:25:41.809Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-rate-card": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2445,
+    "p50ms": 2438,
     "p95ms": 5158,
-    "lastCheckedAt": "2026-12-09T17:54:46.996Z",
+    "lastCheckedAt": "2026-12-16T15:25:42.836Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-sense": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1043,
+    "p50ms": 1031,
     "p95ms": 3520,
-    "lastCheckedAt": "2026-12-09T17:54:48.271Z",
+    "lastCheckedAt": "2026-12-16T15:25:43.603Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-stupid-level": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2159,
+    "p50ms": 1944,
     "p95ms": 6096,
-    "lastCheckedAt": "2026-12-09T17:54:49.434Z",
+    "lastCheckedAt": "2026-12-16T15:25:44.555Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ai-trainer-work": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1101,
+    "p50ms": 1097,
     "p95ms": 1371,
-    "lastCheckedAt": "2026-12-09T17:54:50.105Z",
+    "lastCheckedAt": "2026-12-16T15:25:45.634Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "air-stock-discovery": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 932,
+    "p50ms": 895,
     "p95ms": 1122,
-    "lastCheckedAt": "2026-12-09T17:54:50.886Z",
+    "lastCheckedAt": "2026-12-16T15:25:46.322Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "airnow": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2195,
+    "p50ms": 2068,
     "p95ms": 4558,
-    "lastCheckedAt": "2026-12-09T17:54:51.599Z",
+    "lastCheckedAt": "2026-12-16T15:25:47.009Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "airportmiles": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1581,
+    "p50ms": 1575,
     "p95ms": 2197,
-    "lastCheckedAt": "2026-12-09T17:54:52.610Z",
+    "lastCheckedAt": "2026-12-16T15:25:47.688Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "airportsapi": {
     "uptime7d": null,
@@ -605,83 +605,83 @@
   "airtable": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1813,
+    "p50ms": 1454,
     "p95ms": 1958,
-    "lastCheckedAt": "2026-12-09T17:54:53.518Z",
+    "lastCheckedAt": "2026-12-16T15:25:48.337Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "airtel-ip": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-09T17:54:54.175Z",
+    "lastCheckedAt": "2026-12-16T15:25:48.984Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ais-hub": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1873,
+    "p50ms": 1840,
     "p95ms": 4048,
-    "lastCheckedAt": "2026-12-09T17:54:55.935Z",
+    "lastCheckedAt": "2026-12-16T15:25:50.486Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ais-trail": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 992,
+    "p50ms": 569,
     "p95ms": 1149,
-    "lastCheckedAt": "2026-12-09T17:54:56.640Z",
+    "lastCheckedAt": "2026-12-16T15:25:51.145Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "alchemy-ethereum": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1163,
+    "p50ms": 925,
     "p95ms": 2478,
-    "lastCheckedAt": "2026-12-09T17:54:57.458Z",
+    "lastCheckedAt": "2026-12-16T15:25:51.704Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aletheia": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 954,
+    "p50ms": 916,
     "p95ms": 2105,
-    "lastCheckedAt": "2026-12-09T17:54:58.025Z",
+    "lastCheckedAt": "2026-12-16T15:25:52.191Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "alienvault-open-threat-exchange-otx": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 791,
+    "p50ms": 770,
     "p95ms": 1331,
-    "lastCheckedAt": "2026-12-09T17:54:58.716Z",
+    "lastCheckedAt": "2026-12-16T15:25:52.873Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "allowly-hiring-evidence": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-09T17:54:59.407Z",
+    "lastCheckedAt": "2026-12-16T15:25:53.496Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "allratestoday": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1574,
+    "p50ms": 1322,
     "p95ms": 1848,
-    "lastCheckedAt": "2026-12-09T17:55:00.199Z",
+    "lastCheckedAt": "2026-12-16T15:25:54.539Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "allscreenshots": {
     "uptime7d": null,
@@ -695,38 +695,38 @@
   "alpaca": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1040,
+    "p50ms": 1038,
     "p95ms": 2204,
-    "lastCheckedAt": "2026-12-09T17:55:00.956Z",
+    "lastCheckedAt": "2026-12-16T15:25:55.036Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "alpha-mossland": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 482,
     "p95ms": 689,
-    "lastCheckedAt": "2026-12-09T17:55:01.839Z",
+    "lastCheckedAt": "2026-12-16T15:25:56.046Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "alpha-vantage": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1317,
     "p95ms": 2125,
-    "lastCheckedAt": "2026-12-09T17:55:02.421Z",
+    "lastCheckedAt": "2026-12-16T15:25:56.502Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "alphagrowth": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1235,
+    "p50ms": 986,
     "p95ms": 2635,
-    "lastCheckedAt": "2026-12-09T17:55:03.112Z",
+    "lastCheckedAt": "2026-12-16T15:25:57.068Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "am-thyste": {
     "uptime7d": null,
@@ -740,47 +740,47 @@
   "amadeus-for-developers": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2202,
+    "p50ms": 2059,
     "p95ms": 9564,
-    "lastCheckedAt": "2026-12-09T17:55:04.075Z",
+    "lastCheckedAt": "2026-12-16T15:25:57.781Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "amanah-sunnah": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 3705,
+    "p50ms": 3034,
     "p95ms": 5527,
-    "lastCheckedAt": "2026-12-09T17:55:06.119Z",
+    "lastCheckedAt": "2026-12-16T15:26:00.114Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "amazonscraperapi": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1024,
+    "p50ms": 971,
     "p95ms": 1656,
-    "lastCheckedAt": "2026-12-09T17:55:06.783Z",
+    "lastCheckedAt": "2026-12-16T15:26:00.932Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "amberone": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 887,
+    "p50ms": 858,
     "p95ms": 1752,
-    "lastCheckedAt": "2026-12-09T17:55:07.914Z",
+    "lastCheckedAt": "2026-12-16T15:26:01.455Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "amdoren": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1807,
+    "p50ms": 1683,
     "p95ms": 3892,
-    "lastCheckedAt": "2026-12-09T17:55:08.839Z",
+    "lastCheckedAt": "2026-12-16T15:26:02.283Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "amiiboapi": {
     "uptime7d": null,
@@ -794,47 +794,47 @@
   "ampost": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 797,
+    "p50ms": 546,
     "p95ms": 1159,
-    "lastCheckedAt": "2026-12-09T17:55:09.653Z",
+    "lastCheckedAt": "2026-12-16T15:26:03.098Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "an-api-of-ice-and-fire": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1121,
+    "p50ms": 938,
     "p95ms": 3028,
-    "lastCheckedAt": "2026-12-09T17:55:10.185Z",
+    "lastCheckedAt": "2026-12-16T15:26:03.792Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aniapi": {
-    "uptime7d": 100,
+    "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 899,
     "p95ms": 899,
-    "lastCheckedAt": "2026-12-09T17:55:11.089Z",
+    "lastCheckedAt": "2026-12-16T15:26:05.031Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "anidb": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-09T17:55:11.585Z",
+    "lastCheckedAt": "2026-12-16T15:26:05.561Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "anilist": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 807,
-    "p95ms": 1395,
-    "lastCheckedAt": "2026-12-09T17:55:12.792Z",
+    "p50ms": 1395,
+    "p95ms": 3162,
+    "lastCheckedAt": "2026-12-16T15:26:09.123Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "animal-crossing-new-horizons": {
     "uptime7d": null,
@@ -848,92 +848,92 @@
   "animechan": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 570,
-    "p95ms": 1000,
-    "lastCheckedAt": "2026-12-09T17:55:13.763Z",
+    "p50ms": 1000,
+    "p95ms": 3149,
+    "lastCheckedAt": "2026-12-16T15:26:12.672Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "animefacts": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 890,
+    "p50ms": 838,
     "p95ms": 1921,
-    "lastCheckedAt": "2026-12-09T17:55:14.451Z",
+    "lastCheckedAt": "2026-12-16T15:26:13.176Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "animenewsnetwork": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 376,
+    "p50ms": 116,
     "p95ms": 376,
-    "lastCheckedAt": "2026-12-09T17:55:15.227Z",
+    "lastCheckedAt": "2026-12-16T15:26:13.693Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "anon-li": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1145,
+    "p50ms": 899,
     "p95ms": 3374,
-    "lastCheckedAt": "2026-12-09T17:55:15.991Z",
+    "lastCheckedAt": "2026-12-16T15:26:14.536Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "answerline": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1736,
+    "p50ms": 1108,
     "p95ms": 5847,
-    "lastCheckedAt": "2026-12-09T17:55:16.711Z",
+    "lastCheckedAt": "2026-12-16T15:26:15.278Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "anycrap": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2459,
+    "p50ms": 1800,
     "p95ms": 5347,
-    "lastCheckedAt": "2026-12-09T17:55:18.271Z",
+    "lastCheckedAt": "2026-12-16T15:26:17.052Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apache-superset": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 938,
     "p95ms": 1906,
-    "lastCheckedAt": "2026-12-09T17:55:18.761Z",
+    "lastCheckedAt": "2026-12-16T15:26:17.607Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "api-direct": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 858,
     "p95ms": 1648,
-    "lastCheckedAt": "2026-12-09T17:55:19.669Z",
+    "lastCheckedAt": "2026-12-16T15:26:18.281Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "api-football": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-09T17:55:20.278Z",
+    "lastCheckedAt": "2026-12-16T15:26:18.789Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "api-gr-tis": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-09T17:55:20.948Z",
+    "lastCheckedAt": "2026-12-16T15:26:19.409Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "api-mint": {
     "uptime7d": null,
@@ -947,92 +947,92 @@
   "api-setu": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2018,
+    "p50ms": 1899,
     "p95ms": 2018,
-    "lastCheckedAt": "2026-12-09T17:55:23.367Z",
+    "lastCheckedAt": "2026-12-16T15:26:21.709Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "api-tool-calls": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1703,
+    "p50ms": 1358,
     "p95ms": 2254,
-    "lastCheckedAt": "2026-12-09T17:55:24.175Z",
+    "lastCheckedAt": "2026-12-16T15:26:22.650Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "api2convert": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1940,
+    "p50ms": 1778,
     "p95ms": 2524,
-    "lastCheckedAt": "2026-12-09T17:55:25.549Z",
+    "lastCheckedAt": "2026-12-16T15:26:23.693Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apicagent": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1295,
+    "p50ms": 1223,
     "p95ms": 1827,
-    "lastCheckedAt": "2026-12-09T17:55:26.212Z",
+    "lastCheckedAt": "2026-12-16T15:26:24.633Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apiflash": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1628,
+    "p50ms": 1212,
     "p95ms": 4292,
-    "lastCheckedAt": "2026-12-09T17:55:26.884Z",
+    "lastCheckedAt": "2026-12-16T15:26:25.182Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apiip": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1126,
+    "p50ms": 1103,
     "p95ms": 1776,
-    "lastCheckedAt": "2026-12-09T17:55:27.499Z",
+    "lastCheckedAt": "2026-12-16T15:26:25.731Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apilayer-aviationstack": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1716,
+    "p50ms": 1418,
     "p95ms": 2939,
-    "lastCheckedAt": "2026-12-09T17:55:28.428Z",
+    "lastCheckedAt": "2026-12-16T15:26:26.310Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apilayer-languagelayer": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1491,
+    "p50ms": 1466,
     "p95ms": 2405,
-    "lastCheckedAt": "2026-12-09T17:55:28.970Z",
+    "lastCheckedAt": "2026-12-16T15:26:27.010Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apilayer-pdflayer": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1538,
+    "p50ms": 1179,
     "p95ms": 2021,
-    "lastCheckedAt": "2026-12-09T17:55:29.872Z",
+    "lastCheckedAt": "2026-12-16T15:26:27.756Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apillow": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1541,
+    "p50ms": 1413,
     "p95ms": 5661,
-    "lastCheckedAt": "2026-12-09T17:55:30.534Z",
+    "lastCheckedAt": "2026-12-16T15:26:28.306Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apimedic": {
     "uptime7d": null,
@@ -1046,146 +1046,146 @@
   "apimetro": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1352,
+    "p50ms": 1317,
     "p95ms": 2133,
-    "lastCheckedAt": "2026-12-09T17:55:31.333Z",
+    "lastCheckedAt": "2026-12-16T15:26:28.906Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apipj": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 5140,
+    "p50ms": 926,
     "p95ms": 5291,
-    "lastCheckedAt": "2026-12-09T17:55:32.658Z",
+    "lastCheckedAt": "2026-12-16T15:26:30.074Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apis-guru": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 4289,
     "p95ms": 7158,
-    "lastCheckedAt": "2026-12-09T17:55:36.329Z",
+    "lastCheckedAt": "2026-12-16T15:26:34.857Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apitemplate-io": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 927,
+    "p50ms": 911,
     "p95ms": 1784,
-    "lastCheckedAt": "2026-12-09T17:55:36.967Z",
+    "lastCheckedAt": "2026-12-16T15:26:35.528Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apixu": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2693,
+    "p50ms": 2040,
     "p95ms": 5518,
-    "lastCheckedAt": "2026-12-09T17:55:37.963Z",
+    "lastCheckedAt": "2026-12-16T15:26:36.250Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apizone": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 403,
+    "p50ms": 344,
     "p95ms": 1354,
-    "lastCheckedAt": "2026-12-09T17:55:38.483Z",
+    "lastCheckedAt": "2026-12-16T15:26:36.823Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "apogeoapi": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2215,
+    "p50ms": 2181,
     "p95ms": 3715,
-    "lastCheckedAt": "2026-12-09T17:55:39.456Z",
+    "lastCheckedAt": "2026-12-16T15:26:37.640Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "appgoat": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1635,
+    "p50ms": 1520,
     "p95ms": 1992,
-    "lastCheckedAt": "2026-12-09T17:55:40.266Z",
+    "lastCheckedAt": "2026-12-16T15:26:38.282Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "application-environment-verification": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 873,
     "p95ms": 1377,
-    "lastCheckedAt": "2026-12-09T17:55:41.308Z",
+    "lastCheckedAt": "2026-12-16T15:26:39.864Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aqicn": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 590,
     "p95ms": 1138,
-    "lastCheckedAt": "2026-12-09T17:55:42.302Z",
+    "lastCheckedAt": "2026-12-16T15:26:41.147Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "aquanode": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 557,
     "p95ms": 1054,
-    "lastCheckedAt": "2026-12-09T17:55:43.002Z",
+    "lastCheckedAt": "2026-12-16T15:26:41.826Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "arbeitnow": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1898,
+    "p50ms": 1683,
     "p95ms": 2340,
-    "lastCheckedAt": "2026-12-09T17:55:44.368Z",
+    "lastCheckedAt": "2026-12-16T15:26:42.445Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "arbeitsamt": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1150,
+    "p50ms": 1142,
     "p95ms": 2206,
-    "lastCheckedAt": "2026-12-09T17:55:45.017Z",
+    "lastCheckedAt": "2026-12-16T15:26:43.101Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "arc": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1187,
     "p95ms": 2392,
-    "lastCheckedAt": "2026-12-09T17:55:45.710Z",
+    "lastCheckedAt": "2026-12-16T15:26:43.765Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "archive-org": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2283,
+    "p50ms": 2066,
     "p95ms": 3576,
-    "lastCheckedAt": "2026-12-09T17:55:46.923Z",
+    "lastCheckedAt": "2026-12-16T15:26:45.007Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "arcmira": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2264,
+    "p50ms": 1904,
     "p95ms": 3027,
-    "lastCheckedAt": "2026-12-09T17:55:47.602Z",
+    "lastCheckedAt": "2026-12-16T15:26:45.758Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "arcnautical": {
     "uptime7d": null,
@@ -1199,65 +1199,65 @@
   "arcsecond-io": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1855,
+    "p50ms": 1643,
     "p95ms": 2316,
-    "lastCheckedAt": "2026-12-09T17:55:48.500Z",
+    "lastCheckedAt": "2026-12-16T15:26:46.605Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "areacodecheck": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1333,
+    "p50ms": 926,
     "p95ms": 1517,
-    "lastCheckedAt": "2026-12-09T17:55:49.106Z",
+    "lastCheckedAt": "2026-12-16T15:26:47.196Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "arkleon": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1136,
+    "p50ms": 1121,
     "p95ms": 2757,
-    "lastCheckedAt": "2026-12-09T17:55:49.643Z",
+    "lastCheckedAt": "2026-12-16T15:26:47.928Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "art-institute-of-chicago": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 366,
+    "p50ms": 264,
     "p95ms": 366,
-    "lastCheckedAt": "2026-12-09T17:55:50.411Z",
+    "lastCheckedAt": "2026-12-16T15:26:48.593Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "artificial-intelligence-jobs": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 358,
     "p95ms": 730,
-    "lastCheckedAt": "2026-12-09T17:55:51.169Z",
+    "lastCheckedAt": "2026-12-16T15:26:49.117Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "arxiv": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 583,
+    "p50ms": 558,
     "p95ms": 1200,
-    "lastCheckedAt": "2026-12-09T17:55:51.739Z",
+    "lastCheckedAt": "2026-12-16T15:26:49.695Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "asana": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1659,
+    "p50ms": 1618,
     "p95ms": 2923,
-    "lastCheckedAt": "2026-12-09T17:55:52.463Z",
+    "lastCheckedAt": "2026-12-16T15:26:50.225Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "assinafy": {
     "uptime7d": 100,
@@ -6934,189 +6934,189 @@
     "uptime30d": 100,
     "p50ms": 808,
     "p95ms": 1476,
-    "lastCheckedAt": "2026-12-08T15:30:00.833Z",
+    "lastCheckedAt": "2026-12-16T15:22:31.052Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stemconsole": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1007,
     "p95ms": 1772,
-    "lastCheckedAt": "2026-12-08T15:30:01.581Z",
+    "lastCheckedAt": "2026-12-16T15:22:31.708Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sthan-io-address-autocomplete": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1270,
     "p95ms": 2096,
-    "lastCheckedAt": "2026-12-08T15:30:03.297Z",
+    "lastCheckedAt": "2026-12-16T15:22:32.673Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sthan-io-address-parser": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 776,
     "p95ms": 3680,
-    "lastCheckedAt": "2026-12-08T15:30:04.244Z",
+    "lastCheckedAt": "2026-12-16T15:22:33.460Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sthan-io-address-verification": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1349,
     "p95ms": 2998,
-    "lastCheckedAt": "2026-12-08T15:30:05.192Z",
+    "lastCheckedAt": "2026-12-16T15:22:35.103Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sthan-io-india-pin-code-autocomplete": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 810,
     "p95ms": 1777,
-    "lastCheckedAt": "2026-12-08T15:30:05.877Z",
+    "lastCheckedAt": "2026-12-16T15:22:35.874Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sthan-io-ip-geolocation": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1156,
     "p95ms": 2002,
-    "lastCheckedAt": "2026-12-08T15:30:07.434Z",
+    "lastCheckedAt": "2026-12-16T15:22:36.636Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sthan-io-reverse-geocoding": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2090,
     "p95ms": 4452,
-    "lastCheckedAt": "2026-12-08T15:30:08.111Z",
+    "lastCheckedAt": "2026-12-16T15:22:37.353Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stockdata": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1849,
     "p95ms": 3272,
-    "lastCheckedAt": "2026-12-08T15:30:08.827Z",
+    "lastCheckedAt": "2026-12-16T15:22:38.143Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stockfit": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 3475,
     "p95ms": 5349,
-    "lastCheckedAt": "2026-12-08T15:30:10.008Z",
+    "lastCheckedAt": "2026-12-16T15:22:39.192Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stoicism-quote": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1231,
-    "p95ms": 2497,
-    "lastCheckedAt": "2026-12-08T15:30:11.064Z",
+    "p95ms": 2589,
+    "lastCheckedAt": "2026-12-16T15:22:42.182Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stophy": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 3837,
+    "p50ms": 2381,
     "p95ms": 6047,
-    "lastCheckedAt": "2026-12-08T15:30:12.116Z",
+    "lastCheckedAt": "2026-12-16T15:22:42.877Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stopmailing": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 953,
     "p95ms": 1714,
-    "lastCheckedAt": "2026-12-08T15:30:12.785Z",
+    "lastCheckedAt": "2026-12-16T15:22:43.389Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "storm-glass": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1611,
     "p95ms": 3102,
-    "lastCheckedAt": "2026-12-08T15:30:14.604Z",
+    "lastCheckedAt": "2026-12-16T15:22:44.199Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "strait-of-hormuz-ship-monitor": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1199,
     "p95ms": 2228,
-    "lastCheckedAt": "2026-12-08T15:30:15.368Z",
+    "lastCheckedAt": "2026-12-16T15:22:44.981Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stranger-things-quotes": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1193,
-    "p95ms": 1539,
-    "lastCheckedAt": "2026-12-08T15:30:16.381Z",
+    "p50ms": 1225,
+    "p95ms": 2270,
+    "lastCheckedAt": "2026-12-16T15:22:47.652Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "strava": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 831,
     "p95ms": 2199,
-    "lastCheckedAt": "2026-12-08T15:30:16.916Z",
+    "lastCheckedAt": "2026-12-16T15:22:48.162Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stream": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1199,
     "p95ms": 2810,
-    "lastCheckedAt": "2026-12-08T15:30:17.982Z",
+    "lastCheckedAt": "2026-12-16T15:22:49.359Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "strikerapi": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 523,
     "p95ms": 1375,
-    "lastCheckedAt": "2026-12-08T15:30:18.689Z",
+    "lastCheckedAt": "2026-12-16T15:22:49.986Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stromberg-quotes": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2146,
     "p95ms": 5234,
-    "lastCheckedAt": "2026-12-08T15:30:20.406Z",
+    "lastCheckedAt": "2026-12-16T15:22:51.585Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "stytch": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1184,
     "p95ms": 1796,
-    "lastCheckedAt": "2026-12-08T15:30:21.376Z",
+    "lastCheckedAt": "2026-12-16T15:22:52.599Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "styvio": {
     "uptime7d": null,
@@ -7132,63 +7132,63 @@
     "uptime30d": 100,
     "p50ms": 1808,
     "p95ms": 3540,
-    "lastCheckedAt": "2026-12-08T15:30:23.162Z",
+    "lastCheckedAt": "2026-12-16T15:22:53.724Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sugra": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2937,
+    "p50ms": 3078,
     "p95ms": 5156,
-    "lastCheckedAt": "2026-12-08T15:30:24.065Z",
+    "lastCheckedAt": "2026-12-16T15:22:58.516Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sunor": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 3103,
     "p95ms": 5831,
-    "lastCheckedAt": "2026-12-08T15:30:24.899Z",
+    "lastCheckedAt": "2026-12-16T15:22:59.904Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "sunrise-and-sunset": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1329,
     "p95ms": 3663,
-    "lastCheckedAt": "2026-12-08T15:30:25.625Z",
+    "lastCheckedAt": "2026-12-16T15:23:00.472Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "supercrontab-mock-endpoints": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1156,
     "p95ms": 1532,
-    "lastCheckedAt": "2026-12-08T15:30:26.717Z",
+    "lastCheckedAt": "2026-12-16T15:23:01.678Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "superduperbundle": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1037,
     "p95ms": 1171,
-    "lastCheckedAt": "2026-12-08T15:30:27.595Z",
+    "lastCheckedAt": "2026-12-16T15:23:02.253Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "superheroes": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1221,
     "p95ms": 3592,
-    "lastCheckedAt": "2026-12-08T15:30:28.393Z",
+    "lastCheckedAt": "2026-12-16T15:23:03.152Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "suprsend": {
     "uptime7d": null,
@@ -7204,9 +7204,9 @@
     "uptime30d": 100,
     "p50ms": 680,
     "p95ms": 1418,
-    "lastCheckedAt": "2026-12-08T15:30:29.045Z",
+    "lastCheckedAt": "2026-12-16T15:23:04.048Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "suredbits": {
     "uptime7d": null,
@@ -7222,360 +7222,360 @@
     "uptime30d": 100,
     "p50ms": 459,
     "p95ms": 1058,
-    "lastCheckedAt": "2026-12-08T15:30:29.656Z",
+    "lastCheckedAt": "2026-12-16T15:23:04.762Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "suumer": {
-    "uptime7d": 66.66666666666666,
-    "uptime30d": 66.66666666666666,
+    "uptime7d": 100,
+    "uptime30d": 71.42857142857143,
     "p50ms": 1637,
     "p95ms": 3652,
-    "lastCheckedAt": "2026-12-08T15:30:30.530Z",
+    "lastCheckedAt": "2026-12-16T15:23:05.530Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "swanum-comps": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1646,
     "p95ms": 9864,
-    "lastCheckedAt": "2026-12-08T15:30:31.543Z",
+    "lastCheckedAt": "2026-12-16T15:23:06.534Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "swapi-graphql": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1705,
     "p95ms": 2377,
-    "lastCheckedAt": "2026-12-08T15:30:32.367Z",
+    "lastCheckedAt": "2026-12-16T15:23:07.279Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "swapi": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1080,
     "p95ms": 6492,
-    "lastCheckedAt": "2026-12-08T15:30:32.911Z",
+    "lastCheckedAt": "2026-12-16T15:23:07.748Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "swarmmemo": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1506,
     "p95ms": 6086,
-    "lastCheckedAt": "2026-12-08T15:30:33.761Z",
+    "lastCheckedAt": "2026-12-16T15:23:08.525Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "swiftedge": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1173,
     "p95ms": 2598,
-    "lastCheckedAt": "2026-12-08T15:30:34.451Z",
+    "lastCheckedAt": "2026-12-16T15:23:09.392Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "swiftkanban": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:30:35.261Z",
+    "lastCheckedAt": "2026-12-16T15:23:10.181Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "swiftnodes": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1943,
     "p95ms": 2812,
-    "lastCheckedAt": "2026-12-08T15:30:36.835Z",
+    "lastCheckedAt": "2026-12-16T15:23:11.645Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "synonyms": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1370,
     "p95ms": 1808,
-    "lastCheckedAt": "2026-12-08T15:30:37.565Z",
+    "lastCheckedAt": "2026-12-16T15:23:12.223Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "t21": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1289,
     "p95ms": 3003,
-    "lastCheckedAt": "2026-12-08T15:30:38.202Z",
+    "lastCheckedAt": "2026-12-16T15:23:12.732Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tacofancy": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 821,
-    "p95ms": 1516,
-    "lastCheckedAt": "2026-12-08T15:30:39.065Z",
+    "p50ms": 1268,
+    "p95ms": 4252,
+    "lastCheckedAt": "2026-12-16T15:23:17.384Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tallytopia": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1181,
     "p95ms": 1967,
-    "lastCheckedAt": "2026-12-08T15:30:39.924Z",
+    "lastCheckedAt": "2026-12-16T15:23:18.174Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "talordata": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 300,
+    "p50ms": 334,
     "p95ms": 3681,
-    "lastCheckedAt": "2026-12-08T15:30:40.625Z",
+    "lastCheckedAt": "2026-12-16T15:23:18.909Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tankerkoenig": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1420,
     "p95ms": 3266,
-    "lastCheckedAt": "2026-12-08T15:30:41.609Z",
+    "lastCheckedAt": "2026-12-16T15:23:19.890Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tanod": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1273,
     "p95ms": 2403,
-    "lastCheckedAt": "2026-12-08T15:30:43.072Z",
+    "lastCheckedAt": "2026-12-16T15:23:21.125Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tanvo": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 697,
     "p95ms": 970,
-    "lastCheckedAt": "2026-12-08T15:30:43.947Z",
+    "lastCheckedAt": "2026-12-16T15:23:21.849Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tastedive": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:30:44.462Z",
+    "lastCheckedAt": "2026-12-16T15:23:22.381Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tasty": {
-    "uptime7d": 100,
+    "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1594,
     "p95ms": 2188,
-    "lastCheckedAt": "2026-12-08T15:30:45.209Z",
-    "lastStatus": "up",
-    "sampleCount": 6
+    "lastCheckedAt": "2026-12-16T15:23:32.784Z",
+    "lastStatus": "unknown",
+    "sampleCount": 7
   },
   "tax-data": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2074,
     "p95ms": 2814,
-    "lastCheckedAt": "2026-12-08T15:30:46.164Z",
+    "lastCheckedAt": "2026-12-16T15:23:33.593Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "taxid": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 508,
     "p95ms": 1238,
-    "lastCheckedAt": "2026-12-08T15:30:46.862Z",
+    "lastCheckedAt": "2026-12-16T15:23:34.398Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tcgdex": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1035,
     "p95ms": 1808,
-    "lastCheckedAt": "2026-12-08T15:30:47.746Z",
+    "lastCheckedAt": "2026-12-16T15:23:35.243Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "teamsort": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1194,
     "p95ms": 1428,
-    "lastCheckedAt": "2026-12-08T15:30:48.571Z",
+    "lastCheckedAt": "2026-12-16T15:23:35.903Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tebex": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1618,
     "p95ms": 2621,
-    "lastCheckedAt": "2026-12-08T15:30:49.327Z",
+    "lastCheckedAt": "2026-12-16T15:23:36.645Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-lord-of-the-rings": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 890,
     "p95ms": 4216,
-    "lastCheckedAt": "2026-12-08T15:30:50.187Z",
+    "lastCheckedAt": "2026-12-16T15:23:37.452Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-muse": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:30:50.715Z",
+    "lastCheckedAt": "2026-12-16T15:23:37.922Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-networkery": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1457,
+    "p50ms": 1074,
     "p95ms": 1457,
-    "lastCheckedAt": "2026-12-08T15:30:52.574Z",
+    "lastCheckedAt": "2026-12-16T15:23:39.397Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-null-pointer": {
     "uptime7d": 0,
     "uptime30d": 0,
-    "p50ms": 1592,
+    "p50ms": 1263,
     "p95ms": 1957,
-    "lastCheckedAt": "2026-12-08T15:30:53.749Z",
+    "lastCheckedAt": "2026-12-16T15:23:40.495Z",
     "lastStatus": "down",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-old-reader": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1271,
-    "p95ms": 1480,
-    "lastCheckedAt": "2026-12-08T15:30:54.633Z",
+    "p95ms": 4805,
+    "lastCheckedAt": "2026-12-16T15:23:45.699Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-report-of-the-week": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1209,
-    "p95ms": 1430,
-    "lastCheckedAt": "2026-12-08T15:30:55.476Z",
+    "p95ms": 3936,
+    "lastCheckedAt": "2026-12-16T15:23:50.035Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-river": {
-    "uptime7d": 100,
+    "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 2049,
     "p95ms": 4943,
-    "lastCheckedAt": "2026-12-08T15:30:56.023Z",
+    "lastCheckedAt": "2026-12-16T15:23:50.554Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-subtitle-database": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1099,
     "p95ms": 2451,
-    "lastCheckedAt": "2026-12-08T15:30:56.696Z",
+    "lastCheckedAt": "2026-12-16T15:23:51.443Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "the-vampire-diaries": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 687,
     "p95ms": 1335,
-    "lastCheckedAt": "2026-12-08T15:30:57.499Z",
+    "lastCheckedAt": "2026-12-16T15:23:52.109Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "theaudiodb": {
-    "uptime7d": 83.33333333333334,
-    "uptime30d": 83.33333333333334,
+    "uptime7d": 100,
+    "uptime30d": 85.71428571428571,
     "p50ms": 962,
     "p95ms": 3478,
-    "lastCheckedAt": "2026-12-08T15:31:01.378Z",
+    "lastCheckedAt": "2026-12-16T15:23:52.726Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "thecocktaildb": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1185,
     "p95ms": 2105,
-    "lastCheckedAt": "2026-12-08T15:31:02.045Z",
+    "lastCheckedAt": "2026-12-16T15:23:53.396Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "themealdb": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1011,
     "p95ms": 1406,
-    "lastCheckedAt": "2026-12-08T15:31:02.755Z",
+    "lastCheckedAt": "2026-12-16T15:23:54.024Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "thenews": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1315,
     "p95ms": 2115,
-    "lastCheckedAt": "2026-12-08T15:31:03.595Z",
+    "lastCheckedAt": "2026-12-16T15:23:54.780Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "theqrcode": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2042,
     "p95ms": 2367,
-    "lastCheckedAt": "2026-12-08T15:31:04.252Z",
+    "lastCheckedAt": "2026-12-16T15:23:55.485Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "therundown": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1237,
     "p95ms": 1465,
-    "lastCheckedAt": "2026-12-08T15:31:04.887Z",
+    "lastCheckedAt": "2026-12-16T15:23:56.142Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "thesportsdb": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1011,
     "p95ms": 2901,
-    "lastCheckedAt": "2026-12-08T15:31:05.570Z",
+    "lastCheckedAt": "2026-12-16T15:23:56.825Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "they-said-so-quotes": {
     "uptime7d": null,
@@ -7591,18 +7591,18 @@
     "uptime30d": 100,
     "p50ms": 938,
     "p95ms": 1894,
-    "lastCheckedAt": "2026-12-08T15:31:06.223Z",
+    "lastCheckedAt": "2026-12-16T15:23:57.415Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "thirds": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:31:07.212Z",
+    "lastCheckedAt": "2026-12-16T15:23:58.356Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "thirukkural": {
     "uptime7d": null,
@@ -7618,99 +7618,99 @@
     "uptime30d": 100,
     "p50ms": 1251,
     "p95ms": 2171,
-    "lastCheckedAt": "2026-12-08T15:31:08.156Z",
+    "lastCheckedAt": "2026-12-16T15:23:59.439Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "thisispaper": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1226,
     "p95ms": 2011,
-    "lastCheckedAt": "2026-12-08T15:31:08.913Z",
+    "lastCheckedAt": "2026-12-16T15:24:00.086Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "threat-jammer": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:31:09.776Z",
+    "lastCheckedAt": "2026-12-16T15:24:02.078Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "thunder-client": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1457,
     "p95ms": 1837,
-    "lastCheckedAt": "2026-12-08T15:31:10.449Z",
+    "lastCheckedAt": "2026-12-16T15:24:02.979Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tickerinside": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1243,
     "p95ms": 2156,
-    "lastCheckedAt": "2026-12-08T15:31:11.248Z",
+    "lastCheckedAt": "2026-12-16T15:24:04.004Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tickerlayer": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1231,
     "p95ms": 1490,
-    "lastCheckedAt": "2026-12-08T15:31:11.932Z",
+    "lastCheckedAt": "2026-12-16T15:24:04.720Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tickerz": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 670,
     "p95ms": 975,
-    "lastCheckedAt": "2026-12-08T15:31:12.652Z",
+    "lastCheckedAt": "2026-12-16T15:24:05.400Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "ticketmaster": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2277,
     "p95ms": 3054,
-    "lastCheckedAt": "2026-12-08T15:31:13.375Z",
+    "lastCheckedAt": "2026-12-16T15:24:06.115Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tides-watch": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1021,
     "p95ms": 3155,
-    "lastCheckedAt": "2026-12-08T15:31:14.073Z",
+    "lastCheckedAt": "2026-12-16T15:24:06.830Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tidytools": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2235,
     "p95ms": 2446,
-    "lastCheckedAt": "2026-12-08T15:31:16.602Z",
+    "lastCheckedAt": "2026-12-16T15:24:07.807Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tieredtravel": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1211,
     "p95ms": 1738,
-    "lastCheckedAt": "2026-12-08T15:31:17.433Z",
+    "lastCheckedAt": "2026-12-16T15:24:08.650Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tiktok": {
     "uptime7d": null,
@@ -7726,459 +7726,459 @@
     "uptime30d": 100,
     "p50ms": 1989,
     "p95ms": 3331,
-    "lastCheckedAt": "2026-12-08T15:31:18.492Z",
+    "lastCheckedAt": "2026-12-16T15:24:09.539Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tilth": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2519,
     "p95ms": 7612,
-    "lastCheckedAt": "2026-12-08T15:31:19.920Z",
+    "lastCheckedAt": "2026-12-16T15:24:11.025Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "time-door": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 338,
-    "p95ms": 338,
-    "lastCheckedAt": "2026-12-08T15:31:20.659Z",
+    "p95ms": 396,
+    "lastCheckedAt": "2026-12-16T15:24:11.821Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "timefoo": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1263,
     "p95ms": 2973,
-    "lastCheckedAt": "2026-12-08T15:31:21.354Z",
+    "lastCheckedAt": "2026-12-16T15:24:12.544Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "times-adder": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 581,
-    "p95ms": 1947,
-    "lastCheckedAt": "2026-12-08T15:31:22.336Z",
+    "p50ms": 1947,
+    "p95ms": 2650,
+    "lastCheckedAt": "2026-12-16T15:24:15.595Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "timezone-worldtime": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1190,
     "p95ms": 2470,
-    "lastCheckedAt": "2026-12-08T15:31:23.072Z",
+    "lastCheckedAt": "2026-12-16T15:24:16.276Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "timezones": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1046,
     "p95ms": 2613,
-    "lastCheckedAt": "2026-12-08T15:31:24.519Z",
+    "lastCheckedAt": "2026-12-16T15:24:17.666Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tinify-dev": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:31:25.179Z",
+    "lastCheckedAt": "2026-12-16T15:24:18.186Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tiny-plates": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 734,
     "p95ms": 2272,
-    "lastCheckedAt": "2026-12-08T15:31:25.895Z",
+    "lastCheckedAt": "2026-12-16T15:24:18.706Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tinymind-agent-tools": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1415,
     "p95ms": 2148,
-    "lastCheckedAt": "2026-12-08T15:31:26.710Z",
+    "lastCheckedAt": "2026-12-16T15:24:19.682Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tisane": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1172,
-    "p95ms": 2189,
-    "lastCheckedAt": "2026-12-08T15:31:27.678Z",
+    "p50ms": 1224,
+    "p95ms": 4111,
+    "lastCheckedAt": "2026-12-16T15:24:24.194Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tle": {
-    "uptime7d": 83.33333333333334,
-    "uptime30d": 83.33333333333334,
+    "uptime7d": 100,
+    "uptime30d": 85.71428571428571,
     "p50ms": 1319,
     "p95ms": 4899,
-    "lastCheckedAt": "2026-12-08T15:31:29.061Z",
+    "lastCheckedAt": "2026-12-16T15:24:25.193Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tmdb": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1719,
     "p95ms": 5457,
-    "lastCheckedAt": "2026-12-08T15:31:29.854Z",
+    "lastCheckedAt": "2026-12-16T15:24:25.872Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "todoist": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 240,
     "p95ms": 511,
-    "lastCheckedAt": "2026-12-08T15:31:30.371Z",
+    "lastCheckedAt": "2026-12-16T15:24:26.344Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "together-ai": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 285,
+    "p50ms": 177,
     "p95ms": 285,
-    "lastCheckedAt": "2026-12-08T15:31:31.057Z",
+    "lastCheckedAt": "2026-12-16T15:24:26.922Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tohuman": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1078,
     "p95ms": 2926,
-    "lastCheckedAt": "2026-12-08T15:31:31.938Z",
+    "lastCheckedAt": "2026-12-16T15:24:27.634Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tokenroute": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1875,
     "p95ms": 4597,
-    "lastCheckedAt": "2026-12-08T15:31:32.832Z",
+    "lastCheckedAt": "2026-12-16T15:24:28.571Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tokopedia": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2307,
+    "p50ms": 2162,
     "p95ms": 4726,
-    "lastCheckedAt": "2026-12-08T15:31:35.130Z",
+    "lastCheckedAt": "2026-12-16T15:24:31.012Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tollmint": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1513,
     "p95ms": 1919,
-    "lastCheckedAt": "2026-12-08T15:31:36.580Z",
+    "lastCheckedAt": "2026-12-16T15:24:31.912Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tomba-email-finder": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 885,
     "p95ms": 1753,
-    "lastCheckedAt": "2026-12-08T15:31:37.192Z",
+    "lastCheckedAt": "2026-12-16T15:24:32.508Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tomorrow": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1822,
     "p95ms": 3754,
-    "lastCheckedAt": "2026-12-08T15:31:38.604Z",
+    "lastCheckedAt": "2026-12-16T15:24:34.319Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tomtom": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2130,
+    "p50ms": 1133,
     "p95ms": 2943,
-    "lastCheckedAt": "2026-12-08T15:31:39.248Z",
+    "lastCheckedAt": "2026-12-16T15:24:34.857Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tool-chest-co": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1085,
     "p95ms": 2050,
-    "lastCheckedAt": "2026-12-08T15:31:40.080Z",
+    "lastCheckedAt": "2026-12-16T15:24:35.607Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "toolalize": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 848,
     "p95ms": 1370,
-    "lastCheckedAt": "2026-12-08T15:31:41.067Z",
+    "lastCheckedAt": "2026-12-16T15:24:36.609Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "toolforte": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 536,
     "p95ms": 2979,
-    "lastCheckedAt": "2026-12-08T15:31:42.004Z",
+    "lastCheckedAt": "2026-12-16T15:24:37.148Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "top-5-stocks": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1762,
     "p95ms": 3585,
-    "lastCheckedAt": "2026-12-08T15:31:43.970Z",
+    "lastCheckedAt": "2026-12-16T15:24:38.848Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "totalshiftleft-sandbox": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 3289,
     "p95ms": 4641,
-    "lastCheckedAt": "2026-12-08T15:31:45.272Z",
+    "lastCheckedAt": "2026-12-16T15:24:40.076Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "touchline-wire": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 533,
     "p95ms": 1317,
-    "lastCheckedAt": "2026-12-08T15:31:45.853Z",
+    "lastCheckedAt": "2026-12-16T15:24:40.651Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "trace-moe": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 843,
     "p95ms": 877,
-    "lastCheckedAt": "2026-12-08T15:31:46.397Z",
+    "lastCheckedAt": "2026-12-16T15:24:41.173Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tradedatahub": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 854,
     "p95ms": 1347,
-    "lastCheckedAt": "2026-12-08T15:31:47.120Z",
+    "lastCheckedAt": "2026-12-16T15:24:41.810Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tradier": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 508,
+    "p50ms": 354,
     "p95ms": 600,
-    "lastCheckedAt": "2026-12-08T15:31:47.709Z",
+    "lastCheckedAt": "2026-12-16T15:24:42.323Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tradingaihub": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1105,
     "p95ms": 1437,
-    "lastCheckedAt": "2026-12-08T15:31:48.328Z",
+    "lastCheckedAt": "2026-12-16T15:24:42.914Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tradingcalendars": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1177,
     "p95ms": 1366,
-    "lastCheckedAt": "2026-12-08T15:31:49.099Z",
+    "lastCheckedAt": "2026-12-16T15:24:43.684Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "tradoshi": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 874,
     "p95ms": 1913,
-    "lastCheckedAt": "2026-12-08T15:31:49.895Z",
+    "lastCheckedAt": "2026-12-16T15:24:44.477Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "traileraddict": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:31:50.882Z",
+    "lastCheckedAt": "2026-12-16T15:24:45.392Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "traitify": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 945,
     "p95ms": 2233,
-    "lastCheckedAt": "2026-12-08T15:31:51.574Z",
+    "lastCheckedAt": "2026-12-16T15:24:45.990Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "trakt": {
-    "uptime7d": 83.33333333333334,
+    "uptime7d": null,
     "uptime30d": 83.33333333333334,
     "p50ms": 1242,
     "p95ms": 2356,
-    "lastCheckedAt": "2026-12-08T15:31:52.199Z",
-    "lastStatus": "down",
-    "sampleCount": 6
+    "lastCheckedAt": "2026-12-16T15:24:46.530Z",
+    "lastStatus": "unknown",
+    "sampleCount": 7
   },
   "tranco": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1087,
     "p95ms": 3799,
-    "lastCheckedAt": "2026-12-08T15:31:53.614Z",
+    "lastCheckedAt": "2026-12-16T15:24:47.520Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transcapi": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2690,
     "p95ms": 4512,
-    "lastCheckedAt": "2026-12-08T15:31:55.035Z",
+    "lastCheckedAt": "2026-12-16T15:24:48.910Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transcript-dock": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 797,
+    "p50ms": 894,
     "p95ms": 1441,
-    "lastCheckedAt": "2026-12-08T15:31:55.850Z",
+    "lastCheckedAt": "2026-12-16T15:24:50.205Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transcriptyt": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1260,
     "p95ms": 2795,
-    "lastCheckedAt": "2026-12-08T15:31:56.463Z",
+    "lastCheckedAt": "2026-12-16T15:24:50.982Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transitland": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:31:57.029Z",
+    "lastCheckedAt": "2026-12-16T15:24:51.497Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transparentcars": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1477,
     "p95ms": 1990,
-    "lastCheckedAt": "2026-12-08T15:31:58.093Z",
+    "lastCheckedAt": "2026-12-16T15:24:52.605Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-atlanta-us": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 3443,
     "p95ms": 5298,
-    "lastCheckedAt": "2026-12-08T15:31:59.683Z",
+    "lastCheckedAt": "2026-12-16T15:24:53.706Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-auckland-new-zealand": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1367,
     "p95ms": 4230,
-    "lastCheckedAt": "2026-12-08T15:32:01.220Z",
+    "lastCheckedAt": "2026-12-16T15:24:55.106Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-belgium": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1105,
     "p95ms": 2037,
-    "lastCheckedAt": "2026-12-08T15:32:02.052Z",
+    "lastCheckedAt": "2026-12-16T15:24:55.960Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-berlin-germany": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 411,
-    "p95ms": 1451,
-    "lastCheckedAt": "2026-12-08T15:32:02.865Z",
+    "p50ms": 1451,
+    "p95ms": 2246,
+    "lastCheckedAt": "2026-12-16T15:24:58.606Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-bordeaux-france": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1620,
     "p95ms": 4386,
-    "lastCheckedAt": "2026-12-08T15:32:07.652Z",
+    "lastCheckedAt": "2026-12-16T15:24:59.842Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-budapest-hungary": {
-    "uptime7d": 100,
+    "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1038,
     "p95ms": 1718,
-    "lastCheckedAt": "2026-12-08T15:32:18.054Z",
+    "lastCheckedAt": "2026-12-16T15:25:00.442Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-chicago-us": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2202,
     "p95ms": 3089,
-    "lastCheckedAt": "2026-12-08T15:32:18.949Z",
+    "lastCheckedAt": "2026-12-16T15:25:01.245Z",
     "lastStatus": "up",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-denver-us": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-08T15:32:19.535Z",
+    "lastCheckedAt": "2026-12-16T15:25:01.856Z",
     "lastStatus": "unknown",
-    "sampleCount": 6
+    "sampleCount": 7
   },
   "transport-for-finland": {
     "uptime7d": null,
