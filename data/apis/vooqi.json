@@ -1,0 +1,16 @@
+{
+  "name": "Vooqi / 伍六七API",
+  "slug": "vooqi",
+  "category": "machine-learning",
+  "description": "AI API gateway with OpenAI-compatible Chat Completions and Responses, Anthropic Messages, Gemini, and image generation endpoints.",
+  "docsUrl": "https://vooqi.xyz/docs/",
+  "host": "vooqi.xyz",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "paid",
+    "freeTier": null,
+    "notes": "Model availability and rates depend on the API key group."
+  }
+}
