@@ -12917,2252 +12917,2252 @@
   "marketstack": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1997,
+    "p50ms": 1481,
     "p95ms": 9261,
-    "lastCheckedAt": "2026-12-19T10:01:53.557Z",
+    "lastCheckedAt": "2026-12-27T11:08:41.898Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "marvel": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:01:54.166Z",
+    "lastCheckedAt": "2026-12-27T11:08:42.692Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "maskbreak": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1081,
+    "p50ms": 1045,
     "p95ms": 1375,
-    "lastCheckedAt": "2026-12-19T10:01:54.655Z",
+    "lastCheckedAt": "2026-12-27T11:08:43.455Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "master-setter": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 413,
+    "p50ms": 216,
     "p95ms": 735,
-    "lastCheckedAt": "2026-12-19T10:01:55.136Z",
+    "lastCheckedAt": "2026-12-27T11:08:44.072Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "matchwire-win": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1224,
+    "p50ms": 1121,
     "p95ms": 2339,
-    "lastCheckedAt": "2026-12-19T10:01:55.867Z",
+    "lastCheckedAt": "2026-12-27T11:08:44.637Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "materials-platform-for-data-science": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1137,
+    "p50ms": 1026,
     "p95ms": 2852,
-    "lastCheckedAt": "2026-12-19T10:01:56.724Z",
+    "lastCheckedAt": "2026-12-27T11:08:45.600Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mathjs": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 868,
+    "p50ms": 783,
     "p95ms": 1399,
-    "lastCheckedAt": "2026-12-19T10:01:57.410Z",
+    "lastCheckedAt": "2026-12-27T11:08:46.421Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mattermost": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 3111,
+    "p50ms": 3079,
     "p95ms": 4490,
-    "lastCheckedAt": "2026-12-19T10:01:58.129Z",
+    "lastCheckedAt": "2026-12-27T11:08:47.394Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mcu-countdown": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1096,
+    "p50ms": 529,
     "p95ms": 1269,
-    "lastCheckedAt": "2026-12-19T10:01:58.893Z",
+    "lastCheckedAt": "2026-12-27T11:08:48.170Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mediacraft-ai": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1207,
+    "p50ms": 1195,
     "p95ms": 2893,
-    "lastCheckedAt": "2026-12-19T10:01:59.582Z",
+    "lastCheckedAt": "2026-12-27T11:08:48.885Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mediastack": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1671,
+    "p50ms": 1230,
     "p95ms": 2262,
-    "lastCheckedAt": "2026-12-19T10:02:00.578Z",
+    "lastCheckedAt": "2026-12-27T11:08:49.616Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "medium": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 930,
+    "p50ms": 718,
     "p95ms": 1188,
-    "lastCheckedAt": "2026-12-19T10:02:01.696Z",
+    "lastCheckedAt": "2026-12-27T11:08:50.343Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "meducate": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1127,
+    "p50ms": 1073,
     "p95ms": 1588,
-    "lastCheckedAt": "2026-12-19T10:02:02.274Z",
+    "lastCheckedAt": "2026-12-27T11:08:51.060Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "melek": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1352,
+    "p50ms": 1063,
     "p95ms": 2940,
-    "lastCheckedAt": "2026-12-19T10:02:03.253Z",
+    "lastCheckedAt": "2026-12-27T11:08:52.145Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "meme-maker": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 846,
+    "p50ms": 755,
     "p95ms": 1499,
-    "lastCheckedAt": "2026-12-19T10:02:03.695Z",
+    "lastCheckedAt": "2026-12-27T11:08:52.691Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "memeidea": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 938,
+    "p50ms": 913,
     "p95ms": 2641,
-    "lastCheckedAt": "2026-12-19T10:02:04.225Z",
+    "lastCheckedAt": "2026-12-27T11:08:53.266Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "memesio": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1991,
+    "p50ms": 1459,
     "p95ms": 3515,
-    "lastCheckedAt": "2026-12-19T10:02:05.044Z",
+    "lastCheckedAt": "2026-12-27T11:08:54.236Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mempool": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2541,
+    "p50ms": 2250,
     "p95ms": 7656,
-    "lastCheckedAt": "2026-12-19T10:02:06.268Z",
+    "lastCheckedAt": "2026-12-27T11:08:55.228Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "meowfacts": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1127,
+    "p50ms": 466,
     "p95ms": 1320,
-    "lastCheckedAt": "2026-12-19T10:02:07.119Z",
+    "lastCheckedAt": "2026-12-27T11:08:56.045Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mercadolibre": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1305,
+    "p50ms": 1201,
     "p95ms": 1999,
-    "lastCheckedAt": "2026-12-19T10:02:07.872Z",
+    "lastCheckedAt": "2026-12-27T11:08:56.833Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mercadopago": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 872,
     "p95ms": 2514,
-    "lastCheckedAt": "2026-12-19T10:02:09.353Z",
+    "lastCheckedAt": "2026-12-27T11:08:58.385Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "merriam-webster": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1266,
+    "p50ms": 825,
     "p95ms": 1897,
-    "lastCheckedAt": "2026-12-19T10:02:09.825Z",
+    "lastCheckedAt": "2026-12-27T11:08:58.971Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "metabase": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 579,
+    "p50ms": 239,
     "p95ms": 633,
-    "lastCheckedAt": "2026-12-19T10:02:10.286Z",
+    "lastCheckedAt": "2026-12-27T11:08:59.590Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "metaphorsum": {
     "uptime7d": 100,
-    "uptime30d": 28.57142857142857,
-    "p50ms": 982,
+    "uptime30d": 37.5,
+    "p50ms": 881,
     "p95ms": 2142,
-    "lastCheckedAt": "2026-12-19T10:02:10.821Z",
+    "lastCheckedAt": "2026-12-27T11:09:00.274Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "metro-lisboa": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1879,
+    "p50ms": 1732,
     "p95ms": 4254,
-    "lastCheckedAt": "2026-12-19T10:02:12.499Z",
+    "lastCheckedAt": "2026-12-27T11:09:02.284Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "metropolitan-museum-of-art": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 841,
+    "p50ms": 821,
     "p95ms": 2257,
-    "lastCheckedAt": "2026-12-19T10:02:12.936Z",
+    "lastCheckedAt": "2026-12-27T11:09:02.840Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mexico": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1350,
+    "p50ms": 1170,
     "p95ms": 1431,
-    "lastCheckedAt": "2026-12-19T10:02:13.800Z",
+    "lastCheckedAt": "2026-12-27T11:09:03.700Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mgnet-me": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:02:14.936Z",
+    "lastCheckedAt": "2026-12-27T11:09:04.843Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "miconvert": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1487,
+    "p50ms": 1403,
     "p95ms": 2134,
-    "lastCheckedAt": "2026-12-19T10:02:15.775Z",
+    "lastCheckedAt": "2026-12-27T11:09:05.834Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "microburbs": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1139,
     "p95ms": 2534,
-    "lastCheckedAt": "2026-12-19T10:02:16.720Z",
+    "lastCheckedAt": "2026-12-27T11:09:07.403Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "microenv": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1119,
+    "p50ms": 1103,
     "p95ms": 1893,
-    "lastCheckedAt": "2026-12-19T10:02:17.220Z",
+    "lastCheckedAt": "2026-12-27T11:09:07.966Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "microlink-io": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 902,
+    "p50ms": 882,
     "p95ms": 2449,
-    "lastCheckedAt": "2026-12-19T10:02:17.760Z",
+    "lastCheckedAt": "2026-12-27T11:09:08.552Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "microsoft-graph": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 962,
+    "p50ms": 825,
     "p95ms": 2548,
-    "lastCheckedAt": "2026-12-19T10:02:18.546Z",
+    "lastCheckedAt": "2026-12-27T11:09:09.327Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "microsoft-security-response-center-msrc": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 669,
+    "p50ms": 665,
     "p95ms": 1202,
-    "lastCheckedAt": "2026-12-19T10:02:18.986Z",
+    "lastCheckedAt": "2026-12-27T11:09:09.873Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "minecraft-server-status": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 603,
+    "p50ms": 584,
     "p95ms": 844,
-    "lastCheckedAt": "2026-12-19T10:02:19.460Z",
+    "lastCheckedAt": "2026-12-27T11:09:10.596Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "minor-planet-center": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 724,
+    "p50ms": 718,
     "p95ms": 775,
-    "lastCheckedAt": "2026-12-19T10:02:19.937Z",
+    "lastCheckedAt": "2026-12-27T11:09:11.116Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mlb-records-and-stats": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 834,
+    "p50ms": 814,
     "p95ms": 1602,
-    "lastCheckedAt": "2026-12-19T10:02:20.372Z",
+    "lastCheckedAt": "2026-12-27T11:09:11.657Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mmo-games": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 281,
+    "p50ms": 365,
     "p95ms": 384,
-    "lastCheckedAt": "2026-12-19T10:02:21.054Z",
+    "lastCheckedAt": "2026-12-27T11:09:12.422Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mockaroo": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1133,
+    "p50ms": 915,
     "p95ms": 1328,
-    "lastCheckedAt": "2026-12-19T10:02:21.624Z",
+    "lastCheckedAt": "2026-12-27T11:09:12.986Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "modelfax": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 875,
+    "p50ms": 874,
     "p95ms": 1642,
-    "lastCheckedAt": "2026-12-19T10:02:22.083Z",
+    "lastCheckedAt": "2026-12-27T11:09:13.509Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "modelpartfinder-error-codes": {
     "uptime7d": 0,
-    "uptime30d": 85.71428571428571,
-    "p50ms": 1447,
+    "uptime30d": 75,
+    "p50ms": 1323,
     "p95ms": 4709,
-    "lastCheckedAt": "2026-12-19T10:02:22.563Z",
+    "lastCheckedAt": "2026-12-27T11:09:14.021Z",
     "lastStatus": "down",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mojoauth": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 923,
+    "p50ms": 883,
     "p95ms": 1190,
-    "lastCheckedAt": "2026-12-19T10:02:23.118Z",
+    "lastCheckedAt": "2026-12-27T11:09:14.608Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "molicheck": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 596,
+    "p50ms": 585,
     "p95ms": 1291,
-    "lastCheckedAt": "2026-12-19T10:02:23.646Z",
+    "lastCheckedAt": "2026-12-27T11:09:15.194Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "monerometrics": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2133,
+    "p50ms": 1023,
     "p95ms": 2320,
-    "lastCheckedAt": "2026-12-19T10:02:24.413Z",
+    "lastCheckedAt": "2026-12-27T11:09:16.103Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "monitly": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1549,
     "p95ms": 1835,
-    "lastCheckedAt": "2026-12-19T10:02:25.339Z",
+    "lastCheckedAt": "2026-12-27T11:09:17.045Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mono": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1015,
+    "p50ms": 949,
     "p95ms": 1936,
-    "lastCheckedAt": "2026-12-19T10:02:26.085Z",
+    "lastCheckedAt": "2026-12-27T11:09:17.980Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "monster-hunter-world": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1122,
+    "p50ms": 1104,
     "p95ms": 1588,
-    "lastCheckedAt": "2026-12-19T10:02:26.621Z",
+    "lastCheckedAt": "2026-12-27T11:09:18.576Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "moov": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 989,
+    "p50ms": 954,
     "p95ms": 2225,
-    "lastCheckedAt": "2026-12-19T10:02:27.277Z",
+    "lastCheckedAt": "2026-12-27T11:09:19.166Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "moradas": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 621,
+    "p50ms": 466,
     "p95ms": 1793,
-    "lastCheckedAt": "2026-12-19T10:02:27.841Z",
+    "lastCheckedAt": "2026-12-27T11:09:19.708Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mortgagecalculator": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1969,
+    "p50ms": 1174,
     "p95ms": 3650,
-    "lastCheckedAt": "2026-12-19T10:02:28.369Z",
+    "lastCheckedAt": "2026-12-27T11:09:20.266Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mostexpensivewatches": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1486,
+    "p50ms": 240,
     "p95ms": 1740,
-    "lastCheckedAt": "2026-12-19T10:02:28.954Z",
+    "lastCheckedAt": "2026-12-27T11:09:20.905Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mother-s-day-calendar": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1647,
+    "p50ms": 1636,
     "p95ms": 1964,
-    "lastCheckedAt": "2026-12-19T10:02:29.928Z",
+    "lastCheckedAt": "2026-12-27T11:09:22.032Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "movebank": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1110,
+    "p50ms": 437,
     "p95ms": 1199,
-    "lastCheckedAt": "2026-12-19T10:02:30.684Z",
+    "lastCheckedAt": "2026-12-27T11:09:22.834Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "movie-quote": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1053,
+    "p50ms": 451,
     "p95ms": 1326,
-    "lastCheckedAt": "2026-12-19T10:02:31.366Z",
+    "lastCheckedAt": "2026-12-27T11:09:23.550Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "moviodds": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1159,
     "p95ms": 4092,
-    "lastCheckedAt": "2026-12-19T10:02:31.861Z",
+    "lastCheckedAt": "2026-12-27T11:09:24.231Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mozilla-http-scanner": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1937,
+    "p50ms": 667,
     "p95ms": 2219,
-    "lastCheckedAt": "2026-12-19T10:02:32.773Z",
+    "lastCheckedAt": "2026-12-27T11:09:25.118Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mozilla-tls-scanner": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 807,
+    "p50ms": 458,
     "p95ms": 989,
-    "lastCheckedAt": "2026-12-19T10:02:33.545Z",
+    "lastCheckedAt": "2026-12-27T11:09:25.978Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "msgboard": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1321,
+    "p50ms": 761,
     "p95ms": 2535,
-    "lastCheckedAt": "2026-12-19T10:02:34.329Z",
+    "lastCheckedAt": "2026-12-27T11:09:26.899Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "musedin": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1543,
+    "p50ms": 1058,
     "p95ms": 3083,
-    "lastCheckedAt": "2026-12-19T10:02:34.957Z",
+    "lastCheckedAt": "2026-12-27T11:09:27.605Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "musicbrainz": {
-    "uptime7d": 100,
+    "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1297,
     "p95ms": 2418,
-    "lastCheckedAt": "2026-12-19T10:02:36.416Z",
-    "lastStatus": "up",
-    "sampleCount": 7
+    "lastCheckedAt": "2026-12-27T11:09:28.429Z",
+    "lastStatus": "unknown",
+    "sampleCount": 8
   },
   "mxverify": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1240,
+    "p50ms": 1045,
     "p95ms": 4158,
-    "lastCheckedAt": "2026-12-19T10:02:36.877Z",
+    "lastCheckedAt": "2026-12-27T11:09:28.946Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "myanimelist": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 473,
     "p95ms": 1570,
-    "lastCheckedAt": "2026-12-19T10:02:37.572Z",
+    "lastCheckedAt": "2026-12-27T11:09:29.749Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mycryptosignal": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1952,
+    "p50ms": 1910,
     "p95ms": 6429,
-    "lastCheckedAt": "2026-12-19T10:02:38.064Z",
+    "lastCheckedAt": "2026-12-27T11:09:30.333Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mypincode": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1942,
+    "p50ms": 1938,
     "p95ms": 2743,
-    "lastCheckedAt": "2026-12-19T10:02:38.754Z",
+    "lastCheckedAt": "2026-12-27T11:09:31.222Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "mytempmail": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1001,
+    "p50ms": 989,
     "p95ms": 1707,
-    "lastCheckedAt": "2026-12-19T10:02:39.273Z",
+    "lastCheckedAt": "2026-12-27T11:09:31.775Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nager-date": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1464,
+    "p50ms": 1226,
     "p95ms": 1918,
-    "lastCheckedAt": "2026-12-19T10:02:39.878Z",
+    "lastCheckedAt": "2026-12-27T11:09:32.471Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "namedays-calendar": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1781,
+    "p50ms": 1550,
     "p95ms": 3511,
-    "lastCheckedAt": "2026-12-19T10:02:40.811Z",
+    "lastCheckedAt": "2026-12-27T11:09:33.543Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "namedesk": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1224,
+    "p50ms": 941,
     "p95ms": 4002,
-    "lastCheckedAt": "2026-12-19T10:02:41.348Z",
+    "lastCheckedAt": "2026-12-27T11:09:34.117Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "namegender": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1564,
+    "p50ms": 1413,
     "p95ms": 2289,
-    "lastCheckedAt": "2026-12-19T10:02:42.584Z",
+    "lastCheckedAt": "2026-12-27T11:09:35.457Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "namomemes": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1090,
+    "p50ms": 505,
     "p95ms": 1276,
-    "lastCheckedAt": "2026-12-19T10:02:43.355Z",
+    "lastCheckedAt": "2026-12-27T11:09:36.279Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nasa-ads": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1233,
+    "p50ms": 1164,
     "p95ms": 1767,
-    "lastCheckedAt": "2026-12-19T10:02:43.962Z",
+    "lastCheckedAt": "2026-12-27T11:09:36.979Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nasa-insight": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1301,
+    "p50ms": 1183,
     "p95ms": 4128,
-    "lastCheckedAt": "2026-12-19T10:02:44.800Z",
+    "lastCheckedAt": "2026-12-27T11:09:37.692Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nasa-power": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 421,
+    "p50ms": 386,
     "p95ms": 613,
-    "lastCheckedAt": "2026-12-19T10:02:45.359Z",
+    "lastCheckedAt": "2026-12-27T11:09:38.267Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nasdaq-data-link": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 915,
+    "p50ms": 893,
     "p95ms": 1645,
-    "lastCheckedAt": "2026-12-19T10:02:45.926Z",
+    "lastCheckedAt": "2026-12-27T11:09:38.919Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "national-bank-of-poland": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1031,
+    "p50ms": 921,
     "p95ms": 2110,
-    "lastCheckedAt": "2026-12-19T10:02:46.868Z",
+    "lastCheckedAt": "2026-12-27T11:09:39.941Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "national-park-service-us": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1409,
+    "p50ms": 1206,
     "p95ms": 2604,
-    "lastCheckedAt": "2026-12-19T10:02:47.432Z",
+    "lastCheckedAt": "2026-12-27T11:09:40.476Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "national-vulnerability-database": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2886,
+    "p50ms": 2133,
     "p95ms": 3447,
-    "lastCheckedAt": "2026-12-19T10:02:47.879Z",
+    "lastCheckedAt": "2026-12-27T11:09:41.088Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nationalize-io": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1934,
+    "p50ms": 1390,
     "p95ms": 6448,
-    "lastCheckedAt": "2026-12-19T10:02:48.564Z",
+    "lastCheckedAt": "2026-12-27T11:09:41.885Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "naver": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1207,
+    "p50ms": 1103,
     "p95ms": 3741,
-    "lastCheckedAt": "2026-12-19T10:02:50.067Z",
+    "lastCheckedAt": "2026-12-27T11:09:43.274Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "navitia": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 993,
+    "p50ms": 963,
     "p95ms": 1381,
-    "lastCheckedAt": "2026-12-19T10:02:50.581Z",
+    "lastCheckedAt": "2026-12-27T11:09:43.944Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nba-data": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1432,
     "p95ms": 2433,
-    "lastCheckedAt": "2026-12-19T10:02:51.166Z",
+    "lastCheckedAt": "2026-12-27T11:09:44.658Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ncbi-e-utilities": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 281,
+    "p50ms": 275,
     "p95ms": 312,
-    "lastCheckedAt": "2026-12-19T10:02:51.608Z",
+    "lastCheckedAt": "2026-12-27T11:09:45.172Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "needaticket": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 217,
+    "p50ms": 286,
     "p95ms": 381,
-    "lastCheckedAt": "2026-12-19T10:02:52.226Z",
+    "lastCheckedAt": "2026-12-27T11:09:45.859Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "neetix-liveliness": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1555,
     "p95ms": 5579,
-    "lastCheckedAt": "2026-12-19T10:02:54.082Z",
+    "lastCheckedAt": "2026-12-27T11:09:47.934Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nekosbest": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1322,
+    "p50ms": 1281,
     "p95ms": 2167,
-    "lastCheckedAt": "2026-12-19T10:02:54.717Z",
+    "lastCheckedAt": "2026-12-27T11:09:48.462Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "neosatoshi-card-recognition": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 325,
+    "p50ms": 246,
     "p95ms": 1088,
-    "lastCheckedAt": "2026-12-19T10:02:55.222Z",
+    "lastCheckedAt": "2026-12-27T11:09:48.980Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "neotimo-dgfip-mirror": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1712,
     "p95ms": 9195,
-    "lastCheckedAt": "2026-12-19T10:02:55.686Z",
+    "lastCheckedAt": "2026-12-27T11:09:49.501Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nerdulator": {
-    "uptime7d": 100,
+    "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1122,
     "p95ms": 2028,
-    "lastCheckedAt": "2026-12-19T10:02:56.473Z",
-    "lastStatus": "up",
-    "sampleCount": 7
+    "lastCheckedAt": "2026-12-27T11:09:50.336Z",
+    "lastStatus": "unknown",
+    "sampleCount": 8
   },
   "nerkhsanj": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1657,
+    "p50ms": 1513,
     "p95ms": 2188,
-    "lastCheckedAt": "2026-12-19T10:02:57.762Z",
+    "lastCheckedAt": "2026-12-27T11:09:51.696Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "netlify": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 600,
+    "p50ms": 543,
     "p95ms": 1141,
-    "lastCheckedAt": "2026-12-19T10:02:58.309Z",
+    "lastCheckedAt": "2026-12-27T11:09:52.325Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "network-data-labs": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 957,
+    "p50ms": 916,
     "p95ms": 1342,
-    "lastCheckedAt": "2026-12-19T10:02:58.834Z",
+    "lastCheckedAt": "2026-12-27T11:09:52.872Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "networkcalc": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2235,
+    "p50ms": 2097,
     "p95ms": 5830,
-    "lastCheckedAt": "2026-12-19T10:02:59.412Z",
+    "lastCheckedAt": "2026-12-27T11:09:53.584Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "neuronto-ard-registry": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 862,
+    "p50ms": 827,
     "p95ms": 2572,
-    "lastCheckedAt": "2026-12-19T10:02:59.887Z",
+    "lastCheckedAt": "2026-12-27T11:09:54.213Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "newsdata": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2463,
+    "p50ms": 1680,
     "p95ms": 4246,
-    "lastCheckedAt": "2026-12-19T10:03:00.442Z",
+    "lastCheckedAt": "2026-12-27T11:09:54.963Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "newsflash": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 988,
+    "p50ms": 745,
     "p95ms": 1717,
-    "lastCheckedAt": "2026-12-19T10:03:00.947Z",
+    "lastCheckedAt": "2026-12-27T11:09:55.573Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "newsmesh": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1606,
+    "p50ms": 1347,
     "p95ms": 1947,
-    "lastCheckedAt": "2026-12-19T10:03:01.409Z",
+    "lastCheckedAt": "2026-12-27T11:09:56.478Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "newsx": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1551,
+    "p50ms": 1386,
     "p95ms": 1706,
-    "lastCheckedAt": "2026-12-19T10:03:01.936Z",
+    "lastCheckedAt": "2026-12-27T11:09:57.119Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nexchange": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 2066,
     "p95ms": 3473,
-    "lastCheckedAt": "2026-12-19T10:03:02.509Z",
+    "lastCheckedAt": "2026-12-27T11:09:57.777Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nhs-health-a-z": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:03:03.018Z",
+    "lastCheckedAt": "2026-12-27T11:09:58.344Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nhtsa-edge-vin-decoder": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1238,
+    "p50ms": 966,
     "p95ms": 1983,
-    "lastCheckedAt": "2026-12-19T10:03:03.555Z",
+    "lastCheckedAt": "2026-12-27T11:09:58.962Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nhtsa-vehicle-recalls": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 705,
+    "p50ms": 694,
     "p95ms": 1537,
-    "lastCheckedAt": "2026-12-19T10:03:04.029Z",
+    "lastCheckedAt": "2026-12-27T11:09:59.512Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nhtsa": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1592,
+    "p50ms": 1269,
     "p95ms": 2779,
-    "lastCheckedAt": "2026-12-19T10:03:04.673Z",
+    "lastCheckedAt": "2026-12-27T11:10:00.517Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nigeria-paye": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 654,
+    "p50ms": 602,
     "p95ms": 1438,
-    "lastCheckedAt": "2026-12-19T10:03:05.260Z",
+    "lastCheckedAt": "2026-12-27T11:10:01.569Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nitrosend": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 591,
+    "p50ms": 556,
     "p95ms": 5633,
-    "lastCheckedAt": "2026-12-19T10:03:05.863Z",
+    "lastCheckedAt": "2026-12-27T11:10:02.205Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nlp-cloud": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:03:06.414Z",
+    "lastCheckedAt": "2026-12-27T11:10:02.819Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "noaa-co-ops": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2354,
+    "p50ms": 2187,
     "p95ms": 4344,
-    "lastCheckedAt": "2026-12-19T10:03:07.068Z",
+    "lastCheckedAt": "2026-12-27T11:10:03.500Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nobel-prize": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1090,
+    "p50ms": 895,
     "p95ms": 2456,
-    "lastCheckedAt": "2026-12-19T10:03:08.042Z",
+    "lastCheckedAt": "2026-12-27T11:10:04.796Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nominatim": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1866,
+    "p50ms": 969,
     "p95ms": 3981,
-    "lastCheckedAt": "2026-12-19T10:03:09.115Z",
+    "lastCheckedAt": "2026-12-27T11:10:05.789Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "noms": {
     "uptime7d": 0,
     "uptime30d": 0,
-    "p50ms": 1029,
+    "p50ms": 930,
     "p95ms": 1349,
-    "lastCheckedAt": "2026-12-19T10:03:09.646Z",
+    "lastCheckedAt": "2026-12-27T11:10:06.289Z",
     "lastStatus": "down",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "non-working-days": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 346,
     "p95ms": 1309,
-    "lastCheckedAt": "2026-12-19T10:03:10.370Z",
+    "lastCheckedAt": "2026-12-27T11:10:07.092Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "noozra": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1531,
+    "p50ms": 1085,
     "p95ms": 5013,
-    "lastCheckedAt": "2026-12-19T10:03:10.872Z",
+    "lastCheckedAt": "2026-12-27T11:10:08.020Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nophishy": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 211,
+    "p50ms": 305,
     "p95ms": 2170,
-    "lastCheckedAt": "2026-12-19T10:03:11.419Z",
+    "lastCheckedAt": "2026-12-27T11:10:08.727Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nopunt": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1021,
+    "p50ms": 980,
     "p95ms": 1389,
-    "lastCheckedAt": "2026-12-19T10:03:12.241Z",
+    "lastCheckedAt": "2026-12-27T11:10:09.726Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "north7-agent": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1442,
+    "p50ms": 912,
     "p95ms": 2223,
-    "lastCheckedAt": "2026-12-19T10:03:13.062Z",
+    "lastCheckedAt": "2026-12-27T11:10:10.579Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "not-human-search": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 726,
+    "p50ms": 611,
     "p95ms": 2270,
-    "lastCheckedAt": "2026-12-19T10:03:13.572Z",
+    "lastCheckedAt": "2026-12-27T11:10:11.345Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "notion": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1930,
+    "p50ms": 1524,
     "p95ms": 2113,
-    "lastCheckedAt": "2026-12-19T10:03:14.253Z",
+    "lastCheckedAt": "2026-12-27T11:10:12.286Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "noun-project": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 576,
+    "p50ms": 548,
     "p95ms": 926,
-    "lastCheckedAt": "2026-12-19T10:03:14.669Z",
+    "lastCheckedAt": "2026-12-27T11:10:12.810Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "novadax": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:03:15.148Z",
+    "lastCheckedAt": "2026-12-27T11:10:13.330Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "novafortix-dev": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 518,
     "p95ms": 3226,
-    "lastCheckedAt": "2026-12-19T10:03:15.957Z",
+    "lastCheckedAt": "2026-12-27T11:10:14.507Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nownodes": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1442,
+    "p50ms": 1419,
     "p95ms": 1889,
-    "lastCheckedAt": "2026-12-19T10:03:16.845Z",
+    "lastCheckedAt": "2026-12-27T11:10:15.470Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "npi-lookup": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1574,
+    "p50ms": 1338,
     "p95ms": 2345,
-    "lastCheckedAt": "2026-12-19T10:03:17.754Z",
+    "lastCheckedAt": "2026-12-27T11:10:17.070Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "npm-registry": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 502,
     "p95ms": 2415,
-    "lastCheckedAt": "2026-12-19T10:03:18.605Z",
+    "lastCheckedAt": "2026-12-27T11:10:18.002Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nppes": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1328,
+    "p50ms": 1242,
     "p95ms": 3226,
-    "lastCheckedAt": "2026-12-19T10:03:19.131Z",
+    "lastCheckedAt": "2026-12-27T11:10:18.598Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nrouter": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1141,
+    "p50ms": 664,
     "p95ms": 2227,
-    "lastCheckedAt": "2026-12-19T10:03:19.653Z",
+    "lastCheckedAt": "2026-12-27T11:10:19.227Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nu-legal-deutsches-recht": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1061,
+    "p50ms": 894,
     "p95ms": 2332,
-    "lastCheckedAt": "2026-12-19T10:03:20.243Z",
+    "lastCheckedAt": "2026-12-27T11:10:19.725Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nuget": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 385,
+    "p50ms": 355,
     "p95ms": 612,
-    "lastCheckedAt": "2026-12-19T10:03:20.832Z",
+    "lastCheckedAt": "2026-12-27T11:10:20.257Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "numbers-singapore": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1085,
+    "p50ms": 1045,
     "p95ms": 3462,
-    "lastCheckedAt": "2026-12-19T10:03:21.553Z",
+    "lastCheckedAt": "2026-12-27T11:10:20.770Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "numlookup": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1146,
+    "p50ms": 954,
     "p95ms": 1577,
-    "lastCheckedAt": "2026-12-19T10:03:22.050Z",
+    "lastCheckedAt": "2026-12-27T11:10:21.318Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "numverify": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1600,
+    "p50ms": 1242,
     "p95ms": 4660,
-    "lastCheckedAt": "2026-12-19T10:03:22.650Z",
+    "lastCheckedAt": "2026-12-27T11:10:22.084Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nutritionix": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 3204,
+    "p50ms": 2784,
     "p95ms": 4349,
-    "lastCheckedAt": "2026-12-19T10:03:23.268Z",
+    "lastCheckedAt": "2026-12-27T11:10:23.077Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "nuvinty": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1134,
     "p95ms": 1419,
-    "lastCheckedAt": "2026-12-19T10:03:23.756Z",
+    "lastCheckedAt": "2026-12-27T11:10:23.571Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "obis": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 999,
+    "p50ms": 928,
     "p95ms": 1694,
-    "lastCheckedAt": "2026-12-19T10:03:24.288Z",
+    "lastCheckedAt": "2026-12-27T11:10:24.169Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "objectcut": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 933,
+    "p50ms": 797,
     "p95ms": 1180,
-    "lastCheckedAt": "2026-12-19T10:03:24.852Z",
+    "lastCheckedAt": "2026-12-27T11:10:24.788Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "obrasgov": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1352,
+    "p50ms": 1344,
     "p95ms": 2788,
-    "lastCheckedAt": "2026-12-19T10:03:25.608Z",
+    "lastCheckedAt": "2026-12-27T11:10:25.948Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "ocr-space": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1141,
+    "p50ms": 873,
     "p95ms": 3227,
-    "lastCheckedAt": "2026-12-19T10:03:26.132Z",
+    "lastCheckedAt": "2026-12-27T11:10:26.507Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "octocrawl": {
     "uptime7d": 0,
     "uptime30d": 0,
-    "p50ms": 1073,
+    "p50ms": 843,
     "p95ms": 2079,
-    "lastCheckedAt": "2026-12-19T10:03:26.589Z",
+    "lastCheckedAt": "2026-12-27T11:10:27.026Z",
     "lastStatus": "down",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "octopart": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1382,
+    "p50ms": 1270,
     "p95ms": 3282,
-    "lastCheckedAt": "2026-12-19T10:03:27.632Z",
+    "lastCheckedAt": "2026-12-27T11:10:27.977Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "odds-api": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1426,
+    "p50ms": 1097,
     "p95ms": 2504,
-    "lastCheckedAt": "2026-12-19T10:03:28.470Z",
+    "lastCheckedAt": "2026-12-27T11:10:28.769Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oddsbench": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1339,
+    "p50ms": 1083,
     "p95ms": 1916,
-    "lastCheckedAt": "2026-12-19T10:03:29.062Z",
+    "lastCheckedAt": "2026-12-27T11:10:29.433Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oddsmagnet": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:03:29.830Z",
+    "lastCheckedAt": "2026-12-27T11:10:30.396Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oddsradarwire": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2148,
+    "p50ms": 2106,
     "p95ms": 3307,
-    "lastCheckedAt": "2026-12-19T10:03:30.788Z",
+    "lastCheckedAt": "2026-12-27T11:10:31.336Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "odweather": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:03:32.083Z",
+    "lastCheckedAt": "2026-12-27T11:10:32.874Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oikolab": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1216,
+    "p50ms": 1015,
     "p95ms": 3811,
-    "lastCheckedAt": "2026-12-19T10:03:32.646Z",
+    "lastCheckedAt": "2026-12-27T11:10:33.474Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oil-and-miles": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 94,
+    "p50ms": 132,
     "p95ms": 138,
-    "lastCheckedAt": "2026-12-19T10:03:33.141Z",
+    "lastCheckedAt": "2026-12-27T11:10:34.006Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oliver-s-mtor-atlas": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1132,
+    "p50ms": 1065,
     "p95ms": 2187,
-    "lastCheckedAt": "2026-12-19T10:03:33.747Z",
+    "lastCheckedAt": "2026-12-27T11:10:34.955Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "olx-poland": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-19T10:03:34.260Z",
+    "lastCheckedAt": "2026-12-27T11:10:35.706Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "omophub": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2753,
+    "p50ms": 2101,
     "p95ms": 3058,
-    "lastCheckedAt": "2026-12-19T10:03:35.094Z",
+    "lastCheckedAt": "2026-12-27T11:10:37.085Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "on-va-o": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 855,
+    "p50ms": 845,
     "p95ms": 1895,
-    "lastCheckedAt": "2026-12-19T10:03:35.592Z",
+    "lastCheckedAt": "2026-12-27T11:10:37.639Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "one-map-singapore": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1665,
+    "p50ms": 1530,
     "p95ms": 3226,
-    "lastCheckedAt": "2026-12-19T10:03:37.657Z",
+    "lastCheckedAt": "2026-12-27T11:10:39.570Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "onedrive": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 827,
+    "p50ms": 742,
     "p95ms": 1870,
-    "lastCheckedAt": "2026-12-19T10:03:38.127Z",
+    "lastCheckedAt": "2026-12-27T11:10:40.205Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "onefindme": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 978,
+    "p50ms": 863,
     "p95ms": 1204,
-    "lastCheckedAt": "2026-12-19T10:03:38.664Z",
+    "lastCheckedAt": "2026-12-27T11:10:40.756Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "onesignal": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2374,
+    "p50ms": 1788,
     "p95ms": 3319,
-    "lastCheckedAt": "2026-12-19T10:03:39.274Z",
+    "lastCheckedAt": "2026-12-27T11:10:41.706Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "online-sudoku-sudokumax": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 978,
+    "p50ms": 941,
     "p95ms": 1712,
-    "lastCheckedAt": "2026-12-19T10:03:39.788Z",
+    "lastCheckedAt": "2026-12-27T11:10:42.337Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "onlinecompiler": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1336,
+    "p50ms": 890,
     "p95ms": 2299,
-    "lastCheckedAt": "2026-12-19T10:03:40.645Z",
+    "lastCheckedAt": "2026-12-27T11:10:43.242Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "onomeo": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 2248,
     "p95ms": 3091,
-    "lastCheckedAt": "2026-12-19T10:03:41.193Z",
+    "lastCheckedAt": "2026-12-27T11:10:43.796Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "onwater": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2333,
+    "p50ms": 2283,
     "p95ms": 3775,
-    "lastCheckedAt": "2026-12-19T10:03:41.720Z",
+    "lastCheckedAt": "2026-12-27T11:10:44.569Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "onyx-bazaar": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1499,
+    "p50ms": 1402,
     "p95ms": 3116,
-    "lastCheckedAt": "2026-12-19T10:03:42.443Z",
+    "lastCheckedAt": "2026-12-27T11:10:45.292Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-charge-map": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1779,
+    "p50ms": 1721,
     "p95ms": 3127,
-    "lastCheckedAt": "2026-12-19T10:03:43.577Z",
+    "lastCheckedAt": "2026-12-27T11:10:46.514Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-collective": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 222,
-    "p95ms": 227,
-    "lastCheckedAt": "2026-12-19T10:03:44.199Z",
+    "p50ms": 227,
+    "p95ms": 274,
+    "lastCheckedAt": "2026-12-27T11:10:47.188Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-data-minneapolis": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2180,
+    "p50ms": 1703,
     "p95ms": 3793,
-    "lastCheckedAt": "2026-12-19T10:03:44.663Z",
+    "lastCheckedAt": "2026-12-27T11:10:47.929Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-data-nhs-scotland": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1780,
+    "p50ms": 1555,
     "p95ms": 5578,
-    "lastCheckedAt": "2026-12-19T10:03:45.903Z",
+    "lastCheckedAt": "2026-12-27T11:10:49.066Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-disease": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1507,
+    "p50ms": 1091,
     "p95ms": 2861,
-    "lastCheckedAt": "2026-12-19T10:03:46.763Z",
+    "lastCheckedAt": "2026-12-27T11:10:50.187Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-ephemeris": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1103,
+    "p50ms": 368,
     "p95ms": 1359,
-    "lastCheckedAt": "2026-12-19T10:03:47.299Z",
+    "lastCheckedAt": "2026-12-27T11:10:50.795Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-exchange-rates": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1728,
+    "p50ms": 1647,
     "p95ms": 2286,
-    "lastCheckedAt": "2026-12-19T10:03:48.034Z",
+    "lastCheckedAt": "2026-12-27T11:10:51.839Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-food-facts": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1812,
+    "p50ms": 1380,
     "p95ms": 2864,
-    "lastCheckedAt": "2026-12-20T10:06:49.342Z",
+    "lastCheckedAt": "2026-12-27T11:10:53.073Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-act": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 756,
     "p95ms": 932,
-    "lastCheckedAt": "2026-12-20T10:06:50.572Z",
+    "lastCheckedAt": "2026-12-27T11:10:54.231Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-australia": {
-    "uptime7d": 100,
-    "uptime30d": 100,
-    "p50ms": 568,
+    "uptime7d": 0,
+    "uptime30d": 85.71428571428571,
+    "p50ms": 812,
     "p95ms": 1825,
-    "lastCheckedAt": "2026-12-20T10:06:51.327Z",
-    "lastStatus": "up",
-    "sampleCount": 7
+    "lastCheckedAt": "2026-12-27T11:10:55.933Z",
+    "lastStatus": "down",
+    "sampleCount": 8
   },
   "open-government-austria": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2286,
+    "p50ms": 1329,
     "p95ms": 2532,
-    "lastCheckedAt": "2026-12-20T10:06:52.214Z",
+    "lastCheckedAt": "2026-12-27T11:10:56.885Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-cyprus": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1353,
+    "p50ms": 814,
     "p95ms": 3196,
-    "lastCheckedAt": "2026-12-20T10:06:53.150Z",
+    "lastCheckedAt": "2026-12-27T11:10:58.006Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-czech-republic": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1351,
+    "p50ms": 1343,
     "p95ms": 1695,
-    "lastCheckedAt": "2026-12-20T10:06:53.995Z",
+    "lastCheckedAt": "2026-12-27T11:10:58.975Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-denmark": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 3163,
+    "p50ms": 2728,
     "p95ms": 7703,
-    "lastCheckedAt": "2026-12-20T10:06:54.921Z",
+    "lastCheckedAt": "2026-12-27T11:11:00.223Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-estonia": {
-    "uptime7d": 100,
+    "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 2704,
     "p95ms": 4715,
-    "lastCheckedAt": "2026-12-20T10:06:56.711Z",
-    "lastStatus": "up",
-    "sampleCount": 7
+    "lastCheckedAt": "2026-12-27T11:11:10.624Z",
+    "lastStatus": "unknown",
+    "sampleCount": 8
   },
   "open-government-finland": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-20T10:06:57.383Z",
+    "lastCheckedAt": "2026-12-27T11:11:11.776Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-france": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1691,
     "p95ms": 2369,
-    "lastCheckedAt": "2026-12-20T10:06:58.363Z",
+    "lastCheckedAt": "2026-12-27T11:11:12.740Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-greece": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1966,
+    "p50ms": 1409,
     "p95ms": 6903,
-    "lastCheckedAt": "2026-12-20T10:06:59.797Z",
+    "lastCheckedAt": "2026-12-27T11:11:14.208Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-italy": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 4255,
     "p95ms": 7918,
-    "lastCheckedAt": "2026-12-20T10:07:01.484Z",
+    "lastCheckedAt": "2026-12-27T11:11:15.417Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-netherlands": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2023,
+    "p50ms": 1999,
     "p95ms": 5014,
-    "lastCheckedAt": "2026-12-20T10:07:02.875Z",
+    "lastCheckedAt": "2026-12-27T11:11:16.801Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-new-south-wales": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 842,
     "p95ms": 1086,
-    "lastCheckedAt": "2026-12-20T10:07:04.362Z",
+    "lastCheckedAt": "2026-12-27T11:11:18.001Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-new-zealand": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1300,
     "p95ms": 4594,
-    "lastCheckedAt": "2026-12-20T10:07:06.064Z",
+    "lastCheckedAt": "2026-12-27T11:11:19.710Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-norway": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-20T10:07:07.738Z",
+    "lastCheckedAt": "2026-12-27T11:11:21.493Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-peru": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-20T10:07:08.998Z",
+    "lastCheckedAt": "2026-12-27T11:11:22.887Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-thailand": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-20T10:07:09.709Z",
+    "lastCheckedAt": "2026-12-27T11:11:23.610Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-government-west-australia": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 721,
     "p95ms": 875,
-    "lastCheckedAt": "2026-12-20T10:07:10.984Z",
+    "lastCheckedAt": "2026-12-27T11:11:24.620Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-guitar-chords": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 973,
     "p95ms": 2013,
-    "lastCheckedAt": "2026-12-20T10:07:11.497Z",
+    "lastCheckedAt": "2026-12-27T11:11:25.153Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-meteo-ensemble": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 661,
     "p95ms": 2370,
-    "lastCheckedAt": "2026-12-20T10:07:12.068Z",
+    "lastCheckedAt": "2026-12-27T11:11:25.664Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-meteo": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 648,
     "p95ms": 1101,
-    "lastCheckedAt": "2026-12-20T10:07:12.532Z",
+    "lastCheckedAt": "2026-12-27T11:11:26.109Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-movie-database": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 444,
     "p95ms": 479,
-    "lastCheckedAt": "2026-12-20T10:07:13.027Z",
+    "lastCheckedAt": "2026-12-27T11:11:26.666Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-notify": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 584,
+    "p50ms": 517,
     "p95ms": 1005,
-    "lastCheckedAt": "2026-12-20T10:07:13.554Z",
+    "lastCheckedAt": "2026-12-27T11:11:27.219Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-skills": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 339,
+    "p50ms": 384,
     "p95ms": 384,
-    "lastCheckedAt": "2026-12-20T10:07:14.293Z",
+    "lastCheckedAt": "2026-12-27T11:11:28.003Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-topo-data": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1035,
     "p95ms": 1195,
-    "lastCheckedAt": "2026-12-20T10:07:14.793Z",
+    "lastCheckedAt": "2026-12-27T11:11:28.553Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "open-vsx": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 282,
     "p95ms": 889,
-    "lastCheckedAt": "2026-12-20T10:07:15.298Z",
+    "lastCheckedAt": "2026-12-27T11:11:29.063Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openapihub": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 886,
     "p95ms": 1653,
-    "lastCheckedAt": "2026-12-20T10:07:16.033Z",
+    "lastCheckedAt": "2026-12-27T11:11:29.732Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openapps": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 944,
     "p95ms": 2452,
-    "lastCheckedAt": "2026-12-20T10:07:16.524Z",
+    "lastCheckedAt": "2026-12-27T11:11:30.286Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openaq": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 340,
+    "p50ms": 238,
     "p95ms": 2575,
-    "lastCheckedAt": "2026-12-20T10:07:17.046Z",
+    "lastCheckedAt": "2026-12-27T11:11:30.835Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openaxia": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1019,
     "p95ms": 5516,
-    "lastCheckedAt": "2026-12-20T10:07:18.513Z",
+    "lastCheckedAt": "2026-12-27T11:11:31.558Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opencage": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1423,
+    "p50ms": 1071,
     "p95ms": 6944,
-    "lastCheckedAt": "2026-12-20T10:07:19.209Z",
+    "lastCheckedAt": "2026-12-27T11:11:32.319Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opencorporates": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 516,
+    "p50ms": 429,
     "p95ms": 1327,
-    "lastCheckedAt": "2026-12-20T10:07:20.021Z",
+    "lastCheckedAt": "2026-12-27T11:11:33.125Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openf1": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1039,
+    "p50ms": 988,
     "p95ms": 1294,
-    "lastCheckedAt": "2026-12-20T10:07:20.517Z",
+    "lastCheckedAt": "2026-12-27T11:11:33.669Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openfda": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 941,
+    "p50ms": 847,
     "p95ms": 4815,
-    "lastCheckedAt": "2026-12-20T10:07:21.112Z",
+    "lastCheckedAt": "2026-12-27T11:11:34.198Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openfigi": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2263,
     "p95ms": 2951,
-    "lastCheckedAt": "2026-12-20T10:07:21.772Z",
+    "lastCheckedAt": "2026-12-27T11:11:35.229Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openfoot-api": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1112,
     "p95ms": 1965,
-    "lastCheckedAt": "2026-12-20T10:07:22.423Z",
+    "lastCheckedAt": "2026-12-27T11:11:35.946Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opengeocoding": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1325,
     "p95ms": 1655,
-    "lastCheckedAt": "2026-12-20T10:07:23.394Z",
+    "lastCheckedAt": "2026-12-27T11:11:37.032Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opengraphr": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1314,
     "p95ms": 3878,
-    "lastCheckedAt": "2026-12-20T10:07:24.594Z",
+    "lastCheckedAt": "2026-12-27T11:11:38.291Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openligadb": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 703,
     "p95ms": 1817,
-    "lastCheckedAt": "2026-12-20T10:07:25.664Z",
+    "lastCheckedAt": "2026-12-27T11:11:39.440Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openmercantil": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1048,
     "p95ms": 1549,
-    "lastCheckedAt": "2026-12-20T10:07:26.160Z",
+    "lastCheckedAt": "2026-12-27T11:11:39.936Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openqr": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1736,
     "p95ms": 3009,
-    "lastCheckedAt": "2026-12-20T10:07:27.494Z",
+    "lastCheckedAt": "2026-12-27T11:11:41.213Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openquran": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 801,
+    "p50ms": 592,
     "p95ms": 2866,
-    "lastCheckedAt": "2026-12-20T10:07:28.150Z",
+    "lastCheckedAt": "2026-12-27T11:11:42.206Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openregistry": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 971,
     "p95ms": 1764,
-    "lastCheckedAt": "2026-12-20T10:07:28.679Z",
+    "lastCheckedAt": "2026-12-27T11:11:42.735Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openrouter": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1509,
     "p95ms": 2431,
-    "lastCheckedAt": "2026-12-20T10:07:29.608Z",
+    "lastCheckedAt": "2026-12-27T11:11:43.880Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opensanctions": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1077,
+    "p50ms": 869,
     "p95ms": 7726,
-    "lastCheckedAt": "2026-12-20T10:07:30.272Z",
+    "lastCheckedAt": "2026-12-27T11:11:44.572Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opensensemap": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1010,
+    "p50ms": 961,
     "p95ms": 8431,
-    "lastCheckedAt": "2026-12-20T10:07:31.183Z",
+    "lastCheckedAt": "2026-12-27T11:11:45.625Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openshield": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1022,
     "p95ms": 1842,
-    "lastCheckedAt": "2026-12-20T10:07:31.719Z",
+    "lastCheckedAt": "2026-12-27T11:11:46.127Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openshopgraph": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1129,
+    "p50ms": 133,
     "p95ms": 1503,
-    "lastCheckedAt": "2026-12-20T10:07:32.197Z",
+    "lastCheckedAt": "2026-12-27T11:11:46.613Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opensky-network": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 846,
+    "p50ms": 836,
     "p95ms": 1383,
-    "lastCheckedAt": "2026-12-20T10:07:32.662Z",
+    "lastCheckedAt": "2026-12-27T11:11:47.135Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openstates": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2636,
     "p95ms": 5002,
-    "lastCheckedAt": "2026-12-20T10:07:33.511Z",
+    "lastCheckedAt": "2026-12-27T11:11:47.985Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opensubtitles": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-20T10:07:34.008Z",
+    "lastCheckedAt": "2026-12-27T11:11:48.447Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opentaxrate": {
-    "uptime7d": 0,
-    "uptime30d": 80,
-    "p50ms": 467,
+    "uptime7d": 100,
+    "uptime30d": 83.33333333333334,
+    "p50ms": 137,
     "p95ms": 1439,
-    "lastCheckedAt": "2026-12-20T10:07:34.502Z",
-    "lastStatus": "down",
-    "sampleCount": 7
+    "lastCheckedAt": "2026-12-27T11:11:48.985Z",
+    "lastStatus": "up",
+    "sampleCount": 8
   },
   "opentiendas": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 841,
     "p95ms": 1628,
-    "lastCheckedAt": "2026-12-20T10:07:35.144Z",
+    "lastCheckedAt": "2026-12-27T11:11:49.518Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openuv": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1038,
+    "p50ms": 894,
     "p95ms": 2047,
-    "lastCheckedAt": "2026-12-20T10:07:35.696Z",
+    "lastCheckedAt": "2026-12-27T11:11:50.156Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openvan": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1630,
+    "p50ms": 1594,
     "p95ms": 9764,
-    "lastCheckedAt": "2026-12-20T10:07:36.712Z",
+    "lastCheckedAt": "2026-12-27T11:11:51.460Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "openwhyd": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 879,
+    "p50ms": 824,
     "p95ms": 1255,
-    "lastCheckedAt": "2026-12-20T10:07:37.192Z",
+    "lastCheckedAt": "2026-12-27T11:11:52.075Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "opper": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 880,
     "p95ms": 2050,
-    "lastCheckedAt": "2026-12-20T10:07:38.119Z",
+    "lastCheckedAt": "2026-12-27T11:11:52.751Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "optimistfi-perps": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1053,
     "p95ms": 2328,
-    "lastCheckedAt": "2026-12-20T10:07:38.647Z",
+    "lastCheckedAt": "2026-12-27T11:11:53.348Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "orbitalwiki": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 4135,
     "p95ms": 6063,
-    "lastCheckedAt": "2026-12-20T10:07:39.491Z",
+    "lastCheckedAt": "2026-12-27T11:11:55.836Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "orca-scan": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1076,
     "p95ms": 3348,
-    "lastCheckedAt": "2026-12-20T10:07:40.316Z",
+    "lastCheckedAt": "2026-12-27T11:11:56.683Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "orion-health": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 371,
+    "p50ms": 325,
     "p95ms": 1291,
-    "lastCheckedAt": "2026-12-20T10:07:40.834Z",
+    "lastCheckedAt": "2026-12-27T11:11:57.178Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "orizn-visa": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1638,
     "p95ms": 2682,
-    "lastCheckedAt": "2026-12-20T10:07:41.855Z",
+    "lastCheckedAt": "2026-12-27T11:11:58.197Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "osv": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 843,
+    "p50ms": 834,
     "p95ms": 4056,
-    "lastCheckedAt": "2026-12-20T10:07:42.363Z",
+    "lastCheckedAt": "2026-12-27T11:11:58.750Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "outagedeck": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1028,
     "p95ms": 1403,
-    "lastCheckedAt": "2026-12-20T10:07:43.156Z",
+    "lastCheckedAt": "2026-12-27T11:11:59.641Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "outfit-showcase": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 314,
     "p95ms": 1237,
-    "lastCheckedAt": "2026-12-20T10:07:43.847Z",
+    "lastCheckedAt": "2026-12-27T11:12:00.492Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "owo": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1506,
     "p95ms": 2282,
-    "lastCheckedAt": "2026-12-20T10:07:44.346Z",
+    "lastCheckedAt": "2026-12-27T11:12:01.060Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oxford": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2148,
+    "p50ms": 1640,
     "p95ms": 6437,
-    "lastCheckedAt": "2026-12-20T10:07:45.211Z",
+    "lastCheckedAt": "2026-12-27T11:12:02.099Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "oyyi": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 5452,
     "p95ms": 5748,
-    "lastCheckedAt": "2026-12-20T10:07:46.506Z",
+    "lastCheckedAt": "2026-12-27T11:12:03.687Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "packagist": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 908,
+    "p50ms": 795,
     "p95ms": 9393,
-    "lastCheckedAt": "2026-12-20T10:07:47.281Z",
+    "lastCheckedAt": "2026-12-27T11:12:04.565Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "padel-snipe": {
     "uptime7d": null,
     "uptime30d": null,
     "p50ms": null,
     "p95ms": null,
-    "lastCheckedAt": "2026-12-20T10:07:47.906Z",
+    "lastCheckedAt": "2026-12-27T11:12:05.299Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "padelapi": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1177,
+    "p50ms": 1048,
     "p95ms": 2255,
-    "lastCheckedAt": "2026-12-20T10:07:48.541Z",
+    "lastCheckedAt": "2026-12-27T11:12:06.126Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "pagedpdf": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1161,
+    "p50ms": 960,
     "p95ms": 2509,
-    "lastCheckedAt": "2026-12-20T10:07:49.082Z",
+    "lastCheckedAt": "2026-12-27T11:12:06.757Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "paint-color-hq": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 579,
+    "p50ms": 421,
     "p95ms": 1610,
-    "lastCheckedAt": "2026-12-20T10:07:49.697Z",
+    "lastCheckedAt": "2026-12-27T11:12:07.388Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "pan-africa-data": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1379,
     "p95ms": 3474,
-    "lastCheckedAt": "2026-12-20T10:07:50.179Z",
+    "lastCheckedAt": "2026-12-27T11:12:07.904Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "pandadoc": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 715,
+    "p50ms": 525,
     "p95ms": 2409,
-    "lastCheckedAt": "2026-12-20T10:07:50.679Z",
+    "lastCheckedAt": "2026-12-27T11:12:08.508Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "pandascore": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 1798,
     "p95ms": 2917,
-    "lastCheckedAt": "2026-12-20T10:07:51.570Z",
+    "lastCheckedAt": "2026-12-27T11:12:09.513Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "pandlens": {
     "uptime7d": null,
     "uptime30d": 100,
     "p50ms": 1891,
     "p95ms": 2072,
-    "lastCheckedAt": "2026-12-20T10:07:52.012Z",
+    "lastCheckedAt": "2026-12-27T11:12:09.959Z",
     "lastStatus": "unknown",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "pangolinfo-amazon-data": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 2857,
+    "p50ms": 1811,
     "p95ms": 4299,
-    "lastCheckedAt": "2026-12-20T10:07:53.400Z",
+    "lastCheckedAt": "2026-12-27T11:12:11.338Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "pantry": {
     "uptime7d": 100,
-    "uptime30d": 85.71428571428571,
-    "p50ms": 1192,
+    "uptime30d": 87.5,
+    "p50ms": 1154,
     "p95ms": 3536,
-    "lastCheckedAt": "2026-12-20T10:07:53.963Z",
+    "lastCheckedAt": "2026-12-27T11:12:11.921Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "paralelo-bo": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1201,
+    "p50ms": 684,
     "p95ms": 2769,
-    "lastCheckedAt": "2026-12-20T10:07:54.533Z",
+    "lastCheckedAt": "2026-12-27T11:12:12.610Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "parcelgps": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1329,
+    "p50ms": 1307,
     "p95ms": 1696,
-    "lastCheckedAt": "2026-12-20T10:07:55.310Z",
+    "lastCheckedAt": "2026-12-27T11:12:13.673Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "parlay": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1414,
+    "p50ms": 1329,
     "p95ms": 2770,
-    "lastCheckedAt": "2026-12-20T10:07:56.083Z",
+    "lastCheckedAt": "2026-12-27T11:12:14.583Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "parseaddr": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 1166,
+    "p50ms": 1060,
     "p95ms": 3409,
-    "lastCheckedAt": "2026-12-20T10:07:56.642Z",
+    "lastCheckedAt": "2026-12-27T11:12:15.289Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "passwordinator": {
     "uptime7d": 100,
     "uptime30d": 100,
-    "p50ms": 894,
+    "p50ms": 387,
     "p95ms": 1311,
-    "lastCheckedAt": "2026-12-20T10:07:57.331Z",
+    "lastCheckedAt": "2026-12-27T11:12:16.077Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "peak": {
     "uptime7d": 100,
     "uptime30d": 100,
     "p50ms": 2899,
     "p95ms": 5420,
-    "lastCheckedAt": "2026-12-20T10:07:59.301Z",
+    "lastCheckedAt": "2026-12-27T11:12:17.942Z",
     "lastStatus": "up",
-    "sampleCount": 7
+    "sampleCount": 8
   },
   "placebear": {
     "uptime7d": 100,
