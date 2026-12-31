@@ -1,0 +1,20 @@
+{
+  "name": "ChronoVM",
+  "slug": "chronovm",
+  "category": "development",
+  "description": "Bare-metal Linux 6.12 KVM microVM sandbox & parallel agent-swarm API with ~2 ms Merkle CoW forks, 32-vCPU burst, 50 ms 3-way workspace merges, and Streamable HTTP MCP.",
+  "docsUrl": "https://chronovm.com/openapi.json",
+  "host": "chronovm.com",
+  "auth": "apiKey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": "$5 free starter credit (no credit card required, 2 concurrent sandboxes, $0/hr idle freeze)",
+    "notes": "Builder $29/mo ($30 credit), Pro $149/mo ($150 credit, 32-vCPU burst + Blackwell GPU), Scale $999/mo"
+  },
+  "status": "active",
+  "sources": [
+    "community"
+  ]
+}
