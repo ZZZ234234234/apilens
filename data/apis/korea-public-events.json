@@ -1,0 +1,32 @@
+{
+  "name": "Korea Public Events",
+  "slug": "korea-public-events",
+  "category": "events",
+  "description": "Free, keyless JSON API of Korean public institution giveaway events with deadlines, answers, official links and practical guides, updated daily.",
+  "docsUrl": "https://maldives7700-commits.github.io/llms.txt",
+  "host": "maldives7700-commits.github.io",
+  "baseUrl": "https://maldives7700-commits.github.io/api/v1",
+  "auth": "none",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "free",
+    "freeTier": true,
+    "notes": "Static JSON, no key or account; updated daily (KST)."
+  },
+  "endpoints": [
+    { "method": "GET", "path": "/index.json", "summary": "API manifest with counts and links to every dataset" },
+    { "method": "GET", "path": "/events.json", "summary": "All giveaway events with deadlines and official links" },
+    { "method": "GET", "path": "/events-closing-7d.json", "summary": "Events closing within 7 days" },
+    { "method": "GET", "path": "/events-login-free.json", "summary": "Events that need no login" },
+    { "method": "GET", "path": "/events-answers.json", "summary": "Quiz events with confirmed answers" },
+    { "method": "GET", "path": "/guides.json", "summary": "Practical guides index (Korean)" },
+    { "method": "GET", "path": "/guides-en.json", "summary": "Practical guides metadata and URLs (English)" },
+    { "method": "GET", "path": "/guides-life.json", "summary": "Life and money-saving guides" },
+    { "method": "GET", "path": "/holidays-2026-2027.json", "summary": "Korean public holidays 2026-2027" }
+  ],
+  "tags": ["events", "korea", "public-data", "open-data", "giveaways"],
+  "status": "active",
+  "verifiedAt": "2026-12-29",
+  "sources": ["manual-submission"]
+}
