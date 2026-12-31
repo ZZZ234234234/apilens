@@ -1,0 +1,16 @@
+{
+  "name": "MartLLM",
+  "slug": "martllm",
+  "category": "machine-learning",
+  "description": "One API key for video, image, music, speech and chat models from many model makers, with OpenAI-compatible chat endpoints, asynchronous media jobs and an MCP server for AI assistants.",
+  "docsUrl": "https://martllm.com/docs?ref=agent:apilens",
+  "host": "api.martllm.com",
+  "auth": "apikey",
+  "https": true,
+  "cors": "yes",
+  "pricing": {
+    "model": "paid",
+    "freeTier": null,
+    "notes": "Prepaid credit. Each model's current price is listed at GET https://api.martllm.com/v1/models, which needs no key."
+  }
+}
