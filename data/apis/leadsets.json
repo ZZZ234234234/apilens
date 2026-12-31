@@ -1,0 +1,22 @@
+{
+  "name": "Leadsets",
+  "slug": "leadsets",
+  "category": "business",
+  "description": "Searches B2B people and companies, enriches contacts and companies, and verifies work emails.",
+  "docsUrl": "https://www.leadsets.ai/docs",
+  "host": "www.leadsets.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": true,
+    "notes": "Free plan: 1,000 free enrichments plus 100 free search records, no card. Flat monthly plans: Solo $29, Pro $99, Team $399, Max $999."
+  },
+  "baseUrl": "https://api.leadsets.ai/v1",
+  "tags": [
+    "b2b",
+    "enrichment",
+    "lead-generation"
+  ]
+}
