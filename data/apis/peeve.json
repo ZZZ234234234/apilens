@@ -1,0 +1,21 @@
+{
+  "name": "Peeve",
+  "slug": "peeve",
+  "category": "business",
+  "description": "API for Peeve, an AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs.",
+  "docsUrl": "https://docs.peeve.ai/openapi/v1.json",
+  "host": "api.peeve.ai",
+  "auth": "apikey",
+  "https": true,
+  "cors": "unknown",
+  "pricing": {
+    "model": "freemium",
+    "freeTier": null,
+    "notes": "Free to start with a 14-day free trial; paid plans from $40/mo."
+  },
+  "baseUrl": "https://api.peeve.ai",
+  "tags": [
+    "customer-support",
+    "help-desk"
+  ]
+}
